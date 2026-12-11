@@ -397,3 +397,11 @@ body.world-off .world-host,
     transition: none;
   }
 }
+
+/* The profile fills its board top to bottom: the compass sits in the corner beside the board,
+   not under it, so no room is kept for it below. */
+@media not ((max-width: 640px) or (aspect-ratio < 1/1)) {
+  .has-world .outlet[data-scene='hall'][data-panel='wall'][data-dock='docked'] {
+    height: min(var(--panel-h), calc(100dvh - max(var(--panel-y), 64px) - 16px));
+  }
+}

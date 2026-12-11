@@ -25,12 +25,10 @@ const KEEP = ['h1', '.eyebrow', '.lead', '.view-error .btn-primary'];
 const MAIN = 'a.btn-primary';
 const cleanups = new WeakMap();
 
-// Some surfaces are smaller on screen than their pages need: the profile's board in the hall,
-// the tablet on the desk (the olympiad collection, homework) and the blackboard (theory). The
+// Some surfaces are smaller on screen than their pages need: the tablet on the desk (the olympiad collection, homework) and the blackboard (theory). The
 // page grows round the surface's middle to at least this size, as far as the screen allows,
 // clear of the HUD above (64 px) and the compass below (104 px).
 const COMFORT = {
-  hall: { wall: { w: 1120, h: 560 } },
   garage: { podium: { w: 640, h: 560 } },
   room: { tablet: { w: 820, h: 520 }, board: { w: 900, h: 520 } },
 };
