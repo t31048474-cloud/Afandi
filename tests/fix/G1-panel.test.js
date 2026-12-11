@@ -50,14 +50,6 @@ test('collapsed, every main button of the hero card shows; the repeat at the end
   expect(folded(again)).toBe(true);
 });
 
-test('a sheet that opens by itself (the sign-up form) has no toggle and hides nothing', () => {
-  const outlet = page();
-  attachPanel(outlet, world, placeFor('/start'), { i18n });
-  expect(outlet.dataset.sheet).toBe('open');
-  expect(outlet.querySelector('.world-toggle')).toBeNull();
-  expect(outlet.querySelector('[data-caption-hide]')).toBeNull();
-});
-
 test('nothing to hide, no toggle', () => {
   const outlet = document.createElement('main');
   outlet.innerHTML = '<section class="view"><h1>Only</h1><p class="lead">this</p></section>';

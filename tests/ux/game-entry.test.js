@@ -4,7 +4,6 @@ import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import * as THREE from 'three';
 import { render as renderPlay, unmount as unmountPlay } from '../../src/views/play.js';
-import { render as renderStart } from '../../src/views/start.js';
 import { render as renderHome, unmount as unmountHome } from '../../src/views/home.js';
 import { attachRunInput } from '../../src/game/input.js';
 import { createStore } from '../../src/store/store.js';
@@ -45,12 +44,14 @@ vi.mock('../../src/three/donkey.js', () => ({
 }));
 vi.mock('../../src/game/gates.js', () => ({
   createGateKit: () => ({
-    make: () => ({ group: new THREE.Group(), draw() {}, dispose() {} }),
+    make: () => ({ group: new THREE.Group(), draw() {}, reset() {}, lean() {}, collapse() {}, dispose() {} }),
     dispose() {},
   }),
 }));
 
 const T = 'mat.alg.lin-eq';
+// A lesson passed: theory read and every homework task tried.
+const passed = (state, id) => ({ ...state, progress: { ...state.progress, [id]: { theory: true, check: {}, homework: {}, olympiad: {}, attempts: [], ...state.progress[id], passed: true } } });
 const T2 = 'mat.alg.quad';
 const text = (s) => ({ ru: s, uz: s });
 const choice = (id) => ({ id, type: 'choice', q: text(`В ${id}`), options: ['1', '2', '3', '4'], answer: 1, hint: text('П'), explain: text('Разбор') });
@@ -74,7 +75,7 @@ function ctx(state = {}, extra = {}) {
     toast: { show: vi.fn() },
     navigate: vi.fn(),
     params: {},
-    query: new URLSearchParams(),
+    query: new URLSearchParams('map=la'),
     content: { loadSubjects: async () => catalog, loadSubjectIndex: async () => index, loadTopic: async () => topic },
     ...extra,
   };
@@ -211,7 +212,7 @@ describe('pausing a run', () => {
     expect(isPaused(el)).toBe(true);
     expect(overlay(el).textContent).toContain(i18n.t('play.quitWarn'));
     el.querySelector('[data-action="quit"]').click();
-    expect(c.navigate).toHaveBeenCalledWith('/play', { replace: true });
+    expect(c.navigate).toHaveBeenCalledWith('/play?map=la', { replace: true });
     expect(c.store.getState().wallet.tanga).toBe(0);
   });
 
@@ -390,27 +391,6 @@ describe('choosing topics', () => {
     vi.useRealTimers();
   });
 
-  test('with every topic unchecked, Start is disabled and says why', async () => {
-    const el = await renderPlay(ctx(unlocked()));
-    const start = el.querySelector('[data-action="start"]');
-    const hint = el.querySelector('#play-none');
-    expect(start.disabled).toBe(false);
-    expect(hint.hidden).toBe(true);
-    for (const box of el.querySelectorAll('.play-topic input')) {
-      box.checked = false;
-      box.dispatchEvent(new Event('change', { bubbles: true }));
-    }
-    expect(start.disabled).toBe(true);
-    expect(hint.hidden).toBe(false);
-    expect(hint.textContent).toBe(i18n.t('play.pickTopic'));
-    expect(start.getAttribute('aria-describedby')).toBe('play-none');
-    const box = el.querySelector('.play-topic input');
-    box.checked = true;
-    box.dispatchEvent(new Event('change', { bubbles: true }));
-    expect(start.disabled).toBe(false);
-    expect(hint.hidden).toBe(true);
-  });
-
   test('an exhausted daily limit says the run is practice only', async () => {
     const daily = { date: dayKey(Date.now()), gameTanga: 300, riddleDone: false };
     const el = await renderPlay(ctx({ ...unlocked(), daily }));
@@ -431,16 +411,6 @@ describe('choosing topics', () => {
     expect(weak).not.toBeNull();
     expect(weak.textContent).toContain(i18n.t('me.radar'));
     expect(weak.querySelector(`a[href="/s/matematika/${T}"]`).textContent).toBe('Линейные уравнения');
-  });
-});
-
-describe('onboarding hand-off', () => {
-  test('after the form, the next page replaces /start so Back does not return to it', async () => {
-    const c = ctx({ profile: null }, { query: new URLSearchParams('next=%2Fplay') });
-    const el = await renderStart(c);
-    el.querySelector('#player-name').value = 'Ali';
-    el.querySelector('form').dispatchEvent(new Event('submit', { cancelable: true }));
-    expect(c.navigate).toHaveBeenCalledWith('/play', { replace: true });
   });
 });
 
@@ -465,8 +435,8 @@ describe('home call to action', () => {
     expect(ctas(el)[0].getAttribute('href')).toBe('/subjects');
   });
 
-  test('a returning pupil continues at the next unfinished topic of the subject they studied last', async () => {
-    const el = await renderHome(ctx(unlocked()));
+  test('a returning pupil continues at the next lesson not yet passed in the subject they studied last', async () => {
+    const el = await renderHome(ctx(passed(unlocked(), T)));
     await el.ready;
     for (const a of ctas(el)) {
       expect(a.getAttribute('href')).toBe(`/s/matematika/${T2}`);
@@ -475,8 +445,8 @@ describe('home call to action', () => {
     expect(el.textContent).toContain(i18n.t('home.nextStop', { topic: 'Квадратные уравнения' }));
   });
 
-  test('with every topic of that subject done, it goes to the subjects and says so', async () => {
-    const el = await renderHome(ctx(markTheoryDone(unlocked(), T2)));
+  test('with every lesson of that subject passed, it goes to the subjects and says so', async () => {
+    const el = await renderHome(ctx(passed(passed(markTheoryDone(unlocked(), T2), T), T2)));
     await el.ready;
     for (const a of ctas(el)) {
       expect(a.getAttribute('href')).toBe('/subjects');
@@ -521,15 +491,15 @@ describe('requests from the topic hub and the result screen', () => {
 
   test('/play?topic= ticks only that topic', async () => {
     const state = markTheoryDone(unlocked(), T2);
-    const el = await renderPlay(ctx(state, { query: new URLSearchParams(`topic=${T2}`) }));
+    const el = await renderPlay(ctx(state, { query: new URLSearchParams(`map=la&topic=${T2}`) }));
     const ticked = [...el.querySelectorAll('.play-topic')].filter((l) => l.querySelector('input').checked).map((l) => l.textContent);
     expect(ticked).toEqual([expect.stringContaining('Квадратные уравнения')]);
   });
 
-  test('an unknown ?topic= keeps every topic ticked', async () => {
+  test('an unknown ?topic= still leaves one topic chosen', async () => {
     const state = markTheoryDone(unlocked(), T2);
-    const el = await renderPlay(ctx(state, { query: new URLSearchParams('topic=nope') }));
-    expect([...el.querySelectorAll('.play-topic input')].every((i) => i.checked)).toBe(true);
+    const el = await renderPlay(ctx(state, { query: new URLSearchParams('map=la&topic=nope') }));
+    expect(el.querySelectorAll('.play-topic input:checked')).toHaveLength(1);
   });
 
   test('results and touch targets do not rest on colour or tiny buttons', () => {

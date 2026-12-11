@@ -5,10 +5,10 @@ import { createProgressRoad } from '../ui/progress-road.js';
 import { createAnswerFan } from '../ui/answer-fan.js';
 import { checkAnswer } from '../content/check.js';
 import { answerText } from '../content/answer-text.js';
-import { markTheoryDone, recordAttempt, topicProgress } from '../store/progress.js';
+import { markTheoryDone, markPassedIfDone, recordAttempt, topicProgress } from '../store/progress.js';
 import { hasEvent, rewardTheory } from '../economy/earn.js';
 import { touchStreak } from '../economy/streak.js';
-import { withTopic, topicPath, backLink, reviewMark } from './_topic-shell.js';
+import { withTopic, topicPath, backLink } from './_topic-shell.js';
 
 function renderBlock(block, i18n) {
   const text = () => renderInline(i18n.tx(block));
@@ -125,7 +125,7 @@ export function render(ctx) {
         return;
       }
       const firstTime = !hasEvent(store.getState(), 'theory', topic.id);
-      store.setState((s) => rewardTheory(markTheoryDone(s, topic.id), topic.id, at));
+      store.setState((s) => markPassedIfDone(rewardTheory(markTheoryDone(s, topic.id), topic.id, at), topic.id, topic.homework.map((t) => t.id)));
       if (firstTime) {
         const { tanga, bilim } = store.getState().events.at(-1);
         toast.show(i18n.t('toast.reward', { tanga: i18n.fmt(tanga), bilim: i18n.fmt(bilim) }), { kind: 'reward' });
@@ -173,9 +173,9 @@ export function render(ctx) {
     return h(
       'section',
       { class: 'view view-theory' },
-      backLink(topicPath(ctx), i18n.tx(topic.title)),
+      backLink(topicPath(ctx), i18n.t('topic.backToTopic')),
+      h('p', { class: 'eyebrow' }, i18n.t('topic.tabs.theory')),
       h('h1', null, i18n.tx(topic.title)),
-      reviewMark(topic, i18n),
       missing ? h('p', { class: 'badge' }, i18n.t('translation.missing')) : null,
       h('div', { class: 'theory-layout' }, road, h('div', { class: 'theory-main' }, article, checkSection)),
     );

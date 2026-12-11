@@ -222,13 +222,46 @@
   font-weight: 400;
 }
 
-/* The grade setting on the profile. */
+/* Name and grade on the profile, side by side where there is room. */
+.me-identity {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px 20px;
+  margin: 4px 0 18px;
+}
+
+.me-field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 12px 14px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-3);
+  background: var(--surface);
+}
+
+.me-field .task-input {
+  flex: 1 1 160px;
+  min-height: 44px;
+}
+
+.me-field.is-missing {
+  border-color: var(--accent);
+  border-style: dashed;
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+}
+
+.me-grade-ask {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .me-grade {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 12px;
-  margin: 4px 0 16px;
 }
 
 .me-grade .field-label {
@@ -236,6 +269,7 @@
 }
 
 .me-grade select {
+  flex: 0 0 auto;
   width: auto;
   min-width: 88px;
   min-height: 44px;

@@ -1,7 +1,6 @@
 // Fix round G4 (review item 5): calls made before a scene arrives are replayed in the order they
-// were last made. The wardrobe page can now press Try on before the wardrobe scene is there:
-// Try on, then Equip (setLook), then Try on again must end with the last item tried on, not with
-// the first Try on's slot keeping its place before the setLook that takes it off.
+// were last made. A scene whose two methods undo each other (here a garage stub: setLook ends any
+// spotlight) must end with the last call made, not with the first call's slot keeping its place.
 import { test, expect, vi } from 'vitest';
 import * as THREE from 'three';
 import { placeFor } from '../../src/world/places.js';
@@ -43,14 +42,14 @@ function stub(views, extra = {}) {
   return { group, anchors, picks: [], update: vi.fn(), dispose: vi.fn(), ...extra };
 }
 
-test('calls waiting for the wardrobe replay in the order they were last made', async () => {
+test('calls waiting for a scene replay in the order they were last made', async () => {
   const stage = fakeStage();
   const host = document.createElement('div');
   document.body.append(host);
-  // The wardrobe's own rule: setLook ends any try-on.
+  // The stub's own rule: setLook ends any spotlight.
   const log = [];
   let trying = null;
-  const wardrobe = stub(['closet'], {
+  const garage = stub(['wall', 'table'], {
     tryOn: (id) => {
       log.push(['tryOn', id]);
       trying = id;
@@ -60,13 +59,15 @@ test('calls waiting for the wardrobe replay in the order they were last made', a
       trying = null;
     },
   });
-  const store = createStore({ ...initialState(), profile: { playerName: 'Ali', donkeyName: 'B', grade: 7, createdAt: 1 } });
+  // What is worn in the store is the look the page asked for, so the world's own sync agrees.
+  const base = initialState();
+  const store = createStore({ ...base, inventory: { ...base.inventory, skins: ['oddiy', 'afandi'], equipped: { skin: 'afandi', back: null, head: null } }, profile: { playerName: 'Ali', donkeyName: 'B', grade: 7, createdAt: 1 } });
   const content = { loadSubjects: vi.fn(async () => ({ subjects: [] })), loadSubjectIndex: vi.fn(async () => ({ topics: [] })) };
   const world = createWorld(host, {
     store,
     content,
     stage: () => stage,
-    builders: { villa: () => stub(['cutaway', 'facade', 'wardrobe']), wardrobe: () => wardrobe },
+    builders: { villa: () => stub(['cutaway', 'facade', 'hall']), hall: () => garage },
     tier: 'mid',
     probeGpu: () => '',
   });
@@ -77,15 +78,14 @@ test('calls waiting for the wardrobe replay in the order they were last made', a
   world.call('tryOn', 'shrek');
   world.call('setLook', { skin: 'afandi', back: null, head: null });
   world.call('tryOn', 'kiber');
-  world.goTo(placeFor('/wardrobe'));
+  world.goTo(placeFor('/me'));
   for (let i = 0; i < 20; i += 1) {
     stage.tick(0.1);
     await drain();
   }
-  expect(log).toEqual([
-    ['setLook', 'afandi'],
-    ['tryOn', 'kiber'],
-  ]);
+  // The last call made wins: the spotlight on kiber, after the look.
+  expect(log.at(-1)).toEqual(['tryOn', 'kiber']);
+  expect(log.findIndex((e) => e[0] === 'setLook')).toBeLessThan(log.length - 1);
   expect(trying).toBe('kiber');
   world.dispose();
 });

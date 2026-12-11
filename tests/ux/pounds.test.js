@@ -2,7 +2,6 @@
 // The stored field is still called tanga; only what the pupil reads changes.
 import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
-import { render as renderShop } from '../../src/views/wardrobe.js';
 import { render as renderMe } from '../../src/views/me.js';
 import { render as renderGarage, unmount as unmountGarage } from '../../src/views/garage.js';
 import { createXurjunHud } from '../../src/ui/xurjun-hud.js';
@@ -138,34 +137,23 @@ describe('prices and amounts', () => {
   afterEach(() => unmountGarage());
   const money = (tanga) => ({ wallet: { tanga, bilim: 0 } });
 
-  test('shop prices, the buy question and the shortfall are in pounds', async () => {
+  test('garage prices, the buy question and the shortfall are in pounds', async () => {
     const c = ctx(money(1300), 'en');
-    const el = await renderShop(c);
+    const el = await renderGarage(c);
     document.body.append(el);
     const card = (id) => el.querySelector(`[data-item="${id}"]`);
-    expect(card('ia').querySelector('button').textContent).toBe('Buy for £1,200');
+    expect(card('ia').querySelector('[data-action="buy"]').textContent).toBe('Buy for £1,200');
+    expect(card('ia').querySelector('.ware-price').textContent).toBe('£1,200');
     expect(card('kiber').querySelector('.ware-note').textContent).toBe('You need £1,700 more');
     expect(el.querySelector('[data-action="freeze"]').textContent).toBe(`Buy for £${PRICES.streakFreeze}`);
-    card('ia').querySelector('button').click();
+    card('ia').querySelector('[data-action="buy"]').click();
     expect(card('ia').querySelector('.ware-confirm').textContent).toContain('Buy Eeyore for £1,200?');
   });
 
-  test('garage chips and the rename price are in pounds', async () => {
+  test('the rename price is in pounds', async () => {
     const c = ctx({ profile: { playerName: 'Ali', donkeyName: 'Boy', grade: 7, createdAt: 1, renames: 1 } }, 'ru');
     const el = await renderGarage(c);
-    expect(el.querySelector('[data-item="ia"] .chip-price').textContent).toBe('£1 200');
     expect(el.textContent).toContain(ru['garage.renamePrice'].replace('{price}', `£${PRICES.rename}`));
-  });
-
-  test('the profile history says +£ and −£', async () => {
-    const events = [
-      { id: 'theory:a', type: 'theory', source: 'a', tanga: 10, bilim: 10, at: 1 },
-      { id: 'buy:x', type: 'buy', source: 'ia', tanga: -1200, bilim: 0, at: 2 },
-    ];
-    const el = await renderMe(ctx({ events }, 'en'));
-    const [spent, earned] = el.querySelectorAll('.history li b');
-    expect(spent.textContent).toBe('−£1,200');
-    expect(earned.textContent).toBe('+£10');
   });
 
   test('the backup question names the balance in pounds', async () => {

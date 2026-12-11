@@ -25,6 +25,33 @@ const KEEP = ['h1', '.eyebrow', '.lead', '.view-error .btn-primary'];
 const MAIN = 'a.btn-primary';
 const cleanups = new WeakMap();
 
+// Some surfaces are smaller on screen than their pages need: the profile's board in the hall,
+// the tablet on the desk (the olympiad collection, homework) and the blackboard (theory). The
+// page grows round the surface's middle to at least this size, as far as the screen allows,
+// clear of the HUD above (64 px) and the compass below (104 px).
+const COMFORT = {
+  hall: { wall: { w: 1120, h: 560 } },
+  garage: { podium: { w: 640, h: 560 } },
+  room: { tablet: { w: 820, h: 520 }, board: { w: 900, h: 520 } },
+};
+const TOP_CLEAR = 64;
+const BOTTOM_CLEAR = 104;
+
+export function grow(rect, place, win) {
+  const want = COMFORT[place?.scene]?.[place?.view];
+  if (!rect || !want) return rect;
+  const vw = win.innerWidth || 0;
+  const vh = win.innerHeight || 0;
+  const w = Math.max(rect.w, Math.min(want.w, vw - 2 * EDGE));
+  const hgt = Math.max(rect.h, Math.min(want.h, vh - TOP_CLEAR - BOTTOM_CLEAR));
+  // Big enough already: the page stays exactly on its surface.
+  if (w === rect.w && hgt === rect.h) return rect;
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  const x = clamp(rect.x + rect.w / 2 - w / 2, EDGE, Math.max(EDGE, vw - EDGE - w));
+  const y = clamp(rect.y + rect.h / 2 - hgt / 2, TOP_CLEAR, Math.max(TOP_CLEAR, vh - BOTTOM_CLEAR - hgt));
+  return { x: Math.round(x), y: Math.round(y), w: Math.round(w), h: Math.round(hgt) };
+}
+
 const fit = (rect, win) => {
   if (!rect) return null;
   const x0 = Math.max(rect.left, EDGE);
@@ -43,6 +70,9 @@ export function detachPanel(outlet) {
   cleanups.delete(outlet);
   for (const name of VARS) outlet.style.removeProperty(name);
   for (const key of ['panel', 'dock', 'sheet', 'scene', 'lenisPrevent']) delete outlet.dataset[key];
+  // A page's own back button lent to the bar goes home to the top of its page first.
+  const view = outlet.querySelector('.view');
+  for (const back of outlet.querySelectorAll('.world-bar > .back-link')) view?.prepend(back);
   bars(outlet).forEach((el) => el.remove());
   outlet.querySelectorAll('[data-caption-hide]').forEach((el) => el.removeAttribute('data-caption-hide'));
 }
@@ -122,10 +152,41 @@ export function attachPanel(outlet, world, place, { i18n, win = window, refresh 
     return;
   }
 
-  if (place.scene !== 'villa') outlet.prepend(h('div', { class: 'world-bar' }, h('a', { class: 'world-back', href: '/subjects' }, t('world.backToVilla'))));
+  if (place.scene !== 'villa') {
+    // The page's own way back (to the topic, to the subject) leads the bar, as a real button;
+    // "To the villa" follows it.
+    const own = outlet.querySelector('.view > .back-link');
+    const bar = h('div', { class: 'world-bar' }, own, h('a', { class: 'world-back', href: '/subjects' }, t('world.backToVilla')));
+    outlet.prepend(bar);
+  }
+
+  // The lesson menu is not docked on a surface: once the camera is in the room it stands in the
+  // middle of the screen, as large as the screen allows (world.css), over the dimmed room.
+  if (kind === 'lesson') {
+    const centre = () => {
+      outlet.dataset.dock = 'center';
+      world?.cover?.(null);
+    };
+    outlet.dataset.dock = initial === 'free' ? 'center' : 'flying';
+    const timer = win.setTimeout(centre, FALLBACK_MS);
+    const off = world?.onSettled?.((settled) => {
+      if (!samePlace(settled, place)) return;
+      win.clearTimeout(timer);
+      centre();
+    });
+    if (samePlace(world?.place, place)) {
+      win.clearTimeout(timer);
+      centre();
+    }
+    cleanups.set(outlet, () => {
+      off?.();
+      win.clearTimeout(timer);
+    });
+    return;
+  }
 
   const update = () => {
-    const rect = fit(world?.anchorRect?.(place.view) ?? null, win);
+    const rect = grow(fit(world?.anchorRect?.(place.view) ?? null, win), place, win);
     if (!rect) {
       for (const name of VARS) outlet.style.removeProperty(name);
       outlet.dataset.dock = 'free';

@@ -1,13 +1,14 @@
-// The pupil's grade: marked on every subject trail, used for "Continue", changeable on the profile.
+// The pupil's grade: chosen on the profile, it opens the subject trails (until then every
+// lesson is shut), is marked on every trail and decides where "Continue" starts. From the
+// pupil's grade up the lessons open one after another.
 import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
 import { render as renderSubject } from '../../src/views/subject.js';
 import { render as renderMe, unmount as unmountMe } from '../../src/views/me.js';
-import { render as renderStart } from '../../src/views/start.js';
 import { createScrollToEl } from '../../src/main.js';
 import { createStore } from '../../src/store/store.js';
 import { initialState, GRADES } from '../../src/store/initial.js';
 import { migrate } from '../../src/store/persist.js';
-import { nextTopic, markTheoryDone } from '../../src/store/progress.js';
+import { nextTopic, markTheoryDone, topicLocks } from '../../src/store/progress.js';
 import { createI18n } from '../../src/i18n/i18n.js';
 import ru from '../../src/i18n/ru.json';
 import uz from '../../src/i18n/uz.json';
@@ -73,11 +74,21 @@ describe('the subject trail', () => {
     expect(el.querySelector('.trail-note').textContent).toBe(ru['subject.noGradeTopics'].replace('{n}', '5'));
   });
 
-  test('a profile without a grade shows the trail as before', async () => {
+  test('without a grade every lesson is shut and the trail sends the pupil to the profile', async () => {
     const el = await renderSubject(ctx(undefined));
     expect(el.querySelector('.trail-grade.is-mine')).toBeNull();
-    expect(el.querySelector('.trail-note')).toBeNull();
     expect(el.querySelector('[data-action="to-my-grade"]')).toBeNull();
+    expect(el.querySelector('.grade-gate a[href="/me"]').textContent).toBe(ru['lock.toProfile']);
+    expect(el.querySelectorAll('.stop.is-locked')).toHaveLength(3);
+    expect(el.querySelector('.trail a.stop-link')).toBeNull();
+  });
+
+  test('from the pupil’s grade up, a lesson opens once the one before it is passed', async () => {
+    const el = await renderSubject(ctx(7));
+    expect(el.querySelector('a[href="/s/matematika/mat.a.one"]')).not.toBeNull();
+    const shut = [...el.querySelectorAll('.stop.is-locked')].map((li) => li.textContent);
+    expect(shut).toHaveLength(2);
+    expect(shut[0]).toContain(ru['lock.after'].replace('{topic}', 'Тема mat.a.one'));
   });
 
   test('"Continue" starts at the pupil’s own grade, earlier grades stay open', async () => {
@@ -89,17 +100,33 @@ describe('the subject trail', () => {
 });
 
 describe('the next topic rule', () => {
-  test('own grade and up first, then the first open one, else nothing', () => {
+  const pass = (state, id) => {
+    const s = markTheoryDone(state, id);
+    return { ...s, progress: { ...s.progress, [id]: { ...s.progress[id], passed: true } } };
+  };
+
+  test('own grade and up first, then the first open one, else nothing; nothing without a grade', () => {
     expect(nextTopic(withGrade(8), index.topics).id).toBe('mat.b.one');
     expect(nextTopic(withGrade(7), index.topics).id).toBe('mat.a.one');
     // Nothing open at or above the grade: carry on with what is open.
     expect(nextTopic(withGrade(10), index.topics).id).toBe('mat.a.one');
-    expect(nextTopic(withGrade(undefined), index.topics).id).toBe('mat.a.one');
+    expect(nextTopic(withGrade(undefined), index.topics)).toBeNull();
     let state = withGrade(8);
-    state = markTheoryDone(state, 'mat.b.one');
+    state = pass(state, 'mat.b.one');
     expect(nextTopic(state, index.topics).id).toBe('mat.a.one');
-    for (const t of ['mat.a.one', 'mat.a.two']) state = markTheoryDone(state, t);
+    for (const t of ['mat.a.one', 'mat.a.two']) state = pass(state, t);
     expect(nextTopic(state, index.topics)).toBeNull();
+  });
+
+  test('the locks: the grade first, then one lesson after another from the pupil’s grade up', () => {
+    const shut = (state) => [...topicLocks(state, index.topics)].filter(([, l]) => l.locked).map(([id, l]) => `${id}:${l.reason}`);
+    expect(shut(withGrade(undefined))).toEqual(['mat.a.one:grade', 'mat.a.two:grade', 'mat.b.one:grade']);
+    expect(shut(withGrade(7))).toEqual(['mat.a.two:order', 'mat.b.one:order']);
+    // Theory alone does not pass a lesson; theory and the homework tried do.
+    expect(shut(markTheoryDone(withGrade(7), 'mat.a.one'))).toEqual(['mat.a.two:order', 'mat.b.one:order']);
+    expect(shut(pass(withGrade(7), 'mat.a.one'))).toEqual(['mat.b.one:order']);
+    // Lower grades stay open for revision.
+    expect(shut(withGrade(8))).toEqual([]);
   });
 });
 
@@ -144,12 +171,29 @@ describe('the profile', () => {
     expect(c.toast.show).toHaveBeenCalledWith(ru['me.gradeSaved'].replace('{n}', '10'));
   });
 
-  test('without a known grade nothing is shown as chosen, and grade 5 can be picked', async () => {
+  test('without a known grade nothing is shown as chosen, the profile asks for it, and grade 5 can be picked', async () => {
     const c = ctx(undefined);
-    const select = (await renderMe(c)).querySelector('#me-grade');
+    const el = await renderMe(c);
+    const select = el.querySelector('#me-grade');
     expect(select.value).toBe('');
+    expect(el.querySelector('.me-grade').classList.contains('is-missing')).toBe(true);
+    expect(el.querySelector('.me-grade-ask').hidden).toBe(false);
     pick(select, 5);
     expect(c.store.getState().profile.grade).toBe(5);
+    expect(el.querySelector('.me-grade').classList.contains('is-missing')).toBe(false);
+  });
+
+  test('the pupil’s own name is set on the profile, never the donkey’s', async () => {
+    const c = ctx(7);
+    const el = await renderMe(c);
+    const input = el.querySelector('#me-name');
+    input.value = 'Malika';
+    input.dispatchEvent(new Event('change'));
+    expect(c.store.getState().profile.playerName).toBe('Malika');
+    expect(el.querySelector('h1').textContent).toBe('Malika');
+    input.value = 'b';
+    input.dispatchEvent(new Event('change'));
+    expect(c.store.getState().profile.playerName).toBe('Malika');
   });
 
   test('follows a grade changed in another tab, until the page is left', async () => {
@@ -162,12 +206,6 @@ describe('the profile', () => {
     expect(select.value).toBe('9');
   });
 
-  test('onboarding and the profile offer the same grades', async () => {
-    const c = ctx(undefined);
-    c.store.setState({ profile: null });
-    const el = await renderStart(c);
-    expect([...el.querySelector('#grade').options].map((o) => Number(o.value))).toEqual(GRADES);
-  });
 });
 
 test('a stored grade is kept only if it is one of ours', () => {

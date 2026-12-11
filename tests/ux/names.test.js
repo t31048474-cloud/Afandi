@@ -1,13 +1,13 @@
-// The player and the donkey have separate names: sign-up asks only the player's, the
-// donkey starts with a default name and is renamed in the garage, never to the player's.
+// The player and the donkey have separate names: the player's is set on the profile (there is
+// no sign-up form), the donkey starts with a default name and is renamed in the garage, never
+// to the player's.
 import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { render as renderStart } from '../../src/views/start.js';
 import { render as renderGarage, unmount as unmountGarage } from '../../src/views/garage.js';
 import { render as renderMe } from '../../src/views/me.js';
 import { render as renderHome, unmount as unmountHome } from '../../src/views/home.js';
 import { renameDonkey, sameName } from '../../src/economy/shop.js';
-import { bootstrap, requireProfile } from '../../src/main.js';
+import { bootstrap } from '../../src/main.js';
 import { migrate, STORAGE_KEY } from '../../src/store/persist.js';
 import { createStore } from '../../src/store/store.js';
 import { initialState } from '../../src/store/initial.js';
@@ -40,48 +40,12 @@ function ctx(state = {}, { lang = 'ru', search = '' } = {}) {
 const readable = (el) =>
   [el.textContent, ...[...el.querySelectorAll('*')].flatMap((n) => ['placeholder', 'aria-label', 'title', 'alt'].map((a) => n.getAttribute(a) ?? ''))].join(' ');
 
-const submit = (el, name, grade) => {
-  el.querySelector('#player-name').value = name;
-  if (grade !== undefined) el.querySelector('#grade').value = String(grade);
-  el.querySelector('form').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-};
 
 beforeEach(() => (document.body.innerHTML = ''));
 
-describe('sign-up', () => {
-  test.each(LANGS)('in %s it never mentions the donkey and saves the player with a default donkey', async (lang) => {
-    const c = ctx({}, { lang });
-    const el = await renderStart(c);
-    expect(readable(el)).not.toMatch(DONKEY);
-    expect(el.querySelector('label[for="player-name"]').textContent).toBe(dicts[lang]['start.playerName']);
-    expect(el.querySelector('#donkey-name')).toBeNull();
-    submit(el, ' Ali ', 8);
-    expect(c.store.getState().profile).toMatchObject({ playerName: 'Ali', donkeyName: dicts[lang]['garage.defaultName'], grade: 8 });
-    expect(typeof c.store.getState().profile.createdAt).toBe('number');
-  });
-
-  test('an empty name is refused with a message about the player', async () => {
-    const c = ctx();
-    const el = await renderStart(c);
-    submit(el, '   ', 7);
-    expect(c.store.getState().profile).toBeNull();
-    const input = el.querySelector('#player-name');
-    expect(input.getAttribute('aria-invalid')).toBe('true');
-    const error = el.querySelector(`#${input.getAttribute('aria-describedby')}`);
-    expect(error.hidden).toBe(false);
-    expect(error.textContent).toBe(ru['start.playerRequired']);
-  });
-
-  test('a player called like the default donkey still gets a donkey with another name', async () => {
-    const c = ctx({}, { lang: 'en' });
-    submit(await renderStart(c), 'donkey ', 7);
-    const { playerName, donkeyName } = c.store.getState().profile;
-    expect(playerName).toBe('donkey');
-    expect(sameName(playerName, donkeyName)).toBe(false);
-  });
-
-  test('every new key exists in all four languages', () => {
-    for (const key of ['start.playerName', 'start.playerPlaceholder', 'start.playerRequired', 'start.title', 'start.lead', 'garage.defaultName', 'garage.sameAsPlayer']) {
+describe('the player name, every key in all four languages', () => {
+  test('every name key exists in all four languages', () => {
+    for (const key of ['start.playerName', 'start.playerPlaceholder', 'garage.defaultName', 'garage.sameAsPlayer', 'me.noName', 'me.nameSaved']) {
       for (const [lang, dict] of Object.entries(dicts)) expect([lang, key, typeof dict[key]]).toEqual([lang, key, 'string']);
     }
     expect([ru, uz, en, de].map((d) => d['garage.defaultName'])).toEqual(['Ишачок', 'Eshakvoy', 'Donkey', 'Eselchen']);
@@ -91,39 +55,6 @@ describe('sign-up', () => {
 });
 
 describe('an old profile without the player name', () => {
-  test('is sent to the start page from any guarded page, but not from home or start', () => {
-    const s = { ...initialState(), profile: OLD };
-    expect(requireProfile(s, '/subjects')).toBe('/start?next=%2Fsubjects');
-    expect(requireProfile(s, '/garage')).toBe('/start?next=%2Fgarage');
-    expect(requireProfile(s, '/')).toBeNull();
-    expect(requireProfile(s, '/start')).toBeNull();
-    expect(requireProfile({ ...s, profile: { ...OLD, playerName: '  ' } }, '/me')).toBe('/start?next=%2Fme');
-    expect(requireProfile({ ...s, profile: { ...OLD, playerName: 'Ali' } }, '/me')).toBeNull();
-  });
-
-  test('the start page asks only the name, and saving keeps the donkey, the wallet and the progress', async () => {
-    const progress = { 'mat.alg.lin-eq': { theory: true, check: {}, homework: {}, olympiad: {}, attempts: [] } };
-    const c = ctx({ profile: OLD, wallet: { tanga: 640, bilim: 90 }, progress }, { search: 'next=%2Fsubjects' });
-    const el = await renderStart(c);
-    expect(el.querySelector('#player-name')).not.toBeNull();
-    expect(el.querySelector('#grade')).toBeNull();
-    expect(el.querySelector('input[name="lang"]')).toBeNull();
-    expect(c.navigate).not.toHaveBeenCalled();
-    expect(readable(el)).not.toMatch(DONKEY);
-    submit(el, 'Ali');
-    const s = c.store.getState();
-    expect(s.profile).toEqual({ ...OLD, playerName: 'Ali' });
-    expect(s.wallet).toEqual({ tanga: 640, bilim: 90 });
-    expect(s.progress).toBe(progress);
-    expect(c.navigate).toHaveBeenCalledWith('/subjects', { replace: true });
-  });
-
-  test('an old donkey named like the player gets the default name, and the free rename stays free', async () => {
-    const c = ctx({ profile: { donkeyName: 'Ali', grade: 7, createdAt: 1 } });
-    submit(await renderStart(c), ' ali ');
-    expect(c.store.getState().profile).toMatchObject({ playerName: 'ali', donkeyName: ru['garage.defaultName'] });
-    expect(c.store.getState().profile.renames ?? 0).toBe(0);
-  });
 
   test('a stored profile still loads; a broken player name is dropped so the pupil is asked again', () => {
     expect(migrate({ version: 1, profile: OLD }).profile).toEqual(OLD);
@@ -141,15 +72,10 @@ describe('an old profile without the player name', () => {
     });
     afterEach(() => app?.router.stop());
 
-    test('/subjects opens the name question first and then the subjects', async () => {
+    test('/subjects opens at once, the donkey, the wallet and the grade kept', async () => {
       app = await bootstrap();
-      expect(window.location.pathname).toBe('/start');
-      expect(window.location.search).toBe('?next=%2Fsubjects');
-      const outlet = document.getElementById('outlet');
-      expect(outlet.querySelector('#grade')).toBeNull();
-      submit(outlet, 'Ali');
-      await vi.waitFor(() => expect(window.location.pathname).toBe('/subjects'));
-      expect(app.store.getState().profile).toMatchObject({ playerName: 'Ali', donkeyName: 'Boy' });
+      expect(window.location.pathname).toBe('/subjects');
+      expect(app.store.getState().profile).toMatchObject({ donkeyName: 'Boy', grade: 7 });
       expect(app.store.getState().wallet.tanga).toBe(640);
     });
   });

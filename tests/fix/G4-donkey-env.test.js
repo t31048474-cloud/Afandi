@@ -6,7 +6,6 @@
 import { describe, test, expect, beforeEach, afterEach, vi } from 'vitest';
 import * as THREE from 'three';
 import { buildGarage } from '../../src/world/garage.js';
-import { buildWardrobe } from '../../src/world/wardrobe.js';
 
 const loader = vi.hoisted(() => ({ promise: null, resolve: null }));
 vi.mock('../../src/three/donkey-model.js', () => ({ loadDonkeyModel: () => loader.promise }));
@@ -34,7 +33,6 @@ const LOOK = { skin: 'oddiy', back: null, head: null };
 const GOLD = { skin: 'oltin', back: 'raketa', head: 'doppi' };
 const PLACES = {
   garage: () => buildGarage({ look: LOOK, quality: QUALITY }),
-  wardrobe: () => buildWardrobe({ inventory: { skins: ['oddiy'], accessories: [], equipped: { ...LOOK }, freezes: 0 }, quality: QUALITY }),
 };
 
 let built = [];
@@ -101,14 +99,4 @@ describe.each(Object.keys(PLACES))('the %s donkey', (name) => {
     place.dispose();
     expect(released).toHaveBeenCalled();
   });
-});
-
-test('in the wardrobe, what is tried on is lit as well', async () => {
-  const wardrobe = make('wardrobe');
-  await modelArrives();
-  wardrobe.tryOn('oltin');
-  expect(coatOf(wardrobe).metalness).toBeGreaterThan(0.9);
-  const env = expectLit(wardrobe);
-  wardrobe.tryOn('metan'); // a new accessory brings new materials
-  expect(expectLit(wardrobe)).toBe(env);
 });

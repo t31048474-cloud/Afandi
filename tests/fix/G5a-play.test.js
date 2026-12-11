@@ -47,7 +47,7 @@ function ctx(state = {}, topic = makeTopic(), extra = {}) {
     toast: { show: vi.fn() },
     navigate: vi.fn(),
     params: {},
-    query: new URLSearchParams(),
+    query: new URLSearchParams('map=la'),
     content: { loadSubjects: async () => catalog, loadSubjectIndex: async () => index, loadTopic: async () => topic },
     ...extra,
   };
@@ -238,24 +238,24 @@ describe('game M3: a boost over the wave', () => {
 
 describe('game M5: quitting keeps the demo and topic query', () => {
   test('Quit goes back to /play with ?demo and ?topic, without ?go', async () => {
-    const c = ctx({}, makeTopic(), { query: new URLSearchParams(`demo=1&topic=${T2}`) });
+    const c = ctx({}, makeTopic(), { query: new URLSearchParams(`map=la&demo=1&topic=${T2}`) });
     const el = await renderPlay(c);
     await startRun(el);
     el.querySelector('[data-action="pause"]').click();
     const quit = el.querySelector('[data-action="quit"]');
-    expect(quit.getAttribute('href')).toBe(`/play?demo=1&topic=${T2}`);
+    expect(quit.getAttribute('href')).toBe(`/play?map=la&demo=1&topic=${T2}`);
     quit.click();
-    expect(c.navigate).toHaveBeenCalledWith(`/play?demo=1&topic=${T2}`, { replace: true });
+    expect(c.navigate).toHaveBeenCalledWith(`/play?map=la&demo=1&topic=${T2}`, { replace: true });
   });
 
   test('a run started by ?go=1 does not start again on Quit', async () => {
-    const c = ctx({}, makeTopic(), { query: new URLSearchParams('go=1&demo=1') });
+    const c = ctx({}, makeTopic(), { query: new URLSearchParams('map=la&go=1&demo=1') });
     const el = await renderPlay(c);
     document.body.append(el);
     await vi.advanceTimersByTimeAsync(50);
     el.querySelector('[data-action="pause"]').click();
     el.querySelector('[data-action="quit"]').click();
-    expect(c.navigate).toHaveBeenCalledWith('/play?demo=1', { replace: true });
+    expect(c.navigate).toHaveBeenCalledWith('/play?map=la&demo=1', { replace: true });
   });
 });
 
@@ -307,7 +307,7 @@ describe('spec M13: the wave bonus is a flat £5', () => {
 
 describe('spec I1: /play?go=1 starts the run at once', () => {
   test('the run starts as soon as the page is on screen', async () => {
-    const c = ctx({}, makeTopic(), { query: new URLSearchParams('go=1') });
+    const c = ctx({}, makeTopic(), { query: new URLSearchParams('map=la&go=1') });
     const el = await renderPlay(c);
     document.body.append(el);
     await vi.advanceTimersByTimeAsync(50);
@@ -317,7 +317,7 @@ describe('spec I1: /play?go=1 starts the run at once', () => {
 
   test('with ?topic= it starts with only that topic', async () => {
     const loadTopic = vi.fn(async () => makeTopic());
-    const c = ctx({}, makeTopic(), { query: new URLSearchParams(`go=1&topic=${T2}`) });
+    const c = ctx({}, makeTopic(), { query: new URLSearchParams(`map=la&go=1&topic=${T2}`) });
     c.content.loadTopic = loadTopic;
     const el = await renderPlay(c);
     document.body.append(el);
@@ -327,7 +327,7 @@ describe('spec I1: /play?go=1 starts the run at once', () => {
   });
 
   test('a page that never reaches the screen, or is left first, never starts a run', async () => {
-    const c = ctx({}, makeTopic(), { query: new URLSearchParams('go=1') });
+    const c = ctx({}, makeTopic(), { query: new URLSearchParams('map=la&go=1') });
     const el = await renderPlay(c);
     await vi.advanceTimersByTimeAsync(5000);
     expect(el.querySelector('.run')).toBeNull();
@@ -342,14 +342,14 @@ describe('spec I1: /play?go=1 starts the run at once', () => {
   });
 
   test('once started, the address drops ?go=1 and keeps the rest, so a refresh does not start another run', async () => {
-    history.replaceState({}, '', '/play?go=1&demo=1');
+    history.replaceState({}, '', '/play?map=la&go=1&demo=1');
     try {
-      const c = ctx({}, makeTopic(), { query: new URLSearchParams('go=1&demo=1') });
+      const c = ctx({}, makeTopic(), { query: new URLSearchParams('map=la&go=1&demo=1') });
       const el = await renderPlay(c);
       document.body.append(el);
       await vi.advanceTimersByTimeAsync(50);
       expect(el.querySelector('.run')).not.toBeNull();
-      expect(location.pathname + location.search).toBe('/play?demo=1');
+      expect(location.pathname + location.search).toBe('/play?map=la&demo=1');
     } finally {
       history.replaceState({}, '', '/');
     }
@@ -358,7 +358,7 @@ describe('spec I1: /play?go=1 starts the run at once', () => {
   // The router hands the view router.current.query itself; a cancelled Back pushes the address
   // back from it, which must not bring ?go=1 back.
   test('once started, ?go is dropped from the query the router keeps too', async () => {
-    const query = new URLSearchParams('go=1&demo=1');
+    const query = new URLSearchParams('map=la&go=1&demo=1');
     const c = ctx({}, makeTopic(), { query });
     const el = await renderPlay(c);
     document.body.append(el);
@@ -439,8 +439,15 @@ describe('perf X: the finish jingle is heard', () => {
 });
 
 describe('i18n-a11y M5: the setup hint names every kind of question', () => {
-  test.each([['ru', ru], ['uz', uz], ['en', en], ['de', de]])('%s play.hint covers arches, crossroads, the tsunami test and keys 1–4', (lang, dict) => {
-    const hint = dict['play.hint'];
+  test.each([['ru', ru], ['uz', uz], ['en', en], ['de', de]])('%s play.hint.china names the red ring, keys 1–3 and Esc', (lang, dict) => {
+    const hint = dict['play.hint.china'];
+    expect(hint).toContain('1–3');
+    expect(hint).toContain('Esc');
+    expect(hint.length).toBeGreaterThan(60);
+  });
+
+  test.each([['ru', ru], ['uz', uz], ['en', en], ['de', de]])('%s play.hint.la covers arches, crossroads, the tsunami test and keys 1–4', (lang, dict) => {
+    const hint = dict['play.hint.la'];
     expect(hint).toContain('1–3');
     expect(hint).toContain('1–4');
     expect(hint).toContain('A–D');
@@ -464,7 +471,7 @@ describe('i18n-a11y M8: the pause dialog is described', () => {
 });
 
 describe('visual M10: topic chips and the HUD question number', () => {
-  test('two topics with the same title name their subjects', async () => {
+  test('on /play the subject is chosen first, then one of its topics', async () => {
     const twoSubjects = {
       subjects: [
         { id: 'ona-tili', prefix: 'ona', name: text('Родной язык'), color: '#000', order: 1 },
@@ -479,8 +486,16 @@ describe('visual M10: topic chips and the HUD question number', () => {
     const c = ctx();
     c.content = { loadSubjects: async () => twoSubjects, loadSubjectIndex: async (id) => indexes[id], loadTopic: async () => makeTopic() };
     const el = await renderPlay(c);
-    const chips = [...el.querySelectorAll('.play-topic')].map((l) => l.textContent);
-    expect(chips).toEqual(['Части речи · Родной язык', 'Фонетика', 'Части речи · Русский язык']);
+    const subjects = [...el.querySelectorAll('.play-subject')].map((l) => l.textContent);
+    expect(subjects).toEqual(['Родной язык', 'Русский язык']);
+    const topics = () => [...el.querySelectorAll('.play-topic input')].map((i) => i.value);
+    expect(topics()).toEqual(['ona.a', 'ona.b']);
+    // One topic at a time: the radios share a name.
+    expect(el.querySelectorAll('.play-topic input[type="radio"]:checked')).toHaveLength(1);
+    const rus = el.querySelector('.play-subject input[value="rus-tili"]');
+    rus.checked = true;
+    rus.dispatchEvent(new Event('change'));
+    expect(topics()).toEqual(['rus.a']);
   });
 
   test('the HUD counts the question on screen, not the next one, during the pause between', async () => {

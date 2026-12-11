@@ -19,7 +19,6 @@ import { createCompassNav } from './ui/compass-nav.js';
 import { createXurjunHud } from './ui/xurjun-hud.js';
 import { createToaster } from './ui/toast.js';
 import { createRewardNotices } from './ui/reward-notices.js';
-import { hasPlayerName } from './economy/shop.js';
 import { hasWebGL } from './ui/webgl.js';
 import { placeFor } from './world/places.js';
 import { attachPanel, detachPanel } from './world/panel.js';
@@ -33,19 +32,19 @@ const DICTS = Object.fromEntries(
 );
 import * as errorView from './views/error.js';
 
+// The compass: the way out to the façade, the game (a random map; a topic is still chosen),
+// the cards, the garage (the only place to dress and buy for the donkey) and the profile.
+// The subjects are the villa itself, so they need no item of their own.
 export const NAV_ITEMS = [
   { id: 'yol', path: '/', labelKey: 'nav.yol' },
-  { id: 'fanlar', path: '/subjects', labelKey: 'nav.fanlar', match: ['/s'] },
   { id: 'oyin', path: '/play', labelKey: 'nav.oyin' },
   { id: 'kartalar', path: '/cards', labelKey: 'nav.kartalar' },
   { id: 'garaj', path: '/garage', labelKey: 'nav.garaj' },
-  { id: 'gardirob', path: '/wardrobe', labelKey: 'nav.gardirob' },
   { id: 'men', path: '/me', labelKey: 'nav.men' },
 ];
 
 export const ROUTES = [
   { path: '/', load: () => import('./views/home.js') },
-  { path: '/start', load: () => import('./views/start.js') },
   { path: '/subjects', load: () => import('./views/subjects.js') },
   { path: '/s/:subject', load: () => import('./views/subject.js') },
   { path: '/s/:subject/mock', load: () => import('./views/mock.js') },
@@ -56,35 +55,38 @@ export const ROUTES = [
   { path: '/s/:subject/:topic/homework', load: () => import('./views/homework.js') },
   { path: '/s/:subject/:topic/olympiad', load: () => import('./views/olympiad.js') },
   { path: '/play', load: () => import('./views/play.js') },
+  // One game page per subject: its topics only, and a run asks only the chosen topic.
+  { path: '/play/:subject', load: () => import('./views/play.js') },
   { path: '/garage', load: () => import('./views/garage.js') },
-  { path: '/wardrobe', load: () => import('./views/wardrobe.js') },
   { path: '/me', load: () => import('./views/me.js') },
 ];
 const notFound = () => import('./views/not-found.js');
 
-// Old addresses that bookmarks and shared links may still carry.
-const LEGACY = { '/shop': '/wardrobe' };
+// Old addresses that bookmarks and shared links may still carry. The wardrobe and the bazaar
+// before it are the garage now; the sign-up form is gone (the name and grade live in the profile).
+const LEGACY = { '/shop': '/garage', '/wardrobe': '/garage', '/start': '/me' };
 
-// '/wardrobe?item=x' → ['/wardrobe', '?item=x']
+// '/garage?item=x' → ['/garage', '?item=x']
 const splitQuery = (path) => {
   const at = path.indexOf('?');
   return at < 0 ? [path, ''] : [path.slice(0, at), path.slice(at)];
 };
 
-// The query comes along: /shop?item=x opens the wardrobe on that item.
+// The query comes along: /wardrobe?item=x opens the garage on that item. /start?next=… drops
+// its query: the profile page has no use for it.
 export function legacyRedirect(path) {
   const [pathname, query] = splitQuery(path);
   const clean = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
-  return Object.hasOwn(LEGACY, clean) ? LEGACY[clean] + query : null;
+  if (!Object.hasOwn(LEGACY, clean)) return null;
+  return LEGACY[clean] + (clean === '/start' ? '' : query);
 }
 
-// A profile from before the player was asked for a name has only the donkey's; the start
-// page then asks just that one question. next keeps the query, so sign-up lands on the item
-// or topic the link was for.
-export function requireProfile(state, path) {
-  const [pathname] = splitQuery(path);
-  if (pathname === '/' || pathname === '/start' || hasPlayerName(state.profile)) return null;
-  return `/start?next=${encodeURIComponent(path)}`;
+// Every page is open at once: no sign-up stands between the villa and a subject. A pupil
+// without a profile gets one with the donkey's default name and no grade; the grade is
+// chosen in the profile, and the subject trails stay locked until it is.
+export function ensureProfile(state, donkeyName, at = Date.now()) {
+  if (state.profile) return state;
+  return { ...state, profile: { donkeyName, createdAt: at } };
 }
 
 function probeStorage(storage) {
@@ -260,6 +262,7 @@ export async function bootstrap({ win = window, storage = getStorage(win), makeW
   const saved = firstVisit ? browserLang(win, langs) : store.getState().settings.lang;
   const i18n = createI18n(DICTS, langs.includes(saved) ? saved : 'ru');
   if (firstVisit && saved !== store.getState().settings.lang) store.setState((st) => ({ ...st, settings: { ...st.settings, lang: i18n.lang } }));
+  if (!store.getState().profile) store.setState((st) => ensureProfile(st, i18n.t('garage.defaultName')));
   applyTheme(store.getState().settings.theme, doc);
   applyLang(i18n.lang, doc);
   applyMeta(i18n, doc);
@@ -294,7 +297,7 @@ export async function bootstrap({ win = window, storage = getStorage(win), makeW
 
   // The page on screen and the world it was drawn with. Only the views that draw differently
   // with or without the world (they export usesWorld: home's hero scene, the garage's donkey
-  // stage, the wardrobe's try-on) are drawn again when the world joins or is lost; every other
+  // stage) are drawn again when the world joins or is lost; every other
   // page keeps what the pupil is doing, and only its panel follows. A redraw puts the focus back
   // on the same control and keeps the reading position. A form the pupil has begun holds it
   // back (owed) until the focus leaves the field with nothing half-filled.
@@ -356,12 +359,8 @@ export async function bootstrap({ win = window, storage = getStorage(win), makeW
     routes: ROUTES,
     outlet,
     ctx,
-    // The router redirects once per visit, so an old address and a missing profile are
-    // resolved together: /shop without a profile goes to /start?next=%2Fwardrobe.
-    guard: (path) => {
-      const moved = legacyRedirect(path);
-      return requireProfile(store.getState(), moved ?? path) ?? moved;
-    },
+    // Only old addresses are moved; nothing asks for a sign-up first.
+    guard: (path) => legacyRedirect(path),
     notFound,
     error: async () => errorView,
     win,

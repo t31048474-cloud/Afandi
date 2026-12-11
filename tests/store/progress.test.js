@@ -72,7 +72,7 @@ test('sectionSolved needs every task actually solved, not just attempted', () =>
   expect(sectionSolved(s, T, 'homework', ids)).toBe(true);
 });
 
-test('subjectCompletion counts passed theory among available topics', () => {
+test('subjectCompletion counts passed lessons among available topics', () => {
   const index = {
     topics: [
       { id: T, available: true },
@@ -80,6 +80,7 @@ test('subjectCompletion counts passed theory among available topics', () => {
       { id: 'mat.alg.fsu', available: false },
     ],
   };
-  const s = markTheoryDone(initialState(), T);
+  const read = markTheoryDone(initialState(), T);
+  const s = { ...read, progress: { ...read.progress, [T]: { ...read.progress[T], passed: true } } };
   expect(subjectCompletion(s, index)).toEqual({ done: 1, total: 2 });
 });

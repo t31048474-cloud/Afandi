@@ -1,7 +1,7 @@
 // Regressions for the whole-branch review findings.
 import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { bootstrap, requireProfile } from '../src/main.js';
+import { bootstrap, ensureProfile } from '../src/main.js';
 import { parseNumber } from '../src/content/check.js';
 import { loadTopic } from '../src/content/load.js';
 import { validateTopic } from '../src/content/schema.js';
@@ -65,14 +65,13 @@ describe('blocked storage', () => {
   });
 });
 
-test('requireProfile guards everything but home and start', () => {
+test('ensureProfile gives a pupil without one a profile with the donkey named and no grade', () => {
   const s = initialState();
-  expect(requireProfile(s, '/')).toBeNull();
-  expect(requireProfile(s, '/start')).toBeNull();
-  expect(requireProfile(s, '/me')).toBe('/start?next=%2Fme');
-  // A profile still needs the player's name; one without it is asked for it first.
-  expect(requireProfile({ ...s, profile: {} }, '/me')).toBe('/start?next=%2Fme');
-  expect(requireProfile({ ...s, profile: { playerName: 'Ali' } }, '/me')).toBeNull();
+  const made = ensureProfile(s, 'Ишачок', 5);
+  expect(made.profile).toEqual({ donkeyName: 'Ишачок', createdAt: 5 });
+  // A profile that exists is left as it is.
+  const kept = { ...s, profile: { playerName: 'Ali', donkeyName: 'Boy', grade: 8 } };
+  expect(ensureProfile(kept, 'Ишачок')).toBe(kept);
 });
 
 describe('negative numbers', () => {
@@ -145,9 +144,10 @@ describe('task strip', () => {
 });
 
 describe('teacher review mark', () => {
-  test('the hub says unreviewed content needs a teacher', async () => {
+  test('the lesson menu says, at its foot, that a teacher still reviews the content', async () => {
     const el = await renderTopic({ ...ctx(), query: new URLSearchParams() });
-    expect(el.textContent).toContain('Требует проверки учителем');
+    expect(el.querySelector('.review-note').textContent).toBe(i18n.t('content.unreviewed'));
+    expect(el.lastElementChild.classList.contains('review-note')).toBe(true);
   });
 
   test('the validator requires the flag', () => {

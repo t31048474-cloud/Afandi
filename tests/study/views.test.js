@@ -95,11 +95,4 @@ describe('calendar', () => {
     expect(cells[0].key).toBe('2026-08-12');
   });
 
-  test('the profile shows the calendar with a level per day', async () => {
-    const s = recordAttempt(initialState(), { topicId: T, section: 'homework', taskId: 'a', correct: true, at: Date.now() });
-    const el = await renderMe(ctx(s));
-    const days = el.querySelectorAll('.calendar-day');
-    expect(days).toHaveLength(84);
-    expect(days[days.length - 1].dataset.level).toBe('1');
-  });
 });

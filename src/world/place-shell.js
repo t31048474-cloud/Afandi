@@ -1,4 +1,4 @@
-// Shared pieces of the ground-floor places (garage, wardrobe, hall): the room shell with a
+// Shared pieces of the ground-floor places (garage, hall): the room shell with a
 // wooden floor and panelled walls, the sun of a place, anchors, and the donkey on show.
 //
 // Place space: floor at y = 0, centred on x/z; the back wall at z = -depth / 2, the front open

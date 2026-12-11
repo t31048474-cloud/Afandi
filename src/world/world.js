@@ -2,7 +2,7 @@
 // flies the camera there (a cut under reduced motion) and reports when it has settled, so the
 // page can dock on the board, tablet or wall the camera looks at. The last goTo wins.
 //
-// Scenes are builders (villa.js, room.js, garage.js, wardrobe.js, hall.js):
+// Scenes are builders (villa.js, room.js, garage.js, hall.js):
 // build*(opts) → { group, anchors, picks: { object, path }[], update(dt, { reducedMotion }),
 // relabel?(i18n), dispose() } plus their own methods, reached through call(method, ...args).
 // The villa is kept for the whole visit; any other scene is disposed when it is left.
@@ -17,8 +17,8 @@ import { QUALITY, qualityTier, lowerTier, builderQuality, detectDevice } from '.
 const MAX_DPR = 1.5;
 
 // Only the builders that exist are bundled; a missing one leaves its place without a world.
-const MODULES = import.meta.glob('./{villa,room,garage,wardrobe,hall}.js');
-const BUILD = { villa: 'buildVilla', room: 'buildRoom', garage: 'buildGarage', wardrobe: 'buildWardrobe', hall: 'buildHall' };
+const MODULES = import.meta.glob('./{villa,room,garage,hall}.js');
+const BUILD = { villa: 'buildVilla', room: 'buildRoom', garage: 'buildGarage', hall: 'buildHall' };
 // Methods call() never forwards: the world owns a builder's life cycle.
 const RESERVED = new Set(['dispose', 'update', 'relabel', 'group', 'anchors', 'picks']);
 const SLOW_DT = 1 / 30;
@@ -126,7 +126,8 @@ export function createWorld(
   const director = createDirector({ instant: reducedMotion });
 
   const aspectNow = () => camera.aspect || 16 / 9;
-  const view = () => ({ aspect: aspectNow(), fov: camera.fov || 42 });
+  // width: the canvas in CSS pixels, so a view can keep the villa clear of the caption sheet.
+  const view = () => ({ aspect: aspectNow(), fov: camera.fov || 42, width: canvas?.clientWidth || win.innerWidth || 0 });
   const live = (token) => token === seq && !disposed;
 
   function applyQuality() {
@@ -175,7 +176,6 @@ export function createWorld(
       opts.index = (await Promise.resolve().then(() => content?.loadSubjectIndex?.(place.subject)).catch(() => null)) ?? { topics: [] };
     }
     if (place.scene === 'garage') opts.look = state.inventory?.equipped;
-    if (place.scene === 'wardrobe') opts.inventory = state.inventory;
     const builder = (await fn(opts)) ?? null;
     if (!builder) return null;
     if (disposed) {
@@ -483,7 +483,7 @@ export function createWorld(
   });
   const offStore = store?.subscribe?.((state, prev) => {
     const look = state?.inventory?.equipped;
-    // By value: the same look again must not wipe a try-on in the wardrobe or a garage preview.
+    // By value: the same look again must not wipe a garage preview.
     if (lookKey(look) !== lookKey(prev?.inventory?.equipped)) active?.builder?.setLook?.(look);
     // The room's books, ribbons and "your grade" shelf follow progress and the grade.
     if (progressMoved(state, prev)) {

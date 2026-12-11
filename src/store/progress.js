@@ -50,12 +50,64 @@ export function markTheoryDone(state, topicId) {
 
 export const isGameUnlocked = (state, topicId) => topicProgress(state, topicId).theory;
 
-// The next open topic without theory: from the pupil's own grade up, else the first one.
-// Earlier grades stay open on the trail, but "Continue" starts where the pupil's olympiad is.
-export function nextTopic(state, topics) {
+// A lesson is passed once its theory is read and every homework task has been tried. The flag
+// is kept in the topic's progress, so the trail can open the next lesson without loading the
+// topic file.
+export const isPassed = (state, topicId) => Boolean(topicProgress(state, topicId).passed);
+
+export function markPassedIfDone(state, topicId, homeworkIds) {
+  const topic = topicProgress(state, topicId);
+  if (topic.passed || !topic.theory || !sectionDone(state, topicId, 'homework', homeworkIds)) return state;
+  return withTopic(state, topicId, { ...topic, passed: true });
+}
+
+export const hasGrade = (state) => Number.isInteger(state.profile?.grade);
+
+// Which topics of a subject (in trail order) the pupil may open, and why the rest are shut:
+// - no grade in the profile yet: every topic waits for it ('grade');
+// - topics below the pupil's grade stay open for revision;
+// - from the pupil's grade up the lessons open one after another: the first available one,
+//   then each next one once the one before it is passed ('order', with the topic to pass).
+// Topics that are not available yet are left out (the trail marks them "soon").
+export function topicLocks(state, topics) {
+  const locks = new Map();
   const grade = state.profile?.grade;
-  const open = topics.filter((t) => t.available && !topicProgress(state, t.id).theory);
-  return (Number.isInteger(grade) && open.find((t) => t.grade >= grade)) || open[0] || null;
+  const available = topics.filter((t) => t.available);
+  if (!Number.isInteger(grade)) {
+    for (const t of available) locks.set(t.id, { locked: true, reason: 'grade' });
+    return locks;
+  }
+  let before = null;
+  for (const t of available) {
+    if (t.grade < grade) {
+      locks.set(t.id, { locked: false });
+      continue;
+    }
+    if (!before || isPassed(state, before.id)) locks.set(t.id, { locked: false });
+    else locks.set(t.id, { locked: true, reason: 'order', after: before });
+    before = t;
+  }
+  return locks;
+}
+
+export const isTopicOpen = (state, topics, topicId) => topicLocks(state, topics).get(topicId)?.locked === false;
+
+// The lesson to go on with: the first open one not yet passed, from the pupil's own grade up,
+// else the first open one. Null until the grade is chosen.
+export function nextTopic(state, topics) {
+  if (!hasGrade(state)) return null;
+  const locks = topicLocks(state, topics);
+  const grade = state.profile.grade;
+  const open = topics.filter((t) => t.available && locks.get(t.id)?.locked === false && !isPassed(state, t.id));
+  return open.find((t) => t.grade >= grade) || open[0] || null;
+}
+
+// The lesson after this one on the trail, once it is open.
+export function nextOpenAfter(state, topics, topicId) {
+  const available = topics.filter((t) => t.available);
+  const i = available.findIndex((t) => t.id === topicId);
+  const next = i >= 0 ? available[i + 1] : null;
+  return next && isTopicOpen(state, topics, next.id) ? next : null;
 }
 
 export function sectionDone(state, topicId, section, taskIds) {
@@ -76,7 +128,7 @@ export function sectionPerfect(state, topicId, section, taskIds) {
 export function subjectCompletion(state, index) {
   const available = index.topics.filter((t) => t.available);
   return {
-    done: available.filter((t) => topicProgress(state, t.id).theory).length,
+    done: available.filter((t) => isPassed(state, t.id)).length,
     total: available.length,
   };
 }

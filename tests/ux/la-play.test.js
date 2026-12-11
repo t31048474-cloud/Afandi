@@ -49,7 +49,7 @@ function ctx(state = {}, topic = makeTopic()) {
     toast: { show: vi.fn() },
     navigate: vi.fn(),
     params: {},
-    query: new URLSearchParams(),
+    query: new URLSearchParams('map=la'),
     content: { loadSubjects: async () => catalog, loadSubjectIndex: async () => index, loadTopic: async () => topic },
   };
 }
@@ -85,20 +85,38 @@ afterEach(() => {
 });
 
 describe('always open', () => {
-  test('a pupil with no opened topic gets a Start button and every available topic', async () => {
+  test('a pupil with no opened topic gets a Start button, the maps and one chosen topic', async () => {
     const el = await renderPlay(ctx());
-    expect(el.querySelector('h1').textContent).toBe(i18n.t('play.cityTitle'));
+    expect(el.querySelector('h1').textContent).toBe(i18n.t('play.title'));
     const start = el.querySelector('[data-action="start"]');
     expect(start).not.toBeNull();
     expect(start.disabled).toBe(false);
-    const topics = [...el.querySelectorAll('.play-topic')].map((l) => l.textContent);
-    expect(topics).toEqual(['Линейные уравнения', 'Квадратные уравнения']);
-    expect(el.textContent).not.toContain(i18n.t('topic.game.locked'));
+    const topics = [...el.querySelectorAll('.play-topic input')].map((i) => i.value);
+    expect(topics).toEqual([T, T2]);
+    expect(el.querySelectorAll('.play-topic input:checked')).toHaveLength(1);
+    expect([...el.querySelectorAll('.play-map input')].map((i) => i.value)).toEqual(['la', 'china']);
+    // ?map=la was asked for, so Los Angeles is the one checked.
+    expect(el.querySelector('.play-map input:checked').value).toBe('la');
   });
 
-  test('once a topic is opened by theory, the game offers the opened ones', async () => {
-    const el = await renderPlay(ctx(markTheoryDone({ ...initialState(), profile }, T)));
-    expect([...el.querySelectorAll('.play-topic')].map((l) => l.textContent)).toEqual(['Линейные уравнения']);
+  test('the subject page lists only its own topics, and ?topic picks one', async () => {
+    const c = ctx();
+    c.params = { subject: 'matematika' };
+    c.query = new URLSearchParams(`map=la&topic=${T2}`);
+    const el = await renderPlay(c);
+    expect(el.querySelector('h1').textContent).toBe(i18n.t('play.subjectTitle', { subject: 'Математика' }));
+    expect(el.querySelector('.play-subject')).toBeNull();
+    expect(el.querySelector('.play-topic input:checked').value).toBe(T2);
+  });
+
+  test('a run asks the chosen topic only', async () => {
+    const loadTopic = vi.fn(async () => makeTopic());
+    const c = ctx();
+    c.content.loadTopic = loadTopic;
+    c.query = new URLSearchParams(`map=la&topic=${T2}`);
+    const el = await renderPlay(c);
+    await startRun(c, el);
+    expect(loadTopic.mock.calls.map(([, id]) => id)).toEqual([T2]);
   });
 
   test('a run starts without any theory', async () => {
@@ -335,7 +353,7 @@ describe('what the view asks of the 3D driver', () => {
     const driver = (gl.driver = fakeScene());
     const topic = makeTopic();
     const c = ctx({}, topic);
-    c.query = new URLSearchParams('demo=1');
+    c.query = new URLSearchParams('map=la&demo=1');
     const el = await renderPlay(c);
     await startRun(c, el);
     for (let i = 0; i < 6; i++) {
@@ -354,7 +372,7 @@ describe('what the view asks of the 3D driver', () => {
     const driver = (gl.driver = fakeScene());
     const topic = makeTopic();
     const c = ctx({}, topic);
-    c.query = new URLSearchParams('demo=0');
+    c.query = new URLSearchParams('map=la&demo=0');
     const el = await renderPlay(c);
     await startRun(c, el);
     for (let i = 0; i < 2; i++) {

@@ -136,30 +136,28 @@ describe('villaLayout', () => {
     expect(floor(2).map((c) => c.col)).toEqual([0, 1, 2, 3, 4, 5, 6]);
   });
 
-  test('ground floor: a two-cell garage, then wardrobe, entrance, hall, cards and the garden', () => {
+  test('ground floor: only the garage (three cells), the profile hall and the cards room', () => {
     const ground = villaLayout(subjects)
       .filter((c) => c.floor === 0)
       .sort((a, b) => a.col - b.col)
       .map(({ id, col, span, path }) => ({ id, col, span, path }));
     expect(ground).toEqual([
-      { id: 'garage', col: 0, span: 2, path: '/garage' },
-      { id: 'wardrobe', col: 2, span: 1, path: '/wardrobe' },
-      { id: 'entrance', col: 3, span: 1, path: '/subjects' },
-      { id: 'hall', col: 4, span: 1, path: '/me' },
-      { id: 'cards', col: 5, span: 1, path: '/cards' },
-      { id: 'garden', col: 6, span: 1, path: null },
+      { id: 'garage', col: 0, span: 3, path: '/garage' },
+      { id: 'hall', col: 3, span: 2, path: '/me' },
+      { id: 'cards', col: 5, span: 2, path: '/cards' },
     ]);
+    // No wardrobe, no entrance hall, no winter garden.
+    expect(villaLayout(subjects).some((c) => ['wardrobe', 'entrance', 'garden'].includes(c.id))).toBe(false);
   });
 
-  test('every column of every floor belongs to exactly one cell and every routed cell has a path', () => {
+  test('every column of every floor belongs to exactly one cell and every cell has a path', () => {
     const cells = villaLayout(subjects);
-    expect(cells).toHaveLength(20);
+    expect(cells).toHaveLength(17);
     const slots = new Map();
     for (const c of cells) for (let k = 0; k < c.span; k++) slots.set(`${c.floor}:${c.col + k}`, (slots.get(`${c.floor}:${c.col + k}`) ?? 0) + 1);
     expect(slots.size).toBe(21);
     expect([...slots.values()].every((n) => n === 1)).toBe(true);
-    expect(cells.filter((c) => c.path).length).toBe(19);
-    expect(cells.filter((c) => !c.path).map((c) => c.id)).toEqual(['garden']);
+    expect(cells.every((c) => c.path)).toBe(true);
   });
 });
 
@@ -323,21 +321,21 @@ describe('buildVilla', () => {
   slow('each cell sign carries its name in the UI language, ≥ 48 px, and relabel redraws it', () => {
     const v = build();
     const texts = () => written.map((w) => w.text);
-    expect(texts()).toEqual(expect.arrayContaining(['Физика', 'Гараж', 'Гардероб']));
+    expect(texts()).toEqual(expect.arrayContaining(['Физика', 'Гараж', 'Профиль']));
     expect(written.every((w) => w.size >= 48)).toBe(true);
     const signs = [];
     v.group.traverse((o) => o.userData.sign && signs.push(o));
-    expect(signs).toHaveLength(20);
+    expect(signs).toHaveLength(17);
     const versions = signs.map((p) => p.material.map.version);
     written = [];
     v.relabel(i18nFor('en'));
-    expect(texts()).toEqual(expect.arrayContaining(['Physics', 'Garage', 'Wardrobe', 'Mathematics']));
+    expect(texts()).toEqual(expect.arrayContaining(['Physics', 'Garage', 'Profile', 'Mathematics']));
     expect(texts()).not.toContain('Физика');
     expect(written.every((w) => w.size >= 48)).toBe(true);
     signs.forEach((p, i) => expect(p.material.map.version).toBeGreaterThan(versions[i]));
     written = [];
     v.relabel(i18nFor('uz'));
-    expect(texts().join(' ')).toContain('Qishki bogʻ');
+    expect(texts().join(' ')).toContain('Kartochkalar');
   });
 
   slow('every room sign is the first thing seen on the way from the cutaway eyes to it', () => {
@@ -371,7 +369,7 @@ describe('buildVilla', () => {
     const v = build();
     const signs = [];
     v.group.traverse((o) => o.userData.sign && signs.push(o));
-    expect(signs).toHaveLength(20);
+    expect(signs).toHaveLength(17);
     for (const p of signs) expect(p.material.map).toBeInstanceOf(THREE.Texture);
     expect(() => v.relabel(i18nFor('de'))).not.toThrow();
     expect(() => v.update(0.1, {})).not.toThrow();
@@ -393,7 +391,7 @@ describe('buildVilla', () => {
     scaled = [];
     const low = build({ quality: { tier: 'low', density: 0.4, shadows: 0, texture: 0.5 } });
     const maps = signsOf(low);
-    expect(maps).toHaveLength(20);
+    expect(maps).toHaveLength(17);
     for (const map of maps) {
       expect([map.image.width, map.image.height]).toEqual([384, 104]);
       expect(map.generateMipmaps).toBe(false);
@@ -404,7 +402,7 @@ describe('buildVilla', () => {
     written = [];
     scaled = [];
     low.relabel(i18nFor('ru'));
-    expect(scaled.filter(([x, y]) => x === 0.5 && y === 0.5)).toHaveLength(20);
+    expect(scaled.filter(([x, y]) => x === 0.5 && y === 0.5)).toHaveLength(17);
     expect(written.map((w) => w.text)).toEqual(expect.arrayContaining(['Физика', 'Гараж']));
     expect(written.every((w) => w.size >= 48)).toBe(true);
     let anisotropic = 0;
@@ -480,7 +478,7 @@ describe('buildVilla', () => {
   slow('works with the default quality', () => {
     const v = buildVilla({ subjects, i18n: i18nFor('de') });
     villa = v;
-    expect(v.picks).toHaveLength(19);
+    expect(v.picks).toHaveLength(17);
     expect(written.map((w) => w.text)).toEqual(expect.arrayContaining(['Physik']));
   });
 

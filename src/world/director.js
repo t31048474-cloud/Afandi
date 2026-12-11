@@ -2,6 +2,7 @@
 // [x, y, z] arrays in world space. The flight is stepped by the world's frame loop; the last
 // fly() wins and the one it replaces reports that it did not arrive.
 import * as THREE from 'three';
+import { CAPTION_RESERVE_PX, CAPTION_RESERVE_MIN_WIDTH } from './framing.js';
 
 export const FLIGHT_SECONDS = 0.9;
 const FOV = 42;
@@ -23,7 +24,11 @@ const samePose = (a, b) => distance(a.position, b.position) < 1e-4 && distance(a
 // group's space, fitted by the builder for a phone, the scene between the HUD and the bottom
 // sheet), so neither is changed here. Otherwise userData.frame pulls the eye back along its own
 // line until the frame fits the narrower view.
-export function poseFor(place, anchors, { aspect = 16 / 9, fov = FOV } = {}) {
+//
+// An anchor with userData.reserveLeft (the villa's façade and cutaway) keeps the caption sheet's
+// strip on the left free on a landscape screen: the frame fits the rest of the width, and the
+// eye and its target slide left together so the house sits in the middle of what is left.
+export function poseFor(place, anchors, { aspect = 16 / 9, fov = FOV, width = 0 } = {}) {
   const anchor = anchors?.[place?.view];
   const data = anchor?.userData ?? {};
   const portrait = aspect < 1 && Array.isArray(data.eyePortrait);
@@ -39,9 +44,20 @@ export function poseFor(place, anchors, { aspect = 16 / 9, fov = FOV } = {}) {
   const frame = data.frame;
   if (frame && !portrait) {
     const tanV = Math.tan(((fov / 2) * Math.PI) / 180);
-    const need = Math.max(frame.width / 2 / (tanV * aspect), frame.height / 2 / tanV);
+    const reserve = data.reserveLeft && width >= CAPTION_RESERVE_MIN_WIDTH ? Math.min(0.45, CAPTION_RESERVE_PX / width) : 0;
+    const usable = aspect * (1 - reserve);
+    const need = Math.max(frame.width / 2 / (tanV * usable), frame.height / 2 / tanV);
     const offset = eye.clone().sub(target);
     if (offset.length() > 1e-6 && offset.length() < need) eye.copy(target).addScaledVector(offset.normalize(), need);
+    if (reserve > 0) {
+      // The middle of the free part is `reserve` right of the screen's middle in NDC x: the
+      // camera slides that far left, in world units at the target's distance.
+      const back = eye.clone().sub(target);
+      const right = new THREE.Vector3(0, 1, 0).cross(back).normalize();
+      const shift = reserve * back.length() * tanV * aspect;
+      eye.addScaledVector(right, -shift);
+      target.addScaledVector(right, -shift);
+    }
   }
   return { position: eye.toArray(), target: target.toArray() };
 }

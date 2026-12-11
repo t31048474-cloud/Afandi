@@ -1,9 +1,17 @@
-// A driver for play.js in burning Los Angeles. Arches fly at the donkey and the lane under it
-// when they arrive is the answer; at a crossroad the lane picks the street to turn into; on
-// the beach a wave rolls in while the closed test is answered on its card.
+// A driver for play.js on one of two maps.
+// - 'la', burning Los Angeles: broken chunks of an Uzbek portal fly at the donkey, creaking as
+//   they come; the lane under him when they arrive is the answer. In the last moment the lane
+//   is locked, the wrong arches collapse (forward, sideways or crumbling, at random) and the
+//   right one holds just long enough for him to slip through. At a crossroad the lane picks
+//   the street to turn into; on the beach a wave rolls in while the closed test is answered.
+// - 'china', the Great Wall under siege: red archways on the walkway carry the answers the same
+//   way, and burning stones lobbed by the unseen besiegers mark a lane with a red ring — the
+//   donkey dodges by changing lanes. No crossroads and no beach on the wall.
 import * as THREE from 'three';
 import { createStage } from '../three/renderer.js';
 import { createLAWorld, LANE } from './la-world.js';
+import { createChinaWorld } from './china-world.js';
+import { createProjectiles } from './projectiles.js';
 import { createTsunami, WAVE_HEIGHT } from './tsunami.js';
 import { createDonkey } from '../three/donkey.js';
 import { createGateKit } from './gates.js';
@@ -52,6 +60,26 @@ const COIN_Z = -24;
 const COIN_GAP = 2.4;
 const COIN_EARLY = 0.25;
 const COIN_GROW = 0.2; // seconds for a new row to grow in, rather than pop up in plain view
+// The arches: from this far through their run the lane is locked, the wrong ones start to fall
+// and the right one waits for the donkey; a fall takes FALL_SECONDS. After the donkey is
+// through, what is left slides on with the road and is gone by PASS_SECONDS.
+export const GATE_LOCK = 0.9;
+const FALL_SECONDS = 0.9;
+const HOLD_Z = 1.4; // the right arch holds until it is this far behind the donkey
+const PASS_SECONDS = 0.7;
+// The wall's siege: a stone at most every so often, landing this many seconds after it is shot,
+// and only while an arch is still in the first part of its run (none lands on the answer).
+const SHOT_GAP = [1.9, 3.3];
+const SHOT_SECONDS = 1.55;
+const SHOT_UNTIL = 0.55;
+const HIT_SHAKE = 0.55;
+
+// The wall has no sea: a wave that never rises keeps the driver's beach code idle.
+function stillWater() {
+  return { active: false, crest: null, prepare() {}, start() {}, update() {}, setAspect() {}, hurry() {}, jumpOver() {}, crash() {}, dispose() {} };
+}
+
+export const MAPS = ['la', 'china'];
 
 // The tier comes first: it decides multisampling and the pixel ratio. play.js passes the
 // villa's; without one the device picks it, as the villa does (?q= overrides it).
@@ -59,13 +87,14 @@ function tierFor(quality) {
   return quality ?? qualityTier({ ...detectDevice(globalThis.window, null), gpu: probeGpu() });
 }
 
-export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin, reducedMotion = false, quality }) {
+export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, onLost, onCoin, onHit, reducedMotion = false, quality }) {
   const tier = tierFor(quality);
   const stage = createStage(host, { fov: FOV, onLost, antialias: tier !== 'low', shadows: tier !== 'low' });
   stage.renderer?.setPixelRatio?.(Math.min(globalThis.devicePixelRatio || 1, QUALITY[tier]?.dpr ?? MAX_DPR, MAX_DPR));
   const { scene, camera } = stage;
-  const world = createLAWorld(scene, { quality: tier });
-  const wave = createTsunami(scene, { quality: tier, onImpact: () => (shake = Math.max(shake, IMPACT_SHAKE)) });
+  const wall = map === 'china';
+  const world = wall ? createChinaWorld(scene, { quality: tier }) : createLAWorld(scene, { quality: tier });
+  const wave = wall ? stillWater() : createTsunami(scene, { quality: tier, onImpact: () => (shake = Math.max(shake, IMPACT_SHAKE)) });
   const leapSeconds = reducedMotion ? LEAP_SECONDS_REDUCED : LEAP_SECONDS;
   const slowMotion = reducedMotion ? SLOW_MOTION_REDUCED : SLOW_MOTION;
 
@@ -73,8 +102,16 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
   donkey.group.name = 'donkey';
   scene.add(donkey.group);
 
-  const gateKit = createGateKit();
-  const gates = [gateKit.make(scene), gateKit.make(scene), gateKit.make(scene)];
+  const gateKit = createGateKit({ style: wall ? 'china' : 'ruin' });
+  // Two sets of three arches, used in turn: the set the donkey just passed slides on with the
+  // road and finishes falling while the next question's set comes from far ahead.
+  const sets = [0, 1].map(() => [gateKit.make(scene), gateKit.make(scene), gateKit.make(scene)]);
+  let gates = sets[0];
+  // The set that came and went: { set, t, correct }.
+  let passing = null;
+  let clock = 0;
+  const shots = wall ? createProjectiles(scene, { laneX: (i) => laneX(i), lane: LANE }) : null;
+  let shotCooldown = 2.5;
   const coinGeo = new THREE.CylinderGeometry(0.22, 0.22, 0.06, 20);
   const coinMat = new THREE.MeshStandardMaterial({ color: 0xf2b134, metalness: 1, roughness: 0.25, emissive: 0x6a4300 });
 
@@ -147,8 +184,51 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
   const mix = THREE.MathUtils.lerp;
   const { smoothstep, clamp } = THREE.MathUtils;
 
+  function hideSet(set) {
+    set.forEach((g) => {
+      g.group.visible = false;
+      g.reset();
+    });
+  }
+
+  // Everything off the road: both sets.
   function hideGates() {
-    gates.forEach((g) => (g.group.visible = false));
+    passing = null;
+    sets.forEach(hideSet);
+  }
+
+  // A new question takes the set that is not still sliding away behind the donkey.
+  function freshSet() {
+    const busy = passing?.set;
+    gates = sets.find((set) => set !== busy) ?? sets[0];
+    hideSet(gates);
+    return gates;
+  }
+
+  // The lane is locked: the wrong arches start to fall, the right one waits for the donkey.
+  function lockGate() {
+    gate.locked = true;
+    gates.forEach((g, i) => {
+      g.fallAt = i < lanes && i !== gate.correct ? 0 : -1;
+    });
+  }
+
+  // Falls under way, during the last of the run and after it.
+  function stepFalls(set, correct, dt, through) {
+    set.forEach((g, i) => {
+      if (!g.group.visible) return;
+      const right = i === correct;
+      // The right arch goes once the donkey is through it.
+      if (right && g.fallAt < 0 && through && g.group.position.z > HOLD_Z) g.fallAt = 0;
+      if (g.fallAt >= 0) {
+        g.fallAt += dt / (right ? FALL_SECONDS * 0.6 : FALL_SECONDS);
+        g.collapse(Math.min(1, g.fallAt));
+      }
+    });
+  }
+
+  function placeSet(set, z) {
+    set.forEach((g) => (g.group.position.z = z));
   }
 
   function clearRoadCoins() {
@@ -159,7 +239,9 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
     coinCooldown = 1.2;
   }
 
+  // Once an arch is about to arrive the donkey is committed to his lane.
   function moveTo(next) {
+    if (gate?.locked) return;
     lane = Math.max(0, Math.min(lanes - 1, next));
   }
 
@@ -239,7 +321,7 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
   // raw: the seconds the frame really took (a stage that passes none means dt).
   stage.start((dt, raw = dt) => {
     if (paused) return;
-    const wall = Math.min(LONGEST_FRAME, raw);
+    const frameWall = Math.min(LONGEST_FRAME, raw);
     let slow = 1;
     if (leap >= 0) {
       leap += dt / leapSeconds;
@@ -247,11 +329,12 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
       if (leap >= 1) leap = -1;
     }
     const gdt = dt * slow;
+    clock += dt;
 
     if (cross) {
       // The street runs exactly to the junction by the time the question is due.
       const before = cross.t;
-      advance(cross, gdt, wall * slow);
+      advance(cross, gdt, frameWall * slow);
       distance += cross.ahead * (cross.t - before);
       // A boosted crossroad is passed straight on the moment the donkey reaches it, before the
       // city is asked whether a beach may come up (it may not while a crossroad is uncommitted).
@@ -346,15 +429,49 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
       }
     }
 
+    // The set the donkey passed slides on with the road and finishes falling.
+    if (passing) {
+      passing.t += gdt;
+      placeSet(passing.set, passing.set[0].group.position.z + gdt * speed * (dash > 0 ? 2.4 : 1));
+      stepFalls(passing.set, passing.correct, gdt, true);
+      if (passing.t >= PASS_SECONDS) {
+        hideSet(passing.set);
+        passing = null;
+      }
+    }
+
     if (gate) {
-      advance(gate, gdt, wall * slow);
-      const z = SPAWN_Z * (1 - gate.t);
-      gates.forEach((g) => (g.group.position.z = z));
+      advance(gate, gdt, frameWall * slow);
+      placeSet(gates, SPAWN_Z * (1 - gate.t));
+      if (!gate.locked && gate.t >= GATE_LOCK && gate.correct != null) lockGate();
+      // The ruins creak as they come; the wall's archways stand firm until they are struck.
+      if (!gate.locked && !wall) gates.forEach((g, i) => i < lanes && g.lean(gate.t, clock + i));
+      stepFalls(gates, gate.correct, gdt, false);
       if (gate.t >= 1) {
-        const { arrive } = gate;
+        const { arrive, correct } = gate;
         gate = null;
-        setTimeout(hideGates, 260);
+        if (passing) hideSet(passing.set);
+        passing = { set: gates, t: 0, correct };
         arrive(lane);
+      }
+    }
+
+    // The siege on the wall: a stone now and then while no arch is close.
+    if (shots) {
+      const calm = (!gate || gate.t < SHOT_UNTIL) && !cross;
+      shotCooldown -= gdt;
+      if (calm && shotCooldown <= 0 && shots.flying < 3) {
+        // Mostly at the donkey's own lane, so he has to move; sometimes beside him.
+        const target = Math.random() < 0.7 ? lane : Math.floor(Math.random() * lanes);
+        shots.spawn(target, SHOT_SECONDS / speedMul);
+        shotCooldown = SHOT_GAP[0] + Math.random() * (SHOT_GAP[1] - SHOT_GAP[0]);
+      }
+      for (const landed of shots.update(gdt, { speed, x })) {
+        if (landed.hit) {
+          shake = Math.max(shake, HIT_SHAKE);
+          jump = 0;
+          onHit?.();
+        } else shake = Math.max(shake, 0.12);
       }
     }
 
@@ -363,7 +480,8 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
       if (cross.t >= 1) {
         const { arrive } = cross;
         cross = null;
-        setTimeout(hideGates, 260);
+        const used = gates;
+        setTimeout(() => passing?.set !== used && gate === null && hideSet(used), 260);
         const exit = lane;
         world.turn(turnFor(exit), reducedMotion ? 0 : TURN_SECONDS);
         arrive(exit);
@@ -371,7 +489,7 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
     }
 
     if (tide) {
-      advance(tide, dt, wall);
+      advance(tide, dt, frameWall);
       // Below 20 fps the wave's own approach would fall behind its clock: keep it in step.
       if (!tide.held && tide.wall > tide.frames) wave.hurry((1 - tide.t) / tide.rate);
       if (tide.t >= 1) {
@@ -434,19 +552,23 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
     // A row of road coins already on its way stays: it is collected before these arches come.
     // The beach ends with the wave, or now if the question comes while the wave still plays
     // (a boost over it), so no street or crossroad stands on the sand.
-    startGate(labels, seconds, onArrive) {
+    // correct: the lane of the right answer. The scene keeps it to itself until the lane is
+    // locked, then lets the wrong arches fall.
+    startGate(labels, seconds, onArrive, { correct = null } = {}) {
       answered = null;
       world.showBeach(false);
+      freshSet();
       lanes = labels.length;
       lane = Math.min(lane, lanes - 1);
       gates.forEach((g, i) => {
         g.group.visible = i < lanes;
         if (i >= lanes) return;
+        g.reset();
         g.group.position.set(laneX(i), 0, SPAWN_Z);
         g.group.rotation.y = 0;
         g.draw(labels[i].letter, labels[i].text);
       });
-      gate = question(seconds, onArrive);
+      gate = question(seconds, onArrive, { correct, locked: false });
     },
     // Three answers stand at three exits; the lane at the junction is the street taken.
     startCrossroad(labels, seconds, onArrive) {
@@ -455,6 +577,7 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
       if (cross?.skipped) world.turn(0, 0);
       clearRoadCoins();
       world.showBeach(false);
+      freshSet();
       lanes = Math.min(3, labels.length);
       lane = Math.min(lane, lanes - 1);
       const ahead = Math.max(CROSS_NEAR, Math.min(CROSS_FAR, speed * seconds));
@@ -499,8 +622,11 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
       }
       moveTo(best);
     },
+    // An answer chosen with a key or a button commits the lane at once: the wrong arches start
+    // to fall while the donkey hurries to the right one (or under a wrong one).
     choose(next) {
       moveTo(next);
+      if (gate && !gate.locked && gate.correct != null) lockGate();
       hurry(gate);
       hurry(cross);
       if (tide) {
@@ -513,6 +639,7 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
     // in HURRY_SECONDS) and through it with no answer, so it is never left standing far ahead.
     skip() {
       gate = null;
+      passing = null;
       if (cross && !cross.skipped) {
         cross.skipped = true;
         hurry(cross);
@@ -545,7 +672,8 @@ export function createSceneDriver(host, { equipped, speedMul = 1, onLost, onCoin
       cross = null;
       tide = null;
       donkey.dispose();
-      gates.forEach((g) => g.dispose());
+      shots?.dispose();
+      sets.flat().forEach((g) => g.dispose());
       gateKit.dispose();
       dustMap.dispose();
       wave.dispose();

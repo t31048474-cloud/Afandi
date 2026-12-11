@@ -1,11 +1,10 @@
-// Task 9: the garage, the wardrobe and the hall as places of the world. Real Three.js objects
+// Task 9: the garage and the hall as places of the world. Real Three.js objects
 // and the real donkey (createDonkey + dress), no renderer: jsdom has no WebGL and no 2D canvas.
 // The donkey model file is replaced by a tiny model that arrives when a test says so.
 import { describe, test, expect, beforeEach, afterEach, vi } from 'vitest';
 import * as THREE from 'three';
 import { SKINS, ACCESSORIES } from '../../src/economy/catalog.js';
 import { buildGarage } from '../../src/world/garage.js';
-import { buildWardrobe } from '../../src/world/wardrobe.js';
 import { buildHall } from '../../src/world/hall.js';
 
 const loader = vi.hoisted(() => ({ promise: null, resolve: null }));
@@ -110,7 +109,6 @@ function checkAnchor(place, name, panel) {
 
 const BUILDERS = {
   garage: (quality) => buildGarage({ look: LOOK, quality }),
-  wardrobe: (quality) => buildWardrobe({ inventory: INVENTORY, quality }),
   hall: (quality) => buildHall({ quality }),
 };
 
@@ -165,71 +163,6 @@ describe('the garage', () => {
     const garage = keep(buildGarage());
     expect(garage.anchors.podium).toBeTruthy();
     expect(() => garage.setLook(null)).not.toThrow();
-  });
-});
-
-describe('the wardrobe', () => {
-  test('one pick per skin hanger and per accessory, each leading to its card', () => {
-    const wardrobe = keep(buildWardrobe({ inventory: INVENTORY, quality: QUALITY.high }));
-    const ids = [...SKINS, ...ACCESSORIES].map((item) => item.id);
-    expect(wardrobe.picks.map((p) => p.path).sort()).toEqual(ids.map((id) => `/wardrobe?item=${id}`).sort());
-    for (const pick of wardrobe.picks) {
-      expect(pick.object.isMesh, pick.path).toBe(true);
-      expect(isInside(pick.object, wardrobe.group), pick.path).toBe(true);
-    }
-    expect(new Set(wardrobe.picks.map((p) => p.object)).size).toBe(ids.length);
-  });
-
-  test('the closet door carries the page panel; the closet view docks it there', () => {
-    const wardrobe = keep(buildWardrobe({ inventory: INVENTORY, quality: QUALITY.mid }));
-    expect(Object.keys(wardrobe.anchors).sort()).toEqual(['closet', 'door']);
-    checkAnchor(wardrobe, 'door', { width: 1.6, height: 2.0 });
-    const closet = checkAnchor(wardrobe, 'closet');
-    expect(closet.userData.panelAnchor).toBe('door');
-    expect(closet.userData.eyePortrait).toHaveLength(3);
-    expect(closet.userData.eyePortrait.every(Number.isFinite)).toBe(true);
-  });
-
-  test("tryOn('shrek') dresses the mirror donkey; tryOn(null) goes back to what is worn", async () => {
-    const wardrobe = keep(buildWardrobe({ inventory: INVENTORY, quality: QUALITY.mid }));
-    const shrek = keep(buildWardrobe({ inventory: { ...INVENTORY, equipped: { skin: 'shrek', back: null, head: null } }, quality: QUALITY.mid }));
-    await modelArrives();
-    const worn = coatOf(wardrobe);
-    const bare = meshesOf(donkeyOf(wardrobe));
-    expect(worn).not.toEqual(coatOf(shrek));
-
-    wardrobe.tryOn('shrek');
-    expect(coatOf(wardrobe)).toEqual(coatOf(shrek));
-    wardrobe.tryOn('doppi');
-    expect(coatOf(wardrobe)).toEqual(worn); // an accessory is tried on with the worn skin
-    expect(meshesOf(donkeyOf(wardrobe))).toBeGreaterThan(bare);
-    wardrobe.tryOn(null);
-    expect(coatOf(wardrobe)).toEqual(worn);
-    expect(meshesOf(donkeyOf(wardrobe))).toBe(bare);
-    expect(() => wardrobe.tryOn('no-such-item')).not.toThrow();
-    expect(coatOf(wardrobe)).toEqual(worn);
-  });
-
-  test('setLook changes what is worn, and so what tryOn(null) returns to', async () => {
-    const wardrobe = keep(buildWardrobe({ inventory: INVENTORY, quality: QUALITY.mid }));
-    const shrek = keep(buildWardrobe({ inventory: { ...INVENTORY, equipped: { skin: 'shrek', back: null, head: null } }, quality: QUALITY.mid }));
-    await modelArrives();
-    wardrobe.setLook({ skin: 'shrek', back: null, head: null });
-    wardrobe.tryOn('kiber');
-    wardrobe.tryOn(null);
-    expect(coatOf(wardrobe)).toEqual(coatOf(shrek));
-  });
-
-  test('an item asked for at build time is already tried on', async () => {
-    const wardrobe = keep(buildWardrobe({ inventory: INVENTORY, item: 'shrek', quality: QUALITY.mid }));
-    const shrek = keep(buildWardrobe({ inventory: { ...INVENTORY, equipped: { skin: 'shrek', back: null, head: null } }, quality: QUALITY.mid }));
-    await modelArrives();
-    expect(coatOf(wardrobe)).toEqual(coatOf(shrek));
-  });
-
-  test('works without an inventory', () => {
-    const wardrobe = keep(buildWardrobe());
-    expect(wardrobe.picks).toHaveLength(SKINS.length + ACCESSORIES.length);
   });
 });
 
@@ -333,7 +266,7 @@ describe('every place', () => {
     expect(() => place.dispose()).not.toThrow();
   });
 
-  test.each(['garage', 'wardrobe'])('%s disposed before the donkey model arrives stays empty', async (name) => {
+  test.each(['garage'])('%s disposed before the donkey model arrives stays empty', async (name) => {
     const place = BUILDERS[name](QUALITY.mid);
     place.dispose();
     await modelArrives();

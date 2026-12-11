@@ -49,7 +49,7 @@ async function nextStop(state, content) {
 
 // What the big button says must match where it goes.
 async function callToAction(state, content, i18n) {
-  if (!state.profile || !Object.keys(state.progress).length) return { href: '/subjects', label: i18n.t('home.cta'), stop: null };
+  if (!Object.keys(state.progress).length) return { href: '/subjects', label: i18n.t('home.cta'), stop: null };
   const stop = await nextStop(state, content).catch(() => null);
   return stop ? { href: stop.href, label: i18n.t('home.continue'), stop: stop.topic } : { href: '/subjects', label: i18n.t('play.toSubjects'), stop: null };
 }
@@ -59,7 +59,7 @@ export async function render({ store, i18n, content, world }) {
   const name = state.profile?.playerName;
   const token = ++visit;
   // The page draws at once; the button learns its destination when the content has loaded.
-  const studied = Boolean(state.profile && Object.keys(state.progress).length);
+  const studied = Object.keys(state.progress).length > 0;
   const fallback = { href: '/subjects', label: i18n.t(studied ? 'play.toSubjects' : 'home.cta') };
   const buttons = [];
   const nextLine = h('p', { class: 'lead', hidden: true });

@@ -1,17 +1,16 @@
-// Men: the pupil's card — level, streak, weak topics, badges, history, demo rating.
+// Men: the pupil's card — name and grade (the grade opens the subject trails), level, streak,
+// weak topics, badges, demo rating and the progress file.
 import { h } from '../ui/dom.js';
 import { levelInfo } from '../economy/level.js';
 import { dayKey, streakNow } from '../economy/streak.js';
 import { weakTopics, topicAccuracy } from '../economy/radar.js';
 import { demoRivals } from '../store/seed.js';
 import { exportState, importState } from '../store/persist.js';
-import { activityByDay, calendarGrid, weekPadding } from '../study/calendar.js';
 import { downloadBlob } from '../ui/share-card.js';
 import { applyTheme, applyLang, LANGS } from '../ui/settings-corner.js';
-import { findItem } from '../economy/catalog.js';
 import { GRADES } from '../store/initial.js';
+import { sameName } from '../economy/shop.js';
 
-const HISTORY = 20;
 const BACKUP_FILE = 'afandi-progress.json';
 const GRADE_TOAST_MS = 700;
 
@@ -47,24 +46,6 @@ function downloadBackup({ store, i18n, toast }) {
   const blob = new Blob([exportState(store.getState())], { type: 'application/json' });
   if (downloadBlob(blob, BACKUP_FILE)) toast.show(i18n.t('me.exportDone', { file: BACKUP_FILE }));
   else toast.show(i18n.t('me.exportFailed'), { kind: 'warn' });
-}
-
-// Some browsers lack Uzbek month names; day.month digits read the same in every language.
-function dayFormat(lang) {
-  if (Intl.DateTimeFormat.supportedLocalesOf([lang]).length) return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short' });
-  return new Intl.DateTimeFormat('ru', { day: '2-digit', month: '2-digit' });
-}
-
-function amount(event, i18n) {
-  // A chest that held an accessory names the prize instead of an amount.
-  const prize = event.item && findItem(event.item);
-  if (prize) return h('b', { class: 'earned' }, i18n.tx(prize.name));
-  if (event.tanga) {
-    return h('b', { class: event.tanga < 0 ? 'spent' : 'earned' }, `${event.tanga < 0 ? '' : '+'}${i18n.money(event.tanga)}`);
-  }
-  // Flashcards pay bilim only; a bare +0 would read as nothing earned.
-  if (event.bilim) return h('b', { class: 'earned' }, i18n.t('me.historyBilim', { n: i18n.fmt(event.bilim) }));
-  return null;
 }
 
 const summary = (i18n, key, s) =>
@@ -106,17 +87,8 @@ export async function render(ctx) {
     weak.length ? h('ul', null, weak.map(weakEntry)) : h('p', { class: 'muted' }, i18n.t('me.radarEmpty')),
   );
 
-  const history = [...state.events].reverse().slice(0, HISTORY);
-  const historyBox = history.length
-    ? h(
-        'ol',
-        { class: 'history' },
-        history.map((e) => h('li', null, h('span', null, i18n.t(`event.${e.type}`)), amount(e, i18n))),
-      )
-    : h('p', { class: 'muted' }, i18n.t('me.historyEmpty'));
-
   const name = state.profile?.playerName ?? '';
-  const rows = [...demoRivals(dayKey(Date.now())), { name, points: state.wallet.bilim, me: true }]
+  const rows = [...demoRivals(dayKey(Date.now())), { name: name || i18n.t('me.you'), points: state.wallet.bilim, me: true }]
     .sort((a, b) => b.points - a.points)
     .map((row, i) =>
       h(
@@ -127,24 +99,6 @@ export async function render(ctx) {
         h('b', null, i18n.fmt(row.points)),
       ),
     );
-
-  const now = Date.now();
-  const cells = calendarGrid(activityByDay(state, now), now);
-  const heat = (n) => (n === 0 ? 0 : n < 3 ? 1 : n < 8 ? 2 : n < 15 ? 3 : 4);
-  const day = dayFormat(i18n.lang);
-  const calendar = h(
-    'div',
-    { class: 'calendar', role: 'img', aria: { label: i18n.t('me.calendar') } },
-    // Blanks before the oldest day, so every column runs Monday to Sunday.
-    Array.from({ length: weekPadding(cells) }, () => h('span', { class: 'calendar-pad' })),
-    cells.map((cell) =>
-      h('span', {
-        class: 'calendar-day',
-        dataset: { level: String(heat(cell.count)) },
-        title: i18n.t('me.calendarDay', { date: day.format(cell.at), n: cell.count }),
-      }),
-    ),
-  );
 
   const file = h('input', { type: 'file', accept: 'application/json', class: 'visually-hidden', id: 'restore' });
   const backupCard = h(
@@ -165,7 +119,7 @@ export async function render(ctx) {
     if (focus) file.focus();
   };
 
-  // The grade chosen at onboarding can change, e.g. after the summer. Without a known
+  // The grade opens the subject trails, and can change, e.g. after the summer. Without a known
   // grade nothing is shown as chosen, so every real grade can be picked.
   const known = GRADES.includes(state.profile?.grade);
   const gradeSelect = h(
@@ -179,6 +133,8 @@ export async function render(ctx) {
     const grade = Number(gradeSelect.value);
     if (!GRADES.includes(grade) || !store.getState().profile || grade === store.getState().profile.grade) return;
     store.setState((s) => (s.profile ? { ...s, profile: { ...s.profile, grade } } : s));
+    gradeRow.classList.remove('is-missing');
+    gradeAsk.hidden = true;
     clearTimeout(gradeToast);
     gradeToast = setTimeout(() => toast.show(i18n.t('me.gradeSaved', { n: store.getState().profile?.grade })), GRADE_TOAST_MS);
   });
@@ -187,20 +143,60 @@ export async function render(ctx) {
   offGrade = store.subscribe((s) => {
     if (GRADES.includes(s.profile?.grade)) gradeSelect.value = String(s.profile.grade);
   });
+  // Until a grade is chosen the profile asks for it first: the subjects wait for it.
+  const gradeAsk = h('p', { class: 'me-grade-ask', hidden: known }, i18n.t('me.gradeAsk'));
   const gradeRow = h(
     'div',
-    { class: 'me-grade' },
+    { class: `me-field me-grade ${known ? '' : 'is-missing'}` },
     h('label', { for: 'me-grade', class: 'field-label' }, i18n.t('start.grade')),
     gradeSelect,
+    gradeAsk,
     h('p', { id: 'me-grade-hint', class: 'muted' }, i18n.t('me.gradeHint')),
   );
+
+  // The pupil's own name (no sign-up asks for it any more); the donkey's lives in the garage.
+  const nameField = h('input', {
+    id: 'me-name',
+    class: 'task-input',
+    type: 'text',
+    maxlength: '20',
+    autocomplete: 'off',
+    value: name,
+    placeholder: i18n.t('start.playerPlaceholder'),
+  });
+  const heading = h('h1', null, name || i18n.t('me.noName'));
+  const saveName = () => {
+    const playerName = nameField.value.trim();
+    const current = store.getState().profile?.playerName ?? '';
+    if (playerName === current) return;
+    if (playerName && sameName(playerName, store.getState().profile?.donkeyName)) {
+      toast.show(i18n.t('garage.sameAsPlayer'), { kind: 'warn' });
+      nameField.value = current;
+      return;
+    }
+    store.setState((s) => {
+      if (!s.profile) return s;
+      const { playerName: _old, ...rest } = s.profile;
+      return { ...s, profile: playerName ? { ...rest, playerName } : rest };
+    });
+    heading.textContent = playerName || i18n.t('me.noName');
+    toast.show(i18n.t('me.nameSaved'));
+  };
+  nameField.addEventListener('change', saveName);
+  nameField.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      saveName();
+    }
+  });
+  const nameRow = h('div', { class: 'me-field' }, h('label', { for: 'me-name', class: 'field-label' }, i18n.t('start.playerName')), nameField);
 
   const view = h(
     'section',
     { class: 'view view-me' },
     h('p', { class: 'eyebrow' }, i18n.t('nav.men')),
-    h('h1', null, name),
-    gradeRow,
+    heading,
+    h('div', { class: 'me-identity' }, nameRow, gradeRow),
     h(
       'div',
       { class: 'me-stats' },
@@ -235,8 +231,6 @@ export async function render(ctx) {
           }),
         ),
       ),
-      h('section', { class: 'me-card' }, h('h2', null, i18n.t('me.calendar')), h('p', { class: 'muted' }, i18n.t('me.calendarLead')), calendar),
-      h('section', { class: 'me-card' }, h('h2', null, i18n.t('me.history')), historyBox),
       h(
         'section',
         { class: 'me-card' },

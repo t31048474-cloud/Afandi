@@ -62,3 +62,9 @@ export function fitBand(box, { aspect = PORTRAIT_ASPECT, band: [lo, hi], margin 
   }
   return { eye: best.eye.toArray().map(round3), target: best.target.toArray().map(round3) };
 }
+
+// On a landscape screen wider than a phone the villa caption is a 360 px sheet 16 px from the
+// left edge (world.css). The façade and the cutaway keep this much of the left side free, so
+// no room hides behind the sheet (the top-left subject did before).
+export const CAPTION_RESERVE_PX = 392;
+export const CAPTION_RESERVE_MIN_WIDTH = 641;

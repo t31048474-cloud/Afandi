@@ -307,7 +307,7 @@ describe('olympiad level hand-offs (#15)', () => {
     const box = el.querySelector('.done-box');
     expect(box.textContent).toContain(ru['olympiad.allDone']);
     expect(box.querySelector('a[href="/s/matematika/mock"]')).not.toBeNull();
-    expect(box.querySelector(`a[href="/play?topic=${T}"]`)).not.toBeNull();
+    expect(box.querySelector(`a[href="/play/matematika?topic=${T}"]`)).not.toBeNull();
     expect(box.querySelector('[data-action="next-level"]')).toBeNull();
   });
 
@@ -468,11 +468,11 @@ describe('mock olympiad weekly try (#13)', () => {
 });
 
 describe('topic hub (#22, #23)', () => {
-  test('the open game step says what it does and passes the topic', async () => {
+  test('the game step says what it does and passes the topic to the subject’s game', async () => {
     const el = await renderTopic(ctx(withState((s) => markTheoryDone(s, T))));
-    const step = el.querySelector('.camp-game');
-    expect(step.getAttribute('href')).toBe(`/play?topic=${T}`);
-    expect(step.textContent).toContain(ru['topic.game.play']);
+    const step = el.querySelector('.lesson-tile[data-step="game"]');
+    expect(step.getAttribute('href')).toBe(`/play/matematika?topic=${T}`);
+    expect(step.textContent).toContain(ru['lesson.game.about']);
   });
 
   test('the back link names the subject it goes to', async () => {
@@ -493,7 +493,9 @@ describe('topic hub (#22, #23)', () => {
 
 describe('subject trail (#32, #18)', () => {
   test('stage topics link to their topics, with text for soon, empty and lit stages', async () => {
-    const el = await renderSubject(ctx(withState((s) => markTheoryDone(markTheoryDone(s, T), T2))));
+    // Both lessons passed (theory read, homework tried): both open, the stage lit.
+    const pass = (s, id) => ({ ...s, progress: { ...s.progress, [id]: { ...markTheoryDone(s, id).progress[id], passed: true } } });
+    const el = await renderSubject(ctx(withState((s) => pass(pass(s, T), T2))));
     const maktab = el.querySelector('[data-stage="maktab"]');
     expect(maktab.querySelector(`a[href="/s/matematika/${T}"]`)).not.toBeNull();
     expect(maktab.querySelector(`a[href="/s/matematika/${T2}"]`)).not.toBeNull();

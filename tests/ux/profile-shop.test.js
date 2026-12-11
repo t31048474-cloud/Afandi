@@ -3,12 +3,10 @@
 // and file downloads.
 import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
 import { render as renderMe } from '../../src/views/me.js';
-import { render as renderShop } from '../../src/views/wardrobe.js';
 import { render as renderGarage, unmount as unmountGarage } from '../../src/views/garage.js';
 import { createRiddleCard } from '../../src/ui/riddle-card.js';
 import { downloadBlob, shareCard } from '../../src/ui/share-card.js';
 import { SKINS, ACCESSORIES } from '../../src/economy/catalog.js';
-import { calendarGrid } from '../../src/study/calendar.js';
 import { exportState } from '../../src/store/persist.js';
 import { createStore } from '../../src/store/store.js';
 import { initialState } from '../../src/store/initial.js';
@@ -142,16 +140,6 @@ describe('profile', () => {
     expect(link.textContent).toContain('Линейные уравнения');
   });
 
-  test('history shows bilim for events that pay no tanga', async () => {
-    const events = [{ id: 'card:a', type: 'card', source: 'a', tanga: 0, bilim: 2, at: 1 }];
-    const el = await renderMe(ctx({ events }));
-    const row = el.querySelector('.history li');
-    expect(row.textContent).toContain(ru['event.card']);
-    expect(row.textContent).toContain('+2');
-    expect(row.textContent).toContain('билим');
-    expect(row.textContent).not.toContain('+0');
-  });
-
   test('subject indexes load side by side', async () => {
     const subjects = ['a', 'b', 'c'].map((id, i) => ({ id, prefix: id, name: text(id), order: i }));
     const pending = [];
@@ -192,37 +180,13 @@ describe('profile', () => {
   });
 });
 
-describe('study calendar', () => {
-  const calendarOf = async (lang) => (await renderMe(ctx({}, { lang }))).querySelector('.calendar');
-
-  test('columns are weeks: blanks push the first day onto its weekday', async () => {
-    const cal = await calendarOf('ru');
-    const first = calendarGrid(new Map(), Date.now())[0];
-    const kids = [...cal.children];
-    const pads = kids.filter((k) => k.classList.contains('calendar-pad'));
-    expect(pads).toHaveLength(first.weekday);
-    expect(kids.slice(0, first.weekday).every((k) => k.classList.contains('calendar-pad'))).toBe(true);
-    expect(cal.querySelectorAll('.calendar-day')).toHaveLength(84);
-  });
-
-  test.each(['en', 'de', 'ru', 'uz'])('tooltips show a %s date, not the ISO key', async (lang) => {
-    const cal = await calendarOf(lang);
-    const days = cal.querySelectorAll('.calendar-day');
-    const title = days[days.length - 1].title;
-    expect(title).not.toMatch(/\d{4}-\d{2}-\d{2}/);
-    if (lang === 'en' || lang === 'de') {
-      const noon = new Date();
-      noon.setHours(12, 0, 0, 0);
-      expect(title).toContain(new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short' }).format(noon));
-    }
-  });
-});
-
-describe('wardrobe', () => {
+describe('the garage shop', () => {
   const money = (tanga, bilim = 0) => ({ wallet: { tanga, bilim } });
   const card = (el, id) => el.querySelector(`[data-item="${id}"]`);
+  const buyButton = (el, id) => card(el, id).querySelector('[data-action="buy"]');
+  afterEach(() => unmountGarage());
   const mount = async (c) => {
-    const el = await renderShop(c);
+    const el = await renderGarage(c);
     document.body.append(el);
     return el;
   };
@@ -230,7 +194,7 @@ describe('wardrobe', () => {
   test('buy asks first with the name and price, then spends', async () => {
     const c = ctx(money(600));
     const el = await mount(c);
-    card(el, 'afandi').querySelector('button').click();
+    buyButton(el, 'afandi').click();
     expect(c.store.getState().wallet.tanga).toBe(600);
     const box = card(el, 'afandi').querySelector('.ware-confirm');
     expect(box.textContent).toContain('Классический Афанди');
@@ -241,18 +205,19 @@ describe('wardrobe', () => {
     box.querySelector('[data-action="buy-yes"]').click();
     expect(c.store.getState().wallet.tanga).toBe(100);
     expect(c.store.getState().inventory.skins).toContain('afandi');
-    expect(card(el, 'afandi').querySelector('button').textContent).toBe(ru['shop.equip']);
-    expect(document.activeElement).toBe(card(el, 'afandi').querySelector('button'));
+    // Bought, it goes on at once; the card says so and keeps the focus.
+    expect(card(el, 'afandi').querySelector('.ware-actions button').textContent).toBe(ru['shop.equipped']);
+    expect(card(el, 'afandi').contains(document.activeElement)).toBe(true);
   });
 
   test('cancel and Escape back out without spending', async () => {
     const c = ctx(money(600));
     const el = await mount(c);
-    card(el, 'afandi').querySelector('button').click();
+    buyButton(el, 'afandi').click();
     card(el, 'afandi').querySelector('[data-action="buy-no"]').click();
     expect(card(el, 'afandi').querySelector('.ware-confirm')).toBeNull();
-    expect(document.activeElement).toBe(card(el, 'afandi').querySelector('button'));
-    card(el, 'afandi').querySelector('button').click();
+    expect(document.activeElement).toBe(buyButton(el, 'afandi'));
+    buyButton(el, 'afandi').click();
     card(el, 'afandi').querySelector('.ware-confirm').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
     expect(card(el, 'afandi').querySelector('.ware-confirm')).toBeNull();
     expect(c.store.getState().wallet.tanga).toBe(600);
@@ -269,7 +234,7 @@ describe('wardrobe', () => {
 
   test('a disabled buy says what is missing', async () => {
     const el = await mount(ctx(money(600)));
-    expect(card(el, 'kiber').querySelector('button').disabled).toBe(true);
+    expect(buyButton(el, 'kiber').disabled).toBe(true);
     const fmt = createI18n(dicts, 'ru').fmt;
     expect(card(el, 'kiber').querySelector('.ware-note').textContent).toBe(ru['shop.needTanga'].replace('{n}', fmt(2400)));
     expect(card(el, 'oltin').querySelector('.ware-note').textContent).toContain('15');
@@ -289,17 +254,6 @@ describe('wardrobe', () => {
     expect(skin.querySelector('svg')).toBeNull();
     expect(skin.style.background).not.toBe('');
   });
-});
-
-test('garage chips keep keyboard focus after a tap', async () => {
-  const c = ctx({ inventory: { ...initialState().inventory, accessories: ['doppi'] } });
-  const el = await renderGarage(c);
-  document.body.append(el);
-  el.querySelector('[data-item="doppi"]').click();
-  expect(document.activeElement).toBe(el.querySelector('[data-item="doppi"]'));
-  el.querySelector('[data-item="kiber"]').click();
-  expect(document.activeElement).toBe(el.querySelector('[data-item="kiber"]'));
-  unmountGarage();
 });
 
 test('Russian item names are written in Cyrillic', () => {
@@ -388,17 +342,4 @@ describe('badges and chest prizes', () => {
     expect(set.querySelector('.badge-how').textContent).toBe(ru['badge.set.how']);
   });
 
-  test('a chest with an accessory names the prize in the history; a used freeze shows no amount', async () => {
-    const c = ctx({
-      events: [
-        { id: 'chest:d', type: 'chest', source: 'd', tanga: 0, bilim: 0, at: 1, item: 'doppi' },
-        { id: 'freeze-used:e', type: 'freeze-used', source: 'e', tanga: 0, bilim: 0, at: 2 },
-      ],
-    });
-    const el = await renderMe(c);
-    const [freeze, chest] = el.querySelectorAll('.history li');
-    expect(chest.textContent).toContain('Дуппи');
-    expect(chest.textContent).not.toContain('+0');
-    expect(freeze.querySelector('b')).toBeNull();
-  });
 });

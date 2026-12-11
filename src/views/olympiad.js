@@ -14,7 +14,14 @@ export function render(ctx) {
   const { store, i18n, toast, params } = ctx;
   return withTopic(ctx, (topic) => {
     const view = (...children) =>
-      h('section', { class: 'view view-tasks' }, backLink(topicPath(ctx), i18n.tx(topic.title)), h('h1', null, i18n.t('olympiad.title')), ...children);
+      h(
+        'section',
+        { class: 'view view-tasks' },
+        backLink(topicPath(ctx), i18n.t('topic.backToTopic')),
+        h('p', { class: 'eyebrow' }, i18n.tx(topic.title)),
+        h('h1', null, i18n.t('olympiad.title')),
+        ...children,
+      );
 
     const levels = LEVELS.filter((level) => topic.olympiad[level]?.length);
     if (!levels.length) return view(h('p', { class: 'lead' }, i18n.t('olympiad.empty')));
@@ -56,7 +63,7 @@ export function render(ctx) {
       if (!later.length || !nextLevel) {
         actions.append(h('a', { href: `/s/${params.subject}/mock`, class: nextLevel ? 'btn' : 'btn btn-primary' }, i18n.t('subject.mock')));
         if (isGameUnlocked(store.getState(), topic.id)) {
-          actions.append(h('a', { href: `/play?topic=${encodeURIComponent(topic.id)}`, class: 'btn' }, i18n.t('topic.game.play')));
+          actions.append(h('a', { href: `/play/${params.subject}?topic=${encodeURIComponent(topic.id)}`, class: 'btn' }, i18n.t('topic.game.play')));
         }
       }
       return h('div', { class: 'done-box' }, h('p', null, i18n.t(nextLevel ? 'olympiad.levelDone' : 'olympiad.allDone')), actions);

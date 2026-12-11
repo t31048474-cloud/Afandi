@@ -1,7 +1,7 @@
 // G1 boot: the router starts first and the world joins when its chunk arrives, however late
 // (spec I3, world I2, perf I1, ledger 7); the camera sets off before the page has loaded
 // (spec I2, world I1); a language switch keeps an open sheet (world M6); a lost context draws
-// the page again without the world (world M8); the sign-up guard keeps the query (world M7).
+// the page again without the world (world M8); an old address keeps its query (world M7).
 // WebGL is said to work and the world chunk is held back until a test lets it arrive.
 import { test, expect, vi, beforeEach, afterEach } from 'vitest';
 import { initialState } from '../../src/store/initial.js';
@@ -135,17 +135,18 @@ test('a world that arrives while the pupil is typing joins without redrawing the
   localStorage.clear();
   window.history.replaceState({}, '', '/me');
   await boot();
-  expect(window.location.pathname).toBe('/start');
-  const input = document.getElementById('player-name');
+  // No sign-up: the profile opens at once, with the name field.
+  expect(window.location.pathname).toBe('/me');
+  await vi.waitFor(() => expect(document.getElementById('me-name')).not.toBeNull());
+  const input = document.getElementById('me-name');
   input.focus();
   input.value = 'Al';
   release(createWorld);
   await vi.waitFor(() => expect(app.world).not.toBeNull());
-  await vi.waitFor(() => expect(outlet().dataset.panel).toBe('caption'));
+  await vi.waitFor(() => expect(outlet().dataset.panel).toBe('wall'));
   await flush();
-  expect(document.getElementById('player-name')).toBe(input);
+  expect(document.getElementById('me-name')).toBe(input);
   expect(document.activeElement).toBe(input);
-  expect(outlet().dataset.sheet).toBe('open');
 });
 
 test('a chunk that is quicker than the first page waits for it: the world never delays the first page', async () => {
@@ -235,20 +236,20 @@ test('a late world does not fold the caption page the pupil is using: the focuse
   expect(document.activeElement).toBe(card);
 });
 
-test('a late world redraws the garage while a chip has the focus: one donkey (the world), focus back on that chip', async () => {
+test('a late world redraws the garage while a try-on button has the focus: one donkey (the world), focus back on it', async () => {
   window.history.replaceState({}, '', '/garage');
   await boot();
   await vi.waitFor(() => expect(garageStage.createGarageStage).toHaveBeenCalledTimes(1));
   const own = garageStage.createGarageStage.mock.results[0].value;
-  const chip = outlet().querySelector('button.chip[data-item]');
-  const item = chip.dataset.item;
+  const chip = outlet().querySelector('[data-action="try-on"]');
+  const id = chip.id;
   chip.focus();
   release(createWorld);
   await vi.waitFor(() => expect(own.dispose).toHaveBeenCalled());
   await vi.waitFor(() => expect(outlet().dataset.panel).toBe('wall'));
   expect(outlet().querySelector('.garage-stage')).toBeNull();
   expect(document.activeElement).not.toBe(chip);
-  expect(document.activeElement?.dataset.item).toBe(item);
+  expect(document.activeElement?.id).toBe(id);
 });
 
 test('a half-typed donkey name holds the garage redraw back; it follows once the field is left as it was', async () => {
@@ -370,13 +371,13 @@ test('tapping Play keeps the world behind the old page until the game page is sh
   await back;
 });
 
-test('the sign-up guard keeps the query of the page asked for, also through an old address', async () => {
+test('an old address keeps its query: /wardrobe?item= opens the garage on that item, no sign-up first', async () => {
   release(createWorld);
   localStorage.clear();
-  window.history.replaceState({}, '', '/shop?item=skin.gold');
+  window.history.replaceState({}, '', '/wardrobe?item=kiber');
   await boot();
-  expect(window.location.pathname).toBe('/start');
-  expect(new URLSearchParams(window.location.search).get('next')).toBe('/wardrobe?item=skin.gold');
+  expect(window.location.pathname).toBe('/garage');
+  expect(new URLSearchParams(window.location.search).get('item')).toBe('kiber');
 });
 
 // Last in the file: the router of a failed boot keeps its listeners.

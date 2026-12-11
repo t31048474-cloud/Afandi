@@ -2,7 +2,7 @@
 // old addresses keep the query (world M7), and the panel docks at once on a settled place.
 import { test, expect, vi, beforeEach, describe } from 'vitest';
 import { createRouter } from '../../src/router.js';
-import { legacyRedirect, requireProfile } from '../../src/main.js';
+import { legacyRedirect } from '../../src/main.js';
 import { attachPanel } from '../../src/world/panel.js';
 import { placeFor } from '../../src/world/places.js';
 import { createI18n } from '../../src/i18n/i18n.js';
@@ -66,19 +66,13 @@ describe('router onStart', () => {
   });
 });
 
-describe('the query survives the sign-up guard and old addresses', () => {
-  const nobody = { profile: null };
-  test('requireProfile keeps the query in next and still lets home and start through', () => {
-    expect(requireProfile(nobody, '/wardrobe?item=skin.gold')).toBe(`/start?next=${encodeURIComponent('/wardrobe?item=skin.gold')}`);
-    expect(requireProfile(nobody, '/?from=share')).toBeNull();
-    expect(requireProfile(nobody, '/start?next=%2Fme')).toBeNull();
-    expect(requireProfile(nobody, '/me')).toBe('/start?next=%2Fme');
-  });
+describe('the query survives old addresses', () => {
 
   test('legacyRedirect keeps the query', () => {
-    expect(legacyRedirect('/shop?item=skin.gold')).toBe('/wardrobe?item=skin.gold');
-    expect(legacyRedirect('/shop/?item=x')).toBe('/wardrobe?item=x');
-    expect(legacyRedirect('/shop')).toBe('/wardrobe');
+    expect(legacyRedirect('/shop?item=skin.gold')).toBe('/garage?item=skin.gold');
+    expect(legacyRedirect('/shop/?item=x')).toBe('/garage?item=x');
+    expect(legacyRedirect('/wardrobe?item=x')).toBe('/garage?item=x');
+    expect(legacyRedirect('/shop')).toBe('/garage');
     expect(legacyRedirect('/me?x=1')).toBeNull();
   });
 });

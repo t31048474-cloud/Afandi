@@ -4,7 +4,6 @@ import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { render as renderHome, unmount as unmountHome } from '../../src/views/home.js';
 import { render as renderTopic } from '../../src/views/topic.js';
-import { render as renderStart } from '../../src/views/start.js';
 import { render as renderTheory } from '../../src/views/theory.js';
 import { render as renderOlympiad } from '../../src/views/olympiad.js';
 import { render as renderMock, unmount as unmountMock } from '../../src/views/mock.js';
@@ -108,32 +107,6 @@ describe('home: one tap to the game (spec I1)', () => {
   });
 });
 
-describe('topic hub: the game is always open (spec I5)', () => {
-  test('before the theory the game step still links to the game and says when the topic joins', async () => {
-    const el = await renderTopic(ctx());
-    const step = el.querySelector('.camp-game');
-    expect(step.tagName).toBe('A');
-    expect(step.getAttribute('href')).toBe('/play');
-    expect(step.textContent).toContain(ru['topic.game.locked']);
-  });
-
-  test('the reworded text says the game is open, in every language', () => {
-    const old = {
-      ru: 'Пройди теорию — тема откроется в игре',
-      uz: 'Nazariyani oʻt — mavzu oʻyinda ochiladi',
-      en: 'Finish the theory and the topic unlocks in the game',
-      de: 'Schließe die Theorie ab, dann wird das Thema im Spiel freigeschaltet',
-    };
-    for (const [lang, dict] of Object.entries(DICTS)) expect(dict['topic.game.locked']).not.toBe(old[lang]);
-    expect(en['topic.game.locked']).toMatch(/game is open/i);
-  });
-
-  test('after the theory the step passes the topic, as before', async () => {
-    const el = await renderTopic(ctx(unlocked()));
-    expect(el.querySelector('.camp-game').getAttribute('href')).toBe(`/play?topic=${T}`);
-  });
-});
-
 describe('reward toasts format their amounts (i18n-a11y M10)', () => {
   const saved = structuredClone(REWARDS);
   afterEach(() => {
@@ -184,17 +157,23 @@ describe('reward toasts format their amounts (i18n-a11y M10)', () => {
   });
 });
 
-describe('sign-up and dictionaries (ledger 6, i18n-a11y M7, M4)', () => {
-  test('the sign-up screen shows a villa mark, not the donkey', async () => {
-    const el = await renderStart(ctx({ profile: null }));
-    const mark = el.querySelector('.start-mark');
-    expect(mark.querySelector('svg')).not.toBeNull();
-    expect(mark.innerHTML).not.toContain(DONKEY_PATH);
+describe('lesson menu: the game step asks this topic only', () => {
+  test('before and after the theory the game step opens the subject’s game on this topic', async () => {
+    for (const state of [undefined, unlocked()]) {
+      const el = await renderTopic(ctx(state));
+      const step = el.querySelector('.lesson-tile[data-step="game"]');
+      expect(step.tagName).toBe('A');
+      expect(step.getAttribute('href')).toBe(`/play/matematika?topic=${T}`);
+    }
   });
+});
+
+describe('dictionaries (ledger 6, i18n-a11y M7, M4)', () => {
 
   test('dead keys are gone from all four dictionaries', () => {
     for (const dict of Object.values(DICTS)) {
-      for (const key of ['nav.bozor', 'start.name', 'start.namePlaceholder', 'start.nameRequired']) expect(dict).not.toHaveProperty([key]);
+      for (const key of ['nav.bozor', 'start.name', 'start.namePlaceholder', 'start.nameRequired', 'nav.gardirob', 'nav.fanlar', 'garage.toShop', 'start.title', 'start.go', 'me.calendar', 'me.history', 'play.cityTitle'])
+        expect(dict).not.toHaveProperty([key]);
     }
   });
 

@@ -1,10 +1,14 @@
-// Oʻyin: choose topics, run, collect. The run itself is game/logic.js; this file wires it
-// to a driver: the 3D city when WebGL works, a timed quiz when it does not. A run mixes
-// arches, crossroads and the tsunami's closed test (kindFor).
+// Oʻyin: choose a topic, run, collect. /play/<subject> is one subject's game page (its topics
+// only); /play, from the compass, lets the pupil pick the subject too. A run asks questions of
+// the chosen topic only, on a map drawn at random (Los Angeles or the Great Wall; the pupil may
+// swap it). The run itself is game/logic.js; this file wires it to a driver: the 3D scene when
+// WebGL works, a timed quiz when it does not. In Los Angeles a run mixes arches, crossroads and
+// the tsunami's closed test (kindFor); on the wall every question is an archway, and stones
+// from the siege have to be dodged.
 import { h, clear } from '../ui/dom.js';
 import { renderInline } from '../ui/math.js';
 import { hasWebGL } from '../ui/webgl.js';
-import { isGameUnlocked, recordRunnerAttempt } from '../store/progress.js';
+import { recordRunnerAttempt, nextTopic } from '../store/progress.js';
 import { levelInfo } from '../economy/level.js';
 import { weakTopics } from '../economy/radar.js';
 import { applyRunReward, gameRoom } from '../economy/cap.js';
@@ -22,8 +26,12 @@ import {
   resolveRun,
   runPayout,
   collectCoin,
+  projectileHit,
+  randomMap,
+  MAPS,
   RUN_LENGTH,
 } from '../game/logic.js';
+import { render as renderNotFound } from './not-found.js';
 import { createAudio } from '../game/audio.js';
 import { attachRunInput } from '../game/input.js';
 import { cardFacts, cardLines, shareCard, CARD_FILE } from '../ui/share-card.js';
@@ -42,10 +50,11 @@ const NOTES = { [KINDS.CROSSROAD]: 'play.crossroad', [KINDS.TSUNAMI]: 'play.tsun
 
 // A crossroad has three streets; a task with fewer options runs through arches instead.
 // `demo` (?demo=1) puts the wave third, so a presenter shows all three kinds at once.
-function kindAt(index, task, demo = false) {
-  const kind = kindFor(index, { demo });
+function kindAt(index, task, demo = false, map = 'la') {
+  const kind = kindFor(index, { demo, map });
   return kind === KINDS.CROSSROAD && task.options.length < EXIT_SIGNS.length ? KINDS.GATES : kind;
 }
+
 
 let session = null;
 // Set while a run is on: leaving by Back or a link asks first (the router calls beforeLeave).
@@ -145,20 +154,44 @@ async function createDriver(host, options) {
 // Formulas cannot be drawn on a gate; those gates show just the letter.
 const gateText = (text) => (/[\\$^_{}]/.test(text) ? text.replace(/\$/g, '').match(/^[\d\s.,=+\-a-zA-Z]+$/)?.[0] ?? '' : text);
 
-// The game is always open: the topics theory has opened, or every available one before that.
+// Every available topic can be played, in each subject's trail order.
 async function playableTopics(ctx) {
-  const { store, content, i18n } = ctx;
+  const { content, i18n } = ctx;
   const { subjects } = await content.loadSubjects();
   const indexes = await Promise.all(subjects.map((subject) => content.loadSubjectIndex(subject.id)));
   const all = subjects.map((subject, i) => ({ subject, topics: indexes[i].topics }));
-  const groups = playableGroups(all, (id) => isGameUnlocked(store.getState(), id));
+  const groups = playableGroups(all, () => true);
   return { groups, label: (t) => i18n.tx(t.title) };
+}
+
+// The topic a setup starts on: the one a link asked for, else the one last played or studied,
+// else the next lesson of the subject, else its first topic.
+function defaultTopic(state, groups, wanted) {
+  const all = groups.flatMap(({ subject, topics }) => topics.map((topic) => ({ subject, topic })));
+  const asked = all.find((e) => e.topic.id === wanted);
+  if (asked) return asked;
+  const lastAt = (id) => Math.max(0, ...(state.progress[id]?.attempts ?? []).map((a) => a.at ?? 0));
+  const touched = all.filter((e) => lastAt(e.topic.id) > 0).sort((a, b) => lastAt(b.topic.id) - lastAt(a.topic.id))[0];
+  if (touched) return touched;
+  for (const { subject, topics } of groups) {
+    const next = nextTopic(state, topics);
+    if (next) return { subject, topic: next };
+  }
+  return all[0] ?? null;
 }
 
 export async function render(ctx) {
   const { store, i18n } = ctx;
   const root = h('section', { class: 'view view-play' });
-  const { groups, label } = await playableTopics(ctx);
+  const loaded = await playableTopics(ctx);
+  const { label } = loaded;
+  // /play/<subject>: that subject's page only.
+  const only = ctx.params?.subject ?? null;
+  const groups = only ? loaded.groups.filter(({ subject }) => subject.id === only) : loaded.groups;
+  if (only && !groups.length) {
+    const { subjects } = await ctx.content.loadSubjects();
+    if (!subjects.some((s) => s.id === only)) return renderNotFound(ctx);
+  }
   // /play?demo=1: the demo-day order of question kinds (kindFor in game/logic.js).
   const demo = ctx.query?.get('demo') === '1';
   // /play?go=1 (the home call to action) starts the run at once, on the first setup only.
@@ -166,67 +199,142 @@ export async function render(ctx) {
   // Quitting comes back to this setup: ?demo and ?topic stay, ?go would start a new run.
   const back = new URLSearchParams(ctx.query ?? '');
   back.delete('go');
-  const setupPath = String(back) ? `/play?${back}` : '/play';
+  const base = only ? `/play/${encodeURIComponent(only)}` : '/play';
+  const setupPath = String(back) ? `${base}?${back}` : base;
 
   // Topic id → where it lives, for links on the result screen.
   const places = new Map(groups.flatMap(({ subject, topics }) => topics.map((t) => [t.id, { subject, topic: t }])));
-  // Start is only offered while at least one topic is ticked.
+  // Start is only offered while a topic is chosen.
   let syncStart = () => {};
+
+  // The pupil's choices survive "Again" and a quit: the subject, the topic and the map.
+  let picked = defaultTopic(store.getState(), groups, ctx.query?.get('topic'));
+  let map = MAPS.includes(ctx.query?.get('map')) ? ctx.query.get('map') : randomMap();
 
   function setup() {
     clear(root);
-    root.append(h('h1', null, i18n.t('play.cityTitle')));
+    const subjectName = only && groups[0] ? i18n.tx(groups[0].subject.name) : null;
+    if (only) root.append(h('a', { href: `/s/${only}`, class: 'back-link' }, h('span', { class: 'back-arrow', aria: { hidden: 'true' } }, '←'), h('span', null, subjectName ?? i18n.t('topic.toSubject'))));
+    root.append(h('h1', null, subjectName ? i18n.t('play.subjectTitle', { subject: subjectName }) : i18n.t('play.title')));
     // Only content with no available topic at all gets here.
-    if (!groups.length) {
-      root.append(h('a', { href: '/subjects', class: 'btn btn-primary' }, i18n.t('play.toSubjects')));
+    if (!groups.length || !picked) {
+      root.append(h('p', { class: 'lead' }, i18n.t('play.noTopics')), h('a', { href: only ? `/s/${only}` : '/subjects', class: 'btn btn-primary' }, i18n.t('play.toSubjects')));
       return;
     }
-    // /play?topic=<id> from a topic hub starts with only that topic ticked.
-    const wanted = ctx.query?.get('topic');
-    const known = groups.some(({ topics }) => topics.some((t) => t.id === wanted));
-    const boxes = groups.flatMap(({ subject, topics }) =>
-      topics.map((t) => ({ subject, topic: t, input: h('input', { type: 'checkbox', checked: !known || t.id === wanted }) })),
-    );
-    const room = gameRoom(store.getState(), Date.now());
-    const startBtn = h('button', { type: 'button', class: 'btn btn-primary', dataset: { action: 'start' } }, i18n.t('play.start'));
-    const none = h('p', { id: 'play-none', class: 'field-error', hidden: true }, i18n.t('play.pickTopic'));
+    const startBtn = h('button', { type: 'button', class: 'btn btn-primary btn-big', dataset: { action: 'start' } }, i18n.t('play.start'));
     syncStart = () => {
-      const any = boxes.some((b) => b.input.checked);
-      startBtn.disabled = !any;
-      none.hidden = any;
-      if (any) startBtn.removeAttribute('aria-describedby');
-      else startBtn.setAttribute('aria-describedby', 'play-none');
+      startBtn.disabled = !picked;
     };
-    for (const b of boxes) {
-      b.input.addEventListener('change', () => {
-        if (!startBtn.hasAttribute('aria-busy')) syncStart();
-      });
-    }
     startBtn.addEventListener('click', () => {
-      const chosen = boxes.filter((b) => b.input.checked);
-      if (chosen.length) startFrom(startBtn, chosen);
+      if (picked) startFrom(startBtn, [picked]);
     });
-    // Two subjects may teach a topic of the same name ("Части речи"); those chips name their subject.
-    const names = boxes.map((b) => label(b.topic).toLocaleLowerCase());
-    const shared = (i) => names.indexOf(names[i]) !== names.lastIndexOf(names[i]);
-    const chip = (b, i) =>
+
+    // The map: drawn at random for each visit; either can be picked instead.
+    const mapCard = (id) =>
       h(
         'label',
-        { class: 'play-topic' },
-        b.input,
-        h('span', null, label(b.topic), shared(i) ? h('span', { class: 'play-topic-subject' }, ` · ${i18n.tx(b.subject.name)}`) : null),
+        { class: `play-map play-map-${id}` },
+        h('input', {
+          type: 'radio',
+          name: 'play-map',
+          value: id,
+          checked: id === map,
+          onchange: () => {
+            map = id;
+            hint.textContent = i18n.t(`play.hint.${map}`);
+          },
+        }),
+        h('span', { class: 'play-map-art', aria: { hidden: 'true' } }),
+        h('span', { class: 'play-map-text' }, h('b', null, i18n.t(`play.map.${id}`)), h('span', null, i18n.t(`play.map.${id}.about`))),
       );
+    const mapBox = h(
+      'fieldset',
+      { class: 'play-maps' },
+      h('legend', null, i18n.t('play.mapLegend')),
+      h('div', { class: 'play-map-row' }, MAPS.map(mapCard)),
+      h(
+        'button',
+        {
+          type: 'button',
+          class: 'btn btn-quiet btn-small',
+          dataset: { action: 'shuffle-map' },
+          onclick: () => {
+            map = randomMap();
+                      for (const input of mapBox.querySelectorAll('input')) input.checked = input.value === map;
+            hint.textContent = i18n.t(`play.hint.${map}`);
+          },
+        },
+        i18n.t('play.mapRandom'),
+      ),
+    );
+
+    // The subject (only on /play), then one topic of it.
+    const topicBox = h('div', { class: 'play-topics', role: 'radiogroup', aria: { labelledby: 'play-topic-legend' } });
+    const drawTopics = () => {
+      clear(topicBox);
+      const group = groups.find(({ subject }) => subject.id === picked.subject.id) ?? groups[0];
+      for (const topic of group.topics) {
+        topicBox.append(
+          h(
+            'label',
+            { class: 'play-topic' },
+            h('input', {
+              type: 'radio',
+              name: 'play-topic',
+              value: topic.id,
+              checked: topic.id === picked.topic.id,
+              onchange: () => {
+                picked = { subject: group.subject, topic };
+              },
+            }),
+            h('span', null, label(topic), h('span', { class: 'play-topic-subject' }, ` · ${i18n.t('subject.grade', { n: topic.grade })}`)),
+          ),
+        );
+      }
+    };
+    const subjectBox = only
+      ? null
+      : h(
+          'fieldset',
+          { class: 'play-subjects' },
+          h('legend', null, i18n.t('play.subjectLegend')),
+          h(
+            'div',
+            { class: 'play-subject-row' },
+            groups.map(({ subject, topics }) =>
+              h(
+                'label',
+                { class: 'play-subject' },
+                h('input', {
+                  type: 'radio',
+                  name: 'play-subject',
+                  value: subject.id,
+                  checked: subject.id === picked.subject.id,
+                  onchange: () => {
+                    picked = { subject, topic: topics[0] };
+                    drawTopics();
+                  },
+                }),
+                h('span', null, i18n.tx(subject.name)),
+              ),
+            ),
+          ),
+        );
+    drawTopics();
+    const room = gameRoom(store.getState(), Date.now());
+    const hint = h('p', { class: 'muted play-hint' }, i18n.t(`play.hint.${map}`));
     root.append(
-      h('p', { class: 'lead' }, i18n.t('play.lead')),
-      h('div', { class: 'play-topics' }, boxes.map(chip)),
+      h('p', { class: 'lead' }, i18n.t('play.leadTopic')),
+      mapBox,
+      subjectBox,
+      h('fieldset', { class: 'play-topic-set' }, h('legend', { id: 'play-topic-legend' }, i18n.t('play.topicLegend')), topicBox),
       h('p', { class: 'muted' }, room > 0 ? i18n.t('play.daily', { n: i18n.fmt(room) }) : i18n.t('play.dailyDone')),
-      h('p', { class: 'muted' }, i18n.t('play.hint')),
-      none,
+      hint,
       startBtn,
     );
     if (go) {
       go = false;
-      startFrom(startBtn, boxes.filter((b) => b.input.checked), { auto: true });
+      startFrom(startBtn, [picked], { auto: true });
     }
   }
 
@@ -267,7 +375,7 @@ export async function render(ctx) {
     // setup again instead of starting another run. ctx.query is router.current.query itself,
     // from which a cancelled Back puts the address back: it drops ?go too.
     if (auto) {
-      if (location.pathname === '/play') history.replaceState(history.state, '', setupPath);
+      if (location.pathname === base) history.replaceState(history.state, '', setupPath);
       ctx.query?.delete('go');
     }
     const pool = loaded.flatMap((data, i) => data.runner.map((task) => ({ topicId: chosen[i].topic.id, task })));
@@ -275,13 +383,13 @@ export async function render(ctx) {
     const { equipped } = state.inventory;
     const perks = perksFrom(equipped);
     const seconds = timePerQuestion(levelInfo(state.wallet.bilim).level, perks);
-    const questions = arrangeForKinds(pickQuestions(pool, { count: RUN_LENGTH, weak: weakTopics(state), recent }), Math.random, { demo });
+    const questions = arrangeForKinds(pickQuestions(pool, { count: RUN_LENGTH, weak: weakTopics(state), recent }), Math.random, { demo, map });
     questions.forEach((q) => recent.add(q.task.id));
     if (recent.size > pool.length - RUN_LENGTH) recent.clear();
-    await runGame({ questions, perks, seconds, equipped, gen });
+    await runGame({ questions, perks, seconds, equipped, gen, map });
   }
 
-  async function runGame({ questions, perks, seconds, equipped, gen }) {
+  async function runGame({ questions, perks, seconds, equipped, gen, map: runMap }) {
     endSession();
     clear(root);
     document.body.classList.add('is-running');
@@ -337,7 +445,7 @@ export async function render(ctx) {
     const hud = h('div', { class: 'run-hud' }, lives, combo, score, clock, h('span', { class: 'run-tools' }, boost, sound, pauseBtn));
     const shell = h(
       'div',
-      { class: 'run' },
+      { class: `run run-map-${runMap}` },
       stageHost,
       hud,
       h('div', { class: 'run-time' }, fill),
@@ -378,6 +486,7 @@ export async function render(ctx) {
       if (!run.over && !locked) whenRunning(ask);
     };
     let driver = await createDriver(stageHost, {
+      map: runMap,
       equipped,
       quality: ctx.world?.tier,
       speedMul: perks.speedMul,
@@ -385,6 +494,14 @@ export async function render(ctx) {
         if (run.over) return;
         run = collectCoin(run);
         audio.play('coin');
+        drawHud();
+      },
+      // A stone from the siege: the combo starts over.
+      onHit: () => {
+        if (run.over || disposed) return;
+        run = projectileHit(run);
+        audio.play('wrong');
+        showNote('play.hit');
         drawHud();
       },
       reducedMotion: matchMedia?.('(prefers-reduced-motion: reduce)')?.matches,
@@ -528,7 +645,7 @@ export async function render(ctx) {
 
     function ask() {
       const { task } = run.questions[run.index];
-      kind = kindAt(run.index, task, demo);
+      kind = kindAt(run.index, task, demo, runMap);
       shown = run.index;
       const token = ++asked;
       const current = (fn) => (...args) => {
@@ -562,7 +679,7 @@ export async function render(ctx) {
         text: gateText(i18n.tx(task.options[option])),
       }));
       if (crossroad) driver.startCrossroad(labels, seconds, current(settle));
-      else driver.startGate(labels, seconds, current(settle));
+      else driver.startGate(labels, seconds, current(settle), { correct: gates.correctLane });
     }
 
     function settle(lane) {

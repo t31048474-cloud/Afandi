@@ -11,12 +11,18 @@ const CLOSED_OPTIONS = 4;
 
 export const KINDS = { GATES: 'gates', CROSSROAD: 'crossroad', TSUNAMI: 'tsunami' };
 
+// The two maps a run can take place on. Los Angeles mixes arches, crossroads and the tsunami;
+// the Great Wall asks every question with archways, and its siege throws stones to dodge.
+export const MAPS = ['la', 'china'];
+export const randomMap = (rng = Math.random) => MAPS[Math.floor(rng() * MAPS.length) % MAPS.length];
+
 // Every 4th question is the wave; of the rest, every 3rd is a crossroad, from question 2 on
 // (2, 6, 10, 14). Counting only the questions that are not the wave keeps a crossroad off
 // both sides of it, so a turn never runs into the wave or its leap. The demo order (?demo=1)
 // shows all three kinds in the first three questions and then repeats them.
 const DEMO_ORDER = [KINDS.GATES, KINDS.CROSSROAD, KINDS.TSUNAMI];
-export function kindFor(index, { demo = false } = {}) {
+export function kindFor(index, { demo = false, map = 'la' } = {}) {
+  if (map === 'china') return KINDS.GATES;
   if (demo) return DEMO_ORDER[index % DEMO_ORDER.length];
   if ((index + 1) % 4 === 0) return KINDS.TSUNAMI;
   const rest = index - Math.floor(index / 4);
@@ -25,10 +31,10 @@ export function kindFor(index, { demo = false } = {}) {
 
 // The closed test is A–D, so tsunami slots take four-option tasks when the run has them.
 // A slot is filled by swapping with a random other slot; everything else stays in place.
-export function arrangeForKinds(questions, rng = Math.random, { demo = false } = {}) {
+export function arrangeForKinds(questions, rng = Math.random, { demo = false, map = 'la' } = {}) {
   const out = [...questions];
   const wide = (i) => out[i].task.options.length >= CLOSED_OPTIONS;
-  const isWave = (i) => kindFor(i, { demo }) === KINDS.TSUNAMI;
+  const isWave = (i) => kindFor(i, { demo, map }) === KINDS.TSUNAMI;
   const slots = out.map((_, i) => i).filter(isWave);
   const spare = out.map((_, i) => i).filter((i) => !isWave(i) && wide(i));
   for (const slot of slots) {
@@ -153,6 +159,12 @@ export function resolveRun(run, outcome, { wave = false } = {}) {
   }
   next.over = next.lives <= 0 || next.index >= run.questions.length;
   return next;
+}
+
+// A stone from the siege on the wall: the combo starts over, nothing else is lost.
+export function projectileHit(run) {
+  if (run.over) return run;
+  return { ...run, combo: run.comboStart, hits: (run.hits ?? 0) + 1 };
 }
 
 // Coins lying on the road between gates; a lane change picks them up. The cap counts coins

@@ -1,5 +1,4 @@
 import { test, expect, vi, describe, beforeEach, afterEach } from 'vitest';
-import { render as renderShop } from '../../src/views/wardrobe.js';
 import { render as renderMe } from '../../src/views/me.js';
 import { render as renderGarage, unmount as unmountGarage } from '../../src/views/garage.js';
 import { render as renderPlay, unmount as unmountPlay } from '../../src/views/play.js';
@@ -35,7 +34,7 @@ function ctx(state = {}, extra = {}) {
     toast: { show: vi.fn() },
     navigate: vi.fn(),
     params: { subject: 'matematika' },
-    query: new URLSearchParams(),
+    query: new URLSearchParams('map=la'),
     content: { loadSubjects: async () => catalog, loadSubjectIndex: async () => index, loadTopic: async () => topic },
     ...extra,
   };
@@ -44,33 +43,33 @@ const money = (tanga, bilim = 0) => ({ wallet: { tanga, bilim } });
 
 beforeEach(() => (document.body.innerHTML = ''));
 
-describe('Gardirob', () => {
+describe('Garaj: the shop', () => {
   const card = (el, id) => el.querySelector(`[data-item="${id}"]`);
+  afterEach(() => unmountGarage());
 
   test('lists every item, with a buy button only when affordable', async () => {
-    const el = await renderShop(ctx(money(600)));
-    expect(el.querySelectorAll('[data-item]')).toHaveLength(26);
-    expect(card(el, 'afandi').querySelector('button').disabled).toBe(false);
-    expect(card(el, 'kiber').querySelector('button').disabled).toBe(true);
+    const el = await renderGarage(ctx(money(600)));
+    expect(el.querySelectorAll('.ware[data-item]')).toHaveLength(26);
+    expect(card(el, 'afandi').querySelector('[data-action="buy"]').disabled).toBe(false);
+    expect(card(el, 'kiber').querySelector('[data-action="buy"]').disabled).toBe(true);
     expect(card(el, 'oltin').textContent).toContain('15');
   });
 
-  test('buying spends tanga and flips the card', async () => {
+  test('buying spends tanga, puts the item on and flips the card', async () => {
     const c = ctx(money(600));
-    const el = await renderShop(c);
-    card(el, 'afandi').querySelector('button').click();
+    const el = await renderGarage(c);
+    card(el, 'afandi').querySelector('[data-action="buy"]').click();
     card(el, 'afandi').querySelector('[data-action="buy-yes"]').click();
     expect(c.store.getState().wallet.tanga).toBe(100);
     expect(c.store.getState().inventory.skins).toContain('afandi');
-    expect(card(el, 'afandi').querySelector('button').textContent).toBe('Надеть');
-    expect(card(el, 'kozoynak').querySelector('button').disabled).toBe(true);
+    expect(card(el, 'afandi').querySelector('button').textContent).toBe('Надето');
+    expect(card(el, 'kozoynak').querySelector('[data-action="buy"]').disabled).toBe(true);
   });
 
   test('the freeze is sold once', async () => {
     const c = ctx(money(500));
-    const el = await renderShop(c);
-    const btn = el.querySelector('[data-action="freeze"]');
-    btn.click();
+    const el = await renderGarage(c);
+    el.querySelector('[data-action="freeze"]').click();
     el.querySelector('[data-action="buy-yes"]').click();
     expect(c.store.getState().inventory.freezes).toBe(1);
     expect(el.querySelector('[data-action="freeze"]').disabled).toBe(true);
@@ -78,7 +77,7 @@ describe('Gardirob', () => {
 });
 
 describe('Men', () => {
-  test('shows the player, level, streak, history and a rating with the pupil in it', async () => {
+  test('shows the player, level, streak and a rating with the pupil in it — no income and expense log', async () => {
     const c = ctx({
       profile: { playerName: 'Ali', donkeyName: 'Boy', grade: 7, createdAt: 1 },
       wallet: { tanga: 70, bilim: 175 },
@@ -89,8 +88,8 @@ describe('Men', () => {
     expect(el.querySelector('h1').textContent).toBe('Ali');
     expect(el.querySelector('[data-stat="level"]').textContent).toBe('2');
     expect(el.querySelector('[data-stat="streak"]').textContent).toBe('4');
-    expect(el.querySelector('.history').textContent).toContain('−£800');
-    expect(el.querySelector('.history').children[0].textContent).toContain('−£800');
+    expect(el.querySelector('.history')).toBeNull();
+    expect(el.querySelector('.calendar')).toBeNull();
     const rows = el.querySelectorAll('.board li');
     expect(rows).toHaveLength(16);
     expect(el.querySelector('.board li.is-me').textContent).toContain('Ali');
@@ -142,9 +141,9 @@ describe('Garaj without WebGL', () => {
     const c = ctx({ ...money(150), inventory: { ...initialState().inventory, skins: ['oddiy', 'afandi'], accessories: ['doppi'] } });
     const el = await renderGarage(c);
     expect(el.querySelector('.garage-fallback')).not.toBeNull();
-    el.querySelector('[data-item="afandi"]').click();
+    el.querySelector('[data-item="afandi"] [data-action="equip"]').click();
     expect(c.store.getState().inventory.equipped.skin).toBe('afandi');
-    el.querySelector('[data-item="doppi"]').click();
+    el.querySelector('[data-item="doppi"] [data-action="equip"]').click();
     expect(c.store.getState().inventory.equipped.head).toBe('doppi');
     expect(el.textContent).toContain('+1 жизнь');
     const input = el.querySelector('#rename');
@@ -171,16 +170,10 @@ describe('Oʻyin', () => {
     vi.useRealTimers();
   });
 
-  test('with no unlocked topic the game is still open, with every available topic', async () => {
+  test('with no theory read the game is still open, with every available topic', async () => {
     const el = await renderPlay(ctx());
     expect(el.querySelector('[data-action="start"]').disabled).toBe(false);
     expect(el.textContent).not.toContain('Пройди теорию');
-    expect(el.textContent).toContain('Линейные уравнения');
-    expect(el.textContent).not.toContain('Другое');
-  });
-
-  test('offers only topics opened by theory', async () => {
-    const el = await renderPlay(ctx(unlocked()));
     expect(el.textContent).toContain('Линейные уравнения');
     expect(el.textContent).not.toContain('Другое');
   });

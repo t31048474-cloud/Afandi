@@ -2,7 +2,6 @@ import { test, expect, vi, describe, beforeEach } from 'vitest';
 import { render as renderTheory } from '../../src/views/theory.js';
 import { createTaskSection } from '../../src/views/_task-section.js';
 import { render as renderOlympiad } from '../../src/views/olympiad.js';
-import { render as renderStart } from '../../src/views/start.js';
 import { render as renderSubjects } from '../../src/views/subjects.js';
 import { render as renderSubject } from '../../src/views/subject.js';
 import { render as renderTopic } from '../../src/views/topic.js';
@@ -203,42 +202,6 @@ describe('olympiad view', () => {
   });
 });
 
-describe('onboarding', () => {
-  const fill = (el, name, grade) => {
-    el.querySelector('#player-name').value = name;
-    el.querySelector('#grade').value = String(grade);
-    el.querySelector('form').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-  };
-
-  test('creates a profile and honours ?next=', async () => {
-    const c = ctx({ store: createStore(initialState()), search: 'next=%2Fs%2Fmatematika' });
-    const el = await renderStart(c);
-    fill(el, ' Boyvachcha ', 8);
-    expect(c.store.getState().profile).toMatchObject({ playerName: 'Boyvachcha', grade: 8 });
-    expect(c.navigate).toHaveBeenCalledWith('/s/matematika', { replace: true });
-  });
-
-  test('an external next is ignored', async () => {
-    const c = ctx({ store: createStore(initialState()), search: 'next=https%3A%2F%2Fevil.example' });
-    fill(await renderStart(c), 'Ali', 7);
-    expect(c.navigate).toHaveBeenCalledWith('/subjects', { replace: true });
-  });
-
-  test('an empty name is refused', async () => {
-    const c = ctx({ store: createStore(initialState()) });
-    const el = await renderStart(c);
-    fill(el, '   ', 8);
-    expect(c.store.getState().profile).toBeNull();
-    expect(el.querySelector('#player-name').getAttribute('aria-invalid')).toBe('true');
-  });
-
-  test('an existing profile is sent on to the catalog', async () => {
-    const c = ctx({ store: createStore({ ...initialState(), profile: { playerName: 'Ali', donkeyName: 'B', grade: 7, createdAt: 1 } }) });
-    await renderStart(c);
-    expect(c.navigate).toHaveBeenCalledWith('/subjects', { replace: true });
-  });
-});
-
 describe('catalog, trail and topic hub', () => {
   test('catalog shows each subject, with soon for empty ones', async () => {
     const el = await renderSubjects(ctx());
@@ -256,18 +219,24 @@ describe('catalog, trail and topic hub', () => {
     expect(before.querySelector('.trail-grade h2').textContent).toBe(`7 класс, ${ru['subject.yourGrade']}`);
     expect(before.querySelectorAll('.stop.is-soon')).toHaveLength(2);
     expect(before.querySelector('[data-stage="maktab"]').classList.contains('is-lit')).toBe(false);
-    const store = createStore(markTheoryDone({ ...initialState(), profile: { donkeyName: 'B', grade: 7, createdAt: 1 } }, T));
+    // A stage lights up once its lessons are passed: theory read and homework tried.
+    const passed = markTheoryDone({ ...initialState(), profile: { donkeyName: 'B', grade: 7, createdAt: 1 } }, T);
+    passed.progress[T] = { ...passed.progress[T], passed: true };
+    const store = createStore(passed);
     const after = await renderSubject(ctx({ store }));
     expect(after.querySelector('[data-stage="maktab"]').classList.contains('is-lit')).toBe(true);
     expect(after.querySelector('[data-stage="tuman"]').classList.contains('is-lit')).toBe(false);
   });
 
-  test('topic hub links its sections and the always-open game, saying when the topic joins it', async () => {
+  test('the lesson menu links its four steps, theory first, and the game asks this topic only', async () => {
     const el = await renderTopic(ctx());
-    expect(el.querySelector(`a[href="/s/matematika/${T}/theory"]`)).not.toBeNull();
+    const steps = [...el.querySelectorAll('.lesson-tile')].map((a) => a.dataset.step);
+    expect(steps).toEqual(['theory', 'homework', 'olympiad', 'game']);
+    expect(el.querySelector(`a[href="/s/matematika/${T}/theory"]`).classList.contains('is-next')).toBe(true);
     expect(el.querySelector(`a[href="/s/matematika/${T}/homework"]`)).not.toBeNull();
-    expect(el.querySelector('a.camp-game[href="/play"]')).not.toBeNull();
-    expect(el.textContent).toContain(ru['topic.game.locked']);
+    expect(el.querySelector(`a[href="/s/matematika/${T}/olympiad"]`)).not.toBeNull();
+    expect(el.querySelector(`a.lesson-tile[href="/play/matematika?topic=${T}"]`)).not.toBeNull();
+    expect(el.textContent).toContain(ru['lesson.howToPass']);
   });
 
   test('an unknown topic renders the not-found text instead of throwing', async () => {

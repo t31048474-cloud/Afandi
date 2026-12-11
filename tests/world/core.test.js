@@ -34,7 +34,6 @@ const S = 'fizika';
 const T = 'fiz.mech.uniform-motion';
 const PLACES = {
   '/': { scene: 'villa', view: 'facade' },
-  '/start': { scene: 'villa', view: 'facade', sheet: 'open' },
   '/subjects': { scene: 'villa', view: 'cutaway' },
   '/s/:subject': { scene: 'room', view: 'overview', subject: S },
   '/s/:subject/mock': { scene: 'room', view: 'tablet', subject: S },
@@ -45,8 +44,8 @@ const PLACES = {
   '/s/:subject/:topic/homework': { scene: 'room', view: 'tablet', subject: S, topic: T },
   '/s/:subject/:topic/olympiad': { scene: 'room', view: 'tablet', subject: S, topic: T },
   '/play': { scene: 'game', view: 'play' },
+  '/play/:subject': { scene: 'game', view: 'play', subject: S },
   '/garage': { scene: 'garage', view: 'podium' },
-  '/wardrobe': { scene: 'wardrobe', view: 'closet' },
   '/me': { scene: 'hall', view: 'wall' },
 };
 
@@ -61,13 +60,14 @@ describe('placeFor', () => {
 
   test('unknown paths show the cutaway; old and untidy addresses still resolve', () => {
     expect(placeFor('/nope/x/y/z/w')).toEqual({ scene: 'villa', view: 'cutaway' });
-    expect(placeFor('/shop')).toEqual({ scene: 'wardrobe', view: 'closet' });
+    // Old addresses are moved by the router (legacyRedirect) before they get here.
+    expect(placeFor('/shop')).toEqual({ scene: 'villa', view: 'cutaway' });
     expect(placeFor('/subjects/')).toEqual({ scene: 'villa', view: 'cutaway' });
     expect(placeFor('/s/ingliz%20tili?x=1')).toEqual({ scene: 'room', view: 'overview', subject: 'ingliz tili' });
   });
 
   test('panelFor names the surface of every view', () => {
-    const expected = { facade: 'caption', cutaway: 'caption', overview: 'wall', shelf: 'wall', podium: 'wall', closet: 'wall', wall: 'wall', board: 'board', tablet: 'tablet', table: 'table' };
+    const expected = { facade: 'caption', cutaway: 'caption', overview: 'wall', shelf: 'lesson', podium: 'wall', wall: 'wall', board: 'board', tablet: 'tablet', table: 'table' };
     for (const [view, panel] of Object.entries(expected)) expect(panelFor(view), view).toBe(panel);
     expect(panelFor('play')).toBe('none');
   });
@@ -456,17 +456,17 @@ describe('createWorld', () => {
   });
 
   test('call forwards to the active builder, and waits for the scene that has the method', async () => {
-    const tryOn = vi.fn();
-    const { world, frames } = setup({ builders: { wardrobe: () => stubBuilder(['closet'], { tryOn }) } });
+    const setLook = vi.fn();
+    const { world, frames } = setup({ builders: { garage: () => stubBuilder(['podium', 'wall'], { setLook }) } });
     world.goTo(placeFor('/subjects'));
     await flush();
     expect(world.call('setOpen', 1)).toBeUndefined();
-    world.call('tryOn', 'skin.gold');
-    world.goTo(placeFor('/wardrobe'));
+    world.call('setLook', { skin: 'oltin' });
+    world.goTo(placeFor('/garage'));
     await frames(1.2);
-    expect(tryOn).toHaveBeenCalledWith('skin.gold');
-    world.call('tryOn', null);
-    expect(tryOn).toHaveBeenLastCalledWith(null);
+    expect(setLook).toHaveBeenCalledWith({ skin: 'oltin' });
+    world.call('setLook', null);
+    expect(setLook).toHaveBeenLastCalledWith(null);
   });
 
   test('halt and resume drive the stage', () => {
@@ -566,9 +566,11 @@ describe('attachPanel', () => {
     expect(outlet.style.getPropertyValue('--panel-h')).toBe('675px');
     expect(outlet.querySelector('.world-back').getAttribute('href')).toBe('/subjects');
     expect(outlet.querySelector('.world-back').textContent).toBe(en['world.backToVilla']);
+    // A board smaller than a comfortable page grows round its middle (900 × 520 at most).
     world.anchorRect.mockReturnValue({ left: 10, top: 20, width: 800, height: 450 });
     window.dispatchEvent(new Event('resize'));
-    expect(outlet.style.getPropertyValue('--panel-w')).toBe('800px');
+    expect(outlet.style.getPropertyValue('--panel-w')).toBe('900px');
+    expect(outlet.style.getPropertyValue('--panel-h')).toBe('520px');
   });
 
   test('no rect leaves the page free on screen; a new page drops the old listeners', () => {
@@ -604,11 +606,10 @@ describe('attachPanel', () => {
     expect(outlet.querySelector('.world-back')).toBeNull();
   });
 
-  test('the start page opens its sheet; /play and detach leave a plain page', () => {
+  test('/play and detach leave a plain page', () => {
     const outlet = page();
     const world = fakeWorld(null);
-    attachPanel(outlet, world, placeFor('/start'), { i18n });
-    expect(outlet.dataset.sheet).toBe('open');
+    attachPanel(outlet, world, placeFor('/subjects'), { i18n });
     attachPanel(outlet, world, placeFor('/play'), { i18n });
     expect(outlet.dataset.panel).toBe('none');
     expect(outlet.querySelector('.world-bar')).toBeNull();

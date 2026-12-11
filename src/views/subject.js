@@ -1,16 +1,17 @@
 // Subject trail: topics as stops on a winding path, grouped by grade, plus the olympiad map
 // and, once there are any, the subject's weak topics (spec 4.6).
 import { h } from '../ui/dom.js';
-import { topicProgress, nextTopic } from '../store/progress.js';
+import { topicProgress, nextTopic, topicLocks, isPassed, hasGrade } from '../store/progress.js';
 import { weakTopics, topicAccuracy } from '../economy/radar.js';
 import { DONKEY_MARK } from '../ui/donkey-mark.js';
 import { render as renderNotFound } from './not-found.js';
+import { lockIcon } from './_topic-shell.js';
 
 const STAGES = ['maktab', 'tuman', 'viloyat', 'respublika'];
 
 function stageLit(state, topics) {
   const open = topics.filter((t) => t.available);
-  return open.length > 0 && open.every((t) => topicProgress(state, t.id).theory);
+  return open.length > 0 && open.every((t) => isPassed(state, t.id));
 }
 
 export async function render(ctx) {
@@ -22,6 +23,8 @@ export async function render(ctx) {
   const state = store.getState();
 
   const nextUp = nextTopic(state, index.topics);
+  const locks = topicLocks(state, index.topics);
+  const graded = hasGrade(state);
   const topicHref = (entry) => `/s/${subject.id}/${entry.id}`;
   const weak = new Set(weakTopics(state, index.topics.filter((t) => t.available).map((t) => t.id)));
   const accuracy = (entry) => i18n.t('me.radarAccuracy', { n: Math.round(topicAccuracy(state, entry.id) * 100) });
@@ -31,21 +34,28 @@ export async function render(ctx) {
     if (!entry.available) {
       return h('li', { class: 'stop is-soon' }, title, h('span', { class: 'badge' }, i18n.t('subjects.soon')));
     }
-    const progress = topicProgress(state, entry.id);
+    // A shut lesson is not a link: it says what opens it.
+    const lock = locks.get(entry.id);
+    if (lock?.locked) {
+      const why = lock.reason === 'grade' ? i18n.t('lock.short') : i18n.t('lock.after', { topic: i18n.tx(lock.after.title) });
+      return h('li', { class: 'stop is-locked' }, lockIcon(), title, h('span', { class: 'badge' }, why));
+    }
+    const passed = isPassed(state, entry.id);
+    const started = topicProgress(state, entry.id).theory;
     const here = entry === nextUp;
     const mark = here ? h('span', { class: 'stop-donkey', aria: { hidden: 'true' } }) : null;
     if (mark) mark.innerHTML = DONKEY_MARK;
     return h(
       'li',
-      { class: `stop ${progress.theory ? 'is-done' : ''} ${here ? 'is-here' : ''}` },
+      { class: `stop ${passed ? 'is-done' : ''} ${here ? 'is-here' : ''}` },
       h(
         'a',
         { href: topicHref(entry), class: 'stop-link' },
         mark,
         title,
-        progress.theory ? h('span', { class: 'badge badge-ok' }, i18n.t('topic.done')) : null,
+        passed ? h('span', { class: 'badge badge-ok' }, i18n.t('topic.done')) : null,
         weak.has(entry.id) ? h('span', { class: 'badge badge-weak' }, accuracy(entry)) : null,
-        here ? h('span', { class: 'btn btn-primary btn-small' }, i18n.t('subject.continue')) : null,
+        here ? h('span', { class: 'btn btn-primary btn-small' }, i18n.t(started ? 'subject.continue' : 'subject.toLesson')) : null,
       ),
     );
   };
@@ -84,6 +94,16 @@ export async function render(ctx) {
         }, i18n.t('subject.toYourGrade'))
       : null;
   const noTopics = Number.isInteger(mine) && !mySection ? h('p', { class: 'muted trail-note' }, i18n.t('subject.noGradeTopics', { n: mine })) : null;
+  // Until the grade is chosen every class on the trail is shut; the profile is one tap away.
+  const gradeGate = graded
+    ? null
+    : h(
+        'div',
+        { class: 'grade-gate', role: 'note' },
+        lockIcon(),
+        h('div', null, h('p', { class: 'grade-gate-title' }, i18n.t('lock.gateTitle')), h('p', null, i18n.t('lock.needGrade'))),
+        h('a', { href: '/me', class: 'btn btn-primary' }, i18n.t('lock.toProfile')),
+      );
 
   const radar = weak.size
     ? h(
@@ -102,7 +122,15 @@ export async function render(ctx) {
 
   // Each stage lists the topics it needs; open ones are a tap away.
   const stageTopic = (t) =>
-    h('li', null, t.available ? h('a', { href: topicHref(t) }, i18n.tx(t.title)) : [i18n.tx(t.title), ' ', h('span', { class: 'badge' }, i18n.t('subjects.soon'))]);
+    h(
+      'li',
+      null,
+      !t.available
+        ? [i18n.tx(t.title), ' ', h('span', { class: 'badge' }, i18n.t('subjects.soon'))]
+        : locks.get(t.id)?.locked
+          ? [i18n.tx(t.title), ' ', lockIcon()]
+          : h('a', { href: topicHref(t) }, i18n.tx(t.title)),
+    );
 
   const map = STAGES.map((stage) => {
     const topics = index.topics.filter((t) => t.stage === stage);
@@ -123,6 +151,7 @@ export async function render(ctx) {
     { class: 'view view-subject' },
     h('a', { href: '/subjects', class: 'back-link' }, h('span', { aria: { hidden: 'true' } }, '← '), i18n.t('subjects.title')),
     h('h1', null, i18n.tx(subject.name)),
+    gradeGate,
     toMine,
     noTopics,
     radar,
@@ -138,6 +167,8 @@ export async function render(ctx) {
         h('a', { href: `/s/${subject.id}/mock`, class: 'btn btn-primary' }, i18n.t('subject.mock')),
         ' ',
         h('a', { href: `/s/${subject.id}/sheet`, class: 'btn' }, i18n.t('sheet.title')),
+        ' ',
+        h('a', { href: `/play/${subject.id}`, class: 'btn' }, i18n.t('subject.game')),
       ),
     )),
   );

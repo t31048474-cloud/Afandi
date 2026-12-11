@@ -44,11 +44,6 @@ describe('i18n', () => {
     for (const [lang, dict] of Object.entries(dicts)) expect([lang, /Russian and Uzbek|русском и узбекском|Russisch und Usbekisch|rus va oʻzbek/i.test(dict['home.problem.body'])]).toEqual([lang, false]);
   });
 
-  test('the shop link in the garage uses the translated bazaar name', () => {
-    expect(en['garage.toShop']).not.toContain('Bozor');
-    expect(de['garage.toShop']).not.toContain('Bozor');
-    expect(ru['garage.toShop']).not.toContain('Bozor');
-  });
 });
 
 test('numeric answers use a decimal comma outside English', () => {

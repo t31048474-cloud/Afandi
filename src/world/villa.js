@@ -1,7 +1,8 @@
 // The villa: a warm three-storey mansion at sunset that is also the site map. Seen from the
 // front it is a cream façade with columns, balconies, terracotta roof and glowing arched
 // windows over a pool with palms; setOpen() slides the front wall into the ground and the
-// house becomes a dollhouse cutaway of 20 cells (3 floors × 7 columns, the garage takes two).
+// house becomes a dollhouse cutaway of 17 cells (3 floors × 7 columns; on the ground floor the
+// garage takes three columns, the profile hall and the cards room two each).
 // Each cell has its colour on the walls, a warm glow, a sign with a 2D emblem and its name in
 // the UI language, and a few furniture silhouettes.
 //
@@ -35,32 +36,28 @@ const SLIDE = 14; // how far the façade sinks when open
 const DEFAULT_QUALITY = { tier: 'mid', density: 0.7, shadows: 1024 };
 
 // ---------- layout ----------
-const GROUND = [
-  { id: 'garage', col: 0, span: 2, path: '/garage' },
-  { id: 'wardrobe', col: 2, span: 1, path: '/wardrobe' },
-  { id: 'entrance', col: 3, span: 1, path: '/subjects' },
-  { id: 'hall', col: 4, span: 1, path: '/me' },
-  { id: 'cards', col: 5, span: 1, path: '/cards' },
-  { id: 'garden', col: 6, span: 1, path: null },
+// The garage is the one place to dress the donkey and buy for him; there is no wardrobe,
+// entrance hall or winter garden any more.
+export const GROUND = [
+  { id: 'garage', col: 0, span: 3, path: '/garage' },
+  { id: 'hall', col: 3, span: 2, path: '/me' },
+  { id: 'cards', col: 5, span: 2, path: '/cards' },
 ];
 
 const ROOM_NAMES = {
   garage: { ru: 'Гараж', uz: 'Garaj', en: 'Garage', de: 'Garage' },
-  wardrobe: { ru: 'Гардероб', uz: 'Garderob', en: 'Wardrobe', de: 'Garderobe' },
-  entrance: { ru: 'Вход', uz: 'Kirish', en: 'Entrance', de: 'Eingang' },
   hall: { ru: 'Профиль', uz: 'Profil', en: 'Profile', de: 'Profil' },
   cards: { ru: 'Карточки', uz: 'Kartochkalar', en: 'Cards', de: 'Karten' },
-  garden: { ru: 'Зимний сад', uz: 'Qishki bogʻ', en: 'Winter garden', de: 'Wintergarten' },
 };
 
 const ROOM_COLORS = {
   garage: '#2E4A6B',
-  wardrobe: '#A85B78',
-  entrance: '#C08A3E',
   hall: '#8A5A34',
   cards: '#C9762E',
-  garden: '#4E8A4F',
 };
+
+// A divider stands between two ground-floor columns only where no room spans across them.
+const groundSplit = (c) => GROUND.some((cell) => cell.col === c);
 
 const subjectList = (subjects) => {
   const list = Array.isArray(subjects) ? subjects : (subjects?.subjects ?? []);
@@ -500,35 +497,6 @@ const EMBLEMS = {
     ctx.arc(0, 0.82 * r, 0.1 * r, 0, Math.PI * 2);
     ctx.fill();
   },
-  wardrobe: (ctx, r) => {
-    ctx.lineWidth = 0.1 * r;
-    ctx.lineCap = 'round';
-    ctx.lineJoin = 'round';
-    ctx.beginPath();
-    ctx.arc(0, -0.58 * r, 0.17 * r, Math.PI, Math.PI / 2);
-    ctx.lineTo(0, -0.3 * r);
-    ctx.lineTo(-0.86 * r, 0.36 * r);
-    ctx.lineTo(0.86 * r, 0.36 * r);
-    ctx.closePath();
-    ctx.stroke();
-  },
-  entrance: (ctx, r, accent) => {
-    ctx.beginPath();
-    ctx.moveTo(-0.42 * r, 0.7 * r);
-    ctx.lineTo(-0.42 * r, -0.3 * r);
-    ctx.arc(0, -0.3 * r, 0.42 * r, Math.PI, 0);
-    ctx.lineTo(0.42 * r, 0.7 * r);
-    ctx.closePath();
-    ctx.fill();
-    ctx.fillRect(-0.62 * r, 0.7 * r, 1.24 * r, 0.1 * r);
-    ctx.fillRect(-0.76 * r, 0.82 * r, 1.52 * r, 0.1 * r);
-    ctx.fillStyle = accent;
-    ctx.fillRect(-0.03 * r, -0.62 * r, 0.06 * r, 1.32 * r);
-    ctx.beginPath();
-    ctx.arc(0.2 * r, 0.24 * r, 0.06 * r, 0, Math.PI * 2);
-    ctx.arc(-0.2 * r, 0.24 * r, 0.06 * r, 0, Math.PI * 2);
-    ctx.fill();
-  },
   hall: (ctx, r, accent) => {
     ctx.beginPath();
     ctx.moveTo(-0.5 * r, -0.72 * r);
@@ -564,35 +532,6 @@ const EMBLEMS = {
     ctx.fillStyle = accent;
     star(ctx, 0, -0.02 * r, 0.26 * r);
     ctx.restore();
-  },
-  garden: (ctx, r) => {
-    ctx.beginPath();
-    ctx.moveTo(-0.38 * r, 0.36 * r);
-    ctx.lineTo(0.38 * r, 0.36 * r);
-    ctx.lineTo(0.27 * r, 0.9 * r);
-    ctx.lineTo(-0.27 * r, 0.9 * r);
-    ctx.closePath();
-    ctx.fill();
-    ctx.fillRect(-0.44 * r, 0.26 * r, 0.88 * r, 0.13 * r);
-    ctx.lineWidth = 0.08 * r;
-    ctx.beginPath();
-    ctx.moveTo(0, 0.28 * r);
-    ctx.quadraticCurveTo(0.06 * r, -0.2 * r, 0, -0.5 * r);
-    ctx.stroke();
-    const leaf = (x, y, len, angle) => {
-      ctx.save();
-      ctx.translate(x, y);
-      ctx.rotate(angle);
-      ctx.beginPath();
-      ctx.moveTo(0, 0);
-      ctx.quadraticCurveTo(len * 0.5, -len * 0.32, len, 0);
-      ctx.quadraticCurveTo(len * 0.5, len * 0.32, 0, 0);
-      ctx.fill();
-      ctx.restore();
-    };
-    leaf(0, -0.05 * r, 0.62 * r, -0.5);
-    leaf(0, 0.05 * r, 0.6 * r, Math.PI + 0.45);
-    leaf(0, -0.48 * r, 0.5 * r, -Math.PI / 2);
   },
 };
 
@@ -1167,7 +1106,7 @@ export function buildVilla({ subjects = [], i18n, quality } = {}) {
   for (let f = 0; f < 3; f++) {
     const y0 = roomY(f);
     for (let c = 1; c < COLS; c++) {
-      if (f === 0 && c === 1) continue; // the garage spans two
+      if (f === 0 && !groundSplit(c)) continue; // a ground-floor room spans this column
       const x = -HALF_W + c * CELL_W;
       shell.box([x - DIV, x + DIV], [y0, y0 + ROOM_H], [BACK, FRONT + WALL], TRIM);
     }
@@ -1329,39 +1268,6 @@ export function buildVilla({ subjects = [], i18n, quality } = {}) {
         props.box([cx - 2.6, cx + 2.6], [y0 + 0.86, y0 + 0.9], [1.53, 1.57], '#a8262d');
         break;
       }
-      case 'wardrobe': {
-        props.box([cx - 1.3, cx + 1.1], [y0, y0 + 1.82], [BACK, BACK + 0.62], '#efe2cf');
-        for (const dx of [-0.5, 0.3]) props.box([cx + dx - 0.012, cx + dx + 0.012], [y0 + 0.08, y0 + 1.74], [BACK + 0.62, BACK + 0.64], '#b89a74');
-        for (const dx of [-0.6, -0.4, 0.2, 0.4]) props.box([cx + dx - 0.02, cx + dx + 0.02], [y0 + 0.85, y0 + 1.05], [BACK + 0.62, BACK + 0.68], GOLD);
-        props.add(new THREE.CircleGeometry(0.42, 24).scale(1, 1.55, 1).translate(cx + 1.25, y0 + 1.05, 0.9), '#cfe0ea');
-        props.add(new THREE.TorusGeometry(0.42, 0.04, 6, 28).scale(1, 1.55, 1).translate(cx + 1.25, y0 + 1.05, 0.89), GOLD);
-        props.box([cx + 1.22, cx + 1.28], [y0, y0 + 0.4], [0.86, 0.92], GOLD);
-        rug(cx - 0.1, 0.4, 2.6, 2.2, soft);
-        break;
-      }
-      case 'entrance': {
-        const steps = 11;
-        const run = (w - 0.4) / steps;
-        const rise = ROOM_H / steps;
-        for (let i = 0; i < steps; i++) {
-          const sx = x0 + 0.2 + i * run;
-          props.box([sx, sx + run], [y0, y0 + (i + 1) * rise], [BACK, BACK + 1.0], '#efe6d8');
-          props.box([sx, sx + run], [y0 + (i + 1) * rise, y0 + (i + 1) * rise + 0.02], [BACK + 0.2, BACK + 0.8], '#9b2730');
-        }
-        const rail = new THREE.BoxGeometry(Math.hypot(w - 0.4, ROOM_H) + 0.2, 0.06, 0.06);
-        rail.rotateZ(Math.atan2(ROOM_H, w - 0.4)).translate(cx, y0 + ROOM_H / 2 + 0.9, BACK + 1.02);
-        props.add(rail, GOLD);
-        props.add(new THREE.CylinderGeometry(1.0, 1.0, 0.02, 32).translate(cx, y0 + 0.012, 0.6), '#9b2730');
-        props.add(new THREE.TorusGeometry(0.86, 0.03, 4, 32).rotateX(Math.PI / 2).translate(cx, y0 + 0.024, 0.6), GOLD);
-        props.add(new THREE.TorusGeometry(0.42, 0.03, 6, 24).rotateX(Math.PI / 2).translate(cx + 1.0, y0 + ROOM_H - 0.55, 0.3), GOLD);
-        for (let k = 0; k < 5; k++) {
-          const a = (k / 5) * Math.PI * 2;
-          lamp(cx + 1.0 + Math.cos(a) * 0.42, y0 + ROOM_H - 0.47, 0.3 + Math.sin(a) * 0.42, 0.07);
-        }
-        props.box([cx + 0.98, cx + 1.02], [y0 + ROOM_H - 0.55, y0 + ROOM_H], [0.28, 0.32], GOLD);
-        glow(cx + 1.0, y0 + ROOM_H - 0.5, 0.6, 2.2, '#ffd9a0');
-        break;
-      }
       case 'hall': {
         props.box([cx - 1.4, cx + 1.4], [y0, y0 + 0.82], [BACK, BACK + 0.5], WALNUT);
         props.box([cx - 1.45, cx + 1.45], [y0 + 0.82, y0 + 0.86], [BACK, BACK + 0.54], '#4a2c17');
@@ -1392,16 +1298,6 @@ export function buildVilla({ subjects = [], i18n, quality } = {}) {
         for (const dx of [-1.25, 1.25]) {
           props.add(new THREE.CylinderGeometry(0.24, 0.2, 0.46, 14).translate(cx + dx, y0 + 0.23, -0.1), soft);
         }
-        break;
-      }
-      case 'garden': {
-        pot(cx - 1.25, BACK + 0.5, 1.4);
-        pot(cx + 1.3, BACK + 0.55, 1.1);
-        pot(cx + 1.4, 1.3, 0.9);
-        props.add(new THREE.CylinderGeometry(0.8, 0.9, 0.4, 24).translate(cx - 0.1, y0 + 0.2, 0.1), '#e9e1d2');
-        props.add(new THREE.CylinderGeometry(0.7, 0.7, 0.02, 24).translate(cx - 0.1, y0 + 0.38, 0.1), '#5fc4d8');
-        props.add(new THREE.CylinderGeometry(0.08, 0.1, 0.7, 10).translate(cx - 0.1, y0 + 0.7, 0.1), '#e9e1d2');
-        glow(cx - 0.1, y0 + 0.42, 0.1, 1.9, '#8fe6ff', -Math.PI / 2);
         break;
       }
       default: {
@@ -1630,7 +1526,7 @@ export function buildVilla({ subjects = [], i18n, quality } = {}) {
   }
   group.add(mesh(props.build(), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.68 }), { name: 'props' }));
 
-  // Palms (instanced; idle sway in update). The last one stands in the winter garden.
+  // Palms (instanced; idle sway in update).
   // [x, z, scale, lean]: every palm leans outwards (and a little towards the camera), and all
   // stand far enough out that no crown covers a room from the cutaway eyes.
   const palmSpots = [
@@ -1641,8 +1537,6 @@ export function buildVilla({ subjects = [], i18n, quality } = {}) {
   ].map(([x, z, s, lean]) => [x, z, s, x < 0 ? Math.PI + lean : -lean]);
   const palmCount = clamp(Math.round(palmSpots.length * density), 6, palmSpots.length);
   const palms = palmSpots.slice(0, palmCount).map(([x, z, s, yaw], i) => ({ x, y: 0, z, s, yaw, phase: i * 1.7, sway: true }));
-  const gardenCell = cellById.get('garden');
-  if (gardenCell) palms.push({ x: cellX0(gardenCell) + 0.6, y: roomY(0), z: 1.35, s: 0.25, yaw: 0.3, phase: 0, sway: false });
   // The sway runs every frame: it writes into scratch objects, so a frame allocates nothing.
   const sway = { matrix: new THREE.Matrix4(), position: new THREE.Vector3(), rotation: new THREE.Euler(), quaternion: new THREE.Quaternion(), scale: new THREE.Vector3() };
   const palmMatrix = (p, t, out = new THREE.Matrix4()) => {
@@ -1761,7 +1655,7 @@ export function buildVilla({ subjects = [], i18n, quality } = {}) {
     // A hair under the 16:9 view, so 16:9 itself keeps its eye.
     const seen = 2 * tanV * position.distanceTo(new THREE.Vector3(...eye)) * 0.999;
     const { eye: eyePortrait, target: targetPortrait } = fitBand(portrait.box, { ...PORTRAIT, dir: portrait.dir, minY: portrait.minY });
-    a.userData = { eye, frame: { width: seen * (16 / 9), height: seen }, eyePortrait, targetPortrait };
+    a.userData = { eye, frame: { width: seen * (16 / 9), height: seen }, eyePortrait, targetPortrait, reserveLeft: true };
     group.add(a);
     anchors[name] = a;
   };

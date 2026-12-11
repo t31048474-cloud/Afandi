@@ -47,9 +47,14 @@ body.world-off .world-host,
   height: min(var(--panel-h), calc(100dvh - max(var(--panel-y), 64px) - 104px));
 }
 
-/* "Back to the villa" sits top-left, away from the purse in the top-right corner. */
+/* The page's own way back leads, then "To the villa": top-left, away from the purse. */
 .has-world .outlet[data-dock] .world-bar {
   justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.world-bar .back-link {
+  margin: 0;
 }
 
 /* No surface big enough on screen (or still on the way): a sheet on the right, clear of the
@@ -59,6 +64,37 @@ body.world-off .world-host,
   bottom: 104px;
   right: max(16px, env(safe-area-inset-right));
   width: min(560px, calc(100vw - 32px));
+}
+
+/* ---------- lesson: the lesson menu, a card in the middle of the screen ---------- */
+.has-world .outlet[data-panel='lesson'][data-dock] {
+  top: 50%;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  width: min(1080px, calc(100vw - 48px));
+  height: auto;
+  max-height: calc(100dvh - 160px);
+  translate: -50% -50%;
+  padding: clamp(18px, 2.4vw, 36px);
+  border-radius: 24px;
+  color: var(--fg);
+  background:
+    radial-gradient(120% 60% at 0% 0%, color-mix(in srgb, var(--subject, var(--accent)) 16%, transparent), transparent 60%),
+    color-mix(in srgb, var(--bg) 97%, transparent);
+  backdrop-filter: blur(12px);
+  /* The room behind dims, so the menu is the one thing to look at. */
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.45),
+    0 0 0 100vmax rgba(20, 14, 10, 0.38);
+}
+
+/* A TV or a big monitor: everything a size up, the card wider. */
+@media (min-width: 1600px) and (min-height: 860px) {
+  .has-world .outlet[data-panel='lesson'][data-dock] {
+    width: min(1400px, calc(100vw - 160px));
+    font-size: 1.2rem;
+  }
 }
 
 /* Hidden by opacity only, so the heading the router focused keeps its focus. */
@@ -334,6 +370,20 @@ body.world-off .world-host,
 
   .has-world .outlet[data-panel='tablet'] {
     border-width: 8px 8px 0;
+  }
+
+  /* The lesson menu is a tall sheet on a phone: the four steps fit without scrolling. */
+  .has-world .outlet[data-panel='lesson'][data-dock] {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: 86dvh;
+    translate: none;
+    border-radius: var(--r-3) var(--r-3) 0 0;
+    padding: 16px 14px calc(96px + env(safe-area-inset-bottom));
+    box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.35);
   }
 
   /* Clear of the compass in the bottom-right corner. */

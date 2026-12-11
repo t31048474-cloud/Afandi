@@ -58,6 +58,89 @@
   font-weight: 600;
 }
 
+/* ---------- garage shop ---------- */
+.garage-shop h2 {
+  margin: 26px 0 10px;
+}
+
+.garage-shop .wares {
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.garage-wallet {
+  margin: 0 0 4px;
+  font-weight: 700;
+}
+
+.ware-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ware-price {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  font: 700 0.85rem/1.2 var(--font-mono);
+}
+
+.ware-tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.ware-tag.is-owned {
+  border: 1px solid var(--ok);
+  color: var(--ok);
+}
+
+.ware-tag.is-worn {
+  background: var(--saffron);
+  color: var(--ink);
+}
+
+.ware-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.ware-actions .btn {
+  margin-top: 0;
+}
+
+.ware.is-worn {
+  border-color: var(--saffron);
+}
+
+.ware.is-trying {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.btn.is-trying {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.garage-preview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 8px 12px;
+  border: 2px dashed var(--accent);
+  border-radius: var(--r-2);
+}
+
 /* ---------- profile ---------- */
 .me-stats {
   display: flex;
@@ -93,7 +176,7 @@
 
 .me-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 16px;
   margin-top: 28px;
 }
@@ -325,11 +408,139 @@
 }
 
 /* ---------- play setup ---------- */
+.view-play fieldset {
+  min-width: 0;
+  margin: 18px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.view-play legend {
+  margin-bottom: 10px;
+  font: 800 1rem/1.2 var(--font-display);
+}
+
+/* The two maps as picture cards; the drawn one is checked. */
+.play-map-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.play-map {
+  position: relative;
+  display: grid;
+  grid-template-rows: 110px auto;
+  border: 3px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.15s var(--ease), transform 0.15s var(--ease);
+}
+
+.play-map input {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 22px;
+  height: 22px;
+  accent-color: var(--accent);
+}
+
+.play-map:has(input:checked) {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.play-map:has(input:focus-visible) {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.play-map:hover {
+  transform: translateY(-2px);
+}
+
+.play-map-art {
+  display: block;
+}
+
+/* Smoke, a burning skyline and an Uzbek portal arch. */
+.play-map-la .play-map-art {
+  background:
+    radial-gradient(circle at 50% 120%, transparent 34px, #1f4fa3 35px 46px, transparent 47px) 50% 100% / 120px 80px no-repeat,
+    linear-gradient(0deg, #2a1712 0 22%, transparent 22%),
+    repeating-linear-gradient(90deg, #3b2219 0 22px, #4a2a1e 22px 30px, transparent 30px 44px) 0 100% / 100% 64% no-repeat,
+    linear-gradient(#5a1a0c, #b4401a 55%, #f08a3a);
+}
+
+/* Green ridges at dusk and the wall with its crenellations. */
+.play-map-china .play-map-art {
+  background:
+    repeating-linear-gradient(90deg, #8c8274 0 10px, transparent 10px 18px) 0 62% / 100% 8px no-repeat,
+    linear-gradient(0deg, #6e6355 0 30%, transparent 30%),
+    linear-gradient(160deg, transparent 52%, #2f4a3a 52% 70%, transparent 70%),
+    linear-gradient(20deg, transparent 46%, #3a5640 46% 66%, transparent 66%),
+    linear-gradient(#1b2140, #4a3a6a 45%, #b8607a 75%, #f09a5a);
+}
+
+.play-map-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px 14px;
+}
+
+.play-map-text span {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.play-subject-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.play-subject {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.play-subject:has(input:checked) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+
 .play-topics {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 18px 0;
+  margin: 0 0 18px;
+}
+
+.play-hint {
+  max-width: 70ch;
+}
+
+@media (max-width: 560px) {
+  .play-map-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .play-map {
+    grid-template-rows: 80px auto;
+  }
 }
 
 .play-topic {

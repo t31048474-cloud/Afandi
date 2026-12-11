@@ -2,13 +2,14 @@
 // docks on. Pure; no Three.js.
 
 // The surface each view hosts the page on.
+// The topic hub (the shelf view) is the lesson menu: a card centred over the room, as large as
+// a phone, a laptop or a TV allows, instead of a page squeezed onto the cork board.
 const PANELS = {
   facade: 'caption',
   cutaway: 'caption',
   overview: 'wall',
-  shelf: 'wall',
+  shelf: 'lesson',
   podium: 'wall',
-  closet: 'wall',
   wall: 'wall',
   board: 'board',
   tablet: 'tablet',
@@ -20,13 +21,9 @@ const SUBJECT_TABLET = new Set(['mock', 'sheet']);
 
 const STATIC = {
   '/': { scene: 'villa', view: 'facade' },
-  // The name question has to be seen at once: its sheet opens by itself.
-  '/start': { scene: 'villa', view: 'facade', sheet: 'open' },
   '/subjects': { scene: 'villa', view: 'cutaway' },
   '/play': { scene: 'game', view: 'play' },
   '/garage': { scene: 'garage', view: 'podium' },
-  '/wardrobe': { scene: 'wardrobe', view: 'closet' },
-  '/shop': { scene: 'wardrobe', view: 'closet' },
   '/me': { scene: 'hall', view: 'wall' },
   '/cards': { scene: 'hall', view: 'table' },
 };
@@ -44,6 +41,8 @@ export function placeFor(pathname) {
   const clean = path.length > 1 ? path.replace(/\/+$/, '') : path || '/';
   if (Object.hasOwn(STATIC, clean)) return { ...STATIC[clean] };
   const parts = clean.split('/').slice(1).map(decode);
+  // /play/<subject>: the subject's own game page.
+  if (parts[0] === 'play' && parts.length === 2) return { scene: 'game', view: 'play', subject: parts[1] };
   if (parts[0] === 's' && parts[1]) {
     const [, subject, second, third] = parts;
     if (parts.length === 2) return { scene: 'room', view: 'overview', subject };
@@ -69,6 +68,6 @@ export function cellFor(place) {
   if (!place) return null;
   if (place.scene === 'room') return place.subject;
   if (place.scene === 'hall') return place.view === 'table' ? 'cards' : 'hall';
-  if (place.scene === 'garage' || place.scene === 'wardrobe') return place.scene;
+  if (place.scene === 'garage') return place.scene;
   return null;
 }
