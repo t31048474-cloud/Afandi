@@ -1,0 +1,41 @@
+{
+  "subject": "rus-tili",
+  "topics": [
+    {
+      "id": "rus.morf.parts",
+      "title": {
+        "ru": "Части речи",
+        "uz": "Nutq qismlari",
+        "en": "Parts of Speech",
+        "de": "Wortarten"
+      },
+      "grade": 6,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "rus.orf.spelling",
+      "title": {
+        "ru": "Орфография",
+        "uz": "Orfografiya",
+        "en": "Spelling",
+        "de": "Rechtschreibung"
+      },
+      "grade": 7,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "rus.sint.complex",
+      "title": {
+        "ru": "Сложное предложение",
+        "uz": "Qoʻshma gap",
+        "en": "The Complex Sentence",
+        "de": "Der zusammengesetzte Satz"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

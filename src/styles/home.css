@@ -1,0 +1,153 @@
+/* Home: paper notes pinned over the road, plus page transitions and flying coins. */
+
+.view-home {
+  animation: none;
+}
+
+.home-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(#6fa8d6 0%, #f6dcae 62%, #c9b06f 62%);
+}
+
+/* Shown until the 3D scene is ready, and for good where there is no WebGL. */
+.home-backdrop::before {
+  content: '';
+  position: absolute;
+  inset: 22% 0 38%;
+  background: #7f8aa3;
+  clip-path: polygon(0 100%, 12% 40%, 24% 72%, 42% 8%, 58% 66%, 72% 26%, 86% 62%, 100% 34%, 100% 100%);
+}
+
+.home-backdrop canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.chapter {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.chapter:nth-of-type(even) {
+  justify-content: flex-end;
+}
+
+.chapter-card {
+  max-width: 500px;
+  padding: clamp(20px, 3vw, 34px);
+  border: 3px solid var(--ink);
+  border-radius: var(--r-1);
+  background: var(--bone);
+  color: var(--ink);
+  box-shadow: 10px 10px 0 var(--clay);
+  rotate: -1deg;
+}
+
+.chapter:nth-of-type(even) .chapter-card {
+  rotate: 1.2deg;
+  box-shadow: -10px 10px 0 var(--lapis);
+}
+
+.chapter-card .lead {
+  color: #5b534c;
+}
+
+.chapter-card .eyebrow {
+  color: #a8452a;
+}
+
+.chapter-card .btn-primary {
+  background: #a8452a;
+  border-color: #a8452a;
+  color: #fff;
+}
+
+.chapter-card p:last-child {
+  margin-bottom: 0;
+}
+
+.chapter-hero {
+  min-height: 88vh;
+}
+
+.btn-big {
+  min-height: 56px;
+  padding: 0 34px;
+  font-size: 1.1rem;
+}
+
+.chapter-end {
+  justify-content: center;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .chapter {
+    align-items: flex-end;
+    padding-bottom: 90px;
+  }
+
+  .chapter-card {
+    box-shadow: 6px 6px 0 var(--clay);
+  }
+}
+
+/* ---------- page transitions ---------- */
+.xurjun {
+  view-transition-name: xurjun;
+}
+
+.compass {
+  view-transition-name: compass;
+}
+
+.settings-corner {
+  view-transition-name: corner;
+}
+
+@supports (view-transition-name: a) {
+  .view {
+    animation: none;
+  }
+}
+
+@keyframes page-out {
+  to {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
+
+::view-transition-old(root) {
+  animation: page-out 0.2s var(--ease) both;
+}
+
+::view-transition-new(root) {
+  animation: page-in 0.32s var(--ease) both;
+}
+
+/* ---------- flying coins ---------- */
+.coin-fly {
+  position: fixed;
+  z-index: 70;
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: var(--saffron);
+  pointer-events: none;
+}

@@ -1,0 +1,1000 @@
+{
+  "id": "uzt.qad.states",
+  "title": { "ru": "Древние государства", "uz": "Qadimgi davlatlar" },
+  "grade": 6,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Как читать даты",
+        "uz": "Sanalarni qanday oʻqish kerak"
+      },
+      {
+        "type": "p",
+        "ru": "В этой теме мы пройдём почти тысячу лет истории нашего края: от Бактрии, Согдианы и Хорезма до Кушанского государства и Великого шёлкового пути.",
+        "uz": "Bu mavzuda biz oʻlkamizning qariyb ming yillik tarixini oʻrganamiz: Baqtriya, Soʻgʻdiyona va Xorazmdan Kushon davlati va Buyuk Ipak yoʻligacha."
+      },
+      {
+        "type": "note",
+        "ru": "Даты этой эпохи приблизительные. Письменных источников мало, их часто писали чужеземцы, и авторы нередко расходятся между собой. Поэтому мы обычно называем век, а точные годы даём только для надёжно установленных событий. Если в другой книге дата немного отличается, это не всегда ошибка.",
+        "uz": "Bu davr sanalari taxminiy. Yozma manbalar kam, ularni koʻpincha begona xalqlar vakillari yozgan, mualliflar esa tez-tez bir-biriga zid fikr bildiradi. Shuning uchun biz odatda asrni aytamiz, aniq yilni esa faqat ishonchli aniqlangan voqealar uchun beramiz. Boshqa kitobda sana biroz farq qilsa, bu har doim ham xato emas."
+      },
+      {
+        "type": "p",
+        "ru": "Годы до нашей эры считаются в обратную сторону: чем больше число, тем раньше событие. 530 г. до н. э. был раньше 330 г. до н. э., а между ними прошло 200 лет. Годы нашей эры считаются обычным порядком.",
+        "uz": "Miloddan avvalgi yillar teskari tartibda sanaladi: son qancha katta boʻlsa, voqea shuncha erta sodir boʻlgan. Miloddan avvalgi 530-yil miloddan avvalgi 330-yildan oldin kelgan, ular orasida 200 yil oʻtgan. Milodiy yillar esa odatdagi tartibda sanaladi."
+      },
+      {
+        "type": "h2",
+        "ru": "Бактрия, Согдиана и Хорезм",
+        "uz": "Baqtriya, Soʻgʻdiyona va Xorazm"
+      },
+      {
+        "type": "p",
+        "ru": "Бактрия лежала по обоим берегам верхнего течения Амударьи, между Гиссарским хребтом и Гиндукушем. Сегодня это юг Узбекистана (Сурхандарья), юг Таджикистана и север Афганистана. Её главным городом была Бактра, ныне Балх в Афганистане. Согдиана занимала земли между Амударьёй и Сырдарьёй, прежде всего долины Зарафшана и Кашкадарьи. Её главный город Мараканда — это древний Самарканд, его остатки известны как городище Афрасиаб. Хорезм находился в низовьях Амударьи, к югу от Аральского моря: сегодня это Хорезмская область, Каракалпакстан и север Туркменистана.",
+        "uz": "Baqtriya Amudaryoning yuqori oqimida, daryoning ikki sohilida, Hisor tizmasi bilan Hindikush oraligʻida joylashgan edi. Bugun bu Oʻzbekiston janubi (Surxondaryo), Tojikiston janubi va Afgʻoniston shimolidir. Uning bosh shahri Baqtra boʻlgan, hozir bu Afgʻonistondagi Balx shahri. Soʻgʻdiyona Amudaryo va Sirdaryo oraligʻidagi yerlarni, avvalo Zarafshon va Qashqadaryo vodiylarini egallagan. Uning bosh shahri Marakanda — qadimgi Samarqand, qoldiqlari Afrosiyob shahar xarobasi nomi bilan maʼlum. Xorazm Amudaryoning quyi oqimida, Orol dengizidan janubda joylashgan: bugun bu Xorazm viloyati, Qoraqalpogʻiston va Turkmaniston shimoli."
+      },
+      {
+        "type": "p",
+        "ru": "Жизнь здесь зависела от воды: люди рыли каналы, выращивали зерно и виноград, а рядом кочевали скотоводы — саки и массагеты. Учёные спорят, были ли эти области настоящими государствами до прихода персов, поэтому осторожно говорят о ранних государственных объединениях.",
+        "uz": "Bu yerda hayot suvga bogʻliq edi: odamlar kanallar qazigan, gʻalla va uzum yetishtirgan, yaqin atrofda esa chorvador koʻchmanchilar — saklar va massagetlar yashagan. Bu oʻlkalar forslar kelishidan oldin haqiqiy davlat boʻlganmi, degan masalada olimlar bahslashadi, shuning uchun ehtiyotkorlik bilan ilk davlat birlashmalari deyiladi."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\"><g fill-opacity=\"0.24\"><ellipse cx=\"150\" cy=\"182\" rx=\"52\" ry=\"38\" fill=\"var(--saffron)\"/><ellipse cx=\"330\" cy=\"258\" rx=\"88\" ry=\"38\" fill=\"var(--clay)\"/><ellipse cx=\"395\" cy=\"337\" rx=\"74\" ry=\"42\" fill=\"var(--turquoise)\"/><ellipse cx=\"432\" cy=\"165\" rx=\"62\" ry=\"46\" fill=\"var(--saffron)\"/><ellipse cx=\"515\" cy=\"214\" rx=\"60\" ry=\"30\" fill=\"var(--turquoise)\"/></g><ellipse cx=\"140\" cy=\"68\" rx=\"56\" ry=\"52\" fill=\"var(--lapis)\" fill-opacity=\"0.4\"/><g fill=\"none\" stroke=\"var(--lapis)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke-width=\"3.5\" d=\"M488 320C458 326 436 338 416 337C396 336 350 332 314 314C290 300 276 284 261 271C225 240 195 218 162 191C146 178 132 172 129 158C127 144 127 130 128 116\"/><path stroke-width=\"3.5\" d=\"M565 222C550 216 540 212 528 211C516 211 512 222 502 224C486 227 472 236 459 231C450 227 448 216 439 211C428 206 414 208 406 201C398 192 414 168 416 142C418 120 360 100 323 81C290 66 230 50 183 42\"/><path stroke-width=\"2.5\" d=\"M393 258C385 254 380 254 373 253C355 250 338 240 320 238C306 238 298 244 287 248C280 251 274 256 268 261\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"8 6\" stroke-linecap=\"round\"><path d=\"M625 236C585 238 545 238 515 236C480 238 430 250 373 253C340 258 310 250 287 250C260 262 225 300 201 320C140 335 70 342 15 346\"/><path d=\"M373 253C380 280 384 305 383 333C385 360 392 385 398 408\"/></g><path d=\"M350 402l10-14 10 11 10-14 10 11 10-14 10 11 10-14 10 11 10-14 10 11 10-14 10 11 10-14 10 11 10-14 10 11 10-14 10 11\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><g fill=\"currentColor\"><circle cx=\"373\" cy=\"253\" r=\"4.5\"/><circle cx=\"383\" cy=\"333\" r=\"4.5\"/></g><path d=\"M606 52V22M600 32l6-10 6 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"118\" cy=\"196\" r=\"13\"/><circle cx=\"330\" cy=\"278\" r=\"13\"/><circle cx=\"345\" cy=\"352\" r=\"13\"/><circle cx=\"462\" cy=\"160\" r=\"13\"/><circle cx=\"515\" cy=\"197\" r=\"13\"/></g><g fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"118\" y=\"202\">1</text><text x=\"330\" y=\"284\">2</text><text x=\"345\" y=\"358\">3</text><text x=\"462\" y=\"166\">4</text><text x=\"515\" y=\"203\">5</text></g><g fill=\"currentColor\" font-size=\"15\" font-style=\"italic\" text-anchor=\"middle\"><text x=\"140\" y=\"74\">A</text><text x=\"222\" y=\"222\">B</text><text x=\"395\" y=\"100\">C</text><text x=\"300\" y=\"232\">D</text><text x=\"392\" y=\"241\">E</text><text x=\"396\" y=\"326\">F</text><text x=\"542\" y=\"382\">G</text></g></svg>",
+        "alt": {
+          "ru": "Схематическая карта Средней Азии, север вверху. На северо-западе Аральское море, в него впадают две реки: с юга Амударья, с востока Сырдарья. Между ними течёт Зарафшан. Цифрами отмечены: 1 Хорезм у низовьев Амударьи, 2 Согдиана в долине Зарафшана, 3 Бактрия у верхнего течения Амударьи, 4 Канг у среднего течения Сырдарьи, 5 Даван в Ферганской долине. Пунктир показывает Великий шёлковый путь с востока через Фергану и Самарканд на запад и ветвь на юг через Термез.",
+          "uz": "Oʻrta Osiyoning sxematik xaritasi, shimol yuqorida. Shimoli-gʻarbda Orol dengizi, unga ikki daryo quyiladi: janubdan Amudaryo, sharqdan Sirdaryo. Ular orasida Zarafshon oqadi. Raqamlar bilan belgilangan: 1 Amudaryoning quyi oqimidagi Xorazm, 2 Zarafshon vodiysidagi Soʻgʻdiyona, 3 Amudaryoning yuqori oqimidagi Baqtriya, 4 Sirdaryoning oʻrta oqimidagi Qangʻ, 5 Fargʻona vodiysidagi Davan. Punktir chiziq sharqdan Fargʻona va Samarqand orqali gʻarbga ketgan Buyuk Ipak yoʻlini hamda Termiz orqali janubga ketgan tarmoqni koʻrsatadi."
+        }
+      },
+      {
+        "type": "note",
+        "ru": "К схеме. Цифры: 1 — Хорезм, 2 — Согдиана, 3 — Бактрия (здесь возникло Кушанское государство), 4 — Канг, 5 — Даван. Буквы: A — Аральское море, B — Амударья, C — Сырдарья, D — Зарафшан, E — Самарканд, F — Термез, G — Гиндукуш. Пунктир — Великий шёлковый путь и его ветвь на юг. Схема упрощённая, границы условные.",
+        "uz": "Sxemaga izoh. Raqamlar: 1 — Xorazm, 2 — Soʻgʻdiyona, 3 — Baqtriya (Kushon davlati shu yerda vujudga kelgan), 4 — Qangʻ, 5 — Davan. Harflar: A — Orol dengizi, B — Amudaryo, C — Sirdaryo, D — Zarafshon, E — Samarqand, F — Termiz, G — Hindikush. Punktir chiziq — Buyuk Ipak yoʻli va uning janubiy tarmogʻi. Sxema soddalashtirilgan, chegaralar shartli."
+      },
+      {
+        "type": "h2",
+        "ru": "Авеста",
+        "uz": "«Avesto»"
+      },
+      {
+        "type": "p",
+        "ru": "Авеста — священная книга зороастризма, религии, названной по имени пророка Заратуштры. Это не одна книга, а собрание текстов, которое складывалось веками. Его древнейшая часть — гаты, гимны, которые приписывают самому Заратуштре. Где и когда он жил, точно неизвестно: чаще всего называют Среднюю Азию или соседние земли, а датировки расходятся от середины II тысячелетия до VI в. до н. э.; многие современные учёные склоняются к времени около 1000 г. до н. э. Зороастрийцы почитают Ахура-Мазду как верховного бога, особо чтят огонь и учат, что в мире идёт борьба добра со злом.",
+        "uz": "«Avesto» — zardushtiylikning muqaddas kitobi, bu din Zardusht paygʻambar nomi bilan atalgan. U bitta kitob emas, balki asrlar davomida shakllangan matnlar toʻplamidir. Uning eng qadimgi qismi — Zardushtning oʻziga nisbat beriladigan madhiyalar, gatlar. Zardusht qayerda va qachon yashagani aniq maʼlum emas: koʻpincha Oʻrta Osiyo yoki qoʻshni yerlar aytiladi, sanalar esa miloddan avvalgi II ming yillik oʻrtalaridan VI asrgacha farq qiladi; koʻplab hozirgi olimlar taxminan miloddan avvalgi 1000-yilni maʼqul koʻradi. Zardushtiylar Ahura Mazdani oliy xudo deb biladi, olovni alohida ulugʻlaydi va dunyoda ezgulik bilan yovuzlik kurashi boradi, deb oʻrgatadi."
+      },
+      {
+        "type": "p",
+        "ru": "Для историка Авеста — важный источник. В ней упомянуты Согд, Бактрия, Мерв и Хорезм, описаны быт земледельцев и скотоводов, законы и обычаи. Но тексты долго передавались устно, а сборник был составлен гораздо позже, при Сасанидах (III–VII вв. н. э.), и большая его часть утрачена.",
+        "uz": "Tarixchi uchun «Avesto» muhim manba hisoblanadi. Unda Soʻgʻd, Baqtriya, Marv va Xorazm tilga olinadi, dehqon va chorvadorlar turmushi, qonun va urf-odatlar tasvirlanadi. Ammo matnlar uzoq vaqt ogʻzaki uzatilgan, toʻplam esa ancha keyin, Sosoniylar davrida (milodiy III–VII asrlar) tuzilgan va uning katta qismi yoʻqolgan."
+      },
+      {
+        "type": "h2",
+        "ru": "Власть Ахеменидов",
+        "uz": "Ahamoniylar hukmronligi"
+      },
+      {
+        "type": "p",
+        "ru": "В VI в. до н. э. персидская держава Ахеменидов, основанная Киром II, распространила власть на Среднюю Азию. По рассказу греческого историка Геродота, Кир погиб в 530 г. до н. э. в войне с массагетами, которых вела царица Томирис. Год гибели надёжен, а подробности спорны. Около 520 г. до н. э. Дарий I приказал высечь на скале Бехистунскую надпись: Бактрия, Согдиана и Хорезм названы там среди его земель.",
+        "uz": "Miloddan avvalgi VI asrda Kir II asos solgan forslarning Ahamoniylar davlati oʻz hukmronligini Oʻrta Osiyoga yoydi. Yunon tarixchisi Gerodot hikoyasiga koʻra, Kir miloddan avvalgi 530-yilda malika Toʻmaris boshchiligidagi massagetlar bilan urushda halok boʻlgan. Halok boʻlgan yili ishonchli, tafsilotlari esa bahsli. Taxminan miloddan avvalgi 520-yilda Doro I qoyaga Behistun yozuvini oʻydirgan: unda Baqtriya, Soʻgʻdiyona va Xorazm uning yerlari qatorida tilga olingan."
+      },
+      {
+        "type": "p",
+        "ru": "Держава делилась на сатрапии — области под управлением наместника-сатрапа. Жители платили подати и давали воинов. В надписи о дворце в Сузах Дарий сообщает, что золото везли из Бактрии и Лидии, лазурит и сердолик — из Согдианы, бирюзу — из Хорезма. К IV в. до н. э. Хорезм вышел из-под власти персов.",
+        "uz": "Davlat satrapliklarga boʻlingan: bu viloyatlarni noib-satrap boshqargan. Aholi soliq toʻlagan va askar bergan. Suzadagi saroy haqidagi yozuvida Doro oltin Baqtriya va Lidiyadan, lojuvard va aqiq Soʻgʻdiyonadan, feruza Xorazmdan keltirilganini aytadi. Miloddan avvalgi IV asrga kelib Xorazm forslar hokimiyatidan chiqib ketdi."
+      },
+      {
+        "type": "h2",
+        "ru": "Поход Александра и сопротивление Спитамена",
+        "uz": "Aleksandr yurishi va Spitamen qarshiligi"
+      },
+      {
+        "type": "p",
+        "ru": "В 331 г. до н. э. Александр Македонский разбил Дария III при Гавгамелах, а в 330 г. до н. э. Дарий был убит своими приближёнными. Среди них был Бесс, сатрап Бактрии, который объявил себя царём. В 329 г. до н. э. Александр перешёл Гиндукуш и Амударью. Согдийский вельможа Спитамен и его союзники выдали ему Бесса. Македонцы заняли Мараканду и вышли к Сырдарье, где основали город Александрию Эсхату, то есть Крайнюю, на месте нынешнего Худжанда или рядом с ним.",
+        "uz": "Miloddan avvalgi 331-yilda Aleksandr Makedonskiy Gavgamela yonida Doro III ni tor-mor keltirdi, miloddan avvalgi 330-yilda esa Doroni oʻz yaqinlari oʻldirdi. Ular orasida oʻzini podsho deb eʼlon qilgan Baqtriya satrapi Bess ham bor edi. Miloddan avvalgi 329-yilda Aleksandr Hindikush va Amudaryodan oʻtdi. Soʻgʻd zodagoni Spitamen va uning ittifoqchilari Bessni unga tutib berdi. Makedonlar Marakandani egalladi va Sirdaryoga yetib borib, hozirgi Xoʻjand oʻrnida yoki uning yaqinida Aleksandriya Esxata, yaʼni Eng chekka Aleksandriya shahriga asos soldi."
+      },
+      {
+        "type": "p",
+        "ru": "Но в том же году Согдиана восстала, и во главе сопротивления встал Спитамен. Он осадил македонский гарнизон в Мараканде, а на реке Политимет (Зарафшан) уничтожил посланный отряд. Вместе с кочевниками он внезапно нападал и уходил в степь, и Александру пришлось воевать здесь около двух лет. В конце 328 г. до н. э. македонцы разбили Спитамена, а союзники убили его и прислали голову Александру; античные авторы рассказывают об этом по-разному.",
+        "uz": "Biroq oʻsha yili Soʻgʻdiyona qoʻzgʻolon koʻtardi va qarshilikka Spitamen boshchilik qildi. U Marakandadagi makedon garnizonini qamal qildi, Politimet (Zarafshon) daryosi boʻyida esa yuborilgan qoʻshinni qirib tashladi. Koʻchmanchilar bilan birga u kutilmaganda hujum qilib, choʻlga chekinardi, Aleksandr bu yerda qariyb ikki yil urushishga majbur boʻldi. Miloddan avvalgi 328-yil oxirida makedonlar Spitamenni magʻlub etdi, ittifoqchilari esa uni oʻldirib, boshini Aleksandrga yubordi; qadimgi mualliflar bu haqda turlicha hikoya qiladi."
+      },
+      {
+        "type": "p",
+        "ru": "В 327 г. до н. э. Александр женился на Роксане, дочери местного вельможи Оксиарта, и ушёл в Индию. Хорезм он не завоёвывал: царь Фарасман сам приехал к нему договариваться. После смерти Александра (323 г. до н. э.) на юге региона правили Селевкиды, а примерно с середины III в. до н. э. — Греко-Бактрийское царство.",
+        "uz": "Miloddan avvalgi 327-yilda Aleksandr mahalliy zodagon Oksiartning qizi Roksanaga uylandi va Hindistonga ketdi. Xorazmni u bosib olmagan: podsho Farasman oʻzi uning huzuriga kelib, muzokara olib borgan. Aleksandr vafotidan soʻng (miloddan avvalgi 323-yil) mintaqaning janubida Salavkiylar, taxminan miloddan avvalgi III asr oʻrtalaridan esa Yunon-Baqtriya podsholigi hukmronlik qildi."
+      },
+      {
+        "type": "h2",
+        "ru": "Канг и Даван",
+        "uz": "Qangʻ va Davan"
+      },
+      {
+        "type": "p",
+        "ru": "О северных соседях мы знаем в основном из китайских источников. Канг лежал в среднем течении Сырдарьи, с ним связывают и Ташкентский оазис. Посетивший его во II в. до н. э. китайский посол описал небольшое владение кочевников, зависевшее от соседей. Позже Канг заметно усилился и влиял на Фергану и Согд. Когда он возник и когда исчез, учёные спорят.",
+        "uz": "Shimoliy qoʻshnilar haqida asosan xitoy manbalaridan bilamiz. Qangʻ Sirdaryoning oʻrta oqimida joylashgan edi, Toshkent vohasi ham u bilan bogʻlanadi. Miloddan avvalgi II asrda bu yerga kelgan xitoy elchisi qoʻshnilarga qaram boʻlgan koʻchmanchilarning kichik mulkini tasvirlagan. Keyinchalik Qangʻ ancha kuchaydi va Fargʻona hamda Soʻgʻdga taʼsir oʻtkazdi. Uning qachon paydo boʻlgani va qachon yoʻqolgani haqida olimlar bahslashadi."
+      },
+      {
+        "type": "p",
+        "ru": "Даван — китайское название государства в Ферганской долине. Источники говорят о десятках городов и крепостей, о земледелии, вине и прекрасных конях. Главным городом чаще называют Эрши, хотя в китайской «Истории Хань» столицей назван Гуйшань; где стояли эти города, спорят. В конце II в. до н. э. (около 104–101 гг.) китайский император У-ди потребовал этих коней и получил отказ. Войско Ли Гуанли осадило город, и даванцы отдали коней.",
+        "uz": "Davan — Fargʻona vodiysidagi davlatning xitoycha nomi. Manbalarda oʻnlab shahar va qalʼalar, dehqonchilik, sharob va ajoyib otlar haqida aytiladi. Bosh shahar koʻpincha Ershi deb ataladi, ammo Xitoyning «Xan tarixi» asarida poytaxt Guyshan deb koʻrsatilgan; bu shaharlar qayerda boʻlgani bahsli. Miloddan avvalgi II asr oxirida (taxminan 104–101-yillar) Xitoy imperatori U-di bu otlarni talab qildi va rad javobini oldi. Li Guanli qoʻshini shaharni qamal qildi, davanliklar esa otlarni berishga majbur boʻldi."
+      },
+      {
+        "type": "h2",
+        "ru": "Кушанское государство",
+        "uz": "Kushon davlati"
+      },
+      {
+        "type": "p",
+        "ru": "Во II в. до н. э. кочевые юэчжи пришли в Бактрию. В I в. н. э. один из их родов, кушаны, во главе с Кужулой Кадфизом объединил соседние владения. При Канишке, правившем примерно во II в. н. э. (точные годы спорны, в старых книгах встречается более ранняя дата), государство достигло расцвета: оно простиралось от юга Средней Азии через Афганистан и Пакистан до Северной Индии.",
+        "uz": "Miloddan avvalgi II asrda koʻchmanchi yuechjilar Baqtriyaga kirib keldi. Milodiy I asrda ularning urugʻlaridan biri — kushonlar Kujula Kadfiz boshchiligida qoʻshni mulklarni birlashtirdi. Taxminan milodiy II asrda hukmronlik qilgan Kanishka davrida (aniq yillar bahsli, eski kitoblarda oldinroq sana ham uchraydi) davlat gullab-yashnadi: u Oʻrta Osiyo janubidan Afgʻoniston va Pokiston orqali Shimoliy Hindistongacha choʻzilgan."
+      },
+      {
+        "type": "p",
+        "ru": "Кушаны чеканили золотые монеты и писали на бактрийском языке греческими буквами. На юге Узбекистана расцвёл буддизм: под Термезом сохранились монастыри Кара-тепе и Фаяз-тепе, а в Дальверзин-тепе нашли клад золотых изделий. В III в. н. э. государство ослабло под ударами Сасанидов.",
+        "uz": "Kushonlar oltin tangalar zarb etgan va baqtriya tilida yunon harflari bilan yozgan. Oʻzbekiston janubida buddaviylik keng tarqaldi: Termiz yaqinida Qoratepa va Fayoztepa monastirlari saqlanib qolgan, Dalvarzintepada esa oltin buyumlar xazinasi topilgan. Milodiy III asrda davlat Sosoniylar zarbalari ostida zaiflashdi."
+      },
+      {
+        "type": "h2",
+        "ru": "Великий шёлковый путь",
+        "uz": "Buyuk Ipak yoʻli"
+      },
+      {
+        "type": "p",
+        "ru": "Великий шёлковый путь — не одна дорога, а сеть караванных путей между Китаем и Средиземноморьем. Название появилось только в XIX в., его обычно связывают с немецким географом Фердинандом фон Рихтгофеном. Регулярные связи открыл китайский посол Чжан Цянь. Около 138 г. до н. э. его послали искать союзников против хунну. Он попал в плен, бежал, побывал в Даване, Канге, у юэчжи и в Бактрии и вернулся примерно через 13 лет.",
+        "uz": "Buyuk Ipak yoʻli bitta yoʻl emas, balki Xitoy bilan Oʻrta yer dengizi oʻlkalari orasidagi karvon yoʻllari tarmogʻidir. Bu nom faqat XIX asrda paydo boʻlgan va odatda nemis geografi Ferdinand fon Rixtgofen bilan bogʻlanadi. Muntazam aloqalarni xitoy elchisi Chjan Szyan boshlab bergan. Taxminan miloddan avvalgi 138-yilda u xunnlarga qarshi ittifoqchilar izlash uchun yuborilgan. U asirga tushgan, qochib chiqqan, Davan, Qangʻ, yuechjilar va Baqtriyada boʻlgan hamda taxminan 13 yildan keyin qaytgan."
+      },
+      {
+        "type": "p",
+        "ru": "Дорога шла из Китая в Фергану, затем через Самарканд и Бухару к Мерву и дальше на запад; ветвь вела через Бактрию (Термез, Балх) в Индию. Из Китая везли шёлк, в Китай — коней, стекло, пряности. По этим путям двигались и идеи: буддизм пришёл в Китай через Среднюю Азию. Позже согдийские купцы заняли на этом пути ведущее место.",
+        "uz": "Yoʻl Xitoydan Fargʻonaga, soʻng Samarqand va Buxoro orqali Marvga va undan gʻarbga ketgan; bir tarmogʻi Baqtriya (Termiz, Balx) orqali Hindistonga olib borgan. Xitoydan ipak olib ketilgan, Xitoyga esa otlar, shisha va ziravorlar keltirilgan. Bu yoʻllar orqali gʻoyalar ham tarqalgan: buddaviylik Xitoyga Oʻrta Osiyo orqali kirib borgan. Keyinroq soʻgʻd savdogarlari bu yoʻlda yetakchi oʻringa chiqqan."
+      },
+      {
+        "type": "example",
+        "ru": "Как решать задачу по описанию. Описание: её главный город сегодня называется Балх, сатрапом здесь был Бесс. Шаг 1. Находим место: Балх лежит на севере Афганистана, к югу от Амударьи, значит, это Бактрия. Шаг 2. Проверяем второй признак: Бесс был сатрапом Бактрии. Признаки совпали. Ответ: Бактрия.",
+        "uz": "Tavsif boʻyicha masalani qanday yechish kerak. Tavsif: uning bosh shahri bugun Balx deb ataladi, bu yerda Bess satrap boʻlgan. 1-qadam. Joyni aniqlaymiz: Balx Afgʻoniston shimolida, Amudaryodan janubda joylashgan, demak, bu Baqtriya. 2-qadam. Ikkinchi belgini tekshiramiz: Bess Baqtriya satrapi edi. Belgilar mos keldi. Javob: Baqtriya."
+      },
+      {
+        "type": "note",
+        "ru": "Опорная цепочка для заданий на порядок. VI в. до н. э.: Ахемениды приходят в Среднюю Азию. 530 г. до н. э.: гибель Кира II. Около 520 г. до н. э.: Бехистунская надпись. 331–330 гг. до н. э.: падение державы Ахеменидов. 329–327 гг. до н. э.: Александр в Средней Азии, восстание Спитамена. Середина III в. до н. э.: Греко-Бактрийское царство. II в. до н. э.: поездка Чжан Цяня, сведения о Даване и Канге. I–III вв. н. э.: Кушанское государство.",
+        "uz": "Tartibga oid topshiriqlar uchun tayanch zanjir. Miloddan avvalgi VI asr: Ahamoniylar Oʻrta Osiyoga keladi. Miloddan avvalgi 530-yil: Kir II halok boʻladi. Taxminan miloddan avvalgi 520-yil: Behistun yozuvi. Miloddan avvalgi 331–330-yillar: Ahamoniylar davlatining qulashi. Miloddan avvalgi 329–327-yillar: Aleksandr Oʻrta Osiyoda, Spitamen qoʻzgʻoloni. Miloddan avvalgi III asr oʻrtalari: Yunon-Baqtriya podsholigi. Miloddan avvalgi II asr: Chjan Szyan safari, Davan va Qangʻ haqidagi maʼlumotlar. Milodiy I–III asrlar: Kushon davlati."
+      }
+    ],
+    "check": [
+      {
+        "id": "uzt.qad.states.check.1",
+        "type": "choice",
+        "q": {
+          "ru": "Какая область находилась в низовьях Амударьи, к югу от Аральского моря?",
+          "uz": "Qaysi oʻlka Amudaryoning quyi oqimida, Orol dengizidan janubda joylashgan edi?"
+        },
+        "options": [
+          { "ru": "Бактрия", "uz": "Baqtriya" },
+          { "ru": "Согдиана", "uz": "Soʻgʻdiyona" },
+          { "ru": "Хорезм", "uz": "Xorazm" },
+          { "ru": "Даван", "uz": "Davan" }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Посмотрите на схему: какая цифра стоит ближе всех к Аралу?",
+          "uz": "Sxemaga qarang: qaysi raqam Orolga eng yaqin turibdi?"
+        },
+        "explain": {
+          "ru": "Хорезм лежал в низовьях Амударьи, к югу от Арала. Бактрия находилась в верхнем течении Амударьи, Согдиана — в долине Зарафшана, а Даван — в Ферганской долине.",
+          "uz": "Xorazm Amudaryoning quyi oqimida, Oroldan janubda joylashgan. Baqtriya Amudaryoning yuqori oqimida, Soʻgʻdiyona Zarafshon vodiysida, Davan esa Fargʻona vodiysida boʻlgan."
+        }
+      },
+      {
+        "id": "uzt.qad.states.check.2",
+        "type": "choice",
+        "q": {
+          "ru": "Что такое Авеста?",
+          "uz": "«Avesto» nima?"
+        },
+        "options": [
+          { "ru": "Священная книга зороастризма", "uz": "Zardushtiylikning muqaddas kitobi" },
+          { "ru": "Надпись Дария I на скале", "uz": "Doro I ning qoyadagi yozuvi" },
+          { "ru": "Китайское описание Давана", "uz": "Davanning xitoycha tavsifi" },
+          { "ru": "Рассказ Геродота о массагетах", "uz": "Gerodotning massagetlar haqidagi hikoyasi" }
+        ],
+        "answer": 0,
+        "hint": {
+          "ru": "Этот текст связан с пророком Заратуштрой.",
+          "uz": "Bu matn Zardusht paygʻambar bilan bogʻliq."
+        },
+        "explain": {
+          "ru": "Авеста — священная книга зороастризма, собрание текстов, древнейшая часть которых — гаты. Надпись на скале — это Бехистунская надпись Дария I, а о Даване и массагетах рассказывают китайские и греческие авторы.",
+          "uz": "«Avesto» — zardushtiylikning muqaddas kitobi, matnlar toʻplami, uning eng qadimgi qismi gatlardir. Qoyadagi yozuv — Doro I ning Behistun yozuvi, Davan va massagetlar haqida esa xitoy va yunon mualliflari hikoya qiladi."
+        }
+      },
+      {
+        "id": "uzt.qad.states.check.3",
+        "type": "choice",
+        "q": {
+          "ru": "Кто возглавил сопротивление в Согдиане против Александра Македонского?",
+          "uz": "Soʻgʻdiyonada Aleksandr Makedonskiyga qarshilikka kim boshchilik qilgan?"
+        },
+        "options": [
+          { "ru": "Бесс", "uz": "Bess" },
+          { "ru": "Дарий III", "uz": "Doro III" },
+          { "ru": "Фарасман", "uz": "Farasman" },
+          { "ru": "Спитамен", "uz": "Spitamen" }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Этот человек сначала выдал Бесса, а потом сам поднял восстание.",
+          "uz": "Bu odam avval Bessni tutib bergan, keyin esa oʻzi qoʻzgʻolon koʻtargan."
+        },
+        "explain": {
+          "ru": "Сопротивление возглавил Спитамен. Бесс был сатрапом Бактрии, и его выдали Александру. Дарий III погиб ещё в 330 г. до н. э., а Фарасман, царь Хорезма, договаривался с Александром.",
+          "uz": "Qarshilikka Spitamen boshchilik qilgan. Bess Baqtriya satrapi boʻlgan va uni Aleksandrga tutib berishgan. Doro III miloddan avvalgi 330-yildayoq halok boʻlgan, Xorazm podshosi Farasman esa Aleksandr bilan muzokara olib borgan."
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "uzt.qad.states.hw.1",
+      "type": "choice",
+      "q": {
+        "ru": "Соотнесите древнюю область с современными землями. 1 — Бактрия, 2 — Согдиана, 3 — Хорезм. A — Хорезмская область и Каракалпакстан, B — Сурхандарья, юг Таджикистана и север Афганистана, C — Самаркандская и Бухарская области.",
+        "uz": "Qadimgi oʻlkani hozirgi hududlar bilan moslang. 1 — Baqtriya, 2 — Soʻgʻdiyona, 3 — Xorazm. A — Xorazm viloyati va Qoraqalpogʻiston, B — Surxondaryo, Tojikiston janubi va Afgʻoniston shimoli, C — Samarqand va Buxoro viloyatlari."
+      },
+      "options": ["1-A, 2-B, 3-C", "1-B, 2-C, 3-A", "1-C, 2-A, 3-B", "1-B, 2-A, 3-C"],
+      "answer": 1,
+      "hint": {
+        "ru": "Начните с Хорезма: название само подсказывает современную область.",
+        "uz": "Xorazmdan boshlang: nomning oʻzi hozirgi viloyatni koʻrsatib turibdi."
+      },
+      "explain": {
+        "ru": "Бактрия лежала на юге (B), Согдиана — вокруг Самарканда и Бухары (C), Хорезм — в низовьях Амударьи (A). Верный ответ: 1-B, 2-C, 3-A.",
+        "uz": "Baqtriya janubda (B), Soʻgʻdiyona Samarqand va Buxoro atrofida (C), Xorazm Amudaryoning quyi oqimida (A) joylashgan. Toʻgʻri javob: 1-B, 2-C, 3-A."
+      }
+    },
+    {
+      "id": "uzt.qad.states.hw.2",
+      "type": "multi",
+      "q": {
+        "ru": "Какие земли названы в Бехистунской надписи среди владений Дария I? Выберите все верные варианты.",
+        "uz": "Behistun yozuvida qaysi yerlar Doro I mulklari qatorida tilga olingan? Barcha toʻgʻri javoblarni tanlang."
+      },
+      "options": [
+        { "ru": "Согдиана", "uz": "Soʻgʻdiyona" },
+        { "ru": "Даван", "uz": "Davan" },
+        { "ru": "Бактрия", "uz": "Baqtriya" },
+        { "ru": "Хорезм", "uz": "Xorazm" },
+        { "ru": "Кушанское государство", "uz": "Kushon davlati" }
+      ],
+      "answer": [0, 2, 3],
+      "hint": {
+        "ru": "Надпись создана около 520 г. до н. э. Уберите то, что появилось в источниках намного позже.",
+        "uz": "Yozuv taxminan miloddan avvalgi 520-yilda yaratilgan. Manbalarda ancha keyin paydo boʻlgan narsalarni chiqarib tashlang."
+      },
+      "explain": {
+        "ru": "В надписи названы Бактрия, Согдиана и Хорезм. Даван известен из китайских источников II в. до н. э., а Кушанское государство возникло только в I в. н. э.",
+        "uz": "Yozuvda Baqtriya, Soʻgʻdiyona va Xorazm tilga olingan. Davan miloddan avvalgi II asr xitoy manbalaridan maʼlum, Kushon davlati esa faqat milodiy I asrda vujudga kelgan."
+      }
+    },
+    {
+      "id": "uzt.qad.states.hw.3",
+      "type": "numeric",
+      "q": {
+        "ru": "Кир II погиб в 530 г. до н. э., а Дарий III — в 330 г. до н. э. Сколько лет прошло между этими событиями?",
+        "uz": "Kir II miloddan avvalgi 530-yilda, Doro III esa miloddan avvalgi 330-yilda halok boʻlgan. Bu voqealar orasida necha yil oʻtgan?"
+      },
+      "answer": 200,
+      "unit": { "ru": "лет", "uz": "yil" },
+      "hint": {
+        "ru": "Оба года до нашей эры, поэтому из большего числа вычтите меньшее.",
+        "uz": "Ikkala yil ham miloddan avvalgi, shuning uchun katta sondan kichigini ayiring."
+      },
+      "explain": {
+        "ru": "Оба события произошли до нашей эры, а значит, 530 г. раньше 330 г. Считаем: 530 − 330 = 200 лет.",
+        "uz": "Ikkala voqea ham miloddan avvalgi davrda boʻlgan, demak, 530-yil 330-yildan oldin keladi. Hisoblaymiz: 530 − 330 = 200 yil."
+      }
+    },
+    {
+      "id": "uzt.qad.states.hw.4",
+      "type": "short",
+      "q": {
+        "ru": "Как называется священная книга зороастризма?",
+        "uz": "Zardushtiylikning muqaddas kitobi qanday ataladi?"
+      },
+      "accept": ["Авеста", "Авесто", "Avesto", "Avesta"],
+      "hint": {
+        "ru": "Древнейшая её часть — гаты.",
+        "uz": "Uning eng qadimgi qismi gatlardir."
+      },
+      "explain": {
+        "ru": "Священная книга зороастризма — Авеста, собрание текстов, связанное с пророком Заратуштрой.",
+        "uz": "Zardushtiylikning muqaddas kitobi — «Avesto», Zardusht paygʻambar bilan bogʻliq matnlar toʻplami."
+      }
+    },
+    {
+      "id": "uzt.qad.states.hw.5",
+      "type": "order",
+      "q": {
+        "ru": "Расположите события в хронологическом порядке, от самого раннего к самому позднему.",
+        "uz": "Voqealarni xronologik tartibda, eng ertasidan eng kechkisiga qarab joylashtiring."
+      },
+      "items": [
+        { "ru": "Поездка Чжан Цяня на запад", "uz": "Chjan Szyanning gʻarbga safari" },
+        { "ru": "Поход Александра в Среднюю Азию", "uz": "Aleksandrning Oʻrta Osiyoga yurishi" },
+        { "ru": "Расцвет кушанов при Канишке", "uz": "Kanishka davrida kushonlarning gullab-yashnashi" },
+        { "ru": "Гибель Кира II", "uz": "Kir II ning halok boʻlishi" },
+        { "ru": "Появление Греко-Бактрийского царства", "uz": "Yunon-Baqtriya podsholigining paydo boʻlishi" }
+      ],
+      "answer": [3, 1, 4, 0, 2],
+      "hint": {
+        "ru": "Вспомните опорную цепочку в конце теории: персы, греки, Китай, кушаны.",
+        "uz": "Nazariya oxiridagi tayanch zanjirni eslang: forslar, yunonlar, Xitoy, kushonlar."
+      },
+      "explain": {
+        "ru": "Гибель Кира II — 530 г. до н. э. Поход Александра — 329–327 гг. до н. э. Греко-Бактрийское царство появилось около середины III в. до н. э. Чжан Цянь отправился на запад около 138 г. до н. э. Расцвет кушанов при Канишке относится примерно ко II в. н. э.",
+        "uz": "Kir II ning halok boʻlishi — miloddan avvalgi 530-yil. Aleksandr yurishi — miloddan avvalgi 329–327-yillar. Yunon-Baqtriya podsholigi taxminan miloddan avvalgi III asr oʻrtalarida paydo boʻlgan. Chjan Szyan taxminan miloddan avvalgi 138-yilda gʻarbga yoʻlga chiqqan. Kanishka davridagi gullab-yashnash taxminan milodiy II asrga toʻgʻri keladi."
+      }
+    },
+    {
+      "id": "uzt.qad.states.hw.6",
+      "type": "short",
+      "q": {
+        "ru": "Как сегодня называется город, который греки называли Маракандой?",
+        "uz": "Yunonlar Marakanda deb atagan shahar bugun qanday ataladi?"
+      },
+      "accept": ["Самарканд", "Самарқанд", "Samarqand", "Samarkand"],
+      "hint": {
+        "ru": "Его древние остатки известны как городище Афрасиаб.",
+        "uz": "Uning qadimgi qoldiqlari Afrosiyob shahar xarobasi nomi bilan maʼlum."
+      },
+      "explain": {
+        "ru": "Мараканда — это древний Самарканд, главный город Согдианы. Его остатки изучают на городище Афрасиаб.",
+        "uz": "Marakanda — qadimgi Samarqand, Soʻgʻdiyonaning bosh shahri. Uning qoldiqlari Afrosiyob shahar xarobasida oʻrganiladi."
+      }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "uzt.qad.states.ol-m.1",
+        "type": "choice",
+        "q": {
+          "ru": "Соотнесите области с их положением. 1 — Бактрия, 2 — Согдиана, 3 — Хорезм. A — низовья Амударьи, к югу от Аральского моря; B — долины Зарафшана и Кашкадарьи; C — верхнее течение Амударьи, между Гиссарским хребтом и Гиндукушем.",
+          "uz": "Oʻlkalarni joylashuvi bilan moslang. 1 — Baqtriya, 2 — Soʻgʻdiyona, 3 — Xorazm. A — Amudaryoning quyi oqimi, Orol dengizidan janubda; B — Zarafshon va Qashqadaryo vodiylari; C — Amudaryoning yuqori oqimi, Hisor tizmasi bilan Hindikush oraligʻi."
+        },
+        "options": ["1-A, 2-B, 3-C", "1-B, 2-C, 3-A", "1-C, 2-A, 3-B", "1-C, 2-B, 3-A"],
+        "answer": 3,
+        "hint": {
+          "ru": "Найдите на схеме цифры 1, 2 и 3 и посмотрите, у какой реки стоит каждая.",
+          "uz": "Sxemada 1, 2 va 3 raqamlarini toping va har biri qaysi daryo yonida turganiga qarang."
+        },
+        "explain": {
+          "ru": "Шаг 1. Бактрия лежала между Гиссарским хребтом и Гиндукушем, в верхнем течении Амударьи: 1-C. Шаг 2. Сердце Согдианы — долины Зарафшана и Кашкадарьи: 2-B. Шаг 3. Хорезм находился в низовьях Амударьи, у Арала: 3-A. Ответ: 1-C, 2-B, 3-A.",
+          "uz": "1-qadam. Baqtriya Hisor tizmasi bilan Hindikush oraligʻida, Amudaryoning yuqori oqimida joylashgan: 1-C. 2-qadam. Soʻgʻdiyonaning markazi — Zarafshon va Qashqadaryo vodiylari: 2-B. 3-qadam. Xorazm Amudaryoning quyi oqimida, Orol yaqinida boʻlgan: 3-A. Javob: 1-C, 2-B, 3-A."
+        }
+      },
+      {
+        "id": "uzt.qad.states.ol-m.2",
+        "type": "order",
+        "q": {
+          "ru": "Расположите события в хронологическом порядке, от самого раннего к самому позднему.",
+          "uz": "Voqealarni xronologik tartibda, eng ertasidan eng kechkisiga qarab joylashtiring."
+        },
+        "items": [
+          { "ru": "Основание Александрии Эсхаты на Сырдарье", "uz": "Sirdaryo boʻyida Aleksandriya Esxataning barpo etilishi" },
+          { "ru": "Гибель Кира II", "uz": "Kir II ning halok boʻlishi" },
+          { "ru": "Гибель Дария III", "uz": "Doro III ning halok boʻlishi" },
+          { "ru": "Создание Бехистунской надписи", "uz": "Behistun yozuvining yaratilishi" }
+        ],
+        "answer": [1, 3, 2, 0],
+        "hint": {
+          "ru": "Выпишите год каждого события. До нашей эры большее число означает более раннее время.",
+          "uz": "Har bir voqeaning yilini yozib oling. Miloddan avvalgi davrda katta son erta vaqtni bildiradi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Выпишем даты: гибель Кира II — 530 г. до н. э.; Бехистунская надпись — около 520 г. до н. э.; гибель Дария III — 330 г. до н. э.; Александрия Эсхата — 329 г. до н. э. Шаг 2. До нашей эры чем больше число, тем раньше событие. Шаг 3. Порядок: Кир II, Бехистунская надпись, Дарий III, Александрия Эсхата.",
+          "uz": "1-qadam. Sanalarni yozamiz: Kir II ning halok boʻlishi — miloddan avvalgi 530-yil; Behistun yozuvi — taxminan miloddan avvalgi 520-yil; Doro III ning halok boʻlishi — miloddan avvalgi 330-yil; Aleksandriya Esxata — miloddan avvalgi 329-yil. 2-qadam. Miloddan avvalgi davrda son qancha katta boʻlsa, voqea shuncha erta boʻlgan. 3-qadam. Tartib: Kir II, Behistun yozuvi, Doro III, Aleksandriya Esxata."
+        }
+      },
+      {
+        "id": "uzt.qad.states.ol-m.3",
+        "type": "choice",
+        "q": {
+          "ru": "Определите государство по описанию: лежало в Ферганской долине, имело десятки городов и крепостей; китайцы ценили его коней и в конце II в. до н. э. послали туда войско.",
+          "uz": "Tavsif boʻyicha davlatni aniqlang: Fargʻona vodiysida joylashgan, oʻnlab shahar va qalʼalarga ega boʻlgan; xitoyliklar uning otlarini qadrlagan va miloddan avvalgi II asr oxirida u yerga qoʻshin yuborgan."
+        },
+        "options": [
+          { "ru": "Канг", "uz": "Qangʻ" },
+          { "ru": "Даван", "uz": "Davan" },
+          { "ru": "Хорезм", "uz": "Xorazm" },
+          { "ru": "Согдиана", "uz": "Soʻgʻdiyona" }
+        ],
+        "answer": 1,
+        "hint": {
+          "ru": "Это название дошло до нас из китайских источников.",
+          "uz": "Bu nom bizga xitoy manbalaridan yetib kelgan."
+        },
+        "explain": {
+          "ru": "Шаг 1. Место: Ферганская долина — это цифра 5 на схеме. Шаг 2. Китайцы называли здешнее государство Даваном. Шаг 3. Война за коней при Ли Гуанли тоже велась с Даваном. Канг лежал на средней Сырдарье, Хорезм — в низовьях Амударьи, Согдиана — в долине Зарафшана. Ответ: Даван.",
+          "uz": "1-qadam. Joy: Fargʻona vodiysi — sxemadagi 5 raqami. 2-qadam. Xitoyliklar bu yerdagi davlatni Davan deb atagan. 3-qadam. Li Guanli davridagi otlar uchun urush ham Davan bilan boʻlgan. Qangʻ Sirdaryoning oʻrta oqimida, Xorazm Amudaryoning quyi oqimida, Soʻgʻdiyona Zarafshon vodiysida joylashgan. Javob: Davan."
+        }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "uzt.qad.states.ol-t.1",
+        "type": "order",
+        "q": {
+          "ru": "Расположите события похода Александра в хронологическом порядке.",
+          "uz": "Aleksandr yurishi voqealarini xronologik tartibda joylashtiring."
+        },
+        "items": [
+          { "ru": "Спитамен осаждает македонцев в Мараканде", "uz": "Spitamen Marakandada makedonlarni qamal qiladi" },
+          { "ru": "Александр уходит в Индию", "uz": "Aleksandr Hindistonga ketadi" },
+          { "ru": "Битва при Гавгамелах", "uz": "Gavgamela jangi" },
+          { "ru": "Гибель Спитамена", "uz": "Spitamenning halok boʻlishi" },
+          { "ru": "Спитамен и его союзники выдают Бесса", "uz": "Spitamen va ittifoqchilari Bessni tutib beradi" }
+        ],
+        "answer": [2, 4, 0, 3, 1],
+        "hint": {
+          "ru": "Подумайте, мог ли Спитамен выдать Бесса Александру уже после того, как начал с ним воевать.",
+          "uz": "Oʻylab koʻring: Spitamen Aleksandr bilan urushni boshlaganidan keyin unga Bessni tutib bera olarmidi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Самое раннее событие — битва при Гавгамелах, 331 г. до н. э. Шаг 2. В 329 г. до н. э. произошли два события: сначала Спитамен выдал Бесса, а затем восстал и осадил Мараканду. Шаг 3. Спитамен погиб в конце 328 г. до н. э. Шаг 4. В 327 г. до н. э. Александр ушёл в Индию. Порядок: Гавгамелы, выдача Бесса, осада Мараканды, гибель Спитамена, уход в Индию.",
+          "uz": "1-qadam. Eng erta voqea — miloddan avvalgi 331-yildagi Gavgamela jangi. 2-qadam. Miloddan avvalgi 329-yilda ikki voqea boʻlgan: avval Spitamen Bessni tutib bergan, soʻng qoʻzgʻolon koʻtarib, Marakandani qamal qilgan. 3-qadam. Spitamen miloddan avvalgi 328-yil oxirida halok boʻlgan. 4-qadam. Miloddan avvalgi 327-yilda Aleksandr Hindistonga ketgan. Tartib: Gavgamela, Bessning tutib berilishi, Marakanda qamali, Spitamenning halok boʻlishi, Hindistonga ketish."
+        }
+      },
+      {
+        "id": "uzt.qad.states.ol-t.2",
+        "type": "multi",
+        "q": {
+          "ru": "Выберите все верные утверждения о Спитамене.",
+          "uz": "Spitamen haqidagi barcha toʻgʻri fikrlarni tanlang."
+        },
+        "options": [
+          { "ru": "Вместе с союзниками выдал Бесса Александру", "uz": "Ittifoqchilari bilan birga Bessni Aleksandrga tutib bergan" },
+          { "ru": "Был сатрапом Бактрии при Дарии III", "uz": "Doro III davrida Baqtriya satrapi boʻlgan" },
+          { "ru": "Осадил македонский гарнизон в Мараканде", "uz": "Marakandadagi makedon garnizonini qamal qilgan" },
+          { "ru": "Уничтожил македонский отряд на реке Политимет", "uz": "Politimet daryosi boʻyida makedon qoʻshinini qirib tashlagan" },
+          { "ru": "Погиб в войне с Киром II", "uz": "Kir II bilan urushda halok boʻlgan" }
+        ],
+        "answer": [0, 2, 3],
+        "hint": {
+          "ru": "Проверьте каждое утверждение: совпадает ли время и не перепутан ли человек.",
+          "uz": "Har bir fikrni tekshiring: vaqt mos keladimi, odam adashtirilmaganmi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Выдача Бесса в 329 г. до н. э. — верно. Шаг 2. Сатрапом Бактрии был сам Бесс, а не Спитамен, так что это неверно. Шаг 3. Осада Мараканды и разгром отряда на Политимете — главные успехи Спитамена, оба утверждения верны. Шаг 4. Кир II погиб в 530 г. до н. э., за двести лет до Спитамена, это неверно. Верные варианты: первый, третий и четвёртый.",
+          "uz": "1-qadam. Miloddan avvalgi 329-yilda Bessning tutib berilishi — toʻgʻri. 2-qadam. Baqtriya satrapi Spitamen emas, Bessning oʻzi boʻlgan, demak, bu notoʻgʻri. 3-qadam. Marakanda qamali va Politimet boʻyidagi gʻalaba — Spitamenning asosiy yutuqlari, ikkala fikr ham toʻgʻri. 4-qadam. Kir II miloddan avvalgi 530-yilda, Spitamendan ikki yuz yil oldin halok boʻlgan, bu notoʻgʻri. Toʻgʻri javoblar: birinchi, uchinchi va toʻrtinchi."
+        }
+      },
+      {
+        "id": "uzt.qad.states.ol-t.3",
+        "type": "short",
+        "q": {
+          "ru": "Назовите область по описанию: лежала в низовьях Амударьи; к IV в. до н. э. вышла из-под власти Ахеменидов; её царь Фарасман сам приехал договариваться с Александром Македонским.",
+          "uz": "Tavsif boʻyicha oʻlkani ayting: Amudaryoning quyi oqimida joylashgan; miloddan avvalgi IV asrga kelib Ahamoniylar hokimiyatidan chiqqan; uning podshosi Farasman Aleksandr Makedonskiy bilan muzokara olib borish uchun oʻzi kelgan."
+        },
+        "accept": ["Хорезм", "Хоразм", "Xorazm", "Khorezm", "Khwarezm", "Chorasmia", "Хорасмия"],
+        "hint": {
+          "ru": "Посмотрите на схему: какая область ближе всех к Аральскому морю?",
+          "uz": "Sxemaga qarang: qaysi oʻlka Orol dengiziga eng yaqin?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Низовья Амударьи — это Хорезм, цифра 1 на схеме. Шаг 2. Именно Хорезм к IV в. до н. э. вышел из-под власти персов. Шаг 3. Царём Хорезма был Фарасман, и Александр эту землю не завоёвывал. Ответ: Хорезм.",
+          "uz": "1-qadam. Amudaryoning quyi oqimi — bu Xorazm, sxemadagi 1 raqami. 2-qadam. Aynan Xorazm miloddan avvalgi IV asrga kelib forslar hokimiyatidan chiqqan. 3-qadam. Xorazm podshosi Farasman boʻlgan va Aleksandr bu yerni bosib olmagan. Javob: Xorazm."
+        }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "uzt.qad.states.ol-v.1",
+        "type": "choice",
+        "q": {
+          "ru": "В надписи о дворце в Сузах Дарий I перечисляет, откуда доставили материалы. Соотнесите материалы с областями. 1 — золото, 2 — лазурит и сердолик, 3 — бирюза. A — Хорезм, B — Бактрия, C — Согдиана.",
+          "uz": "Suzadagi saroy haqidagi yozuvda Doro I materiallar qayerdan keltirilganini sanab oʻtadi. Materiallarni oʻlkalar bilan moslang. 1 — oltin, 2 — lojuvard va aqiq, 3 — feruza. A — Xorazm, B — Baqtriya, C — Soʻgʻdiyona."
+        },
+        "options": ["1-A, 2-B, 3-C", "1-C, 2-A, 3-B", "1-B, 2-C, 3-A", "1-B, 2-A, 3-C"],
+        "answer": 2,
+        "hint": {
+          "ru": "Вспомните раздел о власти Ахеменидов. Каждая область дала свой материал.",
+          "uz": "Ahamoniylar hukmronligi haqidagi boʻlimni eslang. Har bir oʻlka oʻz materialini bergan."
+        },
+        "explain": {
+          "ru": "Шаг 1. По надписи золото везли из Бактрии (и из Лидии): 1-B. Шаг 2. Лазурит и сердолик везли из Согдианы: 2-C. Шаг 3. Бирюзу везли из Хорезма: 3-A. Шаг 4. Вывод для историка: надпись показывает, что эти земли были связаны с державой Ахеменидов. Ответ: 1-B, 2-C, 3-A.",
+          "uz": "1-qadam. Yozuvga koʻra, oltin Baqtriyadan (va Lidiyadan) keltirilgan: 1-B. 2-qadam. Lojuvard va aqiq Soʻgʻdiyonadan keltirilgan: 2-C. 3-qadam. Feruza Xorazmdan keltirilgan: 3-A. 4-qadam. Tarixchi uchun xulosa: yozuv bu yerlar Ahamoniylar davlati bilan bogʻliq boʻlganini koʻrsatadi. Javob: 1-B, 2-C, 3-A."
+        }
+      },
+      {
+        "id": "uzt.qad.states.ol-v.2",
+        "type": "choice",
+        "q": {
+          "ru": "Соотнесите государства с описаниями. 1 — Канг, 2 — Даван, 3 — Кушанское государство. A — Ферганская долина, города и знаменитые кони; B — поднялось в Бактрии, при Канишке дошло до Северной Индии; C — центр на средней Сырдарье, сначала небольшое владение кочевников, позже сильная держава.",
+          "uz": "Davlatlarni tavsiflar bilan moslang. 1 — Qangʻ, 2 — Davan, 3 — Kushon davlati. A — Fargʻona vodiysi, shaharlar va mashhur otlar; B — Baqtriyada yuksalgan, Kanishka davrida Shimoliy Hindistongacha yetgan; C — markazi Sirdaryoning oʻrta oqimida, avval koʻchmanchilarning kichik mulki, keyinroq kuchli davlat."
+        },
+        "options": ["1-C, 2-A, 3-B", "1-A, 2-C, 3-B", "1-B, 2-A, 3-C", "1-C, 2-B, 3-A"],
+        "answer": 0,
+        "hint": {
+          "ru": "Начните с Кушанского государства: имя Канишки сразу указывает на нужное описание.",
+          "uz": "Kushon davlatidan boshlang: Kanishka nomi kerakli tavsifni darhol koʻrsatadi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Имя Канишки и Бактрия указывают на кушанов: 3-B. Шаг 2. Ферганская долина и кони — это Даван: 2-A. Шаг 3. Остаётся средняя Сырдарья: это Канг, который сначала был небольшим владением, а затем усилился: 1-C. Ответ: 1-C, 2-A, 3-B.",
+          "uz": "1-qadam. Kanishka nomi va Baqtriya kushonlarni koʻrsatadi: 3-B. 2-qadam. Fargʻona vodiysi va otlar — bu Davan: 2-A. 3-qadam. Sirdaryoning oʻrta oqimi qoladi: bu avval kichik mulk boʻlib, keyin kuchaygan Qangʻ: 1-C. Javob: 1-C, 2-A, 3-B."
+        }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "uzt.qad.states.ol-r.1",
+        "type": "multi",
+        "q": {
+          "ru": "Историк проверяет утверждения об источниках по этой эпохе. Выберите все верные утверждения.",
+          "uz": "Tarixchi bu davr manbalari haqidagi fikrlarni tekshirmoqda. Barcha toʻgʻri fikrlarni tanlang."
+        },
+        "options": [
+          { "ru": "Сборник Авесты был составлен намного позже появления древнейших текстов", "uz": "«Avesto» toʻplami eng qadimgi matnlar paydo boʻlganidan ancha keyin tuzilgan" },
+          { "ru": "О Канге и Даване мы знаем в основном из китайских источников", "uz": "Qangʻ va Davan haqida asosan xitoy manbalaridan bilamiz" },
+          { "ru": "Название «Великий шёлковый путь» появилось в древнем Китае", "uz": "«Buyuk Ipak yoʻli» nomi qadimgi Xitoyda paydo boʻlgan" },
+          { "ru": "Год гибели Кира II надёжен, а рассказ о ней спорен в подробностях", "uz": "Kir II halok boʻlgan yil ishonchli, bu haqdagi hikoya tafsilotlari esa bahsli" },
+          { "ru": "Местоположение главного города Давана твёрдо установлено", "uz": "Davan bosh shahrining joylashuvi aniq belgilangan" }
+        ],
+        "answer": [0, 1, 3],
+        "hint": {
+          "ru": "Для каждого утверждения спросите: кто это записал, когда и согласны ли учёные?",
+          "uz": "Har bir fikr uchun soʻrang: buni kim, qachon yozgan va olimlar bunga qoʻshiladimi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Авесту долго передавали устно, а сборник составили при Сасанидах, в III–VII вв. н. э., это верно. Шаг 2. Канг и Даван известны прежде всего по китайским рассказам, это верно. Шаг 3. Название «Великий шёлковый путь» появилось только в XIX в. в Европе, поэтому третье утверждение неверно. Шаг 4. Год 530 до н. э. надёжен, а рассказ Геродота о подробностях спорен, это верно. Шаг 5. Где стоял главный город Давана, учёные спорят, поэтому пятое утверждение неверно. Верные варианты: первый, второй и четвёртый.",
+          "uz": "1-qadam. «Avesto» uzoq vaqt ogʻzaki uzatilgan, toʻplam esa Sosoniylar davrida, milodiy III–VII asrlarda tuzilgan, bu toʻgʻri. 2-qadam. Qangʻ va Davan birinchi navbatda xitoy hikoyalaridan maʼlum, bu toʻgʻri. 3-qadam. «Buyuk Ipak yoʻli» nomi faqat XIX asrda Yevropada paydo boʻlgan, shuning uchun uchinchi fikr notoʻgʻri. 4-qadam. Miloddan avvalgi 530-yil ishonchli, Gerodot hikoyasining tafsilotlari esa bahsli, bu toʻgʻri. 5-qadam. Davan bosh shahri qayerda boʻlgani haqida olimlar bahslashadi, shuning uchun beshinchi fikr notoʻgʻri. Toʻgʻri javoblar: birinchi, ikkinchi va toʻrtinchi."
+        }
+      },
+      {
+        "id": "uzt.qad.states.ol-r.2",
+        "type": "order",
+        "q": {
+          "ru": "Восстановите цепочку причин и следствий: как поиск союзников привёл Китай к войне с Даваном.",
+          "uz": "Sabab va oqibat zanjirini tiklang: ittifoqchilar izlash Xitoyni Davan bilan urushga qanday olib kelgan."
+        },
+        "items": [
+          { "ru": "Даван отказывается отдать коней", "uz": "Davan otlarni berishdan bosh tortadi" },
+          { "ru": "Чжан Цянь отправляется на запад", "uz": "Chjan Szyan gʻarbga yoʻlga chiqadi" },
+          { "ru": "Войско Ли Гуанли осаждает город и получает коней", "uz": "Li Guanli qoʻshini shaharni qamal qilib, otlarni oladi" },
+          { "ru": "Чжан Цянь возвращается и рассказывает о странах Запада и конях Давана", "uz": "Chjan Szyan qaytib, Gʻarb oʻlkalari va Davan otlari haqida soʻzlab beradi" },
+          { "ru": "Китай ищет союзников против хунну", "uz": "Xitoy xunnlarga qarshi ittifoqchilar izlaydi" }
+        ],
+        "answer": [4, 1, 3, 0, 2],
+        "hint": {
+          "ru": "Спрашивайте о каждом шаге: что должно было случиться раньше, чтобы это стало возможным?",
+          "uz": "Har bir qadam haqida soʻrang: bu boʻlishi uchun oldin nima sodir boʻlishi kerak edi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Причина всей цепочки — угроза со стороны хунну, из-за которой Китай стал искать союзников. Шаг 2. Поэтому около 138 г. до н. э. на запад послали Чжан Цяня. Шаг 3. Вернувшись, он рассказал о странах Запада и конях Давана. Шаг 4. Китай потребовал коней, но Даван отказал. Шаг 5. В конце II в. до н. э. войско Ли Гуанли осадило город и получило коней. Каждое следующее событие невозможно без предыдущего.",
+          "uz": "1-qadam. Butun zanjirning sababi — xunnlar xavfi, shu tufayli Xitoy ittifoqchilar izlay boshlagan. 2-qadam. Shu sababli taxminan miloddan avvalgi 138-yilda gʻarbga Chjan Szyan yuborilgan. 3-qadam. U qaytib, Gʻarb oʻlkalari va Davan otlari haqida soʻzlab bergan. 4-qadam. Xitoy otlarni talab qilgan, ammo Davan rad etgan. 5-qadam. Miloddan avvalgi II asr oxirida Li Guanli qoʻshini shaharni qamal qilib, otlarni olgan. Har bir keyingi voqea oldingisisiz boʻlishi mumkin emas edi."
+        }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "uzt.qad.states.run.1",
+      "type": "choice",
+      "q": { "ru": "Где лежал Хорезм?", "uz": "Xorazm qayerda joylashgan edi?" },
+      "options": [
+        { "ru": "верховья Сырдарьи", "uz": "Sirdaryo yuqori oqimi" },
+        { "ru": "долина Зарафшана", "uz": "Zarafshon vodiysi" },
+        { "ru": "низовья Амударьи", "uz": "Amudaryo quyi oqimi" },
+        { "ru": "Ферганская долина", "uz": "Fargʻona vodiysi" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Рядом с Аралом.", "uz": "Orolga yaqin." },
+      "explain": { "ru": "Хорезм лежал в низовьях Амударьи, к югу от Арала.", "uz": "Xorazm Amudaryoning quyi oqimida, Oroldan janubda joylashgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.2",
+      "type": "choice",
+      "q": { "ru": "Где лежала Согдиана?", "uz": "Soʻgʻdiyona qayerda joylashgan edi?" },
+      "options": [
+        { "ru": "между Амударьёй и Сырдарьёй", "uz": "Amudaryo va Sirdaryo orasida" },
+        { "ru": "к югу от Гиндукуша", "uz": "Hindikushdan janubda" },
+        { "ru": "у Каспийского моря", "uz": "Kaspiy dengizi boʻyida" },
+        { "ru": "в Ферганской долине", "uz": "Fargʻona vodiysida" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Вспомните долину Зарафшана.", "uz": "Zarafshon vodiysini eslang." },
+      "explain": { "ru": "Согдиана занимала земли между двумя великими реками.", "uz": "Soʻgʻdiyona ikki buyuk daryo oraligʻidagi yerlarni egallagan." }
+    },
+    {
+      "id": "uzt.qad.states.run.3",
+      "type": "choice",
+      "q": { "ru": "Как назывался древний Самарканд?", "uz": "Qadimgi Samarqand qanday atalgan?" },
+      "options": [
+        { "ru": "Бактра", "uz": "Baqtra" },
+        { "ru": "Мараканда", "uz": "Marakanda" },
+        { "ru": "Эрши", "uz": "Ershi" },
+        { "ru": "Мерв", "uz": "Marv" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Главный город Согдианы.", "uz": "Soʻgʻdiyonaning bosh shahri." },
+      "explain": { "ru": "Мараканда — главный город Согдианы, древний Самарканд.", "uz": "Marakanda — Soʻgʻdiyonaning bosh shahri, qadimgi Samarqand." }
+    },
+    {
+      "id": "uzt.qad.states.run.4",
+      "type": "choice",
+      "q": { "ru": "Когда появилось название «Шёлковый путь»?", "uz": "«Ipak yoʻli» nomi qachon paydo boʻlgan?" },
+      "options": [
+        { "ru": "во II в. до н. э.", "uz": "mil. avv. II asrda" },
+        { "ru": "в VI в. до н. э.", "uz": "mil. avv. VI asrda" },
+        { "ru": "в I в. н. э.", "uz": "milodiy I asrda" },
+        { "ru": "в XIX в.", "uz": "XIX asrda" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Его придумали не купцы, а учёные.", "uz": "Uni savdogarlar emas, olimlar oʻylab topgan." },
+      "explain": { "ru": "Название появилось только в XIX в. в Европе.", "uz": "Bu nom faqat XIX asrda Yevropada paydo boʻlgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.5",
+      "type": "choice",
+      "q": { "ru": "Как сегодня называется Бактра?", "uz": "Baqtra bugun qanday ataladi?" },
+      "options": [
+        { "ru": "Термез", "uz": "Termiz" },
+        { "ru": "Самарканд", "uz": "Samarqand" },
+        { "ru": "Балх", "uz": "Balx" },
+        { "ru": "Худжанд", "uz": "Xoʻjand" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Город на севере Афганистана.", "uz": "Afgʻoniston shimolidagi shahar." },
+      "explain": { "ru": "Бактра, главный город Бактрии, — ныне Балх.", "uz": "Baqtriyaning bosh shahri Baqtra hozir Balx deb ataladi." }
+    },
+    {
+      "id": "uzt.qad.states.run.6",
+      "type": "choice",
+      "q": { "ru": "Священная книга зороастризма?", "uz": "Zardushtiylikning muqaddas kitobi?" },
+      "options": [
+        { "ru": "Авеста", "uz": "Avesto" },
+        { "ru": "Веды", "uz": "Vedalar" },
+        { "ru": "Махабхарата", "uz": "Mahabharata" },
+        { "ru": "Илиада", "uz": "Iliada" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Связана с Заратуштрой.", "uz": "Zardusht bilan bogʻliq." },
+      "explain": { "ru": "Авеста — священная книга зороастризма.", "uz": "«Avesto» — zardushtiylikning muqaddas kitobi." }
+    },
+    {
+      "id": "uzt.qad.states.run.7",
+      "type": "choice",
+      "q": { "ru": "Древнейшая часть Авесты?", "uz": "«Avesto»ning eng qadimgi qismi?" },
+      "options": [
+        { "ru": "Вендидад", "uz": "Videvdat" },
+        { "ru": "яшты", "uz": "yashtlar" },
+        { "ru": "Висперед", "uz": "Visparad" },
+        { "ru": "гаты", "uz": "gatlar" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Гимны, приписанные Заратуштре.", "uz": "Zardushtga nisbat beriladigan madhiyalar." },
+      "explain": { "ru": "Древнейшая часть Авесты — гимны-гаты.", "uz": "«Avesto»ning eng qadimgi qismi — madhiyalar, gatlar." }
+    },
+    {
+      "id": "uzt.qad.states.run.8",
+      "type": "choice",
+      "q": { "ru": "Что такое Великий шёлковый путь?", "uz": "Buyuk Ipak yoʻli nima?" },
+      "options": [
+        { "ru": "канал в Хорезме", "uz": "Xorazmdagi kanal" },
+        { "ru": "сеть караванных путей", "uz": "karvon yoʻllari tarmogʻi" },
+        { "ru": "дорога только в Индию", "uz": "faqat Hindistonga yoʻl" },
+        { "ru": "река в Китае", "uz": "Xitoydagi daryo" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Это не одна дорога.", "uz": "Bu bitta yoʻl emas." },
+      "explain": { "ru": "Это сеть караванных путей между Китаем и Средиземноморьем.", "uz": "Bu Xitoy bilan Oʻrta yer dengizi oʻlkalari orasidagi karvon yoʻllari tarmogʻi." }
+    },
+    {
+      "id": "uzt.qad.states.run.9",
+      "type": "choice",
+      "q": { "ru": "Кто основал державу Ахеменидов?", "uz": "Ahamoniylar davlatiga kim asos solgan?" },
+      "options": [
+        { "ru": "Дарий I", "uz": "Doro I" },
+        { "ru": "Дарий III", "uz": "Doro III" },
+        { "ru": "Кир II", "uz": "Kir II" },
+        { "ru": "Бесс", "uz": "Bess" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Он погиб в 530 г. до н. э.", "uz": "U miloddan avvalgi 530-yilda halok boʻlgan." },
+      "explain": { "ru": "Державу основал Кир II.", "uz": "Davlatga Kir II asos solgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.10",
+      "type": "choice",
+      "q": { "ru": "Чья надпись — Бехистунская?", "uz": "Behistun yozuvi kimniki?" },
+      "options": [
+        { "ru": "Дарий I", "uz": "Doro I" },
+        { "ru": "Кир II", "uz": "Kir II" },
+        { "ru": "Канишка", "uz": "Kanishka" },
+        { "ru": "Александр", "uz": "Aleksandr" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Около 520 г. до н. э.", "uz": "Taxminan miloddan avvalgi 520-yil." },
+      "explain": { "ru": "Надпись высечена по приказу Дария I.", "uz": "Yozuv Doro I ning buyrugʻi bilan oʻyilgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.11",
+      "type": "choice",
+      "q": { "ru": "Когда погиб Кир II?", "uz": "Kir II qachon halok boʻlgan?" },
+      "options": [
+        { "ru": "330 г. до н. э.", "uz": "mil. avv. 330-yil" },
+        { "ru": "329 г. до н. э.", "uz": "mil. avv. 329-yil" },
+        { "ru": "138 г. до н. э.", "uz": "mil. avv. 138-yil" },
+        { "ru": "530 г. до н. э.", "uz": "mil. avv. 530-yil" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "VI в. до н. э.", "uz": "Miloddan avvalgi VI asr." },
+      "explain": { "ru": "Кир II погиб в 530 г. до н. э.", "uz": "Kir II miloddan avvalgi 530-yilda halok boʻlgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.12",
+      "type": "choice",
+      "q": { "ru": "Как называли наместника у Ахеменидов?", "uz": "Ahamoniylarda noib qanday atalgan?" },
+      "options": [
+        { "ru": "хан", "uz": "xon" },
+        { "ru": "сатрап", "uz": "satrap" },
+        { "ru": "эмир", "uz": "amir" },
+        { "ru": "бек", "uz": "bek" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "От этого слова — сатрапия.", "uz": "Satraplik soʻzi shundan olingan." },
+      "explain": { "ru": "Областью управлял сатрап.", "uz": "Viloyatni satrap boshqargan." }
+    },
+    {
+      "id": "uzt.qad.states.run.13",
+      "type": "choice",
+      "q": { "ru": "Откуда, по надписи Дария, везли бирюзу?", "uz": "Doro yozuviga koʻra, feruza qayerdan kelgan?" },
+      "options": [
+        { "ru": "Бактрия", "uz": "Baqtriya" },
+        { "ru": "Лидия", "uz": "Lidiya" },
+        { "ru": "Хорезм", "uz": "Xorazm" },
+        { "ru": "Согдиана", "uz": "Soʻgʻdiyona" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Вспомните надпись из Суз.", "uz": "Suzadagi yozuvni eslang." },
+      "explain": { "ru": "Бирюзу, по надписи из Суз, везли из Хорезма.", "uz": "Suzadagi yozuvga koʻra, feruza Xorazmdan keltirilgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.14",
+      "type": "choice",
+      "q": { "ru": "Откуда, по надписи Дария, везли лазурит?", "uz": "Doro yozuviga koʻra, lojuvard qayerdan kelgan?" },
+      "options": [
+        { "ru": "Согдиана", "uz": "Soʻgʻdiyona" },
+        { "ru": "Хорезм", "uz": "Xorazm" },
+        { "ru": "Китай", "uz": "Xitoy" },
+        { "ru": "Даван", "uz": "Davan" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Вместе с лазуритом назван сердолик.", "uz": "Lojuvard bilan birga aqiq ham tilga olingan." },
+      "explain": { "ru": "Лазурит и сердолик, по надписи из Суз, везли из Согдианы.", "uz": "Suzadagi yozuvga koʻra, lojuvard va aqiq Soʻgʻdiyonadan keltirilgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.15",
+      "type": "choice",
+      "q": { "ru": "Кто был сатрапом Бактрии при Дарии III?", "uz": "Doro III davrida Baqtriya satrapi kim edi?" },
+      "options": [
+        { "ru": "Спитамен", "uz": "Spitamen" },
+        { "ru": "Оксиарт", "uz": "Oksiart" },
+        { "ru": "Фарасман", "uz": "Farasman" },
+        { "ru": "Бесс", "uz": "Bess" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Он объявил себя царём.", "uz": "U oʻzini podsho deb eʼlon qilgan." },
+      "explain": { "ru": "Сатрапом Бактрии был Бесс.", "uz": "Baqtriya satrapi Bess boʻlgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.16",
+      "type": "choice",
+      "q": { "ru": "Кто возглавил восстание в Согдиане?", "uz": "Soʻgʻdiyona qoʻzgʻoloniga kim boshchilik qilgan?" },
+      "options": [
+        { "ru": "Бесс", "uz": "Bess" },
+        { "ru": "Оксиарт", "uz": "Oksiart" },
+        { "ru": "Спитамен", "uz": "Spitamen" },
+        { "ru": "Фарасман", "uz": "Farasman" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Он осадил Мараканду.", "uz": "U Marakandani qamal qilgan." },
+      "explain": { "ru": "Восстание возглавил Спитамен.", "uz": "Qoʻzgʻolonga Spitamen boshchilik qilgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.17",
+      "type": "choice",
+      "q": { "ru": "Какую реку греки звали Политимет?", "uz": "Yunonlar qaysi daryoni Politimet deb atagan?" },
+      "options": [
+        { "ru": "Амударья", "uz": "Amudaryo" },
+        { "ru": "Зарафшан", "uz": "Zarafshon" },
+        { "ru": "Сырдарья", "uz": "Sirdaryo" },
+        { "ru": "Кашкадарья", "uz": "Qashqadaryo" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Река у Самарканда.", "uz": "Samarqand yonidagi daryo." },
+      "explain": { "ru": "Политимет — это Зарафшан.", "uz": "Politimet — bu Zarafshon." }
+    },
+    {
+      "id": "uzt.qad.states.run.18",
+      "type": "choice",
+      "q": { "ru": "На какой реке стояла Александрия Эсхата?", "uz": "Aleksandriya Esxata qaysi daryo boʻyida edi?" },
+      "options": [
+        { "ru": "Сырдарья", "uz": "Sirdaryo" },
+        { "ru": "Амударья", "uz": "Amudaryo" },
+        { "ru": "Зарафшан", "uz": "Zarafshon" },
+        { "ru": "Кашкадарья", "uz": "Qashqadaryo" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Рядом нынешний Худжанд.", "uz": "Yaqinida hozirgi Xoʻjand bor." },
+      "explain": { "ru": "Александрию Эсхату основали на Сырдарье.", "uz": "Aleksandriya Esxata Sirdaryo boʻyida barpo etilgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.19",
+      "type": "choice",
+      "q": { "ru": "Когда Александр перешёл Амударью?", "uz": "Aleksandr Amudaryodan qachon oʻtgan?" },
+      "options": [
+        { "ru": "331 г. до н. э.", "uz": "mil. avv. 331-yil" },
+        { "ru": "530 г. до н. э.", "uz": "mil. avv. 530-yil" },
+        { "ru": "329 г. до н. э.", "uz": "mil. avv. 329-yil" },
+        { "ru": "323 г. до н. э.", "uz": "mil. avv. 323-yil" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Через год после гибели Дария III.", "uz": "Doro III halok boʻlganidan bir yil keyin." },
+      "explain": { "ru": "Александр перешёл Амударью в 329 г. до н. э.", "uz": "Aleksandr Amudaryodan miloddan avvalgi 329-yilda oʻtgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.20",
+      "type": "choice",
+      "q": { "ru": "Как звали жену Александра из этих земель?", "uz": "Aleksandrning bu yerlik xotini kim edi?" },
+      "options": [
+        { "ru": "Томирис", "uz": "Toʻmaris" },
+        { "ru": "Апама", "uz": "Apama" },
+        { "ru": "Атосса", "uz": "Atossa" },
+        { "ru": "Роксана", "uz": "Roksana" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Дочь Оксиарта.", "uz": "Oksiartning qizi." },
+      "explain": { "ru": "В 327 г. до н. э. Александр женился на Роксане.", "uz": "Miloddan avvalgi 327-yilda Aleksandr Roksanaga uylangan." }
+    },
+    {
+      "id": "uzt.qad.states.run.21",
+      "type": "choice",
+      "q": { "ru": "Кто, по Геродоту, вёл массагетов против Кира?", "uz": "Gerodotga koʻra, massagetlarni kim boshlagan?" },
+      "options": [
+        { "ru": "Роксана", "uz": "Roksana" },
+        { "ru": "Томирис", "uz": "Toʻmaris" },
+        { "ru": "Спитамен", "uz": "Spitamen" },
+        { "ru": "Фарасман", "uz": "Farasman" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Это царица.", "uz": "Bu malika." },
+      "explain": { "ru": "По Геродоту, массагетов вела царица Томирис.", "uz": "Gerodotga koʻra, massagetlarga malika Toʻmaris boshchilik qilgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.22",
+      "type": "choice",
+      "q": { "ru": "Как звали царя Хорезма при Александре?", "uz": "Aleksandr davridagi Xorazm podshosi kim?" },
+      "options": [
+        { "ru": "Фарасман", "uz": "Farasman" },
+        { "ru": "Оксиарт", "uz": "Oksiart" },
+        { "ru": "Бесс", "uz": "Bess" },
+        { "ru": "Спитамен", "uz": "Spitamen" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Он сам приехал договариваться.", "uz": "U muzokara uchun oʻzi kelgan." },
+      "explain": { "ru": "Царь Хорезма Фарасман договаривался с Александром.", "uz": "Xorazm podshosi Farasman Aleksandr bilan muzokara olib borgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.23",
+      "type": "choice",
+      "q": { "ru": "Где находился Даван?", "uz": "Davan qayerda joylashgan edi?" },
+      "options": [
+        { "ru": "средняя Сырдарья", "uz": "Sirdaryo oʻrta oqimi" },
+        { "ru": "низовья Амударьи", "uz": "Amudaryo quyi oqimi" },
+        { "ru": "Ферганская долина", "uz": "Fargʻona vodiysi" },
+        { "ru": "долина Зарафшана", "uz": "Zarafshon vodiysi" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "На востоке нынешнего Узбекистана.", "uz": "Hozirgi Oʻzbekistonning sharqida." },
+      "explain": { "ru": "Даван — китайское название государства в Ферганской долине.", "uz": "Davan — Fargʻona vodiysidagi davlatning xitoycha nomi." }
+    },
+    {
+      "id": "uzt.qad.states.run.24",
+      "type": "choice",
+      "q": { "ru": "Чем Даван славился в Китае?", "uz": "Davan Xitoyda nimasi bilan mashhur edi?" },
+      "options": [
+        { "ru": "шёлком", "uz": "ipak" },
+        { "ru": "бумагой", "uz": "qogʻoz" },
+        { "ru": "фарфором", "uz": "chinni" },
+        { "ru": "конями", "uz": "otlar" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Из-за этого началась война.", "uz": "Shu sababli urush boshlangan." },
+      "explain": { "ru": "Китайцы высоко ценили коней Давана и воевали за них.", "uz": "Xitoyliklar Davan otlarini qadrlagan va ular uchun urushgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.25",
+      "type": "choice",
+      "q": { "ru": "Где лежал центр Канга?", "uz": "Qangʻning markazi qayerda edi?" },
+      "options": [
+        { "ru": "средняя Сырдарья", "uz": "Sirdaryo oʻrta oqimi" },
+        { "ru": "низовья Амударьи", "uz": "Amudaryo quyi oqimi" },
+        { "ru": "Ферганская долина", "uz": "Fargʻona vodiysi" },
+        { "ru": "верхняя Амударья", "uz": "Amudaryo yuqori oqimi" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "С ним связывают Ташкентский оазис.", "uz": "Toshkent vohasi u bilan bogʻlanadi." },
+      "explain": { "ru": "Канг лежал в среднем течении Сырдарьи.", "uz": "Qangʻ Sirdaryoning oʻrta oqimida joylashgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.26",
+      "type": "choice",
+      "q": { "ru": "Какой посол описал Даван и Канг?", "uz": "Davan va Qangʻni qaysi elchi tasvirlagan?" },
+      "options": [
+        { "ru": "Ли Гуанли", "uz": "Li Guanli" },
+        { "ru": "Чжан Цянь", "uz": "Chjan Szyan" },
+        { "ru": "У-ди", "uz": "U-di" },
+        { "ru": "Рихтгофен", "uz": "Rixtgofen" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Он отправился на запад около 138 г. до н. э.", "uz": "U taxminan mil. avv. 138-yilda yoʻlga chiqqan." },
+      "explain": { "ru": "Сведения об этих странах привёз посол Чжан Цянь.", "uz": "Bu oʻlkalar haqidagi maʼlumotlarni elchi Chjan Szyan keltirgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.27",
+      "type": "choice",
+      "q": { "ru": "Кто пленил Чжан Цяня по пути на запад?", "uz": "Chjan Szyanni yoʻlda kim asir olgan?" },
+      "options": [
+        { "ru": "кушаны", "uz": "kushonlar" },
+        { "ru": "саки", "uz": "saklar" },
+        { "ru": "согдийцы", "uz": "soʻgʻdiylar" },
+        { "ru": "хунну", "uz": "xunnlar" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Против них Китай искал союзников.", "uz": "Xitoy ularga qarshi ittifoqchi izlagan." },
+      "explain": { "ru": "Чжан Цянь попал в плен к хунну.", "uz": "Chjan Szyan xunnlarga asir tushgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.28",
+      "type": "choice",
+      "q": { "ru": "При каком царе кушаны достигли расцвета?", "uz": "Kushonlar qaysi podsho davrida yuksalgan?" },
+      "options": [
+        { "ru": "Дарий I", "uz": "Doro I" },
+        { "ru": "Фарасман", "uz": "Farasman" },
+        { "ru": "Канишка", "uz": "Kanishka" },
+        { "ru": "Кужула Кадфиз", "uz": "Kujula Kadfiz" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это не основатель, а его потомок.", "uz": "Bu asoschi emas, uning avlodi." },
+      "explain": { "ru": "Расцвет наступил при Канишке, примерно во II в. н. э.", "uz": "Gullab-yashnash taxminan milodiy II asrda, Kanishka davrida boʻlgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.29",
+      "type": "choice",
+      "q": { "ru": "Какими буквами кушаны писали по-бактрийски?", "uz": "Kushonlar baqtriycha qaysi harflarda yozgan?" },
+      "options": [
+        { "ru": "греческими", "uz": "yunon harflarida" },
+        { "ru": "китайскими", "uz": "xitoy belgilarida" },
+        { "ru": "латинскими", "uz": "lotin harflarida" },
+        { "ru": "арабскими", "uz": "arab harflarida" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Наследие Греко-Бактрии.", "uz": "Yunon-Baqtriya merosi." },
+      "explain": { "ru": "Бактрийский язык записывали греческими буквами.", "uz": "Baqtriya tili yunon harflari bilan yozilgan." }
+    },
+    {
+      "id": "uzt.qad.states.run.30",
+      "type": "choice",
+      "q": { "ru": "Где монастыри Кара-тепе и Фаяз-тепе?", "uz": "Qoratepa va Fayoztepa monastirlari qayerda?" },
+      "options": [
+        { "ru": "у Хивы", "uz": "Xiva yonida" },
+        { "ru": "у Термеза", "uz": "Termiz yonida" },
+        { "ru": "у Ташкента", "uz": "Toshkent yonida" },
+        { "ru": "у Ферганы", "uz": "Fargʻona yonida" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Юг Узбекистана.", "uz": "Oʻzbekiston janubi." },
+      "explain": { "ru": "Эти буддийские монастыри стоят под Термезом.", "uz": "Bu buddaviylik monastirlari Termiz yaqinida joylashgan." }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "subject": "kimyo",
+  "topics": [
+    {
+      "id": "kim.gen.periodic",
+      "title": {
+        "ru": "Периодическая система",
+        "uz": "Davriy sistema",
+        "en": "The Periodic Table",
+        "de": "Das Periodensystem"
+      },
+      "grade": 8,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "kim.gen.bonding",
+      "title": {
+        "ru": "Химическая связь",
+        "uz": "Kimyoviy bogʻlanish",
+        "en": "Chemical Bonding",
+        "de": "Chemische Bindung"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "kim.gen.reactions",
+      "title": {
+        "ru": "Типы химических реакций",
+        "uz": "Kimyoviy reaksiya turlari",
+        "en": "Types of Chemical Reactions",
+        "de": "Arten chemischer Reaktionen"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

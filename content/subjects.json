@@ -1,0 +1,24 @@
+{
+  "subjects": [
+    { "id": "matematika", "prefix": "mat", "name": { "ru": "Математика", "uz": "Matematika", "en": "Mathematics", "de": "Mathematik" }, "color": "#C2573A", "order": 1 },
+    { "id": "fizika", "prefix": "fiz", "name": { "ru": "Физика", "uz": "Fizika", "en": "Physics", "de": "Physik" }, "color": "#1F4FA3", "order": 2 },
+    { "id": "informatika", "prefix": "inf", "name": { "ru": "Информатика", "uz": "Informatika", "en": "Computer Science", "de": "Informatik" }, "color": "#2BA3A0", "order": 3 },
+    { "id": "ingliz-tili", "prefix": "eng", "name": { "ru": "Английский язык", "uz": "Ingliz tili", "en": "English", "de": "Englisch" }, "color": "#B8860B", "order": 4 },
+    { "id": "kimyo", "prefix": "kim", "name": { "ru": "Химия", "uz": "Kimyo", "en": "Chemistry", "de": "Chemie" }, "color": "#7A4FA3", "order": 5 },
+    { "id": "biologiya", "prefix": "bio", "name": { "ru": "Биология", "uz": "Biologiya", "en": "Biology", "de": "Biologie" }, "color": "#3F8A4D", "order": 6 },
+    { "id": "ona-tili", "prefix": "ona", "name": { "ru": "Родной язык", "uz": "Ona tili", "en": "Native Language", "de": "Muttersprache" }, "color": "#A8452F", "order": 7 },
+    { "id": "adabiyot", "prefix": "adb", "name": { "ru": "Литература", "uz": "Adabiyot", "en": "Literature", "de": "Literatur" }, "color": "#8C3B5E", "order": 8 },
+    { "id": "rus-tili", "prefix": "rus", "name": { "ru": "Русский язык", "uz": "Rus tili", "en": "Russian", "de": "Russisch" }, "color": "#3C6E91", "order": 9 },
+    { "id": "ozbekiston-tarixi", "prefix": "uzt", "name": { "ru": "История Узбекистана", "uz": "Oʻzbekiston tarixi", "en": "History of Uzbekistan", "de": "Geschichte Usbekistans" }, "color": "#1C7C7C", "order": 10 },
+    { "id": "jahon-tarixi", "prefix": "jht", "name": { "ru": "Всемирная история", "uz": "Jahon tarixi", "en": "World History", "de": "Weltgeschichte" }, "color": "#6B5B3E", "order": 11 },
+    { "id": "geografiya", "prefix": "geo", "name": { "ru": "География", "uz": "Geografiya", "en": "Geography", "de": "Geographie" }, "color": "#2F7A6B", "order": 12 },
+    { "id": "huquq", "prefix": "huq", "name": { "ru": "Право", "uz": "Huquq", "en": "Law", "de": "Recht" }, "color": "#4A5A78", "order": 13 },
+    { "id": "astronomiya", "prefix": "ast", "name": { "ru": "Астрономия", "uz": "Astronomiya", "en": "Astronomy", "de": "Astronomie" }, "color": "#2A3A6E", "order": 14 }
+  ],
+  "stages": {
+    "maktab": { "title": { "ru": "Школьный этап", "uz": "Maktab bosqichi", "en": "School stage", "de": "Schulrunde" }, "when": { "ru": "ноябрь (пример)", "uz": "noyabr (namuna)", "en": "November (example)", "de": "November (Beispiel)" } },
+    "tuman": { "title": { "ru": "Районный этап", "uz": "Tuman bosqichi", "en": "District stage", "de": "Kreisrunde" }, "when": { "ru": "декабрь (пример)", "uz": "dekabr (namuna)", "en": "December (example)", "de": "Dezember (Beispiel)" } },
+    "viloyat": { "title": { "ru": "Областной этап", "uz": "Viloyat bosqichi", "en": "Regional stage", "de": "Gebietsrunde" }, "when": { "ru": "январь (пример)", "uz": "yanvar (namuna)", "en": "January (example)", "de": "Januar (Beispiel)" } },
+    "respublika": { "title": { "ru": "Республиканский этап", "uz": "Respublika bosqichi", "en": "National stage", "de": "Republikrunde" }, "when": { "ru": "март (пример)", "uz": "mart (namuna)", "en": "March (example)", "de": "März (Beispiel)" } }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "subject": "geografiya",
+  "topics": [
+    {
+      "id": "geo.world.continents",
+      "title": {
+        "ru": "Материки и океаны",
+        "uz": "Materik va okeanlar",
+        "en": "Continents and Oceans",
+        "de": "Kontinente und Ozeane"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "geo.uz.relief",
+      "title": {
+        "ru": "Рельеф Узбекистана",
+        "uz": "Oʻzbekiston relyefi",
+        "en": "Relief of Uzbekistan",
+        "de": "Relief Usbekistans"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "geo.uz.climate",
+      "title": {
+        "ru": "Климат Узбекистана",
+        "uz": "Oʻzbekiston iqlimi",
+        "en": "Climate of Uzbekistan",
+        "de": "Klima Usbekistans"
+      },
+      "grade": 8,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

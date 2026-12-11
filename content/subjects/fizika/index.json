@@ -1,0 +1,65 @@
+{
+  "subject": "fizika",
+  "topics": [
+    {
+      "id": "fiz.mech.uniform-motion",
+      "title": {
+        "ru": "Равномерное прямолинейное движение",
+        "uz": "Tekis toʻgʻri chiziqli harakat",
+        "en": "Uniform Rectilinear Motion",
+        "de": "Gleichförmige geradlinige Bewegung"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "fiz.mech.density",
+      "title": {
+        "ru": "Масса и плотность",
+        "uz": "Massa va zichlik",
+        "en": "Mass and Density",
+        "de": "Masse und Dichte"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": false
+    },
+    {
+      "id": "fiz.mech.pressure",
+      "title": {
+        "ru": "Давление",
+        "uz": "Bosim",
+        "en": "Pressure",
+        "de": "Druck"
+      },
+      "grade": 7,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "fiz.el.ohm",
+      "title": {
+        "ru": "Закон Ома",
+        "uz": "Om qonuni",
+        "en": "Ohm's Law",
+        "de": "Ohmsches Gesetz"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "fiz.dyn.newton",
+      "title": {
+        "ru": "Законы Ньютона",
+        "uz": "Nyuton qonunlari",
+        "en": "Newton's Laws",
+        "de": "Newtonsche Gesetze"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

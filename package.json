@@ -1,0 +1,39 @@
+{
+  "name": "afandi",
+  "version": "1.0.0",
+  "description": "Afandi — LMS для подготовки к олимпиадам с 3D-ишаком",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:watch": "vitest",
+    "content:check": "node scripts/content-check.mjs --core=matematika,fizika,informatika,ingliz-tili",
+    "deploy": "vercel deploy --prod --yes",
+    "pretest": "npm run content:check -- --quiet",
+    "prebuild": "npm run content:check -- --quiet",
+    "model": "node scripts/model/build-donkey.mjs",
+    "photos": "node scripts/photos.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "katex": "^0.19.1",
+    "lenis": "^1.3.27",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "sharp": "^0.35.5",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.5"
+  }
+}

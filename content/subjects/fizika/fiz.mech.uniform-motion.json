@@ -1,0 +1,966 @@
+{
+  "id": "fiz.mech.uniform-motion",
+  "title": { "ru": "Равномерное прямолинейное движение", "uz": "Tekis toʻgʻri chiziqli harakat" },
+  "grade": 7,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      { "type": "h2", "ru": "Что такое механическое движение", "uz": "Mexanik harakat nima" },
+      {
+        "type": "p",
+        "ru": "Выгляните в окно автобуса: кажется, что дома и деревья проносятся мимо, хотя они стоят на месте, а едет автобус. Механическим движением называют изменение положения тела относительно других тел с течением времени. Ключевое слово здесь — «относительно»: без него нельзя сказать, движется тело или нет.",
+        "uz": "Avtobus derazasidan tashqariga qarang: uylar va daraxtlar yonimizdan oʻtib ketayotgandek tuyuladi, holbuki ular joyida turibdi, avtobus esa yurib ketyapti. Jismning vaqt oʻtishi bilan boshqa jismlarga nisbatan vaziyatini oʻzgartirishi mexanik harakat deyiladi. Bu yerda asosiy soʻz — «nisbatan»: usiz jism harakatlanyaptimi yoki yoʻqmi, deb aytib boʻlmaydi."
+      },
+      {
+        "type": "p",
+        "ru": "Тело, относительно которого мы следим за движением, называют телом отсчёта. Чаще всего это Земля, дорога или дом, но можно выбрать и вагон поезда. Пассажир, сидящий в вагоне, покоится относительно вагона и одновременно движется относительно перрона. Оба утверждения верны, потому что движение и покой относительны. Если к телу отсчёта добавить линейку для измерения расстояний и часы для измерения времени, получится система отсчёта.",
+        "uz": "Harakat qaysi jismga nisbatan kuzatilsa, oʻsha jism sanoq jismi deyiladi. Koʻpincha bu Yer, yoʻl yoki uy boʻladi, lekin poyezd vagonini ham tanlash mumkin. Vagonda oʻtirgan yoʻlovchi vagonga nisbatan tinch turadi va ayni paytda perronga nisbatan harakatlanadi. Ikkala fikr ham toʻgʻri, chunki harakat va tinch holat nisbiydir. Sanoq jismiga masofani oʻlchash uchun chizgʻich va vaqtni oʻlchash uchun soat qoʻshilsa, sanoq sistemasi hosil boʻladi."
+      },
+      {
+        "type": "p",
+        "ru": "Когда размеры тела намного меньше пройденного им расстояния, их не учитывают и считают тело точкой. Такую упрощённую модель называют материальной точкой.",
+        "uz": "Jismning oʻlchamlari u bosib oʻtgan masofadan ancha kichik boʻlsa, ular hisobga olinmaydi va jism nuqta deb qaraladi. Bunday soddalashtirilgan model moddiy nuqta deyiladi."
+      },
+      { "type": "h2", "ru": "Траектория, путь и перемещение", "uz": "Trayektoriya, yoʻl va koʻchish" },
+      {
+        "type": "p",
+        "ru": "Линию, вдоль которой движется тело, называют траекторией. Её можно увидеть на снегу: лыжник оставляет след, и этот след и есть траектория. Длина траектории называется путём и обозначается буквой $s$. Путь не имеет направления, не бывает отрицательным и во время движения только увеличивается.",
+        "uz": "Jism harakatlanadigan chiziq trayektoriya deyiladi. Uni qor ustida koʻrish mumkin: changʻichi iz qoldiradi va aynan shu iz trayektoriya boʻladi. Trayektoriyaning uzunligi yoʻl deyiladi va $s$ harfi bilan belgilanadi. Yoʻlning yoʻnalishi yoʻq, u manfiy boʻlmaydi va harakat davomida faqat ortib boradi."
+      },
+      {
+        "type": "p",
+        "ru": "Перемещение — это направленный отрезок, проведённый из начального положения тела в конечное. У него есть длина, которую называют модулем перемещения, и направление. Модуль перемещения никогда не больше пути. Они равны только тогда, когда тело движется по прямой и ни разу не поворачивает обратно.",
+        "uz": "Koʻchish — jismning boshlangʻich vaziyatidan oxirgi vaziyatiga oʻtkazilgan yoʻnalgan kesma. Uning koʻchish moduli deb ataladigan uzunligi va yoʻnalishi bor. Koʻchish moduli hech qachon yoʻldan katta boʻlmaydi. Ular faqat jism toʻgʻri chiziq boʻylab harakatlanib, bir marta ham orqaga qaytmagandagina teng boʻladi."
+      },
+      {
+        "type": "example",
+        "ru": "Вы вышли из дома, прошли 300 м до магазина и той же дорогой вернулись домой. Пройденный путь равен 300 + 300 = 600 м. Перемещение равно нулю: вы оказались там же, откуда вышли. У бегуна, пробежавшего один круг по стадиону длиной 400 м, перемещение тоже равно нулю, а путь равен 400 м.",
+        "uz": "Siz uydan chiqib, doʻkongacha 300 m yurdingiz va oʻsha yoʻl bilan uyga qaytdingiz. Bosib oʻtilgan yoʻl 300 + 300 = 600 m ga teng. Koʻchish esa nolga teng, chunki siz chiqqan joyingizga qaytib keldingiz. Stadionda uzunligi 400 m boʻlgan bir aylanani yugurib oʻtgan yuguruvchining ham koʻchishi nolga teng, yoʻli esa 400 m ga teng."
+      },
+      { "type": "h2", "ru": "Равномерное прямолинейное движение", "uz": "Tekis toʻgʻri chiziqli harakat" },
+      {
+        "type": "p",
+        "ru": "Движение называют прямолинейным, если траектория — прямая линия. Движение называют равномерным, если тело за любые равные промежутки времени проходит одинаковые пути. Хорошая модель — автомобиль на ровном прямом шоссе, у которого стрелка спидометра не двигается. Обратите внимание на слово «любые». Если машина каждый час проезжает по 60 км, но внутри каждого часа то разгоняется, то тормозит, её движение неравномерно.",
+        "uz": "Trayektoriyasi toʻgʻri chiziqdan iborat harakat toʻgʻri chiziqli harakat deyiladi. Jism istalgan teng vaqt oraliqlarida bir xil yoʻl bosib oʻtsa, bunday harakat tekis harakat deyiladi. Bunga yaxshi model — spidometr strelkasi qimirlamay turgan, tekis va toʻgʻri shossedagi avtomobil. «Istalgan» soʻziga eʻtibor bering. Agar mashina har soatda 60 km yoʻl bosib, har bir soat ichida goh tezlashib, goh tormozlansa, uning harakati notekis boʻladi."
+      },
+      { "type": "h2", "ru": "Скорость", "uz": "Tezlik" },
+      {
+        "type": "p",
+        "ru": "Скорость показывает, какой путь проходит тело за единицу времени. При равномерном движении она постоянна и равна отношению пути ко времени, за которое этот путь пройден:",
+        "uz": "Tezlik jismning vaqt birligida qancha yoʻl bosib oʻtishini koʻrsatadi. Tekis harakatda u oʻzgarmas boʻlib, yoʻlning shu yoʻlni bosib oʻtishga ketgan vaqtga nisbatiga teng:"
+      },
+      { "type": "math", "latex": "v = \\frac{s}{t}" },
+      {
+        "type": "p",
+        "ru": "Здесь $v$ — скорость, $s$ — путь, $t$ — время. Если известны две величины из трёх, третью легко найти. Из основной формулы следуют ещё две:",
+        "uz": "Bu yerda $v$ — tezlik, $s$ — yoʻl, $t$ — vaqt. Uchta kattalikdan ikkitasi maʻlum boʻlsa, uchinchisini topish oson. Asosiy formuladan yana ikkita formula kelib chiqadi:"
+      },
+      { "type": "math", "latex": "s = v t \\qquad t = \\frac{s}{v}" },
+      {
+        "type": "p",
+        "ru": "Скорость имеет не только числовое значение, но и направление, поэтому это векторная величина. При прямолинейном движении в одну сторону направление не меняется, и мы работаем с обычными числами.",
+        "uz": "Tezlik faqat son qiymatiga emas, balki yoʻnalishga ham ega, shuning uchun u vektor kattalikdir. Bir tomonga toʻgʻri chiziqli harakatda yoʻnalish oʻzgarmaydi, shuning uchun biz oddiy sonlar bilan ishlaymiz."
+      },
+      {
+        "type": "example",
+        "ru": "Велосипедист за 5 с проехал 30 м. Его скорость $v = \\frac{30}{5} = 6$ м/с. Если он и дальше будет ехать с этой скоростью, то за 1 мин, то есть за 60 с, проедет $s = 6 \\cdot 60 = 360$ м.",
+        "uz": "Velosipedchi 5 s da 30 m yoʻl bosdi. Uning tezligi $v = \\frac{30}{5} = 6$ m/s. Agar u shu tezlikda davom etsa, 1 minutda, yaʻni 60 s da $s = 6 \\cdot 60 = 360$ m yoʻl bosadi."
+      },
+      { "type": "h2", "ru": "Единицы скорости", "uz": "Tezlik birliklari" },
+      {
+        "type": "p",
+        "ru": "В Международной системе единиц (СИ) длину измеряют в метрах, а время в секундах, поэтому скорость измеряют в метрах в секунду (м/с). Скорость 5 м/с означает, что за каждую секунду тело проходит 5 м. На дорогах скорость обычно указывают в километрах в час (км/ч). Выведем правило перевода. В одном километре 1000 м, в одном часе 3600 с, поэтому 1 км/ч = $\\frac{1000}{3600}$ м/с = $\\frac{5}{18}$ м/с. А 1 м/с равен 3,6 км/ч.",
+        "uz": "Xalqaro birliklar sistemasida (SI) uzunlik metrlarda, vaqt esa sekundlarda oʻlchanadi, shuning uchun tezlik metr taqsim sekundda (m/s) oʻlchanadi. 5 m/s tezlik jism har sekundda 5 m yoʻl bosishini bildiradi. Yoʻllarda tezlik odatda kilometr taqsim soatda (km/soat) koʻrsatiladi. Oʻtkazish qoidasini keltirib chiqaramiz. Bir kilometrda 1000 m, bir soatda 3600 s bor, shuning uchun 1 km/soat = $\\frac{1000}{3600}$ m/s = $\\frac{5}{18}$ m/s. 1 m/s esa 3,6 km/soat ga teng."
+      },
+      {
+        "type": "p",
+        "ru": "Отсюда простое правило: чтобы перевести км/ч в м/с, разделите число на 3,6. Чтобы перевести м/с в км/ч, умножьте число на 3,6.",
+        "uz": "Bundan oddiy qoida kelib chiqadi: km/soatni m/s ga oʻtkazish uchun sonni 3,6 ga boʻling. m/s ni km/soatga oʻtkazish uchun sonni 3,6 ga koʻpaytiring."
+      },
+      {
+        "type": "example",
+        "ru": "72 км/ч = 72 : 3,6 = 20 м/с. Обратно: 15 м/с = 15 · 3,6 = 54 км/ч.",
+        "uz": "72 km/soat = 72 : 3,6 = 20 m/s. Teskarisi: 15 m/s = 15 · 3,6 = 54 km/soat."
+      },
+      {
+        "type": "note",
+        "ru": "Прежде чем подставлять числа в формулу, приведите все величины к согласованным единицам. Если путь дан в километрах, а время в минутах, переведите минуты в часы или оба значения в метры и секунды. Смешанные единицы — самая частая причина ошибок.",
+        "uz": "Sonlarni formulaga qoʻyishdan oldin barcha kattaliklarni mos birliklarga keltiring. Agar yoʻl kilometrda, vaqt esa minutda berilgan boʻlsa, minutlarni soatga oʻtkazing yoki ikkala qiymatni metr va sekundga aylantiring. Aralash birliklar xatolarning eng koʻp uchraydigan sababidir."
+      },
+      { "type": "h2", "ru": "Графики движения", "uz": "Harakat grafiklari" },
+      {
+        "type": "p",
+        "ru": "График пути $s(t)$ показывает, как путь зависит от времени. По горизонтальной оси откладывают время, по вертикальной — путь. При равномерном движении $s = vt$, поэтому график — прямая, выходящая из начала координат. Чем больше скорость, тем круче идёт прямая.",
+        "uz": "$s(t)$ yoʻl grafigi yoʻlning vaqtga qanday bogʻliqligini koʻrsatadi. Gorizontal oʻqqa vaqt, vertikal oʻqqa yoʻl qoʻyiladi. Tekis harakatda $s = vt$, shuning uchun grafik koordinatalar boshidan chiqadigan toʻgʻri chiziq boʻladi. Tezlik qancha katta boʻlsa, chiziq shuncha tik koʻtariladi."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 340 240\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-width=\"1\" fill=\"none\"><path d=\"M96 44V204M148 44V204M200 44V204M252 44V204M304 44V204\"/><path d=\"M44 44H304M44 84H304M44 124H304M44 164H304\"/></g><g stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M44 204H324\"/><path d=\"M44 204V18\"/></g><path d=\"M332 204l-10-4.5v9zM44 10l-4.5 10h9z\" fill=\"currentColor\"/><path d=\"M44 204L304 44\" stroke=\"var(--clay)\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M44 204L304 124\" stroke=\"var(--turquoise)\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"304\" cy=\"44\" r=\"5\" fill=\"var(--clay)\"/><circle cx=\"304\" cy=\"124\" r=\"5\" fill=\"var(--turquoise)\"/><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\"><text x=\"96\" y=\"222\">1</text><text x=\"148\" y=\"222\">2</text><text x=\"200\" y=\"222\">3</text><text x=\"252\" y=\"222\">4</text><text x=\"304\" y=\"222\">5</text></g><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"end\"><text x=\"36\" y=\"222\">0</text><text x=\"36\" y=\"168\">5</text><text x=\"36\" y=\"128\">10</text><text x=\"36\" y=\"88\">15</text><text x=\"36\" y=\"48\">20</text></g><g fill=\"currentColor\" font-size=\"15\" font-style=\"italic\"><text x=\"326\" y=\"226\">t</text><text x=\"24\" y=\"20\">s</text></g><g fill=\"currentColor\" font-size=\"15\" font-weight=\"700\"><text x=\"314\" y=\"42\">1</text><text x=\"314\" y=\"122\">2</text></g></svg>",
+        "alt": {
+          "ru": "График зависимости пути от времени. Из начала координат выходят две прямые. Прямая 1 идёт круче и проходит через точку 5 с, 20 м. Прямая 2 идёт более полого и проходит через точку 5 с, 10 м.",
+          "uz": "Yoʻlning vaqtga bogʻliqlik grafigi. Koordinatalar boshidan ikkita toʻgʻri chiziq chiqadi. 1-chiziq tikroq boʻlib, 5 s, 20 m nuqtadan oʻtadi. 2-chiziq yotiqroq boʻlib, 5 s, 10 m nuqtadan oʻtadi."
+        }
+      },
+      {
+        "type": "p",
+        "ru": "На этом графике время указано в секундах, путь — в метрах. Тело 1 за 5 с прошло 20 м, значит, его скорость равна 4 м/с. Тело 2 за те же 5 с прошло 10 м, и его скорость равна 2 м/с. Чтобы найти скорость по графику, возьмите любую точку на прямой и разделите её путь на её время. Горизонтальный участок на графике $s(t)$ означал бы, что тело стоит: время идёт, а путь не растёт.",
+        "uz": "Bu grafikda vaqt sekundlarda, yoʻl metrlarda koʻrsatilgan. 1-jism 5 s da 20 m yoʻl bosgan, demak, uning tezligi 4 m/s ga teng. 2-jism oʻsha 5 s da 10 m yoʻl bosgan, uning tezligi 2 m/s ga teng. Tezlikni grafikdan topish uchun toʻgʻri chiziqda istalgan nuqtani oling va undagi yoʻlni vaqtga boʻling. $s(t)$ grafigidagi gorizontal qism jism turganini bildiradi: vaqt oʻtadi, yoʻl esa ortmaydi."
+      },
+      {
+        "type": "p",
+        "ru": "График скорости $v(t)$ при равномерном движении — горизонтальная прямая: время идёт, а скорость не меняется. У этого графика есть полезное свойство: площадь фигуры под ним равна пройденному пути. Действительно, это прямоугольник со сторонами $v$ и $t$, а его площадь равна $vt$, то есть $s$.",
+        "uz": "Tekis harakatda $v(t)$ tezlik grafigi gorizontal toʻgʻri chiziqdir: vaqt oʻtadi, tezlik esa oʻzgarmaydi. Bu grafikning foydali xossasi bor: uning ostidagi shaklning yuzi bosib oʻtilgan yoʻlga teng. Haqiqatan ham, bu tomonlari $v$ va $t$ boʻlgan toʻgʻri toʻrtburchak, uning yuzi esa $vt$ ga, yaʻni $s$ ga teng."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 340 240\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M44 76H200V204H44z\" fill=\"var(--saffron)\" fill-opacity=\"0.35\"/><g stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-width=\"1\" fill=\"none\"><path d=\"M96 44V204M148 44V204M200 44V204M252 44V204M304 44V204\"/><path d=\"M44 44H304M44 76H304M44 108H304M44 140H304M44 172H304\"/></g><g stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M44 204H324\"/><path d=\"M44 204V18\"/></g><path d=\"M332 204l-10-4.5v9zM44 10l-4.5 10h9z\" fill=\"currentColor\"/><path d=\"M200 76V204\" stroke=\"var(--clay)\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" fill=\"none\"/><path d=\"M44 76H304\" stroke=\"var(--clay)\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M44 140H304\" stroke=\"var(--turquoise)\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\"><text x=\"96\" y=\"222\">1</text><text x=\"148\" y=\"222\">2</text><text x=\"200\" y=\"222\">3</text><text x=\"252\" y=\"222\">4</text><text x=\"304\" y=\"222\">5</text></g><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"end\"><text x=\"36\" y=\"222\">0</text><text x=\"36\" y=\"176\">1</text><text x=\"36\" y=\"144\">2</text><text x=\"36\" y=\"112\">3</text><text x=\"36\" y=\"80\">4</text><text x=\"36\" y=\"48\">5</text></g><g fill=\"currentColor\" font-size=\"15\" font-style=\"italic\"><text x=\"326\" y=\"226\">t</text><text x=\"24\" y=\"20\">v</text></g><text x=\"122\" y=\"114\" fill=\"currentColor\" font-size=\"18\" font-style=\"italic\" text-anchor=\"middle\">s</text><g fill=\"currentColor\" font-size=\"15\" font-weight=\"700\"><text x=\"314\" y=\"81\">1</text><text x=\"314\" y=\"145\">2</text></g></svg>",
+        "alt": {
+          "ru": "График зависимости скорости от времени. Две горизонтальные прямые: прямая 1 на уровне 4 м/с, прямая 2 на уровне 2 м/с. Под прямой 1 закрашен прямоугольник от 0 до 3 с, его площадь равна пути s.",
+          "uz": "Tezlikning vaqtga bogʻliqlik grafigi. Ikkita gorizontal toʻgʻri chiziq: 1-chiziq 4 m/s darajasida, 2-chiziq 2 m/s darajasida. 1-chiziq ostida 0 dan 3 s gacha boʻlgan toʻgʻri toʻrtburchak boʻyalgan, uning yuzi s yoʻlga teng."
+        }
+      },
+      {
+        "type": "p",
+        "ru": "Здесь показаны те же два тела: скорость отложена в метрах в секунду, время — в секундах. Закрашенный прямоугольник относится к телу 1: его площадь равна 4 · 3 = 12, значит, за 3 с тело 1 прошло 12 м.",
+        "uz": "Bu yerda oʻsha ikki jism koʻrsatilgan: tezlik metr taqsim sekundda, vaqt sekundlarda berilgan. Boʻyalgan toʻgʻri toʻrtburchak 1-jismga tegishli: uning yuzi 4 · 3 = 12 ga teng, demak, 1-jism 3 s da 12 m yoʻl bosgan."
+      },
+      { "type": "h2", "ru": "Средняя скорость", "uz": "Oʻrtacha tezlik" },
+      {
+        "type": "p",
+        "ru": "Настоящие автобусы и поезда разгоняются, тормозят и стоят на остановках, поэтому их движение неравномерно. Чтобы описать такое движение одним числом, используют среднюю скорость $\\bar{v}$. Она равна всему пройденному пути, делённому на всё затраченное время, включая остановки:",
+        "uz": "Haqiqiy avtobus va poyezdlar tezlashadi, tormozlanadi va bekatlarda toʻxtaydi, shuning uchun ularning harakati notekis boʻladi. Bunday harakatni bitta son bilan tavsiflash uchun oʻrtacha tezlik $\\bar{v}$ ishlatiladi. U bosib oʻtilgan butun yoʻlning toʻxtashlar bilan birga sarflangan butun vaqtga nisbatiga teng:"
+      },
+      { "type": "math", "latex": "\\bar{v} = \\frac{s_1 + s_2 + \\ldots}{t_1 + t_2 + \\ldots}" },
+      {
+        "type": "note",
+        "ru": "Средняя скорость — это не среднее арифметическое скоростей! Складывать скорости и делить на их количество можно только тогда, когда тело двигалось с каждой скоростью одинаковое время. Во всех остальных случаях считайте: весь путь разделить на всё время.",
+        "uz": "Oʻrtacha tezlik tezliklarning oʻrta arifmetigi emas! Tezliklarni qoʻshib, ularning soniga boʻlish faqat jism har bir tezlik bilan bir xil vaqt harakatlangandagina mumkin. Qolgan barcha hollarda butun yoʻlni butun vaqtga boʻling."
+      },
+      {
+        "type": "example",
+        "ru": "Автомобиль проехал 60 км со скоростью 60 км/ч, а затем ещё 60 км со скоростью 30 км/ч. На первый участок ушёл 1 ч, на второй — 2 ч. Весь путь равен 120 км, всё время равно 3 ч, поэтому $\\bar{v} = \\frac{120}{3} = 40$ км/ч. Среднее арифметическое дало бы неверные 45 км/ч. Результат меньше, потому что на медленном участке машина провела больше времени.",
+        "uz": "Avtomobil 60 km ni 60 km/soat tezlik bilan, soʻngra yana 60 km ni 30 km/soat tezlik bilan bosib oʻtdi. Birinchi qismga 1 soat, ikkinchi qismga 2 soat ketdi. Butun yoʻl 120 km, butun vaqt 3 soat, shuning uchun $\\bar{v} = \\frac{120}{3} = 40$ km/soat. Oʻrta arifmetik esa notoʻgʻri natija — 45 km/soat berardi. Natija kichikroq, chunki mashina sekin qismda koʻproq vaqt oʻtkazgan."
+      }
+    ],
+    "check": [
+      {
+        "id": "fiz.mech.uniform-motion.check.1",
+        "type": "choice",
+        "q": {
+          "ru": "Пассажир сидит в кресле едущего автобуса. Относительно чего он находится в покое?",
+          "uz": "Yoʻlovchi ketayotgan avtobusning oʻrindigʻida oʻtiribdi. U nimaga nisbatan tinch holatda?"
+        },
+        "options": [
+          { "ru": "Относительно дороги", "uz": "Yoʻlga nisbatan" },
+          { "ru": "Относительно автобуса", "uz": "Avtobusga nisbatan" },
+          { "ru": "Относительно дерева у дороги", "uz": "Yoʻl chetidagi daraxtga nisbatan" },
+          { "ru": "Относительно встречной машины", "uz": "Qarshidan kelayotgan mashinaga nisbatan" }
+        ],
+        "answer": 1,
+        "hint": {
+          "ru": "Покой означает, что положение тела относительно тела отсчёта не меняется.",
+          "uz": "Tinch holat jismning sanoq jismiga nisbatan vaziyati oʻzgarmasligini bildiradi."
+        },
+        "explain": {
+          "ru": "Пассажир и автобус движутся вместе, поэтому положение пассажира относительно автобуса не меняется. Относительно дороги, дерева и встречной машины он движется.",
+          "uz": "Yoʻlovchi va avtobus birga harakatlanadi, shuning uchun yoʻlovchining avtobusga nisbatan vaziyati oʻzgarmaydi. Yoʻl, daraxt va qarshidan kelayotgan mashinaga nisbatan u harakatlanadi."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.check.2",
+        "type": "choice",
+        "q": {
+          "ru": "Мальчик прошёл 200 м на север, а затем той же дорогой вернулся в начальную точку. Чему равны путь и модуль перемещения?",
+          "uz": "Bola shimolga 200 m yurdi, soʻng oʻsha yoʻl bilan boshlangʻich nuqtaga qaytdi. Yoʻl va koʻchish moduli nimaga teng?"
+        },
+        "options": [
+          { "ru": "Путь 0 м, перемещение 400 м", "uz": "Yoʻl 0 m, koʻchish 400 m" },
+          { "ru": "Путь 200 м, перемещение 0 м", "uz": "Yoʻl 200 m, koʻchish 0 m" },
+          { "ru": "Путь 400 м, перемещение 400 м", "uz": "Yoʻl 400 m, koʻchish 400 m" },
+          { "ru": "Путь 400 м, перемещение 0 м", "uz": "Yoʻl 400 m, koʻchish 0 m" }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Путь складывается из всех участков, а перемещение соединяет начало и конец.",
+          "uz": "Yoʻl barcha qismlardan yigʻiladi, koʻchish esa boshlanish va tugash nuqtalarini tutashtiradi."
+        },
+        "explain": {
+          "ru": "Путь — это вся длина траектории: 200 + 200 = 400 м. Мальчик вернулся в начальную точку, поэтому его перемещение равно 0 м.",
+          "uz": "Yoʻl — trayektoriyaning butun uzunligi: 200 + 200 = 400 m. Bola boshlangʻich nuqtaga qaytdi, shuning uchun uning koʻchishi 0 m ga teng."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.check.3",
+        "type": "choice",
+        "q": {
+          "ru": "Автобус едет со скоростью 36 км/ч. Сколько это в метрах в секунду?",
+          "uz": "Avtobus 36 km/soat tezlik bilan ketmoqda. Bu necha metr taqsim sekund boʻladi?"
+        },
+        "options": [
+          { "ru": "3,6 м/с", "uz": "3,6 m/s" },
+          { "ru": "36 м/с", "uz": "36 m/s" },
+          { "ru": "10 м/с", "uz": "10 m/s" },
+          { "ru": "100 м/с", "uz": "100 m/s" }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Чтобы перевести км/ч в м/с, разделите число на 3,6.",
+          "uz": "km/soatni m/s ga oʻtkazish uchun sonni 3,6 ga boʻling."
+        },
+        "explain": {
+          "ru": "36 : 3,6 = 10. Проверка: 36 км/ч — это 36 000 м за 3600 с, то есть 10 м за каждую секунду.",
+          "uz": "36 : 3,6 = 10. Tekshirish: 36 km/soat — bu 3600 s da 36 000 m, yaʻni har sekundda 10 m."
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "fiz.mech.uniform-motion.hw.1",
+      "type": "numeric",
+      "q": {
+        "ru": "Поезд за 3 ч прошёл 240 км. Считая движение равномерным, найдите его скорость в км/ч.",
+        "uz": "Poyezd 3 soatda 240 km yoʻl bosdi. Harakatni tekis deb hisoblab, uning tezligini km/soatda toping."
+      },
+      "answer": 80,
+      "unit": { "ru": "км/ч", "uz": "km/soat" },
+      "hint": {
+        "ru": "Используйте формулу $v = \\frac{s}{t}$.",
+        "uz": "$v = \\frac{s}{t}$ formulasidan foydalaning."
+      },
+      "explain": {
+        "ru": "$v = \\frac{s}{t} = \\frac{240}{3} = 80$ км/ч.",
+        "uz": "$v = \\frac{s}{t} = \\frac{240}{3} = 80$ km/soat."
+      }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.hw.2",
+      "type": "numeric",
+      "q": {
+        "ru": "Автомобиль едет со скоростью 100 км/ч. Выразите эту скорость в м/с и округлите до сотых.",
+        "uz": "Avtomobil 100 km/soat tezlik bilan ketmoqda. Bu tezlikni m/s da ifodalang va yuzdan birlargacha yaxlitlang."
+      },
+      "answer": 27.78,
+      "tolerance": 0.01,
+      "unit": { "ru": "м/с", "uz": "m/s" },
+      "hint": {
+        "ru": "Разделите скорость на 3,6.",
+        "uz": "Tezlikni 3,6 ga boʻling."
+      },
+      "explain": {
+        "ru": "100 : 3,6 = 27,777… После округления до сотых получаем 27,78 м/с.",
+        "uz": "100 : 3,6 = 27,777… Yuzdan birlargacha yaxlitlasak, 27,78 m/s hosil boʻladi."
+      }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.hw.3",
+      "type": "numeric",
+      "q": {
+        "ru": "Автомобиль едет равномерно со скоростью 90 км/ч. Какой путь в метрах он проедет за 12 с?",
+        "uz": "Avtomobil 90 km/soat tezlik bilan tekis harakatlanmoqda. U 12 s da necha metr yoʻl bosadi?"
+      },
+      "answer": 300,
+      "unit": { "ru": "м", "uz": "m" },
+      "hint": {
+        "ru": "Сначала переведите скорость в м/с, а потом умножьте на время.",
+        "uz": "Avval tezlikni m/s ga oʻtkazing, keyin vaqtga koʻpaytiring."
+      },
+      "explain": {
+        "ru": "Скорость: 90 : 3,6 = 25 м/с. Путь: $s = vt = 25 \\cdot 12 = 300$ м.",
+        "uz": "Tezlik: 90 : 3,6 = 25 m/s. Yoʻl: $s = vt = 25 \\cdot 12 = 300$ m."
+      }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.hw.4",
+      "type": "numeric",
+      "q": {
+        "ru": "Велосипедист проехал 12 км за 0,5 ч, полчаса отдыхал, а затем проехал ещё 18 км за 1 ч. Найдите среднюю скорость за всё время в км/ч.",
+        "uz": "Velosipedchi 0,5 soatda 12 km yoʻl bosdi, yarim soat dam oldi, soʻng 1 soatda yana 18 km yoʻl bosdi. Butun vaqt davomidagi oʻrtacha tezlikni km/soatda toping."
+      },
+      "answer": 15,
+      "unit": { "ru": "км/ч", "uz": "km/soat" },
+      "hint": {
+        "ru": "Разделите весь путь на всё время. Время отдыха тоже считается.",
+        "uz": "Butun yoʻlni butun vaqtga boʻling. Dam olish vaqti ham hisobga olinadi."
+      },
+      "explain": {
+        "ru": "Весь путь: 12 + 18 = 30 км. Всё время: 0,5 + 0,5 + 1 = 2 ч. Средняя скорость: $\\bar{v} = \\frac{30}{2} = 15$ км/ч.",
+        "uz": "Butun yoʻl: 12 + 18 = 30 km. Butun vaqt: 0,5 + 0,5 + 1 = 2 soat. Oʻrtacha tezlik: $\\bar{v} = \\frac{30}{2} = 15$ km/soat."
+      }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.hw.5",
+      "type": "choice",
+      "q": {
+        "ru": "На графике $s(t)$ две прямые выходят из начала координат. Прямая A проходит через точку (2 с; 10 м), а прямая B — через точку (5 с; 10 м). Какое утверждение верно?",
+        "uz": "$s(t)$ grafigida ikkita toʻgʻri chiziq koordinatalar boshidan chiqadi. A chiziq (2 s; 10 m) nuqtadan, B chiziq esa (5 s; 10 m) nuqtadan oʻtadi. Qaysi fikr toʻgʻri?"
+      },
+      "options": [
+        { "ru": "Скорость A 5 м/с, скорость B 2 м/с", "uz": "A tezligi 5 m/s, B tezligi 2 m/s" },
+        { "ru": "Скорость A 2 м/с, скорость B 5 м/с", "uz": "A tezligi 2 m/s, B tezligi 5 m/s" },
+        { "ru": "Скорости равны: оба прошли 10 м", "uz": "Tezliklar teng: ikkalasi ham 10 m yurgan" },
+        { "ru": "B быстрее: оно дольше двигалось", "uz": "B tezroq: u uzoqroq harakatlangan" }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Для каждой прямой разделите путь на время.",
+        "uz": "Har bir chiziq uchun yoʻlni vaqtga boʻling."
+      },
+      "explain": {
+        "ru": "Для A: $v = \\frac{10}{2} = 5$ м/с. Для B: $v = \\frac{10}{5} = 2$ м/с. Одинаковый путь A прошло за меньшее время, поэтому его прямая круче, а скорость больше.",
+        "uz": "A uchun: $v = \\frac{10}{2} = 5$ m/s. B uchun: $v = \\frac{10}{5} = 2$ m/s. A bir xil yoʻlni kamroq vaqtda bosgan, shuning uchun uning chizigʻi tikroq, tezligi esa kattaroq."
+      }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.hw.6",
+      "type": "short",
+      "q": {
+        "ru": "Как называется линия, вдоль которой движется тело? Напишите одно слово.",
+        "uz": "Jism harakatlanadigan chiziq nima deb ataladi? Bitta soʻz yozing."
+      },
+      "accept": ["траектория", "траекторией", "trayektoriya", "traektoriya"],
+      "hint": {
+        "ru": "След лыжника на снегу — пример такой линии.",
+        "uz": "Changʻichining qordagi izi shunday chiziqqa misol boʻladi."
+      },
+      "explain": {
+        "ru": "Линия, вдоль которой движется тело, называется траекторией. Её длина — это путь.",
+        "uz": "Jism harakatlanadigan chiziq trayektoriya deyiladi. Uning uzunligi — yoʻl."
+      }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "fiz.mech.uniform-motion.ol-m.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Из двух кишлаков, расстояние между которыми 36 км, одновременно навстречу друг другу вышел пешеход со скоростью 5 км/ч и выехал велосипедист со скоростью 13 км/ч. Через сколько часов они встретятся?",
+          "uz": "Oraligʻi 36 km boʻlgan ikki qishloqdan bir vaqtda bir-biriga qarab 5 km/soat tezlik bilan piyoda va 13 km/soat tezlik bilan velosipedchi yoʻlga chiqdi. Ular necha soatdan keyin uchrashadi?"
+        },
+        "answer": 2,
+        "unit": { "ru": "ч", "uz": "soat" },
+        "hint": {
+          "ru": "Каждый час расстояние между ними уменьшается на сумму их скоростей.",
+          "uz": "Har soatda ular orasidagi masofa tezliklari yigʻindisiga kamayadi."
+        },
+        "explain": {
+          "ru": "Шаг 1. При движении навстречу расстояние между телами уменьшается со скоростью сближения: 5 + 13 = 18 км/ч. Шаг 2. Находим время: $t = \\frac{36}{18} = 2$ ч. Шаг 3. Проверка: пешеход пройдёт 10 км, велосипедист проедет 26 км, вместе это 36 км.",
+          "uz": "1-qadam. Bir-biriga qarab harakatlanganda masofa yaqinlashish tezligi bilan kamayadi: 5 + 13 = 18 km/soat. 2-qadam. Vaqtni topamiz: $t = \\frac{36}{18} = 2$ soat. 3-qadam. Tekshirish: piyoda 10 km, velosipedchi 26 km yoʻl bosadi, birgalikda bu 36 km."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-m.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Скорость катера в стоячей воде 18 км/ч, скорость течения реки 3 км/ч. Расстояние между пристанями 63 км. Сколько часов займёт путь туда и обратно без остановок?",
+          "uz": "Katerning turgʻun suvdagi tezligi 18 km/soat, daryo oqimining tezligi 3 km/soat. Pristanlar orasidagi masofa 63 km. Toʻxtamasdan borib kelish necha soat davom etadi?"
+        },
+        "answer": 7.2,
+        "unit": { "ru": "ч", "uz": "soat" },
+        "hint": {
+          "ru": "По течению скорости складываются, против течения вычитаются. Время считайте для каждого направления отдельно.",
+          "uz": "Oqim boʻyicha tezliklar qoʻshiladi, oqimga qarshi ayriladi. Vaqtni har bir yoʻnalish uchun alohida hisoblang."
+        },
+        "explain": {
+          "ru": "Шаг 1. По течению скорость равна 18 + 3 = 21 км/ч, время $t_1 = \\frac{63}{21} = 3$ ч. Шаг 2. Против течения скорость равна 18 − 3 = 15 км/ч, время $t_2 = \\frac{63}{15} = 4{,}2$ ч. Шаг 3. Всего 3 + 4,2 = 7,2 ч.",
+          "uz": "1-qadam. Oqim boʻyicha tezlik 18 + 3 = 21 km/soat, vaqt $t_1 = \\frac{63}{21} = 3$ soat. 2-qadam. Oqimga qarshi tezlik 18 − 3 = 15 km/soat, vaqt $t_2 = \\frac{63}{15} = 4{,}2$ soat. 3-qadam. Hammasi boʻlib 3 + 4,2 = 7,2 soat."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-m.3",
+        "type": "choice",
+        "q": {
+          "ru": "Поезд идёт со скоростью 72 км/ч. Пассажир идёт по вагону к голове поезда со скоростью 1 м/с относительно вагона. Какова скорость пассажира относительно земли?",
+          "uz": "Poyezd 72 km/soat tezlik bilan ketmoqda. Yoʻlovchi vagon ichida poyezd boshi tomon vagonga nisbatan 1 m/s tezlik bilan yurmoqda. Yoʻlovchining Yerga nisbatan tezligi qancha?"
+        },
+        "options": [
+          { "ru": "73 м/с", "uz": "73 m/s" },
+          { "ru": "19 м/с", "uz": "19 m/s" },
+          { "ru": "20 м/с", "uz": "20 m/s" },
+          { "ru": "21 м/с", "uz": "21 m/s" }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Сначала переведите скорость поезда в м/с. Пассажир идёт в ту же сторону, что и поезд.",
+          "uz": "Avval poyezd tezligini m/s ga oʻtkazing. Yoʻlovchi poyezd bilan bir tomonga yurmoqda."
+        },
+        "explain": {
+          "ru": "Шаг 1. Скорость поезда: 72 : 3,6 = 20 м/с. Шаг 2. Пассажир идёт в ту же сторону, что и поезд, поэтому скорости складываются: 20 + 1 = 21 м/с. Ответ 73 получается, если сложить км/ч и м/с, а складывать разные единицы нельзя.",
+          "uz": "1-qadam. Poyezd tezligi: 72 : 3,6 = 20 m/s. 2-qadam. Yoʻlovchi poyezd bilan bir tomonga yurmoqda, shuning uchun tezliklar qoʻshiladi: 20 + 1 = 21 m/s. 73 degan javob km/soat bilan m/s qoʻshilganda chiqadi, turli birliklarni esa qoʻshib boʻlmaydi."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-m.4",
+        "type": "numeric",
+        "q": {
+          "ru": "График пути тела $s(t)$ — ломаная линия, соединяющая точки (0 с; 0 м), (2 с; 10 м), (5 с; 10 м) и (8 с; 24 м). Найдите среднюю скорость тела за все 8 с.",
+          "uz": "Jismning $s(t)$ yoʻl grafigi (0 s; 0 m), (2 s; 10 m), (5 s; 10 m) va (8 s; 24 m) nuqtalarni tutashtiruvchi siniq chiziqdan iborat. Jismning butun 8 s dagi oʻrtacha tezligini toping."
+        },
+        "answer": 3,
+        "unit": { "ru": "м/с", "uz": "m/s" },
+        "hint": {
+          "ru": "Горизонтальный участок — это остановка, но её время тоже входит в общее время.",
+          "uz": "Gorizontal qism — toʻxtash, lekin uning vaqti ham umumiy vaqtga kiradi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Читаем график: к моменту 8 с тело прошло 24 м. Участок от 2 с до 5 с горизонтальный, там тело стояло. Шаг 2. Средняя скорость равна всему пути, делённому на всё время вместе с остановкой: $\\bar{v} = \\frac{24}{8} = 3$ м/с.",
+          "uz": "1-qadam. Grafikni oʻqiymiz: 8 s ga kelib jism 24 m yoʻl bosgan. 2 s dan 5 s gacha boʻlgan qism gorizontal, u yerda jism turgan. 2-qadam. Oʻrtacha tezlik butun yoʻlning toʻxtash bilan birga olingan butun vaqtga nisbatiga teng: $\\bar{v} = \\frac{24}{8} = 3$ m/s."
+        }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "fiz.mech.uniform-motion.ol-t.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Велосипедист выехал из кишлака со скоростью 12 км/ч. Через 1,5 ч вслед за ним из того же кишлака выехал мотоциклист со скоростью 36 км/ч. Через сколько минут после своего выезда мотоциклист догонит велосипедиста?",
+          "uz": "Velosipedchi qishloqdan 12 km/soat tezlik bilan yoʻlga chiqdi. 1,5 soatdan keyin oʻsha qishloqdan uning ortidan 36 km/soat tezlik bilan mototsiklchi yoʻlga chiqdi. Mototsiklchi yoʻlga chiqqanidan necha minut oʻtib velosipedchiga yetib oladi?"
+        },
+        "answer": 45,
+        "unit": { "ru": "мин", "uz": "minut" },
+        "hint": {
+          "ru": "Найдите, на сколько велосипедист успел отъехать, и разделите это расстояние на разность скоростей.",
+          "uz": "Velosipedchi qancha uzoqlashib ulgurganini toping va bu masofani tezliklar ayirmasiga boʻling."
+        },
+        "explain": {
+          "ru": "Шаг 1. За 1,5 ч велосипедист отъехал на $12 \\cdot 1{,}5 = 18$ км. Шаг 2. Мотоциклист сокращает это расстояние со скоростью 36 − 12 = 24 км/ч. Шаг 3. Время погони: $t = \\frac{18}{24} = 0{,}75$ ч, то есть 45 мин. Шаг 4. Проверка: мотоциклист проедет $36 \\cdot 0{,}75 = 27$ км, а велосипедист всего за 2,25 ч проедет $12 \\cdot 2{,}25 = 27$ км.",
+          "uz": "1-qadam. 1,5 soatda velosipedchi $12 \\cdot 1{,}5 = 18$ km uzoqlashgan. 2-qadam. Mototsiklchi bu masofani 36 − 12 = 24 km/soat tezlik bilan qisqartiradi. 3-qadam. Quvish vaqti: $t = \\frac{18}{24} = 0{,}75$ soat, yaʻni 45 minut. 4-qadam. Tekshirish: mototsiklchi $36 \\cdot 0{,}75 = 27$ km, velosipedchi esa jami 2,25 soatda $12 \\cdot 2{,}25 = 27$ km yoʻl bosadi."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-t.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Катер проходит расстояние между двумя пристанями по течению за 3 ч, а против течения за 5 ч. Мотор работает одинаково. За сколько часов это же расстояние проплывёт плот?",
+          "uz": "Kater ikki pristan orasidagi masofani oqim boʻyicha 3 soatda, oqimga qarshi 5 soatda bosib oʻtadi. Motor bir xil ishlaydi. Shu masofani sol necha soatda suzib oʻtadi?"
+        },
+        "answer": 15,
+        "unit": { "ru": "ч", "uz": "soat" },
+        "hint": {
+          "ru": "Плот плывёт со скоростью течения. Выразите скорость катера по течению и против течения через расстояние.",
+          "uz": "Sol oqim tezligi bilan suzadi. Katerning oqim boʻyicha va oqimga qarshi tezligini masofa orqali ifodalang."
+        },
+        "explain": {
+          "ru": "Шаг 1. Обозначим расстояние $L$, скорость катера в стоячей воде $w$, скорость течения $u$. Шаг 2. По течению $w + u = \\frac{L}{3}$, против течения $w - u = \\frac{L}{5}$. Шаг 3. Вычтем второе равенство из первого: $2u = \\frac{L}{3} - \\frac{L}{5} = \\frac{2L}{15}$, откуда $u = \\frac{L}{15}$. Шаг 4. Плот движется со скоростью течения, поэтому его время $t = \\frac{L}{u} = 15$ ч.",
+          "uz": "1-qadam. Masofani $L$, katerning turgʻun suvdagi tezligini $w$, oqim tezligini $u$ bilan belgilaymiz. 2-qadam. Oqim boʻyicha $w + u = \\frac{L}{3}$, oqimga qarshi $w - u = \\frac{L}{5}$. 3-qadam. Birinchi tenglikdan ikkinchisini ayiramiz: $2u = \\frac{L}{3} - \\frac{L}{5} = \\frac{2L}{15}$, bundan $u = \\frac{L}{15}$. 4-qadam. Sol oqim tezligi bilan harakatlanadi, shuning uchun uning vaqti $t = \\frac{L}{u} = 15$ soat."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-t.3",
+        "type": "numeric",
+        "q": {
+          "ru": "Пассажир сидит в поезде, который идёт со скоростью 54 км/ч. Встречный поезд длиной 150 м проходит мимо него за 6 с. Найдите скорость встречного поезда в км/ч.",
+          "uz": "Yoʻlovchi 54 km/soat tezlik bilan ketayotgan poyezdda oʻtiribdi. Uzunligi 150 m boʻlgan qarshi poyezd uning yonidan 6 s da oʻtib ketdi. Qarshi poyezdning tezligini km/soatda toping."
+        },
+        "answer": 36,
+        "unit": { "ru": "км/ч", "uz": "km/soat" },
+        "hint": {
+          "ru": "Перейдите в систему отсчёта пассажира. Для него встречный поезд движется со скоростью, равной сумме скоростей поездов.",
+          "uz": "Yoʻlovchi bilan bogʻlangan sanoq sistemasiga oʻting. Unga nisbatan qarshi poyezd ikki poyezd tezliklari yigʻindisiga teng tezlik bilan harakatlanadi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Относительно пассажира встречный поезд проходит свою длину 150 м за 6 с, значит, относительная скорость равна $\\frac{150}{6} = 25$ м/с. Шаг 2. Скорость поезда с пассажиром: 54 : 3,6 = 15 м/с. Шаг 3. При встречном движении относительная скорость равна сумме скоростей, поэтому скорость встречного поезда 25 − 15 = 10 м/с. Шаг 4. Переводим: 10 · 3,6 = 36 км/ч.",
+          "uz": "1-qadam. Yoʻlovchiga nisbatan qarshi poyezd oʻzining 150 m uzunligini 6 s da oʻtadi, demak, nisbiy tezlik $\\frac{150}{6} = 25$ m/s. 2-qadam. Yoʻlovchi ketayotgan poyezd tezligi: 54 : 3,6 = 15 m/s. 3-qadam. Qarama-qarshi harakatda nisbiy tezlik tezliklar yigʻindisiga teng, shuning uchun qarshi poyezd tezligi 25 − 15 = 10 m/s. 4-qadam. Oʻtkazamiz: 10 · 3,6 = 36 km/soat."
+        }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "fiz.mech.uniform-motion.ol-v.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Велосипедист первую половину пути ехал со скоростью 12 км/ч. На второй половине пути половину оставшегося времени он ехал со скоростью 10 км/ч, а другую половину этого времени вёл велосипед пешком со скоростью 2 км/ч. Найдите среднюю скорость на всём пути.",
+          "uz": "Velosipedchi yoʻlning birinchi yarmini 12 km/soat tezlik bilan bosib oʻtdi. Yoʻlning ikkinchi yarmida qolgan vaqtning yarmida 10 km/soat tezlik bilan yurdi, vaqtning boshqa yarmida esa velosipedini yetaklab, piyoda 2 km/soat tezlik bilan yurdi. Butun yoʻldagi oʻrtacha tezlikni toping."
+        },
+        "answer": 8,
+        "unit": { "ru": "км/ч", "uz": "km/soat" },
+        "hint": {
+          "ru": "Сначала найдите среднюю скорость на второй половине пути: там время разделено поровну, значит, среднее арифметическое подходит.",
+          "uz": "Avval yoʻlning ikkinchi yarmidagi oʻrtacha tezlikni toping: u yerda vaqt teng boʻlingan, demak, oʻrta arifmetik toʻgʻri keladi."
+        },
+        "explain": {
+          "ru": "Шаг 1. На второй половине пути велосипедист двигался с каждой скоростью одинаковое время, поэтому средняя скорость там равна $\\frac{10 + 2}{2} = 6$ км/ч. Шаг 2. Пусть половина пути равна $L$. Время на первой половине $t_1 = \\frac{L}{12}$, на второй $t_2 = \\frac{L}{6} = \\frac{2L}{12}$. Шаг 3. Всё время $t = \\frac{3L}{12} = \\frac{L}{4}$. Шаг 4. Средняя скорость $\\bar{v} = 2L : \\frac{L}{4} = 8$ км/ч. Это не среднее арифметическое чисел 12 и 6, которое равно 9: половины пути заняли разное время.",
+          "uz": "1-qadam. Yoʻlning ikkinchi yarmida velosipedchi har bir tezlik bilan bir xil vaqt yurgan, shuning uchun u yerda oʻrtacha tezlik $\\frac{10 + 2}{2} = 6$ km/soat. 2-qadam. Yoʻlning yarmi $L$ boʻlsin. Birinchi yarmidagi vaqt $t_1 = \\frac{L}{12}$, ikkinchi yarmidagi vaqt $t_2 = \\frac{L}{6} = \\frac{2L}{12}$. 3-qadam. Butun vaqt $t = \\frac{3L}{12} = \\frac{L}{4}$. 4-qadam. Oʻrtacha tezlik $\\bar{v} = 2L : \\frac{L}{4} = 8$ km/soat. Bu 12 va 6 sonlarining oʻrta arifmetigi emas, u 9 ga teng: yoʻlning yarmlariga turli vaqt ketgan."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-v.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Рыбак плыл на лодке вверх по реке. Проплывая под мостом, он уронил в воду пустую флягу. Через 24 мин он заметил пропажу, развернулся и, гребя так же сильно, догнал флягу в 2 км ниже моста. Найдите скорость течения в км/ч.",
+          "uz": "Baliqchi qayiqda daryo boʻylab yuqoriga suzib borardi. Koʻprik tagidan oʻtayotganda u suvga boʻsh idishni tushirib yubordi. 24 minutdan keyin u buni payqab, orqaga burildi va avvalgidek kuch bilan eshkak eshib, idishga koʻprikdan 2 km pastda yetib oldi. Oqim tezligini km/soatda toping."
+        },
+        "answer": 2.5,
+        "unit": { "ru": "км/ч", "uz": "km/soat" },
+        "hint": {
+          "ru": "Выберите телом отсчёта воду. Фляга в ней покоится. Сколько времени лодка удалялась от фляги и сколько возвращалась?",
+          "uz": "Sanoq jismi sifatida suvni tanlang. Idish unga nisbatan tinch turadi. Qayiq idishdan qancha vaqt uzoqlashdi va qancha vaqt qaytdi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Выберем телом отсчёта воду. Относительно воды фляга покоится, а лодка плывёт с одной и той же скоростью и туда, и обратно. Шаг 2. Лодка удалялась от фляги 24 мин, значит, и возвращалась к ней тоже 24 мин. Шаг 3. С момента падения до встречи прошло 48 мин, то есть 0,8 ч. Шаг 4. Относительно берега фляга всё это время плыла вместе с водой и прошла 2 км. Скорость течения $u = \\frac{2}{0{,}8} = 2{,}5$ км/ч.",
+          "uz": "1-qadam. Sanoq jismi sifatida suvni tanlaymiz. Suvga nisbatan idish tinch turadi, qayiq esa borishda ham, qaytishda ham bir xil tezlik bilan suzadi. 2-qadam. Qayiq idishdan 24 minut uzoqlashgan, demak, unga 24 minutda qaytgan. 3-qadam. Idish tushgandan uchrashuvgacha 48 minut, yaʻni 0,8 soat oʻtgan. 4-qadam. Qirgʻoqqa nisbatan idish shu vaqt davomida suv bilan birga suzib, 2 km yoʻl bosgan. Oqim tezligi $u = \\frac{2}{0{,}8} = 2{,}5$ km/soat."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-v.3",
+        "type": "numeric",
+        "q": {
+          "ru": "Расстояние между городами A и B равно 180 км. Ось $x$ направлена от A к B, начало оси в городе A. Графики $x(t)$ двух автомобилей — прямые: первая проходит через точки (0 ч; 0 км) и (3 ч; 180 км), вторая через точки (1 ч; 180 км) и (3 ч; 0 км). На каком расстоянии от города A автомобили встретятся?",
+          "uz": "A va B shaharlar orasidagi masofa 180 km. $x$ oʻqi A dan B ga yoʻnalgan, oʻqning boshi A shaharda. Ikki avtomobilning $x(t)$ grafiklari toʻgʻri chiziqlar: birinchisi (0 soat; 0 km) va (3 soat; 180 km) nuqtalardan, ikkinchisi (1 soat; 180 km) va (3 soat; 0 km) nuqtalardan oʻtadi. Avtomobillar A shahardan qancha masofada uchrashadi?"
+        },
+        "answer": 108,
+        "unit": { "ru": "км", "uz": "km" },
+        "hint": {
+          "ru": "Встреча на графике — это точка пересечения прямых. Найдите скорости, запишите $x$ через $t$ для каждого автомобиля и приравняйте.",
+          "uz": "Grafikda uchrashuv — chiziqlarning kesishish nuqtasi. Tezliklarni toping, har bir avtomobil uchun $x$ ni $t$ orqali yozing va tenglashtiring."
+        },
+        "explain": {
+          "ru": "Шаг 1. Скорость первого автомобиля $\\frac{180}{3} = 60$ км/ч, поэтому $x_1 = 60t$. Шаг 2. Второй стартовал в момент 1 ч из точки 180 км и за 2 ч проехал 180 км, его скорость 90 км/ч. Поэтому $x_2 = 180 - 90(t - 1)$. Шаг 3. В точке встречи $x_1 = x_2$: $60t = 270 - 90t$, откуда $150t = 270$ и $t = 1{,}8$ ч. Шаг 4. Находим координату: $x = 60 \\cdot 1{,}8 = 108$ км. Шаг 5. Проверка: $x_2 = 180 - 90 \\cdot 0{,}8 = 108$ км.",
+          "uz": "1-qadam. Birinchi avtomobil tezligi $\\frac{180}{3} = 60$ km/soat, shuning uchun $x_1 = 60t$. 2-qadam. Ikkinchisi 1 soat paytida 180 km nuqtadan yoʻlga chiqib, 2 soatda 180 km yurgan, uning tezligi 90 km/soat. Shuning uchun $x_2 = 180 - 90(t - 1)$. 3-qadam. Uchrashuv nuqtasida $x_1 = x_2$: $60t = 270 - 90t$, bundan $150t = 270$ va $t = 1{,}8$ soat. 4-qadam. Koordinatani topamiz: $x = 60 \\cdot 1{,}8 = 108$ km. 5-qadam. Tekshirish: $x_2 = 180 - 90 \\cdot 0{,}8 = 108$ km."
+        }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "fiz.mech.uniform-motion.ol-r.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Два автомобиля одновременно выехали навстречу друг другу из городов A и B. Первый раз они встретились в 90 км от A. Доехав до противоположного города, каждый сразу повернул обратно, не меняя скорости. Второй раз они встретились в 50 км от B. Найдите расстояние между городами.",
+          "uz": "Ikki avtomobil A va B shaharlardan bir vaqtda bir-biriga qarab yoʻlga chiqdi. Ular birinchi marta A dan 90 km masofada uchrashdi. Har biri qarama-qarshi shaharga yetib borgach, tezligini oʻzgartirmay darhol orqaga burildi. Ikkinchi marta ular B dan 50 km masofada uchrashdi. Shaharlar orasidagi masofani toping."
+        },
+        "answer": 220,
+        "unit": { "ru": "км", "uz": "km" },
+        "hint": {
+          "ru": "Сколько расстояний AB автомобили вместе проехали к первой встрече и сколько ко второй?",
+          "uz": "Avtomobillar birinchi uchrashuvgacha birgalikda nechta AB masofani, ikkinchi uchrashuvgacha nechtasini bosib oʻtdi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Пусть расстояние AB равно $L$. К первой встрече автомобили вместе проехали одно расстояние $L$, из них автомобиль из A проехал 90 км. Шаг 2. Ко второй встрече каждый доехал до другого конца и проехал часть пути обратно, вместе они проехали ровно $3L$. На графиках $x(t)$ это два зигзага: вторая встреча наступает втрое позже первой. Шаг 3. Скорости постоянны, поэтому за втрое большее время автомобиль из A проехал втрое больше: $3 \\cdot 90 = 270$ км. Шаг 4. Этот автомобиль проехал весь путь $L$ и ещё 50 км обратно от B: $L + 50 = 270$, откуда $L = 220$ км. Шаг 5. Проверка: автомобиль из B к первой встрече проехал 220 − 90 = 130 км, а ко второй $3 \\cdot 130 = 390$ км, то есть 220 км до A и ещё 170 км от A. Точка в 170 км от A находится в 50 км от B.",
+          "uz": "1-qadam. AB masofa $L$ boʻlsin. Birinchi uchrashuvgacha avtomobillar birgalikda bitta $L$ masofani bosgan, shundan A dan chiqqan avtomobil 90 km yurgan. 2-qadam. Ikkinchi uchrashuvgacha har biri narigi uchiga yetib, yoʻlning bir qismini orqaga bosgan, birgalikda ular roppa-rosa $3L$ yurgan. $x(t)$ grafiklarida bu ikkita zigzag: ikkinchi uchrashuv birinchisidan uch baravar kech sodir boʻladi. 3-qadam. Tezliklar oʻzgarmas, shuning uchun uch baravar koʻp vaqtda A dan chiqqan avtomobil uch baravar koʻp yurgan: $3 \\cdot 90 = 270$ km. 4-qadam. Bu avtomobil butun $L$ yoʻlni va B dan orqaga yana 50 km yurgan: $L + 50 = 270$, bundan $L = 220$ km. 5-qadam. Tekshirish: B dan chiqqan avtomobil birinchi uchrashuvgacha 220 − 90 = 130 km, ikkinchisigacha $3 \\cdot 130 = 390$ km yurgan, yaʻni A gacha 220 km va A dan yana 170 km. A dan 170 km uzoqlikdagi nuqta B dan 50 km masofada joylashgan."
+        }
+      },
+      {
+        "id": "fiz.mech.uniform-motion.ol-r.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Мальчик идёт с постоянной скоростью вдоль дороги, по которой в обе стороны ходят автобусы. Все автобусы едут с одной скоростью и выходят в каждом направлении через одинаковые промежутки времени. Каждые 15 мин мальчика обгоняет автобус, а каждые 10 мин ему навстречу проходит автобус. Через сколько минут друг за другом идут автобусы одного направления?",
+          "uz": "Bola ikki tomonga avtobuslar qatnaydigan yoʻl boʻylab oʻzgarmas tezlik bilan ketmoqda. Barcha avtobuslar bir xil tezlikda yuradi va har bir yoʻnalishda bir xil vaqt oraligʻida chiqadi. Har 15 minutda bolani bitta avtobus quvib oʻtadi, har 10 minutda esa unga qarshi bitta avtobus oʻtadi. Bir yoʻnalishdagi avtobuslar bir-biridan necha minut oraliq bilan yuradi?"
+        },
+        "answer": 12,
+        "unit": { "ru": "мин", "uz": "minut" },
+        "hint": {
+          "ru": "Расстояние между соседними автобусами одно и то же. Выразите его через относительную скорость для обгоняющих и для встречных автобусов.",
+          "uz": "Qoʻshni avtobuslar orasidagi masofa bir xil. Uni quvib oʻtuvchi va qarshidan keluvchi avtobuslar uchun nisbiy tezlik orqali ifodalang."
+        },
+        "explain": {
+          "ru": "Шаг 1. Пусть $v$ — скорость автобуса, $u$ — скорость мальчика, $d$ — расстояние между соседними автобусами одного направления. Искомый интервал $T = \\frac{d}{v}$. Шаг 2. Перейдём в систему отсчёта мальчика. Обгоняющие автобусы приближаются к нему со скоростью $v - u$, встречные со скоростью $v + u$. Поэтому $\\frac{d}{v - u} = 15$ и $\\frac{d}{v + u} = 10$. Шаг 3. Отсюда $v - u = \\frac{d}{15}$ и $v + u = \\frac{d}{10}$. Сложим равенства: $2v = \\frac{d}{15} + \\frac{d}{10} = \\frac{d}{6}$. Шаг 4. Значит, $v = \\frac{d}{12}$ и $T = \\frac{d}{v} = 12$ мин. Вычитание равенств даёт $u = \\frac{d}{60}$, то есть автобус в 5 раз быстрее мальчика.",
+          "uz": "1-qadam. $v$ — avtobus tezligi, $u$ — bola tezligi, $d$ — bir yoʻnalishdagi qoʻshni avtobuslar orasidagi masofa boʻlsin. Izlanayotgan oraliq $T = \\frac{d}{v}$. 2-qadam. Bola bilan bogʻlangan sanoq sistemasiga oʻtamiz. Quvib oʻtuvchi avtobuslar unga $v - u$ tezlik bilan, qarshidan keluvchilar $v + u$ tezlik bilan yaqinlashadi. Shuning uchun $\\frac{d}{v - u} = 15$ va $\\frac{d}{v + u} = 10$. 3-qadam. Bundan $v - u = \\frac{d}{15}$ va $v + u = \\frac{d}{10}$. Tengliklarni qoʻshamiz: $2v = \\frac{d}{15} + \\frac{d}{10} = \\frac{d}{6}$. 4-qadam. Demak, $v = \\frac{d}{12}$ va $T = \\frac{d}{v} = 12$ minut. Tengliklarni ayirsak, $u = \\frac{d}{60}$ chiqadi, yaʻni avtobus boladan 5 baravar tez."
+        }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "fiz.mech.uniform-motion.run.1",
+      "type": "choice",
+      "q": { "ru": "72 км/ч — это сколько м/с?", "uz": "72 km/soat necha m/s boʻladi?" },
+      "options": [
+        { "ru": "7,2 м/с", "uz": "7,2 m/s" },
+        { "ru": "36 м/с", "uz": "36 m/s" },
+        { "ru": "20 м/с", "uz": "20 m/s" },
+        { "ru": "72 м/с", "uz": "72 m/s" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Разделите на 3,6.", "uz": "3,6 ga boʻling." },
+      "explain": { "ru": "72 : 3,6 = 20 м/с.", "uz": "72 : 3,6 = 20 m/s." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.2",
+      "type": "choice",
+      "q": { "ru": "18 км/ч — это сколько м/с?", "uz": "18 km/soat necha m/s boʻladi?" },
+      "options": [
+        { "ru": "5 м/с", "uz": "5 m/s" },
+        { "ru": "180 м/с", "uz": "180 m/s" },
+        { "ru": "1,8 м/с", "uz": "1,8 m/s" },
+        { "ru": "10 м/с", "uz": "10 m/s" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Разделите на 3,6.", "uz": "3,6 ga boʻling." },
+      "explain": { "ru": "18 : 3,6 = 5 м/с.", "uz": "18 : 3,6 = 5 m/s." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.3",
+      "type": "choice",
+      "q": { "ru": "10 м/с — это сколько км/ч?", "uz": "10 m/s necha km/soat boʻladi?" },
+      "options": [
+        { "ru": "1 км/ч", "uz": "1 km/soat" },
+        { "ru": "100 км/ч", "uz": "100 km/soat" },
+        { "ru": "3,6 км/ч", "uz": "3,6 km/soat" },
+        { "ru": "36 км/ч", "uz": "36 km/soat" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Умножьте на 3,6.", "uz": "3,6 ga koʻpaytiring." },
+      "explain": { "ru": "10 · 3,6 = 36 км/ч.", "uz": "10 · 3,6 = 36 km/soat." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.4",
+      "type": "choice",
+      "q": { "ru": "5 м/с — это сколько км/ч?", "uz": "5 m/s necha km/soat boʻladi?" },
+      "options": [
+        { "ru": "50 км/ч", "uz": "50 km/soat" },
+        { "ru": "18 км/ч", "uz": "18 km/soat" },
+        { "ru": "1,4 км/ч", "uz": "1,4 km/soat" },
+        { "ru": "9 км/ч", "uz": "9 km/soat" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Умножьте на 3,6.", "uz": "3,6 ga koʻpaytiring." },
+      "explain": { "ru": "5 · 3,6 = 18 км/ч.", "uz": "5 · 3,6 = 18 km/soat." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.5",
+      "type": "choice",
+      "q": { "ru": "Вы сидите в поезде. Относительно чего вы покоитесь?", "uz": "Poyezdda oʻtiribsiz. Nimaga nisbatan tinch turibsiz?" },
+      "options": [
+        { "ru": "перрона", "uz": "perronga" },
+        { "ru": "вагона", "uz": "vagonga" },
+        { "ru": "рельсов", "uz": "relslarga" },
+        { "ru": "станции", "uz": "bekatga" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Покой значит, что положение не меняется.", "uz": "Tinch holat vaziyat oʻzgarmasligini bildiradi." },
+      "explain": { "ru": "Вы едете вместе с вагоном, поэтому относительно него не двигаетесь.", "uz": "Siz vagon bilan birga ketyapsiz, shuning uchun unga nisbatan qimirlamaysiz." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.6",
+      "type": "choice",
+      "q": { "ru": "Сколько метров в 1 км?", "uz": "1 km da necha metr bor?" },
+      "options": ["10", "100", "1000", "10 000"],
+      "answer": 2,
+      "hint": { "ru": "Приставка кило- означает тысячу.", "uz": "Kilo- qoʻshimchasi mingni bildiradi." },
+      "explain": { "ru": "1 км = 1000 м.", "uz": "1 km = 1000 m." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.7",
+      "type": "choice",
+      "q": { "ru": "Сколько секунд в 1 часе?", "uz": "1 soatda necha sekund bor?" },
+      "options": ["3600", "60", "360", "600"],
+      "answer": 0,
+      "hint": { "ru": "В часе 60 минут, в минуте 60 секунд.", "uz": "1 soatda 60 minut, 1 minutda 60 sekund bor." },
+      "explain": { "ru": "60 · 60 = 3600 с.", "uz": "60 · 60 = 3600 s." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.8",
+      "type": "choice",
+      "q": { "ru": "Путь 100 м, время 20 с. Скорость?", "uz": "Yoʻl 100 m, vaqt 20 s. Tezlik qancha?" },
+      "options": [
+        { "ru": "2 м/с", "uz": "2 m/s" },
+        { "ru": "80 м/с", "uz": "80 m/s" },
+        { "ru": "120 м/с", "uz": "120 m/s" },
+        { "ru": "5 м/с", "uz": "5 m/s" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Примените $v = \\frac{s}{t}$.", "uz": "$v = \\frac{s}{t}$ formulasini qoʻllang." },
+      "explain": { "ru": "$v = \\frac{100}{20} = 5$ м/с.", "uz": "$v = \\frac{100}{20} = 5$ m/s." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.9",
+      "type": "choice",
+      "q": { "ru": "Скорость 6 м/с, время 10 с. Путь?", "uz": "Tezlik 6 m/s, vaqt 10 s. Yoʻl qancha?" },
+      "options": [
+        { "ru": "16 м", "uz": "16 m" },
+        { "ru": "4 м", "uz": "4 m" },
+        { "ru": "600 м", "uz": "600 m" },
+        { "ru": "60 м", "uz": "60 m" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Примените $s = vt$.", "uz": "$s = vt$ formulasini qoʻllang." },
+      "explain": { "ru": "$s = 6 \\cdot 10 = 60$ м.", "uz": "$s = 6 \\cdot 10 = 60$ m." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.10",
+      "type": "choice",
+      "q": { "ru": "Путь 90 км, скорость 30 км/ч. Время?", "uz": "Yoʻl 90 km, tezlik 30 km/soat. Vaqt qancha?" },
+      "options": [
+        { "ru": "60 ч", "uz": "60 soat" },
+        { "ru": "3 ч", "uz": "3 soat" },
+        { "ru": "120 ч", "uz": "120 soat" },
+        { "ru": "2 ч", "uz": "2 soat" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Примените $t = \\frac{s}{v}$.", "uz": "$t = \\frac{s}{v}$ formulasini qoʻllang." },
+      "explain": { "ru": "$t = \\frac{90}{30} = 3$ ч.", "uz": "$t = \\frac{90}{30} = 3$ soat." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.11",
+      "type": "choice",
+      "q": { "ru": "Скорость 60 км/ч, время 30 мин. Путь?", "uz": "Tezlik 60 km/soat, vaqt 30 minut. Yoʻl qancha?" },
+      "options": [
+        { "ru": "30 км", "uz": "30 km" },
+        { "ru": "90 км", "uz": "90 km" },
+        { "ru": "2 км", "uz": "2 km" },
+        { "ru": "1800 км", "uz": "1800 km" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "30 мин — это половина часа.", "uz": "30 minut — yarim soat." },
+      "explain": { "ru": "$s = 60 \\cdot 0{,}5 = 30$ км.", "uz": "$s = 60 \\cdot 0{,}5 = 30$ km." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.12",
+      "type": "choice",
+      "q": { "ru": "Единица скорости в СИ", "uz": "SI da tezlik birligi" },
+      "options": [
+        { "ru": "км/ч", "uz": "km/soat" },
+        { "ru": "м/мин", "uz": "m/min" },
+        { "ru": "м/с", "uz": "m/s" },
+        { "ru": "км/с", "uz": "km/s" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "В СИ длина в метрах, время в секундах.", "uz": "SI da uzunlik metrlarda, vaqt sekundlarda oʻlchanadi." },
+      "explain": { "ru": "Единица скорости в СИ — метр в секунду, м/с.", "uz": "SI da tezlik birligi — metr taqsim sekund, m/s." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.13",
+      "type": "choice",
+      "q": { "ru": "Формула пути", "uz": "Yoʻl formulasi" },
+      "options": ["s = v / t", "s = v · t", "s = v + t", "s = t / v"],
+      "answer": 1,
+      "hint": { "ru": "Чем дольше едем, тем больше путь.", "uz": "Qancha uzoq yursak, yoʻl shuncha katta boʻladi." },
+      "explain": { "ru": "Путь равен скорости, умноженной на время: $s = vt$.", "uz": "Yoʻl tezlikning vaqtga koʻpaytmasiga teng: $s = vt$." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.14",
+      "type": "choice",
+      "q": { "ru": "Формула времени", "uz": "Vaqt formulasi" },
+      "options": ["t = s · v", "t = v / s", "t = s − v", "t = s / v"],
+      "answer": 3,
+      "hint": { "ru": "Выразите $t$ из формулы $s = vt$.", "uz": "$s = vt$ formulasidan $t$ ni ifodalang." },
+      "explain": { "ru": "Делим путь на скорость: $t = \\frac{s}{v}$.", "uz": "Yoʻlni tezlikka boʻlamiz: $t = \\frac{s}{v}$." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.15",
+      "type": "choice",
+      "q": { "ru": "Длина траектории — это…", "uz": "Trayektoriya uzunligi — bu…" },
+      "options": [
+        { "ru": "путь", "uz": "yoʻl" },
+        { "ru": "перемещение", "uz": "koʻchish" },
+        { "ru": "скорость", "uz": "tezlik" },
+        { "ru": "координата", "uz": "koordinata" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Именно его показывает счётчик пробега.", "uz": "Aynan uni yurilgan masofa hisoblagichi koʻrsatadi." },
+      "explain": { "ru": "Длина траектории называется путём.", "uz": "Trayektoriya uzunligi yoʻl deyiladi." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.16",
+      "type": "choice",
+      "q": { "ru": "Тело вернулось в начало. Перемещение равно…", "uz": "Jism boshlangʻich nuqtaga qaytdi. Koʻchish nimaga teng?" },
+      "options": [
+        { "ru": "всему пути", "uz": "butun yoʻlga" },
+        { "ru": "половине пути", "uz": "yoʻlning yarmiga" },
+        { "ru": "нулю", "uz": "nolga" },
+        { "ru": "удвоенному пути", "uz": "ikki baravar yoʻlga" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Перемещение соединяет начало и конец.", "uz": "Koʻchish boshlanish va tugash nuqtalarini tutashtiradi." },
+      "explain": { "ru": "Начало и конец совпали, поэтому перемещение равно нулю.", "uz": "Boshlanish va tugash nuqtalari ustma-ust tushdi, shuning uchun koʻchish nolga teng." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.17",
+      "type": "choice",
+      "q": { "ru": "Покой и движение…", "uz": "Tinch holat va harakat…" },
+      "options": [
+        { "ru": "относительны", "uz": "nisbiy" },
+        { "ru": "абсолютны", "uz": "mutlaq" },
+        { "ru": "одно и то же", "uz": "ayni bir narsa" },
+        { "ru": "невозможны", "uz": "mumkin emas" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Всё зависит от тела отсчёта.", "uz": "Hammasi sanoq jismiga bogʻliq." },
+      "explain": { "ru": "Одно и то же тело может покоиться относительно одного тела и двигаться относительно другого.", "uz": "Ayni bir jism bir jismga nisbatan tinch turib, boshqasiga nisbatan harakatlanishi mumkin." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.18",
+      "type": "choice",
+      "q": { "ru": "Прибор для скорости автомобиля", "uz": "Avtomobil tezligini oʻlchaydigan asbob" },
+      "options": [
+        { "ru": "термометр", "uz": "termometr" },
+        { "ru": "барометр", "uz": "barometr" },
+        { "ru": "динамометр", "uz": "dinamometr" },
+        { "ru": "спидометр", "uz": "spidometr" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Его видно на панели перед водителем.", "uz": "U haydovchi oldidagi panelda koʻrinadi." },
+      "explain": { "ru": "Скорость автомобиля показывает спидометр.", "uz": "Avtomobil tezligini spidometr koʻrsatadi." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.19",
+      "type": "choice",
+      "q": { "ru": "Равномерное движение: график $s(t)$ — это…", "uz": "Tekis harakatda $s(t)$ grafigi…" },
+      "options": [
+        { "ru": "парабола", "uz": "parabola" },
+        { "ru": "прямая", "uz": "toʻgʻri chiziq" },
+        { "ru": "окружность", "uz": "aylana" },
+        { "ru": "волна", "uz": "toʻlqin" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Вспомните: $s = vt$, а $v$ постоянна.", "uz": "Eslang: $s = vt$, $v$ esa oʻzgarmas." },
+      "explain": { "ru": "Путь растёт пропорционально времени, поэтому график — прямая.", "uz": "Yoʻl vaqtga proporsional ortadi, shuning uchun grafik toʻgʻri chiziq boʻladi." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.20",
+      "type": "choice",
+      "q": { "ru": "Равномерное движение: график $v(t)$ — это…", "uz": "Tekis harakatda $v(t)$ grafigi…" },
+      "options": [
+        { "ru": "наклонная прямая", "uz": "ogʻma toʻgʻri chiziq" },
+        { "ru": "вертикальная прямая", "uz": "vertikal toʻgʻri chiziq" },
+        { "ru": "горизонтальная прямая", "uz": "gorizontal toʻgʻri chiziq" },
+        { "ru": "парабола", "uz": "parabola" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Скорость со временем не меняется.", "uz": "Tezlik vaqt oʻtishi bilan oʻzgarmaydi." },
+      "explain": { "ru": "Скорость постоянна, поэтому график параллелен оси времени.", "uz": "Tezlik oʻzgarmas, shuning uchun grafik vaqt oʻqiga parallel." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.21",
+      "type": "choice",
+      "q": { "ru": "Что равно площади под графиком $v(t)$?", "uz": "$v(t)$ grafigi ostidagi yuza nimaga teng?" },
+      "options": [
+        { "ru": "скорость", "uz": "tezlik" },
+        { "ru": "время", "uz": "vaqt" },
+        { "ru": "масса", "uz": "massa" },
+        { "ru": "путь", "uz": "yoʻl" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Площадь прямоугольника равна $v \\cdot t$.", "uz": "Toʻgʻri toʻrtburchak yuzi $v \\cdot t$ ga teng." },
+      "explain": { "ru": "Площадь под графиком равна $vt$, то есть пути.", "uz": "Grafik ostidagi yuza $vt$ ga, yaʻni yoʻlga teng." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.22",
+      "type": "choice",
+      "q": { "ru": "Прямая на $s(t)$ круче. Значит, скорость…", "uz": "$s(t)$ dagi chiziq tikroq. Demak, tezlik…" },
+      "options": [
+        { "ru": "больше", "uz": "kattaroq" },
+        { "ru": "меньше", "uz": "kichikroq" },
+        { "ru": "равна нулю", "uz": "nolga teng" },
+        { "ru": "такая же", "uz": "xuddi oʻshanday" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Сравните пути за одно и то же время.", "uz": "Bir xil vaqtdagi yoʻllarni solishtiring." },
+      "explain": { "ru": "Чем круче прямая, тем больший путь тело проходит за то же время.", "uz": "Chiziq qancha tik boʻlsa, jism bir xil vaqtda shuncha koʻp yoʻl bosadi." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.23",
+      "type": "choice",
+      "q": { "ru": "Горизонтальный участок на $s(t)$ — это…", "uz": "$s(t)$ dagi gorizontal qism — bu…" },
+      "options": [
+        { "ru": "разгон", "uz": "tezlanish" },
+        { "ru": "стоянка", "uz": "toʻxtash" },
+        { "ru": "торможение", "uz": "tormozlanish" },
+        { "ru": "возврат", "uz": "qaytish" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Время идёт, а путь не растёт.", "uz": "Vaqt oʻtadi, yoʻl esa ortmaydi." },
+      "explain": { "ru": "Путь не меняется, значит, тело стоит.", "uz": "Yoʻl oʻzgarmaydi, demak, jism turibdi." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.24",
+      "type": "choice",
+      "q": { "ru": "Средняя скорость — это…", "uz": "Oʻrtacha tezlik — bu…" },
+      "options": [
+        { "ru": "сумма скоростей", "uz": "tezliklar yigʻindisi" },
+        { "ru": "полусумма скоростей", "uz": "tezliklar yarim yigʻindisi" },
+        { "ru": "скорость в конце", "uz": "oxirgi tezlik" },
+        { "ru": "весь путь : всё время", "uz": "butun yoʻl : butun vaqt" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Время остановок тоже считается.", "uz": "Toʻxtash vaqti ham hisobga olinadi." },
+      "explain": { "ru": "Средняя скорость — это весь путь, делённый на всё время.", "uz": "Oʻrtacha tezlik — butun yoʻlning butun vaqtga nisbati." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.25",
+      "type": "choice",
+      "q": { "ru": "За 1 ч 40 км, за следующий 1 ч 20 км. Средняя скорость?", "uz": "1 soatda 40 km, keyingi 1 soatda 20 km. Oʻrtacha tezlik?" },
+      "options": [
+        { "ru": "60 км/ч", "uz": "60 km/soat" },
+        { "ru": "20 км/ч", "uz": "20 km/soat" },
+        { "ru": "30 км/ч", "uz": "30 km/soat" },
+        { "ru": "40 км/ч", "uz": "40 km/soat" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Весь путь разделите на всё время.", "uz": "Butun yoʻlni butun vaqtga boʻling." },
+      "explain": { "ru": "Весь путь 60 км, всё время 2 ч: 60 : 2 = 30 км/ч.", "uz": "Butun yoʻl 60 km, butun vaqt 2 soat: 60 : 2 = 30 km/soat." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.26",
+      "type": "choice",
+      "q": { "ru": "Плот плывёт со скоростью…", "uz": "Sol qanday tezlik bilan suzadi?" },
+      "options": [
+        { "ru": "течения", "uz": "oqim tezligi bilan" },
+        { "ru": "ветра", "uz": "shamol tezligi bilan" },
+        { "ru": "катера", "uz": "kater tezligi bilan" },
+        { "ru": "волн", "uz": "toʻlqin tezligi bilan" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Двигателя у плота нет.", "uz": "Solda dvigatel yoʻq." },
+      "explain": { "ru": "Плот покоится относительно воды и плывёт вместе с ней со скоростью течения.", "uz": "Sol suvga nisbatan tinch turadi va u bilan birga oqim tezligida suzadi." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.27",
+      "type": "choice",
+      "q": { "ru": "Навстречу 3 м/с и 2 м/с. Скорость сближения?", "uz": "Bir-biriga qarab 3 m/s va 2 m/s. Yaqinlashish tezligi?" },
+      "options": [
+        { "ru": "1 м/с", "uz": "1 m/s" },
+        { "ru": "5 м/с", "uz": "5 m/s" },
+        { "ru": "6 м/с", "uz": "6 m/s" },
+        { "ru": "2,5 м/с", "uz": "2,5 m/s" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Они движутся навстречу друг другу.", "uz": "Ular bir-biriga qarab harakatlanmoqda." },
+      "explain": { "ru": "При движении навстречу скорости складываются: 3 + 2 = 5 м/с.", "uz": "Bir-biriga qarab harakatlanganda tezliklar qoʻshiladi: 3 + 2 = 5 m/s." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.28",
+      "type": "choice",
+      "q": { "ru": "7 м/с догоняет 4 м/с. Скорость сближения?", "uz": "7 m/s 4 m/s ni quvmoqda. Yaqinlashish tezligi?" },
+      "options": [
+        { "ru": "11 м/с", "uz": "11 m/s" },
+        { "ru": "28 м/с", "uz": "28 m/s" },
+        { "ru": "3 м/с", "uz": "3 m/s" },
+        { "ru": "5,5 м/с", "uz": "5,5 m/s" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Они движутся в одну сторону.", "uz": "Ular bir tomonga harakatlanmoqda." },
+      "explain": { "ru": "При движении в одну сторону скорости вычитаются: 7 − 4 = 3 м/с.", "uz": "Bir tomonga harakatlanganda tezliklar ayriladi: 7 − 4 = 3 m/s." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.29",
+      "type": "choice",
+      "q": { "ru": "Лодка 5 км/ч, течение 2 км/ч. По течению?", "uz": "Qayiq 5 km/soat, oqim 2 km/soat. Oqim boʻyicha?" },
+      "options": [
+        { "ru": "3 км/ч", "uz": "3 km/soat" },
+        { "ru": "5 км/ч", "uz": "5 km/soat" },
+        { "ru": "10 км/ч", "uz": "10 km/soat" },
+        { "ru": "7 км/ч", "uz": "7 km/soat" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Течение помогает лодке.", "uz": "Oqim qayiqqa yordam beradi." },
+      "explain": { "ru": "По течению скорости складываются: 5 + 2 = 7 км/ч.", "uz": "Oqim boʻyicha tezliklar qoʻshiladi: 5 + 2 = 7 km/soat." }
+    },
+    {
+      "id": "fiz.mech.uniform-motion.run.30",
+      "type": "choice",
+      "q": { "ru": "Лодка 5 км/ч, течение 2 км/ч. Против течения?", "uz": "Qayiq 5 km/soat, oqim 2 km/soat. Oqimga qarshi?" },
+      "options": [
+        { "ru": "3 км/ч", "uz": "3 km/soat" },
+        { "ru": "7 км/ч", "uz": "7 km/soat" },
+        { "ru": "10 км/ч", "uz": "10 km/soat" },
+        { "ru": "2,5 км/ч", "uz": "2,5 km/soat" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Течение мешает лодке.", "uz": "Oqim qayiqqa xalaqit beradi." },
+      "explain": { "ru": "Против течения скорости вычитаются: 5 − 2 = 3 км/ч.", "uz": "Oqimga qarshi tezliklar ayriladi: 5 − 2 = 3 km/soat." }
+    }
+  ]
+}

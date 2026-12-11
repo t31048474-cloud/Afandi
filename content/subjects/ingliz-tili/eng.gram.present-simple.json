@@ -1,0 +1,612 @@
+{
+  "id": "eng.gram.present-simple",
+  "title": { "ru": "Present Simple", "uz": "Present Simple" },
+  "grade": 6,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      { "type": "h2", "ru": "Что такое Present Simple", "uz": "Present Simple nima" },
+      {
+        "type": "p",
+        "ru": "Present Simple — это простое настоящее время английского языка. Слово simple значит «простой»: в утвердительном предложении нет вспомогательных глаголов, есть только сам глагол. Это самое частое время в английской речи, поэтому его нужно знать без ошибок. Главное: Present Simple рассказывает не о том, что происходит в эту секунду, а о том, что бывает обычно, всегда или регулярно.",
+        "uz": "Present Simple — ingliz tilidagi oddiy hozirgi zamon. Simple soʻzi «oddiy» degan maʻnoni bildiradi: darak gapda yordamchi feʻl boʻlmaydi, faqat feʻlning oʻzi keladi. Bu zamon ingliz nutqida eng koʻp ishlatiladi, shuning uchun uni xatosiz bilish kerak. Eng muhimi: Present Simple aynan shu soniyada boʻlayotgan ish haqida emas, balki odatda, doimo yoki muntazam boʻladigan ish haqida aytadi."
+      },
+      { "type": "h2", "ru": "Когда употребляется", "uz": "Qachon ishlatiladi" },
+      {
+        "type": "p",
+        "ru": "Present Simple нужен в четырёх главных случаях. Первый — привычки и регулярные действия. Второй — факты и законы природы, которые верны всегда. Третий — постоянные состояния: где человек живёт, где работает, что любит. Четвёртый — расписания поездов, уроков и кино, даже если речь идёт о завтрашнем дне.",
+        "uz": "Present Simple toʻrtta asosiy holatda kerak boʻladi. Birinchisi — odatlar va muntazam takrorlanadigan ishlar. Ikkinchisi — har doim toʻgʻri boʻlgan faktlar va tabiat qonunlari. Uchinchisi — doimiy holatlar: odam qayerda yashashi, qayerda ishlashi, nimani yaxshi koʻrishi. Toʻrtinchisi — poyezd, dars va kino jadvallari, hatto gap ertangi kun haqida boʻlsa ham."
+      },
+      { "type": "example", "ru": "I get up at seven every day. — Я встаю в семь каждый день.", "uz": "I get up at seven every day. — Men har kuni soat yettida turaman." },
+      { "type": "example", "ru": "Water boils at 100 °C. — Вода кипит при 100 °C.", "uz": "Water boils at 100 °C. — Suv 100 °C da qaynaydi." },
+      { "type": "example", "ru": "My aunt lives in Namangan. — Моя тётя живёт в Намангане.", "uz": "My aunt lives in Namangan. — Ammam Namanganda yashaydi." },
+      { "type": "example", "ru": "The train leaves at 6:40 tomorrow. — Поезд отправляется завтра в 6:40.", "uz": "The train leaves at 6:40 tomorrow. — Poyezd ertaga soat 6:40 da joʻnaydi." },
+      {
+        "type": "p",
+        "ru": "Не путайте Present Simple с тем, что происходит прямо сейчас: для этого есть Present Continuous. Сравните: I play chess every Sunday (каждое воскресенье) и I am playing chess now (сейчас). Слова every day, usually, on Mondays указывают на Present Simple, а now, at the moment и Look! — на Present Continuous. Глаголы состояния know, like, want, understand, mean обычно не ставятся в Present Continuous: мы говорим I know, а не I am knowing, даже о настоящем моменте.",
+        "uz": "Present Simple ni aynan hozir boʻlayotgan ish bilan adashtirmang: buning uchun Present Continuous bor. Solishtiring: I play chess every Sunday (har yakshanba) va I am playing chess now (hozir). Every day, usually, on Mondays soʻzlari Present Simple ni, now, at the moment va Look! esa Present Continuous ni koʻrsatadi. Know, like, want, understand, mean kabi holat feʻllari odatda Present Continuous da ishlatilmaydi: hozirgi payt haqida gapirganda ham I am knowing emas, I know deymiz."
+      },
+      {
+        "type": "p",
+        "ru": "Ещё одно правило для олимпиад: в придаточных времени и условия, которые начинаются с when, if, before, after, until, as soon as, будущее передаётся через Present Simple, а will не ставится.",
+        "uz": "Olimpiada uchun yana bir qoida: when, if, before, after, until, as soon as bilan boshlanadigan payt va shart ergash gaplarida kelasi zamon Present Simple orqali beriladi, will ishlatilmaydi."
+      },
+      { "type": "example", "ru": "I will call you when he comes. — Я позвоню тебе, когда он придёт.", "uz": "I will call you when he comes. — U kelganda senga qoʻngʻiroq qilaman." },
+      { "type": "h2", "ru": "Утвердительное предложение", "uz": "Darak gap" },
+      {
+        "type": "p",
+        "ru": "Подлежащее — это тот, кто совершает действие, оно отвечает на вопрос «кто?» или «что?». В предложении My brother plays подлежащее — my brother. В русском языке глагол меняется почти с каждым лицом: я читаю, ты читаешь, он читает. В английском всё проще: форма меняется только в одном случае.",
+        "uz": "Ega — ishni bajaruvchi, u «kim?» yoki «nima?» savoliga javob beradi. My brother plays gapida ega — my brother. Oʻzbek tilida feʻl deyarli har bir shaxsda oʻzgaradi: men oʻqiyman, sen oʻqiysan, u oʻqiydi. Ingliz tilida esa hammasi sodda: shakl faqat bitta holatda oʻzgaradi."
+      },
+      {
+        "type": "p",
+        "ru": "Порядок слов такой: подлежащее, глагол, остальные слова. С I, you, we, they глагол стоит в начальной форме, то есть как в словаре, без to. С he, she, it к нему добавляется окончание -s или -es. Других изменений нет, но именно здесь ошибаются чаще всего.",
+        "uz": "Soʻz tartibi quyidagicha: ega, feʻl, qolgan soʻzlar. I, you, we, they bilan feʻl bosh shaklda, yaʻni lugʻatdagidek, to siz keladi. He, she, it bilan esa feʻlga -s yoki -es qoʻshimchasi qoʻshiladi. Boshqa oʻzgarish yoʻq, lekin aynan shu yerda eng koʻp xato qilinadi."
+      },
+      { "type": "example", "ru": "We read books. They read books. — Мы читаем книги. Они читают книги.", "uz": "We read books. They read books. — Biz kitob oʻqiymiz. Ular kitob oʻqiydi." },
+      { "type": "example", "ru": "He reads books. She reads books. — Он читает книги. Она читает книги.", "uz": "He reads books. She reads books. — U (erkak kishi) kitob oʻqiydi. U (ayol kishi) kitob oʻqiydi." },
+      {
+        "type": "p",
+        "ru": "Чтобы выбрать форму, мысленно замените подлежащее местоимением. My brother — это he, the cat — это it, поэтому My brother plays, The cat sleeps. Bobur and Aziz — это they, поэтому Bobur and Aziz play. Слова everybody, everyone, nobody и each of … согласуются как he: Everybody knows this. А people, children, the police — это множественное число: People know this.",
+        "uz": "Toʻgʻri shaklni tanlash uchun egani xayolan olmosh bilan almashtiring. My brother — bu he, the cat — bu it, shuning uchun My brother plays, The cat sleeps. Bobur and Aziz — bu they, shuning uchun Bobur and Aziz play. Everybody, everyone, nobody va each of … soʻzlari he kabi moslashadi: Everybody knows this. People, children, the police esa koʻplikdir: People know this."
+      },
+      {
+        "type": "p",
+        "ru": "Глагол to be живёт по своим правилам: I am, he / she / it is, we / you / they are. Глагол have с he, she, it превращается в has. Модальные глаголы can и must не меняются: He can swim.",
+        "uz": "To be feʻli oʻz qoidalariga ega: I am, he / she / it is, we / you / they are. Have feʻli he, she, it bilan has shakliga oʻtadi. Can va must modal feʻllari oʻzgarmaydi: He can swim."
+      },
+      { "type": "h2", "ru": "Окончание -s или -es", "uz": "-s yoki -es qoʻshimchasi" },
+      {
+        "type": "p",
+        "ru": "Чаще всего просто добавляем -s: work — works, read — reads. Но есть особые случаи. Если глагол оканчивается на -s, -ss, -sh, -ch, -x, -z или -o, добавляем -es: pass — passes, wash — washes, watch — watches, fix — fixes, go — goes, do — does. Если глагол оканчивается на согласную и -y, меняем y на i и добавляем -es: study — studies, fly — flies. Если перед -y стоит гласная, просто добавляем -s: play — plays, buy — buys. Схема ниже собирает все случаи.",
+        "uz": "Koʻpincha shunchaki -s qoʻshamiz: work — works, read — reads. Lekin alohida holatlar ham bor. Agar feʻl -s, -ss, -sh, -ch, -x, -z yoki -o bilan tugasa, -es qoʻshamiz: pass — passes, wash — washes, watch — watches, fix — fixes, go — goes, do — does. Agar feʻl undosh va -y bilan tugasa, y ni i ga almashtirib, -es qoʻshamiz: study — studies, fly — flies. Agar -y dan oldin unli kelsa, shunchaki -s qoʻshamiz: play — plays, buy — buys. Quyidagi chizma barcha holatlarni jamlaydi."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 560 322\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-size=\"16\" fill=\"currentColor\"><rect x=\"150\" y=\"6\" width=\"260\" height=\"36\" rx=\"10\" fill=\"var(--lapis)\" fill-opacity=\"0.14\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><text x=\"280\" y=\"30\" text-anchor=\"middle\" font-weight=\"700\">he / she / it + verb</text><g fill=\"var(--clay)\" fill-opacity=\"0.12\" stroke=\"var(--clay)\" stroke-width=\"2\"><rect x=\"8\" y=\"54\" width=\"222\" height=\"44\" rx=\"8\"/><rect x=\"250\" y=\"54\" width=\"92\" height=\"44\" rx=\"8\"/><rect x=\"362\" y=\"54\" width=\"190\" height=\"44\" rx=\"8\"/></g><g fill=\"var(--saffron)\" fill-opacity=\"0.16\" stroke=\"var(--saffron)\" stroke-width=\"2\"><rect x=\"8\" y=\"108\" width=\"222\" height=\"44\" rx=\"8\"/><rect x=\"250\" y=\"108\" width=\"92\" height=\"44\" rx=\"8\"/><rect x=\"362\" y=\"108\" width=\"190\" height=\"44\" rx=\"8\"/></g><g fill=\"var(--turquoise)\" fill-opacity=\"0.14\" stroke=\"var(--turquoise)\" stroke-width=\"2\"><rect x=\"8\" y=\"162\" width=\"222\" height=\"44\" rx=\"8\"/><rect x=\"250\" y=\"162\" width=\"92\" height=\"44\" rx=\"8\"/><rect x=\"362\" y=\"162\" width=\"190\" height=\"44\" rx=\"8\"/></g><g fill=\"var(--lapis)\" fill-opacity=\"0.14\" stroke=\"var(--lapis)\" stroke-width=\"2\"><rect x=\"8\" y=\"216\" width=\"222\" height=\"44\" rx=\"8\"/><rect x=\"250\" y=\"216\" width=\"92\" height=\"44\" rx=\"8\"/><rect x=\"362\" y=\"216\" width=\"190\" height=\"44\" rx=\"8\"/></g><g fill=\"var(--clay)\" fill-opacity=\"0.12\" stroke=\"var(--clay)\" stroke-width=\"2\"><rect x=\"8\" y=\"270\" width=\"222\" height=\"44\" rx=\"8\"/><rect x=\"250\" y=\"270\" width=\"92\" height=\"44\" rx=\"8\"/><rect x=\"362\" y=\"270\" width=\"190\" height=\"44\" rx=\"8\"/></g><path d=\"M232 76h14m-6-6 6 6-6 6M344 76h14m-6-6 6 6-6 6M232 130h14m-6-6 6 6-6 6M344 130h14m-6-6 6 6-6 6M232 184h14m-6-6 6 6-6 6M344 184h14m-6-6 6 6-6 6M232 238h14m-6-6 6 6-6 6M344 238h14m-6-6 6 6-6 6M232 292h14m-6-6 6 6-6 6M344 292h14m-6-6 6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g text-anchor=\"middle\"><text x=\"119\" y=\"81\">-s -ss -sh -ch -x -z -o</text><text x=\"296\" y=\"81\" font-weight=\"700\">+ es</text><text x=\"457\" y=\"81\">wash → washes</text><text x=\"119\" y=\"135\">b, d, l, r, t … + y</text><text x=\"296\" y=\"135\" font-weight=\"700\">y → ies</text><text x=\"457\" y=\"135\">study → studies</text><text x=\"119\" y=\"189\">a, e, o, u + y</text><text x=\"296\" y=\"189\" font-weight=\"700\">+ s</text><text x=\"457\" y=\"189\">play → plays</text><text x=\"119\" y=\"243\">work, read, sing …</text><text x=\"296\" y=\"243\" font-weight=\"700\">+ s</text><text x=\"457\" y=\"243\">read → reads</text><text x=\"119\" y=\"297\">have</text><text x=\"296\" y=\"297\" font-weight=\"700\">has</text><text x=\"457\" y=\"297\">She has a cat.</text></g></svg>",
+        "alt": {
+          "ru": "Схема: как образовать форму глагола для he, she, it. После -s, -ss, -sh, -ch, -x, -z, -o добавляется -es (wash — washes). Согласная плюс y: y меняется на i и добавляется -es (study — studies). Гласная плюс y: добавляется -s (play — plays). Остальные глаголы: добавляется -s (read — reads). Глагол have становится has.",
+          "uz": "Chizma: he, she, it uchun feʻl shakli qanday yasaladi. -s, -ss, -sh, -ch, -x, -z, -o dan keyin -es qoʻshiladi (wash — washes). Undosh va y: y harfi i ga almashadi va -es qoʻshiladi (study — studies). Unli va y: -s qoʻshiladi (play — plays). Qolgan feʻllar: -s qoʻshiladi (read — reads). Have feʻli has boʻladi."
+        }
+      },
+      {
+        "type": "p",
+        "ru": "Окончание читается по-разному. После глухих согласных оно звучит как [s]: works, stops. После гласных и звонких согласных — как [z]: plays, reads. После звуков с, з, ш, ч, дж — как [ɪz]: passes, washes, watches. Запомните ещё два слова: does читается [dʌz], а says — [sez].",
+        "uz": "Qoʻshimcha turlicha oʻqiladi. Jarangsiz undoshlardan keyin u [s] kabi eshitiladi: works, stops. Unli va jarangli undoshlardan keyin [z] kabi: plays, reads. S, z, sh, ch, j tovushlaridan keyin [ɪz] kabi: passes, washes, watches. Yana ikki soʻzni eslab qoling: does [dʌz], says esa [sez] deb oʻqiladi."
+      },
+      { "type": "h2", "ru": "Отрицание", "uz": "Inkor gap" },
+      {
+        "type": "p",
+        "ru": "Для отрицания нужен вспомогательный глагол do. С I, you, we, they ставим do not (кратко don't), с he, she, it — does not (кратко doesn't). После него основной глагол стоит в начальной форме. Окончание -s исчезает: его уже взял на себя глагол does.",
+        "uz": "Inkor gap uchun do yordamchi feʻli kerak. I, you, we, they bilan do not (qisqasi don't), he, she, it bilan does not (qisqasi doesn't) qoʻyiladi. Undan keyin asosiy feʻl bosh shaklda keladi. -s qoʻshimchasi yoʻqoladi: uni does feʻli oʻziga olgan."
+      },
+      { "type": "example", "ru": "I don't eat meat. — Я не ем мясо.", "uz": "I don't eat meat. — Men goʻsht yemayman." },
+      { "type": "example", "ru": "She doesn't eat meat. — Она не ест мясо.", "uz": "She doesn't eat meat. — U goʻsht yemaydi." },
+      {
+        "type": "p",
+        "ru": "Глагол to be отрицается без do, достаточно not: He is not (isn't) at home. — Его нет дома.",
+        "uz": "To be feʻli do siz inkor qilinadi, not yetarli: He is not (isn't) at home. — U uyda emas."
+      },
+      { "type": "h2", "ru": "Вопрос", "uz": "Soʻroq gap" },
+      {
+        "type": "p",
+        "ru": "В общем вопросе Do или Does ставится перед подлежащим, а основной глагол остаётся в начальной форме. Краткий ответ повторяет вспомогательный глагол.",
+        "uz": "Umumiy soʻroqda Do yoki Does egadan oldin qoʻyiladi, asosiy feʻl esa bosh shaklda qoladi. Qisqa javobda yordamchi feʻl takrorlanadi."
+      },
+      { "type": "example", "ru": "Do you play chess? Yes, I do. (Ты играешь в шахматы? Да.)", "uz": "Do you play chess? Yes, I do. (Shaxmat oʻynaysanmi? Ha.)" },
+      { "type": "example", "ru": "Does she play chess? No, she doesn't. (Она играет в шахматы? Нет.)", "uz": "Does she play chess? No, she doesn't. (U shaxmat oʻynaydimi? Yoʻq.)" },
+      {
+        "type": "p",
+        "ru": "В специальном вопросе вопросительное слово ставится в самое начало. Дальше схема: вопросительное слово, do или does, подлежащее, глагол.",
+        "uz": "Maxsus soʻroqda soʻroq soʻzi eng boshiga qoʻyiladi. Keyingi tartib: soʻroq soʻzi, do yoki does, ega, feʻl."
+      },
+      { "type": "example", "ru": "Where do you live? — Где ты живёшь?", "uz": "Where do you live? — Qayerda yashaysan?" },
+      { "type": "example", "ru": "What time does the shop open? — Во сколько открывается магазин?", "uz": "What time does the shop open? — Doʻkon soat nechada ochiladi?" },
+      {
+        "type": "p",
+        "ru": "Важное исключение: если вопрос задан к самому подлежащему (who? — кто?), do и does не нужны, а глагол получает -s, как с he: Who lives here? — Кто здесь живёт? С глаголом to be вопрос тоже строится без do: Are you a pupil? Is she at home?",
+        "uz": "Muhim istisno: agar savol eganing oʻziga berilsa (who? — kim?), do va does kerak emas, feʻl esa he bilan kelgandek -s oladi: Who lives here? — Bu yerda kim yashaydi? To be feʻli bilan ham savol do siz tuziladi: Are you a pupil? Is she at home?"
+      },
+      {
+        "type": "p",
+        "ru": "Не путайте: do бывает не только вспомогательным глаголом, но и основным, со значением «делать». Тогда в одном предложении встречаются оба: What do you do after school? — Что ты делаешь после школы? She doesn't do her homework in the morning. — Она не делает домашнее задание утром. Вспомогательный глагол строит вопрос или отрицание, а основной несёт смысл.",
+        "uz": "Adashtirmang: do nafaqat yordamchi feʻl, balki «qilmoq» maʻnosidagi asosiy feʻl ham boʻladi. Shunda bir gapda ikkalasi ham uchraydi: What do you do after school? — Maktabdan keyin nima qilasan? She doesn't do her homework in the morning. — U uy vazifasini ertalab qilmaydi. Yordamchi feʻl savol yoki inkor tuzadi, asosiy feʻl esa maʻno bildiradi."
+      },
+      { "type": "h2", "ru": "Наречия частоты", "uz": "Takrorlanish ravishlari" },
+      {
+        "type": "p",
+        "ru": "Эти слова показывают, как часто что-то происходит: always (всегда), usually (обычно), often (часто), sometimes (иногда), rarely (редко), never (никогда). Они стоят перед основным глаголом, но после to be. В отрицании и вопросе наречие стоит прямо перед основным глаголом. Слово never уже содержит отрицание, поэтому do not с ним не нужен. Выражения every day, twice a week, on Fridays обычно ставятся в конец предложения. Чтобы спросить о частоте, используйте How often…?",
+        "uz": "Bu soʻzlar biror ish qanchalik tez-tez boʻlishini koʻrsatadi: always (doimo), usually (odatda), often (tez-tez), sometimes (baʻzan), rarely (kamdan-kam), never (hech qachon). Ular asosiy feʻldan oldin, lekin to be dan keyin turadi. Inkor va soʻroq gapda ravish asosiy feʻlning oldida turadi. Never soʻzining oʻzida inkor bor, shuning uchun u bilan do not kerak emas. Every day, twice a week, on Fridays kabi birikmalar odatda gap oxiriga qoʻyiladi. Takrorlanishni soʻrash uchun How often…? dan foydalaning."
+      },
+      { "type": "example", "ru": "She always gets up early. — Она всегда встаёт рано.", "uz": "She always gets up early. — U doimo erta turadi." },
+      { "type": "example", "ru": "He is never late. — Он никогда не опаздывает.", "uz": "He is never late. — U hech qachon kechikmaydi." },
+      { "type": "example", "ru": "I don't often watch TV. — Я нечасто смотрю телевизор.", "uz": "I don't often watch TV. — Men televizorni tez-tez koʻrmayman." },
+      { "type": "example", "ru": "We visit our grandparents twice a month. — Мы навещаем бабушку и дедушку два раза в месяц.", "uz": "We visit our grandparents twice a month. — Biz bobo-buvimiznikiga oyiga ikki marta boramiz." },
+      { "type": "h2", "ru": "Типичные ошибки", "uz": "Koʻp uchraydigan xatolar" },
+      {
+        "type": "p",
+        "ru": "Прежде чем писать ответ, проверьте себя по четырём шагам. Сначала найдите подлежащее и замените его местоимением. Затем определите, что перед вами: утверждение, отрицание или вопрос. В утверждении с he, she, it добавьте к глаголу -s или -es. В отрицании и вопросе поставьте do или does, а основной глагол оставьте в начальной форме. Вот ошибки, которые встречаются чаще всего.",
+        "uz": "Javob yozishdan oldin oʻzingizni toʻrt qadamda tekshiring. Avval egani toping va uni olmosh bilan almashtiring. Keyin gap turini aniqlang: darak, inkor yoki soʻroq. Darak gapda he, she, it bilan feʻlga -s yoki -es qoʻshing. Inkor va soʻroq gapda do yoki does qoʻying, asosiy feʻlni esa bosh shaklda qoldiring. Quyida eng koʻp uchraydigan xatolar keltirilgan."
+      },
+      { "type": "note", "ru": "Забытое -s. Неверно: He play chess. Верно: He plays chess.", "uz": "Unutilgan -s. Notoʻgʻri: He play chess. Toʻgʻri: He plays chess." },
+      { "type": "note", "ru": "Лишнее -s после does. Неверно: She doesn't plays, Does she plays? Верно: She doesn't play, Does she play?", "uz": "Does dan keyin ortiqcha -s. Notoʻgʻri: She doesn't plays, Does she plays? Toʻgʻri: She doesn't play, Does she play?" },
+      { "type": "note", "ru": "Лишний to be. Неверно: I am go to school, She is work here. Верно: I go to school, She works here.", "uz": "Ortiqcha to be. Notoʻgʻri: I am go to school, She is work here. Toʻgʻri: I go to school, She works here." },
+      { "type": "note", "ru": "Пропущенный do. Неверно: Where you live? I not like fish. Верно: Where do you live? I don't like fish.", "uz": "Tushib qolgan do. Notoʻgʻri: Where you live? I not like fish. Toʻgʻri: Where do you live? I don't like fish." },
+      { "type": "note", "ru": "Двойное отрицание. Неверно: He doesn't never come. Верно: He never comes.", "uz": "Qoʻsh inkor. Notoʻgʻri: He doesn't never come. Toʻgʻri: He never comes." },
+      { "type": "note", "ru": "Ошибки в написании. Неверно: studys, plaies, gos. Верно: studies, plays, goes.", "uz": "Yozuvdagi xatolar. Notoʻgʻri: studys, plaies, gos. Toʻgʻri: studies, plays, goes." }
+    ],
+    "check": [
+      {
+        "id": "eng.gram.present-simple.check.1",
+        "type": "choice",
+        "q": { "ru": "В каком случае нужен Present Simple?", "uz": "Qaysi holatda Present Simple kerak boʻladi?" },
+        "options": [
+          { "ru": "Действие происходит прямо сейчас, в момент речи", "uz": "Ish aynan hozir, gapirayotgan paytda boʻlyapti" },
+          { "ru": "Действие повторяется регулярно, это привычка", "uz": "Ish muntazam takrorlanadi, bu odat" },
+          { "ru": "Действие закончилось вчера", "uz": "Ish kecha tugagan" }
+        ],
+        "answer": 1,
+        "hint": { "ru": "Подумайте, о чём говорит предложение I get up at seven every day: об одном моменте или о привычке.", "uz": "I get up at seven every day gapi nima haqida ekanini oʻylang: bir lahza haqidami yoki odat haqidami." },
+        "explain": { "ru": "Present Simple описывает то, что бывает обычно и регулярно: привычки, факты, постоянные состояния. Для действия прямо сейчас нужен Present Continuous, а для вчерашнего — прошедшее время.", "uz": "Present Simple odatda va muntazam boʻladigan narsalarni bildiradi: odatlar, faktlar, doimiy holatlar. Aynan hozir boʻlayotgan ish uchun Present Continuous, kechagi ish uchun esa oʻtgan zamon kerak." }
+      },
+      {
+        "id": "eng.gram.present-simple.check.2",
+        "type": "choice",
+        "q": { "ru": "Какой вопрос составлен правильно?", "uz": "Qaysi savol toʻgʻri tuzilgan?" },
+        "options": ["Do she speak French?", "Does she speaks French?", "Does she speak French?", "Is she speak French?"],
+        "answer": 2,
+        "hint": { "ru": "С she нужен does. Какая форма глагола стоит после него?", "uz": "She bilan does kerak. Undan keyin feʻlning qaysi shakli keladi?" },
+        "explain": { "ru": "С she вспомогательный глагол — does. После него основной глагол стоит в начальной форме, без -s. Верно: Does she speak French? В других вариантах либо не тот вспомогательный глагол (do, is), либо лишнее -s.", "uz": "She bilan yordamchi feʻl does boʻladi. Undan keyin asosiy feʻl -s siz, bosh shaklda keladi. Toʻgʻri: Does she speak French? Boshqa variantlarda yo yordamchi feʻl notoʻgʻri (do, is), yo ortiqcha -s bor." }
+      },
+      {
+        "id": "eng.gram.present-simple.check.3",
+        "type": "choice",
+        "q": { "ru": "В каком предложении слово never стоит на правильном месте?", "uz": "Qaysi gapda never soʻzi toʻgʻri joyda turibdi?" },
+        "options": ["Aziz eats never fish.", "Never Aziz eats fish.", "Aziz eats fish never.", "Aziz never eats fish."],
+        "answer": 3,
+        "hint": { "ru": "Наречие частоты стоит перед основным глаголом.", "uz": "Takrorlanish ravishi asosiy feʻldan oldin turadi." },
+        "explain": { "ru": "Наречия частоты ставятся перед основным глаголом: Aziz never eats fish. Только с to be наречие идёт после глагола: He is never late.", "uz": "Takrorlanish ravishlari asosiy feʻldan oldin qoʻyiladi: Aziz never eats fish. Faqat to be bilan ravish feʻldan keyin keladi: He is never late." }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "eng.gram.present-simple.hw.1",
+      "type": "choice",
+      "q": { "ru": "Выберите правильный глагол: Bobur and Aziz ___ their homework after lunch.", "uz": "Toʻgʻri feʻlni tanlang: Bobur and Aziz ___ their homework after lunch." },
+      "options": ["does", "are do", "do", "doing"],
+      "answer": 2,
+      "hint": { "ru": "Замените Bobur and Aziz одним местоимением.", "uz": "Bobur and Aziz ni bitta olmosh bilan almashtiring." },
+      "explain": { "ru": "Bobur and Aziz — это they, два человека. С they глагол стоит в начальной форме: do. Форма does нужна только с he, she, it.", "uz": "Bobur and Aziz — bu they, ikki kishi. They bilan feʻl bosh shaklda keladi: do. Does shakli faqat he, she, it bilan ishlatiladi." }
+    },
+    {
+      "id": "eng.gram.present-simple.hw.2",
+      "type": "choice",
+      "q": { "ru": "Выберите правильное отрицание: My father ___ coffee in the evening.", "uz": "Toʻgʻri inkor shaklini tanlang: My father ___ coffee in the evening." },
+      "options": ["doesn't drink", "don't drink", "doesn't drinks", "isn't drink"],
+      "answer": 0,
+      "hint": { "ru": "My father — это he. Вспомните, что происходит с -s после does not.", "uz": "My father — bu he. Does not dan keyin -s bilan nima boʻlishini eslang." },
+      "explain": { "ru": "My father — это he, поэтому нужен does not, кратко doesn't. После него глагол стоит в начальной форме: drink. Верно: My father doesn't drink coffee in the evening.", "uz": "My father — bu he, shuning uchun does not, qisqasi doesn't kerak. Undan keyin feʻl bosh shaklda keladi: drink. Toʻgʻri: My father doesn't drink coffee in the evening." }
+    },
+    {
+      "id": "eng.gram.present-simple.hw.3",
+      "type": "choice",
+      "q": { "ru": "Дополните вопрос: — Who ___ in this flat? — My aunt.", "uz": "Savolni toʻldiring: — Who ___ in this flat? — My aunt." },
+      "options": ["live", "do live", "living", "lives"],
+      "answer": 3,
+      "hint": { "ru": "Who здесь — подлежащее. Такой вопрос строится без do.", "uz": "Bu yerda who — ega. Bunday savol do siz tuziladi." },
+      "explain": { "ru": "Вопрос задан к подлежащему: кто живёт? Поэтому вспомогательный глагол не нужен, а глагол получает -s, как с he. Верно: Who lives in this flat?", "uz": "Savol egaga berilgan: kim yashaydi? Shuning uchun yordamchi feʻl kerak emas, feʻl esa he bilan kelgandek -s oladi. Toʻgʻri: Who lives in this flat?" }
+    },
+    {
+      "id": "eng.gram.present-simple.hw.4",
+      "type": "short",
+      "q": { "ru": "Поставьте глагол в скобках в правильную форму: My brother ___ (study) at a university.", "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: My brother ___ (study) at a university." },
+      "accept": ["studies"],
+      "hint": { "ru": "Посмотрите, какая буква стоит перед -y: гласная или согласная.", "uz": "-y dan oldin qaysi harf turganiga qarang: unlimi yoki undoshmi." },
+      "explain": { "ru": "My brother — это he, значит нужно окончание. В слове study перед -y стоит согласная d, поэтому меняем y на i и добавляем -es: studies.", "uz": "My brother — bu he, demak qoʻshimcha kerak. Study soʻzida -y dan oldin d undoshi turibdi, shuning uchun y ni i ga almashtirib, -es qoʻshamiz: studies." }
+    },
+    {
+      "id": "eng.gram.present-simple.hw.5",
+      "type": "short",
+      "q": { "ru": "Напишите пропущенные слова, чтобы получилось отрицание: She likes fish. → She ___ fish.", "uz": "Inkor gap hosil boʻlishi uchun tushirib qoldirilgan soʻzlarni yozing: She likes fish. → She ___ fish." },
+      "accept": ["doesn't like", "does not like"],
+      "hint": { "ru": "Нужны does not и глагол. Что происходит с -s?", "uz": "Does not va feʻl kerak. -s bilan nima boʻladi?" },
+      "explain": { "ru": "С she отрицание строится через does not (кратко doesn't). Окончание -s убираем: likes становится like. Верно: She doesn't like fish.", "uz": "She bilan inkor does not (qisqasi doesn't) orqali yasaladi. -s qoʻshimchasi olib tashlanadi: likes soʻzi like boʻladi. Toʻgʻri: She doesn't like fish." }
+    },
+    {
+      "id": "eng.gram.present-simple.hw.6",
+      "type": "order",
+      "q": { "ru": "Расставьте слова так, чтобы получился вопрос: «Где работает твоя мама?»", "uz": "Soʻzlarni shunday tartiblangki, savol hosil boʻlsin: «Oyingiz qayerda ishlaydi?»" },
+      "items": ["does", "your mother", "where", "work"],
+      "answer": [2, 0, 1, 3],
+      "hint": { "ru": "Схема: вопросительное слово, do или does, подлежащее, глагол.", "uz": "Tartib: soʻroq soʻzi, do yoki does, ega, feʻl." },
+      "explain": { "ru": "Первым ставим вопросительное слово where. Дальше does, потому что your mother — это she. Затем подлежащее your mother и глагол в начальной форме work. Верно: Where does your mother work?", "uz": "Birinchi boʻlib where soʻroq soʻzini qoʻyamiz. Keyin does keladi, chunki your mother — bu she. Undan soʻng ega your mother va bosh shakldagi work feʻli. Toʻgʻri: Where does your mother work?" }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "eng.gram.present-simple.ol-m.1",
+        "type": "short",
+        "q": { "ru": "В предложении одна ошибка в глаголе. Напишите только исправленный глагол: My uncle teach English at a school in Samarkand.", "uz": "Gapdagi feʻlda bitta xato bor. Faqat tuzatilgan feʻlni yozing: My uncle teach English at a school in Samarkand." },
+        "accept": ["teaches"],
+        "hint": { "ru": "Найдите подлежащее и замените его местоимением. Посмотрите, на какие буквы оканчивается глагол.", "uz": "Egani toping va uni olmosh bilan almashtiring. Feʻl qaysi harflar bilan tugashiga qarang." },
+        "explain": { "ru": "Шаг 1. Находим подлежащее: my uncle, один человек. Его можно заменить на he. Шаг 2. Речь идёт о постоянной работе, поэтому это Present Simple. Шаг 3. С he глагол должен иметь окончание. Шаг 4. Глагол teach оканчивается на -ch, значит добавляем -es. Ответ: teaches. Верное предложение: My uncle teaches English at a school in Samarkand.", "uz": "1-qadam. Egani topamiz: my uncle, bir kishi. Uni he bilan almashtirish mumkin. 2-qadam. Gap doimiy ish haqida, demak bu Present Simple. 3-qadam. He bilan feʻlga qoʻshimcha qoʻshiladi. 4-qadam. Teach feʻli -ch bilan tugaydi, shuning uchun -es qoʻshamiz. Javob: teaches. Toʻgʻri gap: My uncle teaches English at a school in Samarkand." }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-m.2",
+        "type": "choice",
+        "q": { "ru": "Выберите вариант, подходящий по смыслу: Laylo is a vegetarian. She ___ meat.", "uz": "Maʻnoga mos variantni tanlang: Laylo is a vegetarian. She ___ meat." },
+        "options": ["eats", "is eat", "doesn't eat", "don't eat"],
+        "answer": 2,
+        "hint": { "ru": "Вспомните, что не ест вегетарианец. Затем проверьте, какой вспомогательный глагол нужен с she.", "uz": "Vegetarian nimani yemasligini eslang. Keyin she bilan qaysi yordamchi feʻl kerakligini tekshiring." },
+        "explain": { "ru": "Шаг 1. Смотрим на контекст: Laylo is a vegetarian. Вегетарианец — человек, который не ест мясо. Значит, нужно отрицание, и вариант eats не подходит по смыслу. Шаг 2. Вариант is eat неверен: to be не соединяется с начальной формой глагола. Шаг 3. Подлежащее she, поэтому вспомогательный глагол does, а не do. Вариант don't eat отпадает. Шаг 4. Остаётся doesn't eat. Верное предложение: She doesn't eat meat.", "uz": "1-qadam. Kontekstga qaraymiz: Laylo is a vegetarian. Vegetarian — goʻsht yemaydigan odam. Demak, inkor kerak, eats varianti maʻnoga toʻgʻri kelmaydi. 2-qadam. Is eat varianti notoʻgʻri: to be feʻlning bosh shakli bilan birikmaydi. 3-qadam. Ega she, shuning uchun yordamchi feʻl do emas, does boʻladi. Don't eat varianti tushib qoladi. 4-qadam. Doesn't eat qoladi. Toʻgʻri gap: She doesn't eat meat." }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-m.3",
+        "type": "order",
+        "q": { "ru": "Расставьте слова так, чтобы получился вопрос: «Говорит ли Нодира по-французски?»", "uz": "Soʻzlarni shunday tartiblangki, savol hosil boʻlsin: «Nodira fransuz tilida gapiradimi?»" },
+        "items": ["speak", "Nodira", "does", "French"],
+        "answer": [2, 1, 0, 3],
+        "hint": { "ru": "В общем вопросе первым идёт вспомогательный глагол.", "uz": "Umumiy soʻroqda birinchi boʻlib yordamchi feʻl keladi." },
+        "explain": { "ru": "Шаг 1. Это общий вопрос без вопросительного слова, поэтому он начинается со вспомогательного глагола. Шаг 2. Nodira — это she, значит нужен does. Шаг 3. После does идёт подлежащее Nodira. Шаг 4. Затем основной глагол в начальной форме: speak. Шаг 5. В конце дополнение French. Ответ: Does Nodira speak French?", "uz": "1-qadam. Bu soʻroq soʻzisiz umumiy savol, shuning uchun u yordamchi feʻl bilan boshlanadi. 2-qadam. Nodira — bu she, demak does kerak. 3-qadam. Does dan keyin ega Nodira keladi. 4-qadam. Keyin asosiy feʻl bosh shaklda: speak. 5-qadam. Oxirida toʻldiruvchi French turadi. Javob: Does Nodira speak French?" }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-m.4",
+        "type": "short",
+        "q": { "ru": "В предложении одна ошибка. Напишите только то, что нужно поставить вместо неверного слова: My friends doesn't live near the school.", "uz": "Gapda bitta xato bor. Faqat notoʻgʻri soʻz oʻrniga nima qoʻyish kerakligini yozing: My friends doesn't live near the school." },
+        "accept": ["don't", "do not", "don't live", "do not live"],
+        "hint": { "ru": "Сколько человек скрывается за словами my friends?", "uz": "My friends soʻzlari ortida necha kishi bor?" },
+        "explain": { "ru": "Шаг 1. Подлежащее my friends, это несколько человек, то есть they. Шаг 2. С they в отрицании нужен do, а не does. Шаг 3. Форма live верная: после do not глагол стоит без окончания. Ответ: don't (или do not). Верное предложение: My friends don't live near the school.", "uz": "1-qadam. Ega my friends, bu bir necha kishi, yaʻni they. 2-qadam. They bilan inkor gapda does emas, do kerak. 3-qadam. Live shakli toʻgʻri: do not dan keyin feʻl qoʻshimchasiz keladi. Javob: don't (yoki do not). Toʻgʻri gap: My friends don't live near the school." }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "eng.gram.present-simple.ol-t.1",
+        "type": "short",
+        "q": { "ru": "В предложении одна ошибка в глаголе. Напишите только исправленный глагол: Everybody in our class know the answer to this question.", "uz": "Gapdagi feʻlda bitta xato bor. Faqat tuzatilgan feʻlni yozing: Everybody in our class know the answer to this question." },
+        "accept": ["knows"],
+        "hint": { "ru": "Как согласуется слово everybody: как he или как they?", "uz": "Everybody soʻzi qanday moslashadi: he kabimi yoki they kabimi?" },
+        "explain": { "ru": "Шаг 1. Ищем подлежащее: everybody. Слова in our class только уточняют его. Шаг 2. Хотя everybody обозначает многих людей, грамматически это единственное число, как he. Шаг 3. Значит, к глаголу добавляем -s. Глагол know не оканчивается на особые буквы, поэтому просто knows. Шаг 4. Остальная часть предложения верна. Ответ: knows.", "uz": "1-qadam. Egani izlaymiz: everybody. In our class soʻzlari uni faqat aniqlashtiradi. 2-qadam. Everybody koʻp odamni bildirsa ham, grammatik jihatdan birlikda, xuddi he kabi. 3-qadam. Demak, feʻlga -s qoʻshiladi. Know feʻli alohida harflar bilan tugamaydi, shuning uchun shunchaki knows. 4-qadam. Gapning qolgan qismi toʻgʻri. Javob: knows." }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-t.2",
+        "type": "choice",
+        "q": { "ru": "Выберите вариант, подходящий по смыслу: — Where is Jasur? — In the kitchen. He ___ dinner right now. He ___ dinner every Friday.", "uz": "Maʻnoga mos variantni tanlang: — Where is Jasur? — In the kitchen. He ___ dinner right now. He ___ dinner every Friday." },
+        "options": ["cooks … is cooking", "is cooking … cooks", "cooks … cooks", "is cooking … is cooking"],
+        "answer": 1,
+        "hint": { "ru": "Найдите в каждом предложении слово-сигнал времени.", "uz": "Har bir gapda zamonni koʻrsatuvchi soʻzni toping." },
+        "explain": { "ru": "Шаг 1. Смотрим на первое предложение: right now значит «прямо сейчас», Джасур на кухне и готовит. Нужно действие в процессе: is cooking. Шаг 2. Во втором предложении есть every Friday, это регулярное действие. Нужен Present Simple: cooks. Шаг 3. Подходит только пара is cooking … cooks. Верный текст: He is cooking dinner right now. He cooks dinner every Friday.", "uz": "1-qadam. Birinchi gapga qaraymiz: right now «aynan hozir» degani, Jasur oshxonada ovqat tayyorlayapti. Jarayondagi ish kerak: is cooking. 2-qadam. Ikkinchi gapda every Friday bor, bu muntazam ish. Present Simple kerak: cooks. 3-qadam. Faqat is cooking … cooks juftligi mos keladi. Toʻgʻri matn: He is cooking dinner right now. He cooks dinner every Friday." }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-t.3",
+        "type": "order",
+        "q": { "ru": "Расставьте слова так, чтобы получился вопрос: «Как часто твой брат играет в теннис?»", "uz": "Soʻzlarni shunday tartiblangki, savol hosil boʻlsin: «Akangiz qanchalik tez-tez tennis oʻynaydi?»" },
+        "items": ["play", "your brother", "how", "tennis", "does", "often"],
+        "answer": [2, 5, 4, 1, 0, 3],
+        "hint": { "ru": "How often не разделяется. Дальше схема: does, подлежащее, глагол.", "uz": "How often ajratilmaydi. Keyin tartib: does, ega, feʻl." },
+        "explain": { "ru": "Шаг 1. Выражение how often всегда идёт вместе и стоит в начале. Шаг 2. Дальше вспомогательный глагол does, потому что your brother — это he. Шаг 3. Затем подлежащее your brother. Шаг 4. Основной глагол в начальной форме: play. Шаг 5. В конце дополнение tennis. Ответ: How often does your brother play tennis?", "uz": "1-qadam. How often birikmasi doim birga keladi va gap boshida turadi. 2-qadam. Keyin does yordamchi feʻli keladi, chunki your brother — bu he. 3-qadam. Undan soʻng ega your brother. 4-qadam. Asosiy feʻl bosh shaklda: play. 5-qadam. Oxirida toʻldiruvchi tennis. Javob: How often does your brother play tennis?" }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "eng.gram.present-simple.ol-v.1",
+        "type": "short",
+        "q": { "ru": "В предложении одна ошибка в глаголе. Напишите только исправленный глагол: Each of my friends have a bicycle.", "uz": "Gapdagi feʻlda bitta xato bor. Faqat tuzatilgan feʻlni yozing: Each of my friends have a bicycle." },
+        "accept": ["has"],
+        "hint": { "ru": "Не дайте слову friends обмануть вас: какое слово здесь главное?", "uz": "Friends soʻzi sizni aldab qoʻymasin: bu yerda qaysi soʻz asosiy?" },
+        "explain": { "ru": "Шаг 1. Ищем подлежащее. Слово friends стоит рядом с глаголом, но подлежащее здесь each (каждый): each of my friends. Шаг 2. Each говорит о каждом по отдельности, поэтому это единственное число, как he. Шаг 3. Глагол have с he, she, it превращается в has. Ответ: has. Верное предложение: Each of my friends has a bicycle.", "uz": "1-qadam. Egani izlaymiz. Friends soʻzi feʻlga yaqin turibdi, lekin bu yerda ega each (har biri): each of my friends. 2-qadam. Each har bir kishini alohida bildiradi, shuning uchun birlikda, xuddi he kabi. 3-qadam. Have feʻli he, she, it bilan has boʻladi. Javob: has. Toʻgʻri gap: Each of my friends has a bicycle." }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-v.2",
+        "type": "choice",
+        "q": { "ru": "Выберите вариант, подходящий по смыслу: — I don't understand this word. What ___?", "uz": "Maʻnoga mos variantni tanlang: — I don't understand this word. What ___?" },
+        "options": ["is it meaning", "do it mean", "it means", "does it mean"],
+        "answer": 3,
+        "hint": { "ru": "Mean — глагол состояния. Может ли он стоять в Present Continuous?", "uz": "Mean — holat feʻli. U Present Continuous da kela oladimi?" },
+        "explain": { "ru": "Шаг 1. Контекст: человек спрашивает о значении слова прямо сейчас, поэтому может показаться, что нужен Present Continuous. Шаг 2. Но mean — глагол состояния, как know или understand. Такие глаголы не употребляются в Present Continuous, поэтому is it meaning отпадает. Шаг 3. Подлежащее it, значит вспомогательный глагол does, а не do. Шаг 4. Вариант it means не подходит: в вопросе нужен вспомогательный глагол перед подлежащим. Ответ: What does it mean?", "uz": "1-qadam. Kontekst: odam soʻz maʻnosini aynan hozir soʻrayapti, shuning uchun Present Continuous kerakdek tuyulishi mumkin. 2-qadam. Lekin mean — know yoki understand kabi holat feʻli. Bunday feʻllar Present Continuous da ishlatilmaydi, shuning uchun is it meaning tushib qoladi. 3-qadam. Ega it, demak yordamchi feʻl do emas, does boʻladi. 4-qadam. It means varianti mos emas: savolda egadan oldin yordamchi feʻl kerak. Javob: What does it mean?" }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-v.3",
+        "type": "order",
+        "q": { "ru": "Расставьте слова так, чтобы получился вопрос: «На скольких языках говорит твой учитель?»", "uz": "Soʻzlarni shunday tartiblangki, savol hosil boʻlsin: «Oʻqituvchingiz nechta tilda gapiradi?»" },
+        "items": ["speak", "languages", "your teacher", "how many", "does"],
+        "answer": [3, 1, 4, 2, 0],
+        "hint": { "ru": "Какое слово должно идти сразу за how many?", "uz": "How many dan keyin darhol qaysi soʻz kelishi kerak?" },
+        "explain": { "ru": "Шаг 1. Выражение how many languages спрашивает не о подлежащем, а о дополнении. Оно стоит в начале целиком: сначала how many, сразу за ним languages. Шаг 2. Так как вопрос не к подлежащему, нужен вспомогательный глагол. Your teacher — это he или she, значит does. Шаг 3. За does идёт подлежащее your teacher. Шаг 4. В конце основной глагол в начальной форме: speak. Ответ: How many languages does your teacher speak?", "uz": "1-qadam. How many languages birikmasi ega haqida emas, toʻldiruvchi haqida soʻraydi. U gap boshida butunligicha turadi: avval how many, darhol keyin languages. 2-qadam. Savol egaga berilmagani uchun yordamchi feʻl kerak. Your teacher — bu he yoki she, demak does. 3-qadam. Does dan keyin ega your teacher keladi. 4-qadam. Oxirida bosh shakldagi asosiy feʻl: speak. Javob: How many languages does your teacher speak?" }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "eng.gram.present-simple.ol-r.1",
+        "type": "short",
+        "q": { "ru": "В тексте одна ошибка в форме глагола. Напишите только исправленный глагол: Our school library opens at nine. The librarian, together with two pupils, put new books on the shelves every Monday, and everyone enjoys reading them.", "uz": "Matnda feʻl shaklida bitta xato bor. Faqat tuzatilgan feʻlni yozing: Our school library opens at nine. The librarian, together with two pupils, put new books on the shelves every Monday, and everyone enjoys reading them." },
+        "accept": ["puts"],
+        "hint": { "ru": "Определите подлежащее каждого глагола. Оборот together with не меняет число подлежащего.", "uz": "Har bir feʻlning egasini aniqlang. Together with birikmasi eganing sonini oʻzgartirmaydi." },
+        "explain": { "ru": "Шаг 1. Определяем время текста: opens, every Monday, enjoys показывают, что всё описано в Present Simple. Шаг 2. Проверяем каждый глагол. Opens: the library = it, верно. Enjoys: everyone согласуется как he, верно. Шаг 3. Остаётся put. Подлежащее — the librarian, один человек. Оборот together with two pupils выделен запятыми и не меняет число подлежащего, поэтому глагол согласуем с librarian, то есть как с he. Шаг 4. У глагола put прошедшее время совпадает с начальной формой, но здесь нужно настоящее время, третье лицо единственного числа, поэтому добавляем -s. Ответ: puts. Верное предложение: The librarian, together with two pupils, puts new books on the shelves every Monday.", "uz": "1-qadam. Matn zamonini aniqlaymiz: opens, every Monday, enjoys hammasi Present Simple ekanini koʻrsatadi. 2-qadam. Har bir feʻlni tekshiramiz. Opens: the library = it, toʻgʻri. Enjoys: everyone he kabi moslashadi, toʻgʻri. 3-qadam. Put qoladi. Ega — the librarian, bir kishi. Together with two pupils birikmasi vergullar bilan ajratilgan va eganing sonini oʻzgartirmaydi, shuning uchun feʻl librarian bilan, yaʻni he kabi moslashadi. 4-qadam. Put feʻlining oʻtgan zamon shakli bosh shakli bilan bir xil, lekin bu yerda hozirgi zamon, uchinchi shaxs birlik kerak, shuning uchun -s qoʻshamiz. Javob: puts. Toʻgʻri gap: The librarian, together with two pupils, puts new books on the shelves every Monday." }
+      },
+      {
+        "id": "eng.gram.present-simple.ol-r.2",
+        "type": "choice",
+        "q": { "ru": "Выберите вариант, подходящий по смыслу: The train to Tashkent ___ at 6:40 tomorrow, so I will wake you as soon as the taxi ___.", "uz": "Maʻnoga mos variantni tanlang: The train to Tashkent ___ at 6:40 tomorrow, so I will wake you as soon as the taxi ___." },
+        "options": ["leaves … arrives", "leave … arrives", "leaves … will arrive", "is leave … arrive"],
+        "answer": 0,
+        "hint": { "ru": "Первый пропуск — расписание. Второй стоит после as soon as: ставится ли там will?", "uz": "Birinchi boʻsh joy — jadval. Ikkinchisi as soon as dan keyin turibdi: u yerda will ishlatiladimi?" },
+        "explain": { "ru": "Шаг 1. Первый пропуск. Речь о поезде и времени по расписанию: at 6:40 tomorrow. Для расписаний Present Simple употребляется и о будущем. The train = it, значит leaves. Шаг 2. Формы leave и is leave неверны, эти варианты отпадают. Шаг 3. Второй пропуск стоит после as soon as. В таких придаточных времени будущее передаётся через Present Simple, а will не ставится. Значит, will arrive неверно. Шаг 4. The taxi = it, поэтому arrives. Ответ: leaves … arrives.", "uz": "1-qadam. Birinchi boʻsh joy. Gap poyezd va jadvaldagi vaqt haqida: at 6:40 tomorrow. Jadvallar uchun kelasi zamon haqida ham Present Simple ishlatiladi. The train = it, demak leaves. 2-qadam. Leave va is leave shakllari notoʻgʻri, bu variantlar tushib qoladi. 3-qadam. Ikkinchi boʻsh joy as soon as dan keyin turibdi. Bunday payt ergash gaplarida kelasi zamon Present Simple orqali beriladi, will qoʻyilmaydi. Demak, will arrive notoʻgʻri. 4-qadam. The taxi = it, shuning uchun arrives. Javob: leaves … arrives." }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "eng.gram.present-simple.run.1",
+      "type": "choice",
+      "q": { "ru": "She ___ in Tashkent.", "uz": "She ___ in Tashkent." },
+      "options": ["live", "lives", "living", "is live"],
+      "answer": 1,
+      "hint": { "ru": "She — третье лицо единственного числа.", "uz": "She — uchinchi shaxs birlik." },
+      "explain": { "ru": "С she глагол получает -s: She lives in Tashkent.", "uz": "She bilan feʻlga -s qoʻshiladi: She lives in Tashkent." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.2",
+      "type": "choice",
+      "q": { "ru": "They ___ chess on Sundays.", "uz": "They ___ chess on Sundays." },
+      "options": ["plays", "is play", "play", "playing"],
+      "answer": 2,
+      "hint": { "ru": "They — множественное число.", "uz": "They — koʻplik." },
+      "explain": { "ru": "С they глагол стоит в начальной форме: They play chess on Sundays.", "uz": "They bilan feʻl bosh shaklda keladi: They play chess on Sundays." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.3",
+      "type": "choice",
+      "q": { "ru": "He ___ TV every evening.", "uz": "He ___ TV every evening." },
+      "options": ["watches", "watchs", "watch", "watching"],
+      "answer": 0,
+      "hint": { "ru": "Глагол оканчивается на -ch.", "uz": "Feʻl -ch bilan tugaydi." },
+      "explain": { "ru": "После -ch добавляем -es: He watches TV every evening.", "uz": "-ch dan keyin -es qoʻshiladi: He watches TV every evening." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.4",
+      "type": "choice",
+      "q": { "ru": "My cat ___ all day.", "uz": "My cat ___ all day." },
+      "options": ["sleep", "sleeping", "is sleep", "sleeps"],
+      "answer": 3,
+      "hint": { "ru": "My cat — это it.", "uz": "My cat — bu it." },
+      "explain": { "ru": "My cat = it, поэтому глагол с -s: sleeps.", "uz": "My cat = it, shuning uchun feʻl -s bilan keladi: sleeps." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.5",
+      "type": "choice",
+      "q": { "ru": "He ___ to school by bus.", "uz": "He ___ to school by bus." },
+      "options": ["gos", "goes", "go", "going"],
+      "answer": 1,
+      "hint": { "ru": "Глагол оканчивается на -o.", "uz": "Feʻl -o bilan tugaydi." },
+      "explain": { "ru": "После -o добавляем -es: He goes to school by bus.", "uz": "-o dan keyin -es qoʻshiladi: He goes to school by bus." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.6",
+      "type": "choice",
+      "q": { "ru": "She ___ English every day.", "uz": "She ___ English every day." },
+      "options": ["studys", "studyes", "study", "studies"],
+      "answer": 3,
+      "hint": { "ru": "Перед -y стоит согласная.", "uz": "-y dan oldin undosh turibdi." },
+      "explain": { "ru": "Перед y стоит согласная, поэтому y меняем на i и добавляем -es: studies.", "uz": "y dan oldin undosh turibdi, shuning uchun y ni i ga almashtirib, -es qoʻshamiz: studies." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.7",
+      "type": "choice",
+      "q": { "ru": "He ___ computer games.", "uz": "He ___ computer games." },
+      "options": ["plays", "plaies", "playes", "play"],
+      "answer": 0,
+      "hint": { "ru": "Перед -y стоит гласная.", "uz": "-y dan oldin unli turibdi." },
+      "explain": { "ru": "Перед y стоит гласная, поэтому просто добавляем -s: plays.", "uz": "y dan oldin unli turibdi, shuning uchun shunchaki -s qoʻshamiz: plays." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.8",
+      "type": "choice",
+      "q": { "ru": "I ___ eat fish.", "uz": "I ___ eat fish." },
+      "options": ["doesn't", "not", "don't", "isn't"],
+      "answer": 2,
+      "hint": { "ru": "С I нужен do.", "uz": "I bilan do kerak." },
+      "explain": { "ru": "С I отрицание строится через do not: I don't eat fish.", "uz": "I bilan inkor do not orqali yasaladi: I don't eat fish." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.9",
+      "type": "choice",
+      "q": { "ru": "He ___ drink milk.", "uz": "He ___ drink milk." },
+      "options": ["don't", "doesn't", "isn't", "not"],
+      "answer": 1,
+      "hint": { "ru": "С he нужен does.", "uz": "He bilan does kerak." },
+      "explain": { "ru": "С he отрицание строится через does not: He doesn't drink milk.", "uz": "He bilan inkor does not orqali yasaladi: He doesn't drink milk." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.10",
+      "type": "choice",
+      "q": { "ru": "She doesn't ___ tea.", "uz": "She doesn't ___ tea." },
+      "options": ["drinks", "drinking", "is drink", "drink"],
+      "answer": 3,
+      "hint": { "ru": "Какая форма стоит после doesn't?", "uz": "Doesn't dan keyin qaysi shakl keladi?" },
+      "explain": { "ru": "После doesn't глагол стоит без -s: She doesn't drink tea.", "uz": "Doesn't dan keyin feʻl -s siz keladi: She doesn't drink tea." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.11",
+      "type": "choice",
+      "q": { "ru": "___ you speak English?", "uz": "___ you speak English?" },
+      "options": ["Do", "Does", "Is", "Has"],
+      "answer": 0,
+      "hint": { "ru": "Подлежащее — you.", "uz": "Ega — you." },
+      "explain": { "ru": "С you вопрос строится через Do: Do you speak English?", "uz": "You bilan savol Do orqali tuziladi: Do you speak English?" }
+    },
+    {
+      "id": "eng.gram.present-simple.run.12",
+      "type": "choice",
+      "q": { "ru": "___ he live here?", "uz": "___ he live here?" },
+      "options": ["Do", "Is", "Does", "Has"],
+      "answer": 2,
+      "hint": { "ru": "Подлежащее — he.", "uz": "Ega — he." },
+      "explain": { "ru": "С he вопрос строится через Does: Does he live here?", "uz": "He bilan savol Does orqali tuziladi: Does he live here?" }
+    },
+    {
+      "id": "eng.gram.present-simple.run.13",
+      "type": "choice",
+      "q": { "ru": "Does she ___ here?", "uz": "Does she ___ here?" },
+      "options": ["works", "work", "working", "is work"],
+      "answer": 1,
+      "hint": { "ru": "После does окончание не нужно.", "uz": "Does dan keyin qoʻshimcha kerak emas." },
+      "explain": { "ru": "После does глагол стоит в начальной форме: Does she work here?", "uz": "Does dan keyin feʻl bosh shaklda keladi: Does she work here?" }
+    },
+    {
+      "id": "eng.gram.present-simple.run.14",
+      "type": "choice",
+      "q": { "ru": "Where ___ your father work?", "uz": "Where ___ your father work?" },
+      "options": ["is", "do", "does", "are"],
+      "answer": 2,
+      "hint": { "ru": "Your father — это he.", "uz": "Your father — bu he." },
+      "explain": { "ru": "Your father = he, поэтому нужен does: Where does your father work?", "uz": "Your father = he, shuning uchun does kerak: Where does your father work?" }
+    },
+    {
+      "id": "eng.gram.present-simple.run.15",
+      "type": "choice",
+      "q": { "ru": "What ___ your parents do?", "uz": "What ___ your parents do?" },
+      "options": ["does", "is", "are", "do"],
+      "answer": 3,
+      "hint": { "ru": "Your parents — это they.", "uz": "Your parents — bu they." },
+      "explain": { "ru": "Your parents = they, поэтому вспомогательный глагол do. Последнее do здесь основной глагол «делать».", "uz": "Your parents = they, shuning uchun yordamchi feʻl do. Oxirgi do bu yerda «qilmoq» maʻnosidagi asosiy feʻl." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.16",
+      "type": "choice",
+      "q": { "ru": "Water ___ at 100 °C.", "uz": "Water ___ at 100 °C." },
+      "options": ["boils", "boil", "is boil", "boiling"],
+      "answer": 0,
+      "hint": { "ru": "Это факт, а water — это it.", "uz": "Bu fakt, water esa — it." },
+      "explain": { "ru": "Факт требует Present Simple, а water = it, поэтому boils.", "uz": "Fakt uchun Present Simple kerak, water = it, shuning uchun boils." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.17",
+      "type": "choice",
+      "q": { "ru": "The sun ___ in the east.", "uz": "The sun ___ in the east." },
+      "options": ["rise", "rises", "rising", "is rise"],
+      "answer": 1,
+      "hint": { "ru": "Это факт, а the sun — это it.", "uz": "Bu fakt, the sun esa — it." },
+      "explain": { "ru": "Факт требует Present Simple, а the sun = it, поэтому rises.", "uz": "Fakt uchun Present Simple kerak, the sun = it, shuning uchun rises." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.18",
+      "type": "choice",
+      "q": { "ru": "The train ___ at 8 a.m.", "uz": "The train ___ at 8 a.m." },
+      "options": ["leave", "leaving", "leaves", "is leave"],
+      "answer": 2,
+      "hint": { "ru": "Это расписание, а the train — это it.", "uz": "Bu jadval, the train esa — it." },
+      "explain": { "ru": "Расписание требует Present Simple, а the train = it, поэтому leaves.", "uz": "Jadval uchun Present Simple kerak, the train = it, shuning uchun leaves." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.19",
+      "type": "choice",
+      "q": { "ru": "I ___ get up at seven.", "uz": "I ___ get up at seven." },
+      "options": ["am always", "does always", "always am", "always"],
+      "answer": 3,
+      "hint": { "ru": "Наречие стоит перед основным глаголом.", "uz": "Ravish asosiy feʻldan oldin turadi." },
+      "explain": { "ru": "Наречие стоит перед get up, а to be здесь не нужен: I always get up at seven.", "uz": "Ravish get up dan oldin turadi, to be esa kerak emas: I always get up at seven." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.20",
+      "type": "choice",
+      "q": { "ru": "Он никогда не опаздывает. Что верно?", "uz": "U hech qachon kechikmaydi. Qaysi biri toʻgʻri?" },
+      "options": ["He is never late.", "He never late.", "He does never late.", "He not never late."],
+      "answer": 0,
+      "hint": { "ru": "Нужен глагол to be, а наречие стоит после него.", "uz": "To be feʻli kerak, ravish esa undan keyin turadi." },
+      "explain": { "ru": "Нужен глагол is, а наречие never стоит после него: He is never late.", "uz": "Is feʻli kerak, never ravishi esa undan keyin turadi: He is never late." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.21",
+      "type": "choice",
+      "q": { "ru": "Everybody ___ him.", "uz": "Everybody ___ him." },
+      "options": ["know", "knows", "knowing", "are know"],
+      "answer": 1,
+      "hint": { "ru": "Everybody согласуется как he.", "uz": "Everybody he kabi moslashadi." },
+      "explain": { "ru": "Everybody — грамматически единственное число, поэтому knows.", "uz": "Everybody grammatik jihatdan birlikda, shuning uchun knows." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.22",
+      "type": "choice",
+      "q": { "ru": "My friends ___ in Bukhara.", "uz": "My friends ___ in Bukhara." },
+      "options": ["lives", "is live", "live", "living"],
+      "answer": 2,
+      "hint": { "ru": "My friends — это they.", "uz": "My friends — bu they." },
+      "explain": { "ru": "My friends = they, поэтому live без -s.", "uz": "My friends = they, shuning uchun live -s siz keladi." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.23",
+      "type": "choice",
+      "q": { "ru": "Nilufar and Sardor ___ tea.", "uz": "Nilufar and Sardor ___ tea." },
+      "options": ["likes", "is like", "liking", "like"],
+      "answer": 3,
+      "hint": { "ru": "Два человека — это they.", "uz": "Ikki kishi — bu they." },
+      "explain": { "ru": "Nilufar and Sardor = they, поэтому like без -s.", "uz": "Nilufar and Sardor = they, shuning uchun like -s siz keladi." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.24",
+      "type": "choice",
+      "q": { "ru": "She ___ two brothers.", "uz": "She ___ two brothers." },
+      "options": ["haves", "have", "is have", "has"],
+      "answer": 3,
+      "hint": { "ru": "У глагола have особая форма.", "uz": "Have feʻlining alohida shakli bor." },
+      "explain": { "ru": "С he, she, it глагол have превращается в has.", "uz": "He, she, it bilan have feʻli has boʻladi." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.25",
+      "type": "choice",
+      "q": { "ru": "He ___ a doctor.", "uz": "He ___ a doctor." },
+      "options": ["is", "are", "am", "be"],
+      "answer": 0,
+      "hint": { "ru": "Нужна форма глагола to be для he.", "uz": "He uchun to be feʻlining shakli kerak." },
+      "explain": { "ru": "С he глагол to be имеет форму is.", "uz": "He bilan to be feʻli is shaklida keladi." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.26",
+      "type": "choice",
+      "q": { "ru": "They ___ pupils.", "uz": "They ___ pupils." },
+      "options": ["is", "am", "are", "be"],
+      "answer": 2,
+      "hint": { "ru": "Нужна форма глагола to be для they.", "uz": "They uchun to be feʻlining shakli kerak." },
+      "explain": { "ru": "С they глагол to be имеет форму are.", "uz": "They bilan to be feʻli are shaklida keladi." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.27",
+      "type": "choice",
+      "q": { "ru": "___ she your sister?", "uz": "___ she your sister?" },
+      "options": ["Do", "Is", "Does", "Has"],
+      "answer": 1,
+      "hint": { "ru": "В предложении нет другого глагола.", "uz": "Gapda boshqa feʻl yoʻq." },
+      "explain": { "ru": "Здесь нужен глагол to be, а do не нужен: Is she your sister?", "uz": "Bu yerda to be feʻli kerak, do esa kerak emas: Is she your sister?" }
+    },
+    {
+      "id": "eng.gram.present-simple.run.28",
+      "type": "choice",
+      "q": { "ru": "He can ___ well.", "uz": "He can ___ well." },
+      "options": ["swims", "swim", "swimming", "to swim"],
+      "answer": 1,
+      "hint": { "ru": "После can не бывает ни -s, ни to.", "uz": "Can dan keyin -s ham, to ham boʻlmaydi." },
+      "explain": { "ru": "После модального глагола can стоит начальная форма без to: He can swim well.", "uz": "Can modal feʻlidan keyin bosh shakl to siz keladi: He can swim well." }
+    },
+    {
+      "id": "eng.gram.present-simple.run.29",
+      "type": "choice",
+      "q": { "ru": "Who ___ in this house?", "uz": "Who ___ in this house?" },
+      "options": ["lives", "live", "do live", "is live"],
+      "answer": 0,
+      "hint": { "ru": "Who здесь — подлежащее.", "uz": "Bu yerda who — ega." },
+      "explain": { "ru": "Вопрос к подлежащему строится без do, а глагол получает -s: Who lives in this house?", "uz": "Egaga beriladigan savol do siz tuziladi, feʻl esa -s oladi: Who lives in this house?" }
+    },
+    {
+      "id": "eng.gram.present-simple.run.30",
+      "type": "choice",
+      "q": { "ru": "How often ___ you run?", "uz": "How often ___ you run?" },
+      "options": ["does", "are", "is", "do"],
+      "answer": 3,
+      "hint": { "ru": "Подлежащее — you.", "uz": "Ega — you." },
+      "explain": { "ru": "С you нужен do: How often do you run?", "uz": "You bilan do kerak: How often do you run?" }
+    }
+  ]
+}

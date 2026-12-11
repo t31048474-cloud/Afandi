@@ -1,0 +1,818 @@
+{
+  "id": "huq.asos.konstitutsiya",
+  "title": { "ru": "Конституция Узбекистана", "uz": "Oʻzbekiston Konstitutsiyasi" },
+  "grade": 9,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Что такое конституция",
+        "uz": "Konstitutsiya nima"
+      },
+      {
+        "type": "p",
+        "ru": "Конституция — это основной закон государства. Она определяет, как устроена власть, какие права и обязанности есть у человека и на каких принципах строится жизнь страны. Слово происходит от латинского constitutio — «устройство». Конституцию удобно представить как фундамент дома: все остальные законы стоят на ней и не могут с ней расходиться.",
+        "uz": "Konstitutsiya — davlatning asosiy qonuni. U hokimiyat qanday tuzilganini, inson qanday huquq va burchlarga ega ekanini hamda mamlakat hayoti qaysi tamoyillarga tayanishini belgilab beradi. Bu soʻz lotincha constitutio — «tuzilish» soʻzidan olingan. Konstitutsiyani uyning poydevoriga oʻxshatish mumkin: boshqa barcha qonunlar unga tayanadi va unga zid boʻla olmaydi."
+      },
+      {
+        "type": "p",
+        "ru": "Конституция Узбекистана имеет высшую юридическую силу и прямое действие на всей территории страны. Ни один закон или иной нормативно-правовой акт не может противоречить её принципам и нормам. Это называют верховенством Конституции. Законы принимают на её основе, а решения министерств и местных органов должны соответствовать и законам, и Конституции.",
+        "uz": "Oʻzbekiston Konstitutsiyasi mamlakatning butun hududida oliy yuridik kuchga ega va toʻgʻridan-toʻgʻri amal qiladi. Hech bir qonun yoki boshqa normativ-huquqiy hujjat uning tamoyil va normalariga zid boʻlishi mumkin emas. Bu Konstitutsiyaning ustunligi deb ataladi. Qonunlar uning asosida qabul qilinadi, vazirliklar va mahalliy organlarning qarorlari esa ham qonunlarga, ham Konstitutsiyaga mos boʻlishi shart."
+      },
+      {
+        "type": "p",
+        "ru": "Первая статья описывает само государство: Узбекистан — суверенное, демократическое, правовое, социальное и светское государство с республиканской формой правления. Суверенное — решает свои дела самостоятельно. Демократическое — власть исходит от народа: народ является единственным источником государственной власти. Правовое — закон обязателен для всех, в том числе для должностных лиц. Социальное — государство заботится о людях. Светское — религиозные организации отделены от государства и равны перед законом; каждый вправе исповедовать любую религию или не исповедовать никакой, а религиозные взгляды нельзя навязывать насильно. Республика — глава государства не наследует власть, а избирается на определённый срок.",
+        "uz": "Birinchi modda davlatning oʻzini tasvirlaydi: Oʻzbekiston — boshqaruvning respublika shakliga ega boʻlgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat. Suveren — oʻz ishlarini mustaqil hal qiladi. Demokratik — hokimiyat xalqdan kelib chiqadi: xalq davlat hokimiyatining birdan-bir manbaidir. Huquqiy — qonun hamma uchun, jumladan mansabdor shaxslar uchun ham majburiy. Ijtimoiy — davlat odamlar haqida gʻamxoʻrlik qiladi. Dunyoviy — diniy tashkilotlar davlatdan ajratilgan va qonun oldida tengdir; har kim istalgan dinga eʼtiqod qilishi yoki hech qaysi dinga eʼtiqod qilmasligi mumkin, diniy qarashlarni esa zoʻrlab singdirib boʻlmaydi. Respublika — davlat boshligʻi hokimiyatni meros qilib olmaydi, balki maʼlum muddatga saylanadi."
+      },
+      {
+        "type": "h2",
+        "ru": "Принятие Конституции и новая редакция",
+        "uz": "Konstitutsiyaning qabul qilinishi va yangi tahriri"
+      },
+      {
+        "type": "p",
+        "ru": "Узбекистан стал независимым в 1991 году, и ему понадобился собственный основной закон. Конституция была принята 8 декабря 1992 года на сессии Верховного Совета Республики Узбекистан. С тех пор 8 декабря отмечают как День Конституции.",
+        "uz": "Oʻzbekiston 1991-yilda mustaqil boʻldi va unga oʻz asosiy qonuni kerak edi. Konstitutsiya 1992-yil 8-dekabrda Oʻzbekiston Respublikasi Oliy Kengashining sessiyasida qabul qilindi. Shundan beri 8-dekabr Konstitutsiya kuni sifatida nishonlanadi."
+      },
+      {
+        "type": "p",
+        "ru": "30 апреля 2023 года на референдуме, то есть всенародным голосованием, была принята новая редакция Конституции. Она вступила в силу 1 мая 2023 года. Число статей выросло со 128 до 155. В тексте закреплены запрет смертной казни, определение Узбекистана как социального государства, семилетний срок полномочий Президента и Сенат из 65 членов. Поэтому в задачах всегда опирайся на редакцию 2023 года: в старых учебниках сведения могут быть устаревшими.",
+        "uz": "2023-yil 30-aprelda referendumda, yaʼni umumxalq ovoz berish orqali Konstitutsiyaning yangi tahriri qabul qilindi. U 2023-yil 1-maydan kuchga kirdi. Moddalar soni 128 tadan 155 taga yetdi. Matnda oʻlim jazosining taqiqlanishi, Oʻzbekistonning ijtimoiy davlat ekani, Prezidentning yetti yillik vakolat muddati va 65 aʼzodan iborat Senat mustahkamlandi. Shuning uchun masalalarda doimo 2023-yilgi tahrirga tayan: eski darsliklardagi maʼlumotlar eskirgan boʻlishi mumkin."
+      },
+      {
+        "type": "p",
+        "ru": "Изменить Конституцию можно двумя путями: конституционным законом, за который голосуют не менее двух третей от общего числа депутатов и двух третей от общего числа членов Сената, или референдумом. Например, в июле 2026 года конституционным законом были добавлены нормы об особом правовом режиме на отдельных территориях. Но первую статью и норму, которая запрещает её пересмотр, изменить нельзя.",
+        "uz": "Konstitutsiyani ikki yoʻl bilan oʻzgartirish mumkin: deputatlar umumiy sonining va Senat aʼzolari umumiy sonining kamida uchdan ikki qismi ovoz bergan konstitutsiyaviy qonun bilan yoki referendum orqali. Masalan, 2026-yil iyulida konstitutsiyaviy qonun bilan ayrim hududlardagi maxsus huquqiy rejimga oid normalar kiritildi. Ammo birinchi moddani va uni qayta koʻrib chiqishni taqiqlovchi normani oʻzgartirib boʻlmaydi."
+      },
+      {
+        "type": "h2",
+        "ru": "Разделение властей",
+        "uz": "Hokimiyatlar boʻlinishi"
+      },
+      {
+        "type": "p",
+        "ru": "Система государственной власти основана на принципе разделения властей на законодательную, исполнительную и судебную. Смысл простой: если один и тот же орган будет писать законы, исполнять их и судить, злоупотребить властью очень легко. Поэтому работа разделена, и каждая ветвь сдерживает другие. На схеме государство стоит на трёх колоннах: документ означает законодательную власть, шестерня — исполнительную, весы — судебную. В основании находится народ, потому что власть исходит от него.",
+        "uz": "Davlat hokimiyati tizimi hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga boʻlinishi tamoyiliga asoslanadi. Maʼnosi oddiy: agar bitta organ qonun yozsa, uni ijro etsa va sud ham qilsa, hokimiyatni suisteʼmol qilish juda oson boʻladi. Shuning uchun ish taqsimlangan va har bir tarmoq boshqalarini tiyib turadi. Sxemada davlat uchta ustunda turibdi: hujjat qonun chiqaruvchi hokimiyatni, tishli gʻildirak ijro etuvchi hokimiyatni, tarozi sud hokimiyatini bildiradi. Poydevorda xalq turibdi, chunki hokimiyat undan kelib chiqadi."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 78 L240 14 L440 78 Z\" fill=\"var(--saffron)\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M70 78 H150 V206 H70 Z\" fill=\"var(--lapis)\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M200 78 H280 V206 H200 Z\" fill=\"var(--clay)\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M330 78 H410 V206 H330 Z\" fill=\"var(--turquoise)\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M40 206 H440 V224 H40 Z\" fill=\"var(--saffron)\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M92 116 H128 V172 H92 Z\"/><path d=\"M100 130 H120 M100 144 H120 M100 158 H120\"/><circle cx=\"240\" cy=\"144\" r=\"14\"/><circle cx=\"240\" cy=\"144\" r=\"4\"/><path d=\"M240 120 V130 M240 158 V168 M216 144 H226 M254 144 H264 M223 127 L230 134 M250 154 L257 161 M257 127 L250 134 M230 154 L223 161\"/><path d=\"M370 114 V172 M356 172 H384 M344 124 H396\"/><path d=\"M344 124 L336 148 M344 124 L352 148 M336 148 Q344 160 352 148\"/><path d=\"M396 124 L388 148 M396 124 L404 148 M388 148 Q396 160 404 148\"/></g><g fill=\"currentColor\"><circle cx=\"200\" cy=\"236\" r=\"6\"/><path d=\"M188 256 Q200 240 212 256 Z\"/><circle cx=\"240\" cy=\"236\" r=\"6\"/><path d=\"M228 256 Q240 240 252 256 Z\"/><circle cx=\"280\" cy=\"236\" r=\"6\"/><path d=\"M268 256 Q280 240 292 256 Z\"/></g></svg>",
+        "alt": {
+          "ru": "Здание государства: крыша опирается на три колонны. На первой колонне документ (законодательная власть), на второй шестерня (исполнительная власть), на третьей весы (судебная власть). Под основанием стоят люди: народ как источник власти.",
+          "uz": "Davlat binosi: tom uchta ustunga tayanadi. Birinchi ustunda hujjat (qonun chiqaruvchi hokimiyat), ikkinchisida tishli gʻildirak (ijro etuvchi hokimiyat), uchinchisida tarozi (sud hokimiyati). Poydevor ostida odamlar turibdi: xalq hokimiyat manbai sifatida."
+        }
+      },
+      {
+        "type": "p",
+        "ru": "Законодательная власть принимает законы, её осуществляет Олий Мажлис. Исполнительная власть проводит законы в жизнь и управляет делами страны, её осуществляет Кабинет Министров, а на местах исполнительную власть возглавляют хокимы. Судебная власть разрешает споры: правосудие осуществляется только судом, а судьи независимы и подчиняются только Конституции и закону.",
+        "uz": "Qonun chiqaruvchi hokimiyat qonunlar qabul qiladi, uni Oliy Majlis amalga oshiradi. Ijro etuvchi hokimiyat qonunlarni hayotga tatbiq etadi va mamlakat ishlarini boshqaradi, uni Vazirlar Mahkamasi amalga oshiradi, joylarda esa ijro hokimiyatiga hokimlar boshchilik qiladi. Sud hokimiyati nizolarni hal qiladi: odil sudlovni faqat sud amalga oshiradi, sudyalar esa mustaqil va faqat Konstitutsiya hamda qonunga boʻysunadi."
+      },
+      {
+        "type": "p",
+        "ru": "Ветви власти сдерживают друг друга. Президент может вернуть закон со своими возражениями, а палаты могут это преодолеть, если не менее двух третей от общего числа депутатов и членов Сената снова одобрят закон. Законодательная палата может выразить вотум недоверия Премьер-министру. Конституционный суд рассматривает, соответствуют ли Конституции законы, указы и постановления.",
+        "uz": "Hokimiyat tarmoqlari bir-birini tiyib turadi. Prezident qonunni oʻz eʼtirozlari bilan qaytarishi mumkin, palatalar esa deputatlar va Senat aʼzolari umumiy sonining kamida uchdan ikki qismi qonunni yana maʼqullasa, bu eʼtirozni yengib oʻtadi. Qonunchilik palatasi Bosh vazirga ishonchsizlik votumi bildirishi mumkin. Konstitutsiyaviy sud qonunlar, farmonlar va qarorlar Konstitutsiyaga mos yoki mos emasligini koʻrib chiqadi."
+      },
+      {
+        "type": "h2",
+        "ru": "Олий Мажлис",
+        "uz": "Oliy Majlis"
+      },
+      {
+        "type": "p",
+        "ru": "Олий Мажлис — высший государственный представительный орган, он осуществляет законодательную власть. Это парламент из двух палат: Законодательная палата (нижняя) и Сенат (верхняя). Срок полномочий каждой — пять лет.",
+        "uz": "Oliy Majlis — oliy davlat vakillik organi, u qonun chiqaruvchi hokimiyatni amalga oshiradi. Bu ikki palatali parlament: Qonunchilik palatasi (quyi palata) va Senat (yuqori palata). Har birining vakolat muddati — besh yil."
+      },
+      {
+        "type": "p",
+        "ru": "В Законодательной палате 150 депутатов, их избирают граждане. Сенат — палата территориального представительства. Местные представительные органы избирают по четыре члена Сената от Республики Каракалпакстан, каждой из 12 областей и города Ташкента, всего 56 человек. Ещё девять назначает Президент из числа наиболее авторитетных граждан. Итого 65 членов. Депутатом или членом Сената может стать гражданин не моложе 25 лет, постоянно проживающий в стране не менее пяти лет.",
+        "uz": "Qonunchilik palatasida 150 deputat bor, ularni fuqarolar saylaydi. Senat — hududiy vakillik palatasi. Mahalliy vakillik organlari Qoraqalpogʻiston Respublikasi, 12 viloyatning har biri va Toshkent shahridan toʻrt kishidan, jami 56 senatorni saylaydi. Yana toʻqqiz nafarini Prezident eng obroʻli fuqarolar orasidan tayinlaydi. Hammasi boʻlib 65 aʼzo. Deputat yoki Senat aʼzosi boʻlish uchun fuqaro kamida 25 yoshda boʻlishi va mamlakatda kamida besh yil doimiy yashayotgan boʻlishi kerak."
+      },
+      {
+        "type": "example",
+        "ru": "Путь закона. Шаг 1: Законодательная палата принимает закон. Шаг 2: Сенат его одобряет. Шаг 3: Президент подписывает. Шаг 4: закон публикуют в официальных источниках. Юридическую силу закон приобретает только после всех четырёх шагов.",
+        "uz": "Qonunning yoʻli. 1-qadam: Qonunchilik palatasi qonunni qabul qiladi. 2-qadam: Senat uni maʼqullaydi. 3-qadam: Prezident imzolaydi. 4-qadam: qonun rasmiy manbalarda eʼlon qilinadi. Qonun faqat ana shu toʻrt qadamdan keyin yuridik kuchga ega boʻladi."
+      },
+      {
+        "type": "h2",
+        "ru": "Президент",
+        "uz": "Prezident"
+      },
+      {
+        "type": "p",
+        "ru": "Президент Республики Узбекистан — глава государства. Он обеспечивает согласованную работу органов власти, выступает гарантом прав и свобод граждан, Конституции и законов и является Верховным главнокомандующим Вооружёнными Силами. Кандидатуру Премьер-министра представляет Президент, а одобряет её Законодательная палата.",
+        "uz": "Oʻzbekiston Respublikasining Prezidenti — davlat boshligʻi. U davlat hokimiyati organlarining kelishilgan holda ishlashini taʼminlaydi, fuqarolarning huquq va erkinliklari, Konstitutsiya va qonunlarga rioya etilishining kafili hisoblanadi hamda Qurolli Kuchlar Oliy Bosh Qoʻmondonidir. Bosh vazir nomzodini Prezident taqdim etadi, Qonunchilik palatasi esa uni maʼqullaydi."
+      },
+      {
+        "type": "p",
+        "ru": "Президента избирают граждане на основе всеобщего, равного и прямого избирательного права при тайном голосовании сроком на семь лет. Одно и то же лицо не может быть Президентом более двух сроков подряд. Кандидат должен быть не моложе 35 лет, свободно владеть государственным языком и постоянно проживать в Узбекистане не менее десяти лет непосредственно перед выборами.",
+        "uz": "Prezidentni fuqarolar umumiy, teng va toʻgʻridan-toʻgʻri saylov huquqi asosida yashirin ovoz berish yoʻli bilan yetti yil muddatga saylaydi. Ayni bir shaxs surunkasiga ikki muddatdan ortiq Prezident boʻlishi mumkin emas. Nomzod kamida 35 yoshda boʻlishi, davlat tilini yaxshi bilishi va saylovdan bevosita oldin kamida oʻn yil Oʻzbekistonda doimiy yashagan boʻlishi kerak."
+      },
+      {
+        "type": "h2",
+        "ru": "Права и обязанности граждан",
+        "uz": "Fuqarolarning huquq va burchlari"
+      },
+      {
+        "type": "p",
+        "ru": "Права и свободы человека принадлежат каждому от рождения, и никто не вправе без суда лишить или ограничить их. Закон может ограничить права лишь в той мере, в какой это необходимо, например для защиты здоровья населения или прав других людей. Все граждане равны перед законом независимо от пола, расы, национальности, языка, религии и социального положения.",
+        "uz": "Inson huquq va erkinliklari har kimga tugʻilganidan boshlab tegishli boʻladi va hech kim ularni sudsiz mahrum eta yoki cheklay olmaydi. Qonun huquqlarni faqat zarur boʻlgan darajada, masalan, aholi salomatligini yoki boshqa odamlarning huquqlarini himoya qilish uchun cheklashi mumkin. Barcha fuqarolar jinsi, irqi, millati, tili, dini va ijtimoiy mavqeidan qatʼi nazar qonun oldida tengdir."
+      },
+      {
+        "type": "p",
+        "ru": "Главные личные права: право на жизнь (смертная казнь запрещена), достоинство, свобода и личная неприкосновенность. Без решения суда человека нельзя задержать более чем на 48 часов. Обвиняемый считается невиновным, пока его вина не доказана в открытом судебном разбирательстве и не установлена вступившим в силу приговором суда. Это презумпция невиновности: он не обязан доказывать свою невиновность, а все сомнения толкуются в его пользу. Никто не обязан свидетельствовать против себя и близких родственников. Избирать гражданин может с 18 лет. Общее среднее образование бесплатно и обязательно.",
+        "uz": "Asosiy shaxsiy huquqlar: yashash huquqi (oʻlim jazosi taqiqlangan), qadr-qimmat, erkinlik va shaxsiy daxlsizlik. Sud qarorisiz odamni 48 soatdan ortiq ushlab turish mumkin emas. Ayblanuvchi aybi ochiq sud muhokamasida isbotlanmaguncha va qonuniy kuchga kirgan sud hukmi bilan belgilanmaguncha aybsiz hisoblanadi. Bu aybsizlik prezumpsiyasi: u oʻzining aybsizligini isbotlashi shart emas, barcha shubhalar esa uning foydasiga hal qilinadi. Hech kim oʻziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas. Fuqaro 18 yoshdan saylash huquqiga ega. Umumiy oʻrta taʼlim bepul va majburiy."
+      },
+      {
+        "type": "p",
+        "ru": "Вместе с правами есть обязанности: соблюдать Конституцию и законы; уважать права, свободы, честь и достоинство других людей; оберегать историческое, духовное, культурное, научное и природное наследие; бережно относиться к природе; платить налоги и сборы; защищать страну и нести военную или альтернативную службу в порядке, установленном законом. Родители обязаны содержать детей до совершеннолетия, а взрослые трудоспособные дети — заботиться о родителях.",
+        "uz": "Huquqlar bilan birga burchlar ham bor: Konstitutsiya va qonunlarga rioya etish; boshqa odamlarning huquqlari, erkinliklari, shaʼni va qadr-qimmatini hurmat qilish; tarixiy, maʼnaviy, madaniy, ilmiy va tabiiy merosni asrab-avaylash; tabiatga ehtiyotkorona munosabatda boʻlish; soliqlar va yigʻimlarni toʻlash; mamlakatni himoya qilish va qonunda belgilangan tartibda harbiy yoki muqobil xizmatni oʻtash. Ota-onalar farzandlarini voyaga yetgunga qadar taʼminlashi, voyaga yetgan va mehnatga layoqatli farzandlar esa ota-onalari haqida gʻamxoʻrlik qilishi shart."
+      },
+      {
+        "type": "example",
+        "ru": "Ситуация. Хоким района устно запретил местным журналистам писать о ремонте дороги. Законно ли это? Шаг 1. Речь идёт о праве искать, получать и распространять информацию. Шаг 2. Права ограничиваются только в соответствии с законом, а устное указание законом не является. Шаг 3. Значит, такой запрет незаконен.",
+        "uz": "Vaziyat. Tuman hokimi mahalliy jurnalistlarga yoʻl taʼmiri haqida yozishni ogʻzaki taqiqladi. Bu qonuniymi? 1-qadam. Gap axborot izlash, olish va tarqatish huquqi haqida ketmoqda. 2-qadam. Huquqlar faqat qonunga muvofiq cheklanadi, ogʻzaki koʻrsatma esa qonun emas. 3-qadam. Demak, bunday taqiq noqonuniy."
+      },
+      {
+        "type": "note",
+        "ru": "Для задач запомни метод. Сначала определи, о каком праве или принципе идёт речь. Затем спроси: кто принял решение, есть ли закон, есть ли решение суда, не нарушены ли права других людей. Чаще всего ответ следует из этих вопросов, а не из заученного номера статьи.",
+        "uz": "Masalalar uchun usulni yodda tut. Avval qaysi huquq yoki tamoyil haqida gap ketayotganini aniqla. Keyin soʻra: qarorni kim qabul qildi, qonun bormi, sud qarori bormi, boshqa odamlarning huquqlari buzilmadimi? Koʻpincha javob modda raqamini yodlashdan emas, ana shu savollardan kelib chiqadi."
+      },
+      {
+        "type": "h2",
+        "ru": "Государственные символы",
+        "uz": "Davlat ramzlari"
+      },
+      {
+        "type": "p",
+        "ru": "У Узбекистана три государственных символа: флаг, герб и гимн. Они утверждаются законом и находятся под защитой государства, поэтому относиться к ним надо с уважением.",
+        "uz": "Oʻzbekistonning uchta davlat ramzi bor: bayroq, gerb va madhiya. Ular qonun bilan tasdiqlanadi va davlat himoyasida boʻladi, shuning uchun ularga hurmat bilan munosabatda boʻlish kerak."
+      },
+      {
+        "type": "p",
+        "ru": "Флаг утверждён 18 ноября 1991 года: горизонтальные голубая, белая и зелёная полосы, белая окаймлена тонкими красными полосками, на голубой полосе — белый полумесяц и двенадцать белых звёзд. Герб утверждён 2 июля 1992 года: в центре птица Хумо с раскрытыми крыльями, символ счастья и свободолюбия, вокруг неё долина, горы, реки и солнце, колосья пшеницы и ветви хлопчатника, вверху восьмиугольник с полумесяцем и звездой. Гимн утверждён 10 декабря 1992 года: слова Абдуллы Арипова, музыка Мутала Бурханова.",
+        "uz": "Bayroq 1991-yil 18-noyabrda tasdiqlangan: gorizontal moviy, oq va yashil yoʻllar, oq yoʻl ikki tomondan ingichka qizil hoshiya bilan oʻralgan, moviy yoʻlda oq yarim oy va oʻn ikkita oq yulduz bor. Gerb 1992-yil 2-iyulda tasdiqlangan: markazda qanotlarini yoygan Humo qushi — baxt va erksevarlik ramzi, atrofida vodiy, togʻlar, daryolar va quyosh, bugʻdoy boshoqlari va gʻoʻza shoxlari, yuqorida yarim oy va yulduz joylashgan sakkiz burchak. Madhiya 1992-yil 10-dekabrda tasdiqlangan: soʻzlari Abdulla Oripovniki, musiqasi Mutal Burhonovniki."
+      }
+    ],
+    "check": [
+      {
+        "id": "huq.asos.konstitutsiya.check.1",
+        "type": "choice",
+        "q": { "ru": "Что означает верховенство Конституции?", "uz": "Konstitutsiyaning ustunligi nimani anglatadi?" },
+        "options": [
+          { "ru": "Конституцию применяют только в столице", "uz": "Konstitutsiya faqat poytaxtda qoʻllanadi" },
+          { "ru": "Ни один закон не может противоречить Конституции", "uz": "Hech bir qonun Konstitutsiyaga zid boʻla olmaydi" },
+          { "ru": "Конституция обязательна только для судей", "uz": "Konstitutsiya faqat sudyalar uchun majburiy" },
+          { "ru": "Новый закон всегда сильнее Конституции", "uz": "Yangi qonun doimo Konstitutsiyadan kuchliroq" }
+        ],
+        "answer": 1,
+        "hint": { "ru": "Вспомни сравнение с фундаментом дома.", "uz": "Uy poydevori bilan taqqoslashni esla." },
+        "explain": { "ru": "Конституция имеет высшую юридическую силу на всей территории страны. Законы и другие акты принимают на её основе, поэтому они не могут ей противоречить.", "uz": "Konstitutsiya mamlakatning butun hududida oliy yuridik kuchga ega. Qonunlar va boshqa hujjatlar uning asosida qabul qilinadi, shuning uchun ular unga zid boʻla olmaydi." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.check.2",
+        "type": "choice",
+        "q": { "ru": "Какой орган осуществляет исполнительную власть в Узбекистане?", "uz": "Oʻzbekistonda ijro etuvchi hokimiyatni qaysi organ amalga oshiradi?" },
+        "options": [
+          { "ru": "Олий Мажлис", "uz": "Oliy Majlis" },
+          { "ru": "Конституционный суд", "uz": "Konstitutsiyaviy sud" },
+          { "ru": "Сенат", "uz": "Senat" },
+          { "ru": "Кабинет Министров", "uz": "Vazirlar Mahkamasi" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Эта власть проводит законы в жизнь и управляет делами страны.", "uz": "Bu hokimiyat qonunlarni hayotga tatbiq etadi va mamlakat ishlarini boshqaradi." },
+        "explain": { "ru": "Олий Мажлис и Сенат как его палата относятся к законодательной власти, Конституционный суд — к судебной. Исполнительную власть осуществляет Кабинет Министров.", "uz": "Oliy Majlis va uning palatasi boʻlgan Senat qonun chiqaruvchi hokimiyatga, Konstitutsiyaviy sud esa sud hokimiyatiga kiradi. Ijro etuvchi hokimiyatni Vazirlar Mahkamasi amalga oshiradi." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.check.3",
+        "type": "choice",
+        "q": { "ru": "Что произошло 30 апреля 2023 года?", "uz": "2023-yil 30-aprelda nima boʻldi?" },
+        "options": [
+          { "ru": "На референдуме принята новая редакция Конституции", "uz": "Referendumda Konstitutsiyaning yangi tahriri qabul qilindi" },
+          { "ru": "Принята первая Конституция независимого Узбекистана", "uz": "Mustaqil Oʻzbekistonning birinchi Konstitutsiyasi qabul qilindi" },
+          { "ru": "Утверждён Государственный гимн", "uz": "Davlat madhiyasi tasdiqlandi" },
+          { "ru": "Утверждён Государственный флаг", "uz": "Davlat bayrogʻi tasdiqlandi" }
+        ],
+        "answer": 0,
+        "hint": { "ru": "Первая Конституция была принята намного раньше, в 1992 году.", "uz": "Birinchi Konstitutsiya ancha oldin, 1992-yilda qabul qilingan." },
+        "explain": { "ru": "Первая Конституция принята 8 декабря 1992 года, а символы утверждены в 1991–1992 годах. 30 апреля 2023 года всенародным голосованием на референдуме принята новая редакция Конституции.", "uz": "Birinchi Konstitutsiya 1992-yil 8-dekabrda qabul qilingan, ramzlar esa 1991–1992-yillarda tasdiqlangan. 2023-yil 30-aprelda referendumda umumxalq ovoz berish orqali Konstitutsiyaning yangi tahriri qabul qilindi." }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "huq.asos.konstitutsiya.hw.1",
+      "type": "choice",
+      "q": { "ru": "Судья вынес приговор. Министр недоволен и требует изменить решение. Какой принцип нарушает министр?", "uz": "Sudya hukm chiqardi. Vazir bundan norozi va qarorni oʻzgartirishni talab qilmoqda. Vazir qaysi tamoyilni buzmoqda?" },
+      "options": [
+        { "ru": "Светский характер государства", "uz": "Davlatning dunyoviy xususiyati" },
+        { "ru": "Двухпалатное устройство парламента", "uz": "Parlamentning ikki palatali tuzilishi" },
+        { "ru": "Независимость судей", "uz": "Sudyalarning mustaqilligi" },
+        { "ru": "Право на образование", "uz": "Taʼlim olish huquqi" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Кому подчиняются судьи?", "uz": "Sudyalar kimga boʻysunadi?" },
+      "explain": { "ru": "Министр относится к исполнительной власти, а судья — к судебной. Судьи независимы и подчиняются только Конституции и закону, а вмешательство в их работу недопустимо.", "uz": "Vazir ijro etuvchi hokimiyatga, sudya esa sud hokimiyatiga kiradi. Sudyalar mustaqil va faqat Konstitutsiya hamda qonunga boʻysunadi, ularning ishiga aralashishga yoʻl qoʻyilmaydi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.hw.2",
+      "type": "multi",
+      "q": { "ru": "Отметь все обязанности граждан, которые закреплены в Конституции.", "uz": "Konstitutsiyada mustahkamlangan fuqarolarning barcha burchlarini belgila." },
+      "options": [
+        { "ru": "Платить установленные законом налоги и сборы", "uz": "Qonunda belgilangan soliqlar va yigʻimlarni toʻlash" },
+        { "ru": "Вступить в политическую партию", "uz": "Siyosiy partiyaga aʼzo boʻlish" },
+        { "ru": "Бережно относиться к окружающей природной среде", "uz": "Atrof tabiiy muhitga ehtiyotkorona munosabatda boʻlish" },
+        { "ru": "Уважать права и достоинство других людей", "uz": "Boshqa odamlarning huquqlari va qadr-qimmatini hurmat qilish" },
+        { "ru": "Голосовать на всех выборах", "uz": "Barcha saylovlarda ovoz berish" }
+      ],
+      "answer": [0, 2, 3],
+      "hint": { "ru": "Отличай обязанность от права: своим правом человек может не пользоваться.", "uz": "Burchni huquqdan farqla: odam oʻz huquqidan foydalanmasligi mumkin." },
+      "explain": { "ru": "Налоги, бережное отношение к природе и уважение к другим людям — конституционные обязанности. Избирать — это право, а не обязанность, поэтому голосовать никто не обязан. Вступление в партию — личный выбор человека.", "uz": "Soliqlar, tabiatga ehtiyotkorona munosabat va boshqa odamlarni hurmat qilish — konstitutsiyaviy burchlar. Saylash — burch emas, huquq, shuning uchun hech kim ovoz berishga majbur emas. Partiyaga aʼzo boʻlish esa insonning shaxsiy tanlovi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.hw.3",
+      "type": "numeric",
+      "q": { "ru": "Местные представительные органы избирают в Сенат по 4 человека от Республики Каракалпакстан, от каждой из 12 областей и от города Ташкента. Ещё 9 членов Сената назначает Президент. Сколько всего членов в Сенате?", "uz": "Mahalliy vakillik organlari Senatga Qoraqalpogʻiston Respublikasi, 12 viloyatning har biri va Toshkent shahridan 4 kishidan saylaydi. Yana 9 nafar aʼzoni Prezident tayinlaydi. Senatda jami nechta aʼzo bor?" },
+      "answer": 65,
+      "hint": { "ru": "Сначала посчитай, сколько всего территорий избирают членов Сената.", "uz": "Avval Senat aʼzolarini saylaydigan hududlar sonini hisobla." },
+      "explain": { "ru": "Территорий $1 + 12 + 1 = 14$. Избранных членов $14 \\cdot 4 = 56$. Вместе с назначенными: $56 + 9 = 65$.", "uz": "Hududlar soni $1 + 12 + 1 = 14$. Saylangan aʼzolar soni $14 \\cdot 4 = 56$. Tayinlanganlar bilan birga: $56 + 9 = 65$." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.hw.4",
+      "type": "short",
+      "q": { "ru": "Как называется верхняя палата Олий Мажлиса? Напиши одно слово.", "uz": "Oliy Majlisning yuqori palatasi qanday ataladi? Bitta soʻz yoz." },
+      "accept": ["Senat", "Сенат"],
+      "hint": { "ru": "Это палата территориального представительства.", "uz": "Bu hududiy vakillik palatasi." },
+      "explain": { "ru": "Олий Мажлис состоит из двух палат: нижняя — Законодательная палата, верхняя — Сенат.", "uz": "Oliy Majlis ikki palatadan iborat: quyi palata — Qonunchilik palatasi, yuqori palata — Senat." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.hw.5",
+      "type": "order",
+      "q": { "ru": "Расположи шаги по порядку, чтобы получился путь закона.", "uz": "Qonunning yoʻli hosil boʻlishi uchun qadamlarni tartib bilan joylashtir." },
+      "items": [
+        { "ru": "Президент подписывает закон", "uz": "Prezident qonunni imzolaydi" },
+        { "ru": "Закон публикуется в официальных источниках", "uz": "Qonun rasmiy manbalarda eʼlon qilinadi" },
+        { "ru": "Законодательная палата принимает закон", "uz": "Qonunchilik palatasi qonunni qabul qiladi" },
+        { "ru": "Сенат одобряет закон", "uz": "Senat qonunni maʼqullaydi" }
+      ],
+      "answer": [2, 3, 0, 1],
+      "hint": { "ru": "Закон начинает путь в нижней палате, а публикация идёт в самом конце.", "uz": "Qonun yoʻlini quyi palatadan boshlaydi, eʼlon qilish esa eng oxirida keladi." },
+      "explain": { "ru": "Законодательная палата принимает закон, Сенат его одобряет, Президент подписывает, затем закон публикуется в официальных источниках и приобретает юридическую силу.", "uz": "Qonunchilik palatasi qonunni qabul qiladi, Senat uni maʼqullaydi, Prezident imzolaydi, soʻng qonun rasmiy manbalarda eʼlon qilinadi va yuridik kuchga ega boʻladi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.hw.6",
+      "type": "choice",
+      "q": { "ru": "Следователь говорит обвиняемому: «Если сам не докажешь, что невиновен, суд признает тебя виновным». Прав ли он?", "uz": "Tergovchi ayblanuvchiga: «Aybsizligingni oʻzing isbotlamasang, sud seni aybdor deb topadi», — dedi. U haqmi?" },
+      "options": [
+        { "ru": "Да, обвиняемый всегда сам доказывает невиновность", "uz": "Ha, ayblanuvchi aybsizligini doimo oʻzi isbotlaydi" },
+        { "ru": "Да, если человек уже задержан", "uz": "Ha, agar odam allaqachon ushlangan boʻlsa" },
+        { "ru": "Нет, потому что суд вообще не изучает доказательства", "uz": "Yoʻq, chunki sud dalillarni umuman oʻrganmaydi" },
+        { "ru": "Нет, обвиняемый не обязан доказывать невиновность", "uz": "Yoʻq, ayblanuvchi aybsizligini isbotlashi shart emas" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Вспомни, что такое презумпция невиновности.", "uz": "Aybsizlik prezumpsiyasi nima ekanini esla." },
+      "explain": { "ru": "Обвиняемый считается невиновным, пока его вина не доказана в суде и не установлена приговором. Он не обязан доказывать свою невиновность, а сомнения толкуются в его пользу.", "uz": "Ayblanuvchi aybi sudda isbotlanmaguncha va hukm bilan belgilanmaguncha aybsiz hisoblanadi. U oʻzining aybsizligini isbotlashi shart emas, shubhalar esa uning foydasiga hal qilinadi." }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "huq.asos.konstitutsiya.ol-m.1",
+        "type": "choice",
+        "q": { "ru": "Местный орган решил, что жители района больше не могут подавать жалобы в государственные органы. Какая оценка этого решения верна?", "uz": "Mahalliy organ tuman aholisi endi davlat organlariga shikoyat bera olmaydi, deb qaror qildi. Bu qarorga qaysi baho toʻgʻri?" },
+        "options": [
+          { "ru": "Решение действует: местный орган лучше знает свой район", "uz": "Qaror amal qiladi: mahalliy organ oʻz tumanini yaxshiroq biladi" },
+          { "ru": "Решение действует, пока его не отменит референдум", "uz": "Referendum bekor qilmaguncha qaror amal qiladi" },
+          { "ru": "Решение не соответствует Конституции, применять его нельзя", "uz": "Qaror Konstitutsiyaga mos emas, uni qoʻllab boʻlmaydi" },
+          { "ru": "Решение действует только для совершеннолетних", "uz": "Qaror faqat voyaga yetganlar uchun amal qiladi" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Какой акт имеет высшую юридическую силу и какое право здесь затронуто?", "uz": "Qaysi hujjat oliy yuridik kuchga ega va bu yerda qaysi huquq daxldor?" },
+        "explain": { "ru": "Шаг 1. Определяем право: каждый вправе обращаться в государственные органы с заявлениями, предложениями и жалобами. Шаг 2. Сравниваем акты: Конституция имеет высшую юридическую силу, решение местного органа стоит намного ниже. Шаг 3. Применяем правило: ни один акт не может противоречить Конституции. Ответ: решение не соответствует Конституции, применять его нельзя.", "uz": "1-qadam. Huquqni aniqlaymiz: har kim davlat organlariga ariza, taklif va shikoyatlar bilan murojaat qilish huquqiga ega. 2-qadam. Hujjatlarni solishtiramiz: Konstitutsiya oliy yuridik kuchga ega, mahalliy organ qarori esa ancha pastda turadi. 3-qadam. Qoidani qoʻllaymiz: hech bir hujjat Konstitutsiyaga zid boʻla olmaydi. Javob: qaror Konstitutsiyaga mos emas, uni qoʻllab boʻlmaydi." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.ol-m.2",
+        "type": "multi",
+        "q": { "ru": "Отметь все действия, которые относятся к законодательной власти.", "uz": "Qonun chiqaruvchi hokimiyatga tegishli barcha harakatlarni belgila." },
+        "options": [
+          { "ru": "Сенат одобряет закон", "uz": "Senat qonunni maʼqullaydi" },
+          { "ru": "Суд рассматривает спор двух соседей", "uz": "Sud ikki qoʻshni oʻrtasidagi nizoni koʻradi" },
+          { "ru": "Законодательная палата принимает закон", "uz": "Qonunchilik palatasi qonunni qabul qiladi" },
+          { "ru": "Кабинет Министров организует исполнение закона", "uz": "Vazirlar Mahkamasi qonun ijrosini tashkil etadi" },
+          { "ru": "Депутаты обсуждают проект закона", "uz": "Deputatlar qonun loyihasini muhokama qiladi" }
+        ],
+        "answer": [0, 2, 4],
+        "hint": { "ru": "Для каждого действия спроси: создаётся закон, исполняется или применяется в споре?", "uz": "Har bir harakat uchun soʻra: qonun yaratilyaptimi, ijro etilyaptimi yoki nizoda qoʻllanyaptimi?" },
+        "explain": { "ru": "Шаг 1. Законодательная власть создаёт законы, её осуществляет Олий Мажлис. Шаг 2. Сенат и Законодательная палата — его палаты, а депутаты — члены нижней палаты, поэтому варианты с ними подходят. Шаг 3. Рассмотрение спора — судебная власть, организация исполнения закона — исполнительная. Ответ: одобрение закона Сенатом, принятие закона и обсуждение проекта депутатами.", "uz": "1-qadam. Qonun chiqaruvchi hokimiyat qonunlar yaratadi, uni Oliy Majlis amalga oshiradi. 2-qadam. Senat va Qonunchilik palatasi uning palatalari, deputatlar esa quyi palata aʼzolari, shuning uchun ular bilan bogʻliq variantlar mos keladi. 3-qadam. Nizoni koʻrish — sud hokimiyati, qonun ijrosini tashkil etish — ijro etuvchi hokimiyat. Javob: Senatning qonunni maʼqullashi, qonunning qabul qilinishi va deputatlarning loyihani muhokama qilishi." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.ol-m.3",
+        "type": "order",
+        "q": { "ru": "Расположи акты от самой высокой юридической силы к самой низкой.", "uz": "Hujjatlarni eng yuqori yuridik kuchdan eng pastigacha tartibla." },
+        "items": [
+          { "ru": "Постановление Кабинета Министров", "uz": "Vazirlar Mahkamasi qarori" },
+          { "ru": "Закон", "uz": "Qonun" },
+          { "ru": "Решение хокима района", "uz": "Tuman hokimining qarori" },
+          { "ru": "Конституция", "uz": "Konstitutsiya" }
+        ],
+        "answer": [3, 1, 0, 2],
+        "hint": { "ru": "Подумай, какой акт принят на основе какого и чьи полномочия шире.", "uz": "Qaysi hujjat qaysi birining asosida qabul qilinishini va kimning vakolati kengroq ekanini oʻylab koʻr." },
+        "explain": { "ru": "Шаг 1. На вершине стоит Конституция: она имеет высшую юридическую силу. Шаг 2. Законы принимаются на её основе. Шаг 3. Постановление Кабинета Министров — подзаконный акт, он не может противоречить закону и действует по всей стране. Шаг 4. Решение хокима района действует только на его территории и должно соответствовать всем актам выше. Ответ: Конституция, закон, постановление Кабинета Министров, решение хокима района.", "uz": "1-qadam. Eng yuqorida Konstitutsiya turadi: u oliy yuridik kuchga ega. 2-qadam. Qonunlar uning asosida qabul qilinadi. 3-qadam. Vazirlar Mahkamasi qarori qonunosti hujjat boʻlib, qonunga zid boʻla olmaydi va butun mamlakatda amal qiladi. 4-qadam. Tuman hokimining qarori faqat oʻz hududida amal qiladi va yuqoridagi barcha hujjatlarga mos boʻlishi kerak. Javob: Konstitutsiya, qonun, Vazirlar Mahkamasi qarori, tuman hokimining qarori." }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "huq.asos.konstitutsiya.ol-t.1",
+        "type": "choice",
+        "q": { "ru": "Президент вернул закон в Олий Мажлис со своими возражениями. Обе палаты снова одобрили закон в прежней редакции: в каждой за него проголосовали не менее двух третей от общего числа её членов. Что должно произойти дальше?", "uz": "Prezident qonunni oʻz eʼtirozlari bilan Oliy Majlisga qaytardi. Ikkala palata qonunni avvalgi tahririda yana maʼqulladi: har birida uning umumiy sonidan kamida uchdan ikki qismi yoqlab ovoz berdi. Keyin nima boʻlishi kerak?" },
+        "options": [
+          { "ru": "Закон автоматически отменяется", "uz": "Qonun avtomatik ravishda bekor boʻladi" },
+          { "ru": "Президент должен подписать и обнародовать закон", "uz": "Prezident qonunni imzolashi va eʼlon qilishi kerak" },
+          { "ru": "Спор решает Верховный суд", "uz": "Nizoni Oliy sud hal qiladi" },
+          { "ru": "Закон выносится на референдум", "uz": "Qonun referendumga qoʻyiladi" }
+        ],
+        "answer": 1,
+        "hint": { "ru": "Подумай, зачем нужно именно большинство в две трети в обеих палатах.", "uz": "Nima uchun aynan ikkala palatada uchdan ikki koʻpchilik kerakligini oʻylab koʻr." },
+        "explain": { "ru": "Шаг 1. Это пример сдержек и противовесов: Президент может вернуть закон, но парламент может настоять на своём. Шаг 2. Условие выполнено: закон одобрен в прежней редакции большинством не менее двух третей от общего числа членов каждой палаты. Шаг 3. В этом случае Президент обязан подписать закон и обнародовать его. Ответ: Президент должен подписать и обнародовать закон.", "uz": "1-qadam. Bu tiyib turish va muvozanat misoli: Prezident qonunni qaytarishi mumkin, ammo parlament oʻz fikrida turib olishi mumkin. 2-qadam. Shart bajarilgan: qonun avvalgi tahririda har bir palata umumiy sonining kamida uchdan ikki qismidan iborat koʻpchilik bilan maʼqullangan. 3-qadam. Bunday holda Prezident qonunni imzolashi va eʼlon qilishi shart. Javob: Prezident qonunni imzolashi va eʼlon qilishi kerak." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.ol-t.2",
+        "type": "multi",
+        "q": { "ru": "Фарруха задержали утром в понедельник и без решения суда держали до четверга. Следователь заявил, что молчать ему нельзя. Позже суд положил в основу приговора признание, полученное с нарушением закона. Адвокат участвовал в деле с первого дня. Какие конституционные гарантии нарушены?", "uz": "Farruxni dushanba kuni ertalab ushlab, sud qarorisiz payshanbagacha saqlashdi. Tergovchi unga jim turish mumkin emasligini aytdi. Keyinroq sud hukmni qonunni buzgan holda olingan iqrorga asosladi. Advokat birinchi kundan ishda qatnashgan. Qaysi konstitutsiyaviy kafolatlar buzilgan?" },
+        "options": [
+          { "ru": "Срок задержания без решения суда", "uz": "Sud qarorisiz ushlab turish muddati" },
+          { "ru": "Право хранить молчание", "uz": "Sukut saqlash huquqi" },
+          { "ru": "Запрет использовать доказательства, полученные с нарушением закона", "uz": "Qonunni buzgan holda olingan dalillardan foydalanish taqiqi" },
+          { "ru": "Право на квалифицированную юридическую помощь", "uz": "Malakali yuridik yordam olish huquqi" },
+          { "ru": "Запрет смертной казни", "uz": "Oʻlim jazosi taqiqi" }
+        ],
+        "answer": [0, 1, 2],
+        "hint": { "ru": "Проверь каждый факт отдельно. Сколько часов прошло с утра понедельника до четверга?", "uz": "Har bir faktni alohida tekshir. Dushanba ertalabdan payshanbagacha necha soat oʻtdi?" },
+        "explain": { "ru": "Шаг 1. От утра понедельника до четверга прошло больше 48 часов, значит срок задержания без решения суда нарушен. Шаг 2. Обвиняемый в любое время может воспользоваться правом хранить молчание, поэтому слова следователя незаконны. Шаг 3. Использовать доказательства, полученные с нарушением закона, нельзя, значит суд тоже нарушил гарантию. Шаг 4. Адвокат был с первого дня, поэтому право на юридическую помощь соблюдено. О смертной казни в условии речи нет. Ответ: первые три варианта.", "uz": "1-qadam. Dushanba ertalabdan payshanbagacha 48 soatdan koʻproq vaqt oʻtgan, demak sud qarorisiz ushlab turish muddati buzilgan. 2-qadam. Ayblanuvchi istalgan vaqtda sukut saqlash huquqidan foydalanishi mumkin, shuning uchun tergovchining gapi noqonuniy. 3-qadam. Qonunni buzgan holda olingan dalillardan foydalanish mumkin emas, demak sud ham kafolatni buzgan. 4-qadam. Advokat birinchi kundan qatnashgan, shuning uchun yuridik yordam huquqiga rioya etilgan. Shartda oʻlim jazosi haqida gap yoʻq. Javob: dastlabki uchta variant." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.ol-t.3",
+        "type": "numeric",
+        "q": { "ru": "Конституционный закон об изменении Конституции принимается не менее чем двумя третями от общего числа членов каждой палаты. В Сенате 65 членов. Какое наименьшее число членов Сената должно проголосовать «за»?", "uz": "Konstitutsiyani oʻzgartirish haqidagi konstitutsiyaviy qonun har bir palata aʼzolari umumiy sonining kamida uchdan ikki qismi bilan qabul qilinadi. Senatda 65 aʼzo bor. Senatning eng kamida nechta aʼzosi «yoqlab» ovoz berishi kerak?" },
+        "answer": 44,
+        "unit": { "ru": "чел.", "uz": "kishi" },
+        "hint": { "ru": "«Не менее двух третей» — значит, результат нельзя округлять вниз.", "uz": "«Kamida uchdan ikki qismi» — demak, natijani pastga yaxlitlab boʻlmaydi." },
+        "explain": { "ru": "Шаг 1. Считаем от общего числа членов, а не от присутствующих: $\\frac{2}{3} \\cdot 65 = \\frac{130}{3} \\approx 43{,}33$. Шаг 2. Число людей целое. 43 голоса меньше двух третей, потому что $43 \\cdot 3 = 129 < 130$. Шаг 3. 44 голоса достаточно, потому что $44 \\cdot 3 = 132 > 130$. Ответ: 44 члена Сената.", "uz": "1-qadam. Hozir boʻlganlardan emas, aʼzolarning umumiy sonidan hisoblaymiz: $\\frac{2}{3} \\cdot 65 = \\frac{130}{3} \\approx 43{,}33$. 2-qadam. Odamlar soni butun boʻladi. 43 ovoz uchdan ikkidan kam, chunki $43 \\cdot 3 = 129 < 130$. 3-qadam. 44 ovoz yetarli, chunki $44 \\cdot 3 = 132 > 130$. Javob: Senatning 44 aʼzosi." }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "huq.asos.konstitutsiya.ol-v.1",
+        "type": "choice",
+        "q": { "ru": "В какой ситуации ограничение прав соответствует Конституции?", "uz": "Qaysi vaziyatda huquqlarning cheklanishi Konstitutsiyaga mos keladi?" },
+        "options": [
+          { "ru": "Хоким устно запретил жителям выезжать из района, потому что ему не нравятся их жалобы", "uz": "Hokim shikoyatlar unga yoqmagani uchun aholiga tumandan chiqishni ogʻzaki taqiqladi" },
+          { "ru": "Директор школы без решения суда вскрыл личное письмо ученика", "uz": "Maktab direktori sud qarorisiz oʻquvchining shaxsiy xatini ochdi" },
+          { "ru": "Во время эпидемии въезд в район ограничен в соответствии с законом и лишь настолько, насколько нужно для защиты здоровья", "uz": "Epidemiya vaqtida tumanga kirish qonunga muvofiq va faqat salomatlikni himoya qilish uchun zarur darajada cheklangan" },
+          { "ru": "Полицейский обыскал квартиру без решения суда, потому что торопился", "uz": "Politsiyachi shoshilgani uchun xonadonni sud qarorisiz tintuv qildi" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Проверь каждую ситуацию двумя вопросами: есть ли закон или решение суда, есть ли необходимая цель?", "uz": "Har bir vaziyatni ikki savol bilan tekshir: qonun yoki sud qarori bormi, zarur maqsad bormi?" },
+        "explain": { "ru": "Шаг 1. Правило: права ограничиваются только в соответствии с законом и лишь в необходимой мере для защиты конституционного строя, здоровья населения, нравственности, прав других людей, безопасности и порядка. Шаг 2. Устный запрет хокима не основан на законе, а недовольство жалобами не является допустимой целью. Шаг 3. Тайна переписки ограничивается только по закону и решению суда, директор этого условия не выполнил. Шаг 4. Обыск в жилище тоже требует решения суда. Шаг 5. Ограничение на время эпидемии основано на законе, служит защите здоровья и соразмерно. Ответ: ситуация с эпидемией.", "uz": "1-qadam. Qoida: huquqlar faqat qonunga muvofiq va faqat konstitutsiyaviy tuzumni, aholi salomatligini, axloqni, boshqa odamlarning huquqlarini, xavfsizlik va tartibni himoya qilish uchun zarur darajada cheklanadi. 2-qadam. Hokimning ogʻzaki taqiqi qonunga asoslanmagan, shikoyatlardan norozilik esa joiz maqsad emas. 3-qadam. Yozishmalar sirini faqat qonunga muvofiq va sud qarori asosida cheklash mumkin, direktor bu shartni bajarmagan. 4-qadam. Uy-joyda tintuv oʻtkazish uchun ham sud qarori kerak. 5-qadam. Epidemiya vaqtidagi cheklov qonunga asoslangan, salomatlikni himoya qiladi va mutanosib. Javob: epidemiya bilan bogʻliq vaziyat." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.ol-v.2",
+        "type": "multi",
+        "q": { "ru": "Ученик утверждает: «Ветви власти полностью разделены и никак не влияют друг на друга». Какие факты опровергают его слова?", "uz": "Oʻquvchi shunday deydi: «Hokimiyat tarmoqlari butunlay ajratilgan va bir-biriga hech qanday taʼsir qilmaydi». Qaysi faktlar uning gapini rad etadi?" },
+        "options": [
+          { "ru": "Законодательная палата может выразить вотум недоверия Премьер-министру", "uz": "Qonunchilik palatasi Bosh vazirga ishonchsizlik votumi bildirishi mumkin" },
+          { "ru": "Кабинет Министров может отменить приговор суда", "uz": "Vazirlar Mahkamasi sud hukmini bekor qilishi mumkin" },
+          { "ru": "Конституционный суд рассматривает, соответствуют ли законы Конституции", "uz": "Konstitutsiyaviy sud qonunlar Konstitutsiyaga mosligini koʻrib chiqadi" },
+          { "ru": "Президент может вернуть закон со своими возражениями", "uz": "Prezident qonunni oʻz eʼtirozlari bilan qaytarishi mumkin" },
+          { "ru": "Сенат может указать судье, какое решение вынести", "uz": "Senat sudyaga qanday qaror chiqarishni koʻrsatishi mumkin" }
+        ],
+        "answer": [0, 2, 3],
+        "hint": { "ru": "Сначала отбрось то, что вообще не существует, потому что противоречит независимости судей. Затем проверь оставшееся.", "uz": "Avval sudyalar mustaqilligiga zid boʻlgani uchun umuman mavjud boʻlmagan narsani chiqarib tashla. Keyin qolganini tekshir." },
+        "explain": { "ru": "Шаг 1. Разделение властей не означает изоляцию: ветви сдерживают друг друга. Шаг 2. Вотум недоверия — влияние парламента на правительство, вариант подходит. Шаг 3. Проверка законов Конституционным судом — влияние суда на законодателя, вариант подходит. Шаг 4. Возвращение закона — влияние Президента на парламент, вариант подходит. Шаг 5. Отмена приговора Кабинетом Министров и указания Сената судье невозможны: правосудие осуществляется только судом, а судьи независимы. Значит, эти варианты не являются фактами. Ответ: вотум недоверия, проверка законов и возвращение закона.", "uz": "1-qadam. Hokimiyatlar boʻlinishi ajralib qolishni anglatmaydi: tarmoqlar bir-birini tiyib turadi. 2-qadam. Ishonchsizlik votumi — parlamentning hukumatga taʼsiri, variant mos keladi. 3-qadam. Konstitutsiyaviy sudning qonunlarni koʻrib chiqishi — sudning qonun chiqaruvchiga taʼsiri, variant mos keladi. 4-qadam. Qonunni qaytarish — Prezidentning parlamentga taʼsiri, variant mos keladi. 5-qadam. Vazirlar Mahkamasining hukmni bekor qilishi va Senatning sudyaga koʻrsatma berishi mumkin emas: odil sudlovni faqat sud amalga oshiradi, sudyalar esa mustaqil. Demak, bu variantlar fakt emas. Javob: ishonchsizlik votumi, qonunlarni koʻrib chiqish va qonunni qaytarish." }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "huq.asos.konstitutsiya.ol-r.1",
+        "type": "choice",
+        "q": { "ru": "Группа депутатов предлагает заменить республиканскую форму правления монархией. Они говорят: «Нужно только две трети голосов в каждой палате, а если не получится, проведём референдум». Какая оценка верна?", "uz": "Bir guruh deputatlar respublika boshqaruv shaklini monarxiyaga almashtirishni taklif qilmoqda. Ular: «Faqat har bir palatada uchdan ikki ovoz kerak, boʻlmasa referendum oʻtkazamiz», — deyishadi. Qaysi baho toʻgʻri?" },
+        "options": [
+          { "ru": "Это возможно конституционным законом при двух третях голосов", "uz": "Bu uchdan ikki ovoz bilan konstitutsiyaviy qonun orqali mumkin" },
+          { "ru": "Это возможно, но только через референдум", "uz": "Bu mumkin, lekin faqat referendum orqali" },
+          { "ru": "Это возможно, если решение подпишет Президент", "uz": "Agar qarorni Prezident imzolasa, bu mumkin" },
+          { "ru": "Это невозможно ни одним из этих способов", "uz": "Bu ushbu yoʻllarning birortasi bilan ham mumkin emas" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Найди, в какой статье закреплена республиканская форма правления, и вспомни, что сказано о пересмотре этой статьи.", "uz": "Respublika boshqaruv shakli qaysi moddada mustahkamlanganini top va bu moddani qayta koʻrib chiqish haqida nima deyilganini esla." },
+        "explain": { "ru": "Шаг 1. Республиканская форма правления закреплена в первой статье: Узбекистан — государство с республиканской формой правления. Шаг 2. Обычные способы изменения Конституции — конституционный закон двумя третями голосов в каждой палате или референдум. Шаг 3. Но у этих способов есть предел: положения первой статьи и норма, которая запрещает их менять, пересмотру не подлежат. Исключения для референдума нет. Шаг 4. Значит, ни большинство голосов, ни референдум, ни подпись Президента не помогут. Ответ: это невозможно ни одним из этих способов.", "uz": "1-qadam. Respublika boshqaruv shakli birinchi moddada mustahkamlangan: Oʻzbekiston — boshqaruvning respublika shakliga ega boʻlgan davlat. 2-qadam. Konstitutsiyani oʻzgartirishning odatiy yoʻllari — har bir palatada uchdan ikki ovoz bilan konstitutsiyaviy qonun yoki referendum. 3-qadam. Ammo bu yoʻllarning chegarasi bor: birinchi modda qoidalari va ularni oʻzgartirishni taqiqlovchi norma qayta koʻrib chiqilishi mumkin emas. Referendum uchun istisno yoʻq. 4-qadam. Demak, na ovozlar koʻpchiligi, na referendum, na Prezident imzosi yordam beradi. Javob: bu ushbu yoʻllarning birortasi bilan ham mumkin emas." }
+      },
+      {
+        "id": "huq.asos.konstitutsiya.ol-r.2",
+        "type": "order",
+        "q": { "ru": "Закон, который суд применил в деле гражданки Мадины, по её мнению, нарушает её конституционные права. Расположи шаги в правильном порядке, чтобы её жалоба могла быть рассмотрена Конституционным судом.", "uz": "Fuqaro Madinaning fikricha, sud uning ishida qoʻllagan qonun konstitutsiyaviy huquqlarini buzadi. Shikoyati Konstitutsiyaviy sudda koʻrib chiqilishi uchun qadamlarni toʻgʻri tartibda joylashtir." },
+        "items": [
+          { "ru": "Мадина подаёт жалобу в Конституционный суд", "uz": "Madina Konstitutsiyaviy sudga shikoyat beradi" },
+          { "ru": "Суд применяет закон в её завершённом деле", "uz": "Sud uning tugallangan ishida qonunni qoʻllaydi" },
+          { "ru": "Конституционный суд рассматривает, соответствует ли закон Конституции", "uz": "Konstitutsiyaviy sud qonun Konstitutsiyaga mos yoki mos emasligini koʻrib chiqadi" },
+          { "ru": "Мадина использует все другие средства судебной защиты", "uz": "Madina sud himoyasining barcha boshqa vositalaridan foydalanadi" }
+        ],
+        "answer": [1, 3, 0, 2],
+        "hint": { "ru": "Конституционный суд — не первая инстанция. Что должно случиться, прежде чем к нему можно обратиться?", "uz": "Konstitutsiyaviy sud birinchi instansiya emas. Unga murojaat qilishdan oldin nima boʻlishi kerak?" },
+        "explain": { "ru": "Шаг 1. Жалоба возможна только на закон, который уже применён судом в конкретном завершённом деле. Поэтому сначала суд применяет закон. Шаг 2. Обратиться можно, только когда исчерпаны все другие средства судебной защиты, значит вторым идёт их использование. Шаг 3. Только после этого Мадина подаёт жалобу. Шаг 4. Последним Конституционный суд рассматривает, соответствует ли закон Конституции. Его решение окончательно и обжалованию не подлежит. Ответ: применение закона судом, все другие средства защиты, жалоба, рассмотрение Конституционным судом.", "uz": "1-qadam. Shikoyat faqat sud tomonidan muayyan tugallangan ishda qoʻllangan qonun ustidan berilishi mumkin. Shuning uchun avval sud qonunni qoʻllaydi. 2-qadam. Sud himoyasining barcha boshqa vositalari tugagandan keyingina murojaat qilish mumkin, demak ikkinchi navbatda ulardan foydalaniladi. 3-qadam. Faqat shundan keyin Madina shikoyat beradi. 4-qadam. Oxirida Konstitutsiyaviy sud qonun Konstitutsiyaga mos yoki mos emasligini koʻrib chiqadi. Uning qarori qatʼiy boʻlib, ustidan shikoyat qilinmaydi. Javob: sudning qonunni qoʻllashi, barcha boshqa himoya vositalari, shikoyat, Konstitutsiyaviy sudda koʻrib chiqish." }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "huq.asos.konstitutsiya.run.1",
+      "type": "choice",
+      "q": { "ru": "Конституция — это…", "uz": "Konstitutsiya — bu…" },
+      "options": [
+        { "ru": "Основной закон государства", "uz": "Davlatning asosiy qonuni" },
+        { "ru": "Указ Президента", "uz": "Prezident farmoni" },
+        { "ru": "Решение суда", "uz": "Sud qarori" },
+        { "ru": "Договор между соседями", "uz": "Qoʻshnilar shartnomasi" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Все остальные законы опираются на неё.", "uz": "Boshqa barcha qonunlar unga tayanadi." },
+      "explain": { "ru": "Конституция — основной закон государства с высшей юридической силой.", "uz": "Konstitutsiya — oliy yuridik kuchga ega boʻlgan davlatning asosiy qonuni." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.2",
+      "type": "choice",
+      "q": { "ru": "Когда принята первая Конституция независимого Узбекистана?", "uz": "Mustaqil Oʻzbekistonning birinchi Konstitutsiyasi qachon qabul qilingan?" },
+      "options": [
+        { "ru": "18 ноября 1991 года", "uz": "1991-yil 18-noyabr" },
+        { "ru": "30 апреля 2023 года", "uz": "2023-yil 30-aprel" },
+        { "ru": "8 декабря 1992 года", "uz": "1992-yil 8-dekabr" },
+        { "ru": "10 декабря 1992 года", "uz": "1992-yil 10-dekabr" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "В этот день отмечают День Конституции.", "uz": "Bu kuni Konstitutsiya kuni nishonlanadi." },
+      "explain": { "ru": "Конституция принята 8 декабря 1992 года, это День Конституции.", "uz": "Konstitutsiya 1992-yil 8-dekabrda qabul qilingan, bu Konstitutsiya kuni." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.3",
+      "type": "choice",
+      "q": { "ru": "Когда на референдуме принята новая редакция Конституции?", "uz": "Konstitutsiyaning yangi tahriri referendumda qachon qabul qilingan?" },
+      "options": [
+        { "ru": "8 декабря 2023 года", "uz": "2023-yil 8-dekabr" },
+        { "ru": "30 апреля 2023 года", "uz": "2023-yil 30-aprel" },
+        { "ru": "1 сентября 2023 года", "uz": "2023-yil 1-sentabr" },
+        { "ru": "30 апреля 2021 года", "uz": "2021-yil 30-aprel" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Новая редакция вступила в силу на следующий день, 1 мая.", "uz": "Yangi tahrir ertasi kuni, 1-mayda kuchga kirgan." },
+      "explain": { "ru": "Референдум прошёл 30 апреля 2023 года, а с 1 мая новая редакция действует.", "uz": "Referendum 2023-yil 30-aprelda oʻtgan, 1-maydan esa yangi tahrir amal qiladi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.4",
+      "type": "choice",
+      "q": { "ru": "Кто единственный источник государственной власти?", "uz": "Davlat hokimiyatining birdan-bir manbai kim?" },
+      "options": [
+        { "ru": "Президент", "uz": "Prezident" },
+        { "ru": "Сенат", "uz": "Senat" },
+        { "ru": "Суд", "uz": "Sud" },
+        { "ru": "Народ", "uz": "Xalq" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Вспомни, что означает слово «демократия».", "uz": "«Demokratiya» soʻzi nimani anglatishini esla." },
+      "explain": { "ru": "Народ является единственным источником государственной власти.", "uz": "Xalq davlat hokimiyatining birdan-bir manbaidir." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.5",
+      "type": "choice",
+      "q": { "ru": "Какая ветвь власти принимает законы?", "uz": "Hokimiyatning qaysi tarmogʻi qonunlar qabul qiladi?" },
+      "options": [
+        { "ru": "Законодательная", "uz": "Qonun chiqaruvchi" },
+        { "ru": "Исполнительная", "uz": "Ijro etuvchi" },
+        { "ru": "Судебная", "uz": "Sud" },
+        { "ru": "Местная", "uz": "Mahalliy" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Подсказка спрятана в самом названии ветви.", "uz": "Javob tarmoqning nomida yashiringan." },
+      "explain": { "ru": "Законы принимает законодательная власть. Исполнительная их исполняет, судебная применяет в спорах.", "uz": "Qonunlarni qonun chiqaruvchi hokimiyat qabul qiladi. Ijro etuvchi hokimiyat ularni ijro etadi, sud esa nizolarda qoʻllaydi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.6",
+      "type": "choice",
+      "q": { "ru": "Кто осуществляет законодательную власть?", "uz": "Qonun chiqaruvchi hokimiyatni kim amalga oshiradi?" },
+      "options": [
+        { "ru": "Кабинет Министров", "uz": "Vazirlar Mahkamasi" },
+        { "ru": "Конституционный суд", "uz": "Konstitutsiyaviy sud" },
+        { "ru": "Олий Мажлис", "uz": "Oliy Majlis" },
+        { "ru": "Верховный суд", "uz": "Oliy sud" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это парламент страны.", "uz": "Bu mamlakat parlamenti." },
+      "explain": { "ru": "Олий Мажлис — парламент и высший государственный представительный орган.", "uz": "Oliy Majlis — parlament va oliy davlat vakillik organi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.7",
+      "type": "choice",
+      "q": { "ru": "Кто осуществляет исполнительную власть?", "uz": "Ijro etuvchi hokimiyatni kim amalga oshiradi?" },
+      "options": [
+        { "ru": "Сенат", "uz": "Senat" },
+        { "ru": "Кабинет Министров", "uz": "Vazirlar Mahkamasi" },
+        { "ru": "Законодательная палата", "uz": "Qonunchilik palatasi" },
+        { "ru": "Верховный суд", "uz": "Oliy sud" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Его возглавляет Премьер-министр.", "uz": "Unga Bosh vazir boshchilik qiladi." },
+      "explain": { "ru": "Исполнительную власть осуществляет Кабинет Министров.", "uz": "Ijro etuvchi hokimiyatni Vazirlar Mahkamasi amalga oshiradi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.8",
+      "type": "choice",
+      "q": { "ru": "Кто осуществляет правосудие?", "uz": "Odil sudlovni kim amalga oshiradi?" },
+      "options": [
+        { "ru": "Хоким", "uz": "Hokim" },
+        { "ru": "Депутаты", "uz": "Deputatlar" },
+        { "ru": "Министры", "uz": "Vazirlar" },
+        { "ru": "Суд", "uz": "Sud" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Это делает только один орган.", "uz": "Buni faqat bitta organ bajaradi." },
+      "explain": { "ru": "Правосудие в Узбекистане осуществляется только судом.", "uz": "Oʻzbekistonda odil sudlov faqat sud tomonidan amalga oshiriladi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.9",
+      "type": "choice",
+      "q": { "ru": "Сколько палат в Олий Мажлисе?", "uz": "Oliy Majlisda nechta palata bor?" },
+      "options": ["3", "1", "2", "4"],
+      "answer": 2,
+      "hint": { "ru": "Есть нижняя и верхняя.", "uz": "Quyi va yuqori palatalar bor." },
+      "explain": { "ru": "Две палаты: Законодательная палата и Сенат.", "uz": "Ikki palata: Qonunchilik palatasi va Senat." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.10",
+      "type": "choice",
+      "q": { "ru": "Как называется нижняя палата Олий Мажлиса?", "uz": "Oliy Majlisning quyi palatasi qanday ataladi?" },
+      "options": [
+        { "ru": "Законодательная палата", "uz": "Qonunchilik palatasi" },
+        { "ru": "Сенат", "uz": "Senat" },
+        { "ru": "Кенгаш", "uz": "Kengash" },
+        { "ru": "Верховный Совет", "uz": "Oliy Kengash" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Сенат — верхняя палата.", "uz": "Senat — yuqori palata." },
+      "explain": { "ru": "Нижняя палата — Законодательная, верхняя — Сенат.", "uz": "Quyi palata — Qonunchilik palatasi, yuqori palata — Senat." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.11",
+      "type": "choice",
+      "q": { "ru": "Сколько депутатов в Законодательной палате?", "uz": "Qonunchilik palatasida nechta deputat bor?" },
+      "options": ["65", "100", "120", "150"],
+      "answer": 3,
+      "hint": { "ru": "Это больше, чем сто.", "uz": "Bu yuztadan koʻp." },
+      "explain": { "ru": "В Законодательной палате 150 депутатов.", "uz": "Qonunchilik palatasida 150 deputat bor." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.12",
+      "type": "choice",
+      "q": { "ru": "Сколько членов в Сенате по редакции 2023 года?", "uz": "2023-yilgi tahrirga koʻra Senatda nechta aʼzo bor?" },
+      "options": ["100", "65", "56", "150"],
+      "answer": 1,
+      "hint": { "ru": "56 избранных плюс 9 назначенных.", "uz": "56 saylangan va 9 tayinlangan aʼzo." },
+      "explain": { "ru": "$56 + 9 = 65$ членов. Цифра 100 устарела.", "uz": "$56 + 9 = 65$ aʼzo. 100 raqami eskirgan." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.13",
+      "type": "choice",
+      "q": { "ru": "Какой срок полномочий у палат Олий Мажлиса?", "uz": "Oliy Majlis palatalarining vakolat muddati qancha?" },
+      "options": [
+        { "ru": "4 года", "uz": "4 yil" },
+        { "ru": "7 лет", "uz": "7 yil" },
+        { "ru": "5 лет", "uz": "5 yil" },
+        { "ru": "10 лет", "uz": "10 yil" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Этот срок короче президентского.", "uz": "Bu muddat prezidentlik muddatidan qisqaroq." },
+      "explain": { "ru": "Срок полномочий Законодательной палаты и Сената — пять лет.", "uz": "Qonunchilik palatasi va Senatning vakolat muddati — besh yil." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.14",
+      "type": "choice",
+      "q": { "ru": "Кто назначает девять членов Сената?", "uz": "Senatning toʻqqiz aʼzosini kim tayinlaydi?" },
+      "options": [
+        { "ru": "Президент", "uz": "Prezident" },
+        { "ru": "Премьер-министр", "uz": "Bosh vazir" },
+        { "ru": "Верховный суд", "uz": "Oliy sud" },
+        { "ru": "Законодательная палата", "uz": "Qonunchilik palatasi" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Это глава государства.", "uz": "Bu davlat boshligʻi." },
+      "explain": { "ru": "Девять членов Сената назначает Президент из числа авторитетных граждан.", "uz": "Senatning toʻqqiz aʼzosini Prezident obroʻli fuqarolar orasidan tayinlaydi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.15",
+      "type": "choice",
+      "q": { "ru": "На какой срок избирается Президент?", "uz": "Prezident qancha muddatga saylanadi?" },
+      "options": [
+        { "ru": "4 года", "uz": "4 yil" },
+        { "ru": "5 лет", "uz": "5 yil" },
+        { "ru": "6 лет", "uz": "6 yil" },
+        { "ru": "7 лет", "uz": "7 yil" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "В редакции 2023 года срок увеличен.", "uz": "2023-yilgi tahrirda muddat oshirilgan." },
+      "explain": { "ru": "По редакции 2023 года Президент избирается на семь лет.", "uz": "2023-yilgi tahrirga koʻra Prezident yetti yilga saylanadi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.16",
+      "type": "choice",
+      "q": { "ru": "Сколько сроков подряд одно лицо может быть Президентом?", "uz": "Bir shaxs surunkasiga necha muddat Prezident boʻlishi mumkin?" },
+      "options": [
+        { "ru": "Не более 1", "uz": "Koʻpi bilan 1" },
+        { "ru": "Не более 2", "uz": "Koʻpi bilan 2" },
+        { "ru": "Не более 3", "uz": "Koʻpi bilan 3" },
+        { "ru": "Не более 4", "uz": "Koʻpi bilan 4" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Ограничение нужно, чтобы власть регулярно менялась.", "uz": "Cheklov hokimiyat muntazam almashib turishi uchun kerak." },
+      "explain": { "ru": "Одно и то же лицо не может быть Президентом более двух сроков подряд.", "uz": "Ayni bir shaxs surunkasiga ikki muddatdan ortiq Prezident boʻlishi mumkin emas." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.17",
+      "type": "choice",
+      "q": { "ru": "С какого возраста можно стать Президентом?", "uz": "Necha yoshdan Prezident boʻlish mumkin?" },
+      "options": ["25", "30", "35", "40"],
+      "answer": 2,
+      "hint": { "ru": "Это на 10 лет больше, чем для депутата.", "uz": "Bu deputat uchun belgilangan yoshdan 10 yil koʻp." },
+      "explain": { "ru": "Кандидат в Президенты должен быть не моложе 35 лет.", "uz": "Prezidentlikka nomzod kamida 35 yoshda boʻlishi kerak." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.18",
+      "type": "choice",
+      "q": { "ru": "С какого возраста гражданин имеет право избирать?", "uz": "Fuqaro necha yoshdan saylash huquqiga ega?" },
+      "options": ["18", "16", "21", "25"],
+      "answer": 0,
+      "hint": { "ru": "Это возраст совершеннолетия.", "uz": "Bu voyaga yetish yoshi." },
+      "explain": { "ru": "Избирать могут граждане, достигшие 18 лет.", "uz": "18 yoshga toʻlgan fuqarolar saylash huquqiga ega." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.19",
+      "type": "choice",
+      "q": { "ru": "С какого возраста можно стать депутатом?", "uz": "Necha yoshdan deputat boʻlish mumkin?" },
+      "options": ["18", "21", "35", "25"],
+      "answer": 3,
+      "hint": { "ru": "Возраст между 18 и 35.", "uz": "Yosh 18 va 35 oraligʻida." },
+      "explain": { "ru": "Депутатом может стать гражданин, которому ко дню выборов исполнилось 25 лет.", "uz": "Saylov kuniga qadar 25 yoshga toʻlgan fuqaro deputat boʻlishi mumkin." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.20",
+      "type": "choice",
+      "q": { "ru": "Кто является главой государства?", "uz": "Davlat boshligʻi kim?" },
+      "options": [
+        { "ru": "Премьер-министр", "uz": "Bosh vazir" },
+        { "ru": "Президент", "uz": "Prezident" },
+        { "ru": "Председатель Сената", "uz": "Senat Raisi" },
+        { "ru": "Спикер палаты", "uz": "Palata spikeri" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Его избирают все граждане.", "uz": "Uni barcha fuqarolar saylaydi." },
+      "explain": { "ru": "Глава государства — Президент Республики Узбекистан.", "uz": "Davlat boshligʻi — Oʻzbekiston Respublikasi Prezidenti." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.21",
+      "type": "choice",
+      "q": { "ru": "Кто Верховный главнокомандующий Вооружёнными Силами?", "uz": "Qurolli Kuchlar Oliy Bosh Qoʻmondoni kim?" },
+      "options": [
+        { "ru": "Президент", "uz": "Prezident" },
+        { "ru": "Министр обороны", "uz": "Mudofaa vaziri" },
+        { "ru": "Премьер-министр", "uz": "Bosh vazir" },
+        { "ru": "Председатель Сената", "uz": "Senat Raisi" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Это одна из обязанностей главы государства.", "uz": "Bu davlat boshligʻining vazifalaridan biri." },
+      "explain": { "ru": "Верховным главнокомандующим является Президент.", "uz": "Oliy Bosh Qoʻmondon — Prezident." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.22",
+      "type": "choice",
+      "q": { "ru": "Кто одобряет закон после Законодательной палаты?", "uz": "Qonunchilik palatasidan keyin qonunni kim maʼqullaydi?" },
+      "options": [
+        { "ru": "Кабинет Министров", "uz": "Vazirlar Mahkamasi" },
+        { "ru": "Верховный суд", "uz": "Oliy sud" },
+        { "ru": "Хоким", "uz": "Hokim" },
+        { "ru": "Сенат", "uz": "Senat" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Это вторая палата парламента.", "uz": "Bu parlamentning ikkinchi palatasi." },
+      "explain": { "ru": "Законодательная палата принимает закон, Сенат одобряет, Президент подписывает.", "uz": "Qonunchilik palatasi qonunni qabul qiladi, Senat maʼqullaydi, Prezident imzolaydi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.23",
+      "type": "choice",
+      "q": { "ru": "Смертная казнь в Узбекистане…", "uz": "Oʻzbekistonda oʻlim jazosi…" },
+      "options": [
+        { "ru": "разрешена судом", "uz": "sud bilan ruxsat etilgan" },
+        { "ru": "разрешена в войну", "uz": "urush vaqtida ruxsat etilgan" },
+        { "ru": "запрещена", "uz": "taqiqlangan" },
+        { "ru": "решается хокимом", "uz": "hokim tomonidan hal qilinadi" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Вспомни право на жизнь.", "uz": "Yashash huquqini esla." },
+      "explain": { "ru": "Конституция прямо запрещает смертную казнь.", "uz": "Konstitutsiya oʻlim jazosini bevosita taqiqlaydi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.24",
+      "type": "choice",
+      "q": { "ru": "Человек невиновен, пока его вина не доказана в суде. Как называется принцип?", "uz": "Odam aybi sudda isbotlanmaguncha aybsiz. Bu tamoyil qanday ataladi?" },
+      "options": [
+        { "ru": "Разделение властей", "uz": "Hokimiyatlar boʻlinishi" },
+        { "ru": "Презумпция невиновности", "uz": "Aybsizlik prezumpsiyasi" },
+        { "ru": "Верховенство Конституции", "uz": "Konstitutsiya ustunligi" },
+        { "ru": "Сдержки и противовесы", "uz": "Tiyib turish va muvozanat" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Слово «презумпция» означает предположение.", "uz": "«Prezumpsiya» soʻzi taxmin degan maʼnoni bildiradi." },
+      "explain": { "ru": "Это презумпция невиновности. Сомнения толкуются в пользу обвиняемого.", "uz": "Bu aybsizlik prezumpsiyasi. Shubhalar ayblanuvchi foydasiga hal qilinadi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.25",
+      "type": "choice",
+      "q": { "ru": "Что из этого — обязанность гражданина?", "uz": "Bulardan qaysi biri fuqaroning burchi?" },
+      "options": [
+        { "ru": "Вступить в партию", "uz": "Partiyaga aʼzo boʻlish" },
+        { "ru": "Стать депутатом", "uz": "Deputat boʻlish" },
+        { "ru": "Открыть своё дело", "uz": "Oʻz biznesini ochish" },
+        { "ru": "Платить налоги", "uz": "Soliqlarni toʻlash" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Остальное — личный выбор человека.", "uz": "Qolganlari insonning shaxsiy tanlovi." },
+      "explain": { "ru": "Граждане обязаны платить установленные законом налоги и сборы.", "uz": "Fuqarolar qonunda belgilangan soliqlar va yigʻimlarni toʻlashi shart." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.26",
+      "type": "choice",
+      "q": { "ru": "Какие три государственных символа есть у Узбекистана?", "uz": "Oʻzbekistonning uchta davlat ramzi qaysilar?" },
+      "options": [
+        { "ru": "Флаг, герб, гимн", "uz": "Bayroq, gerb, madhiya" },
+        { "ru": "Флаг, печать, гимн", "uz": "Bayroq, muhr, madhiya" },
+        { "ru": "Герб, печать, паспорт", "uz": "Gerb, muhr, pasport" },
+        { "ru": "Флаг, герб, паспорт", "uz": "Bayroq, gerb, pasport" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Один символ можно увидеть, второй тоже, а третий — услышать.", "uz": "Bir ramzni koʻrish, ikkinchisini ham koʻrish, uchinchisini esa eshitish mumkin." },
+      "explain": { "ru": "Государственные символы: флаг, герб и гимн.", "uz": "Davlat ramzlari: bayroq, gerb va madhiya." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.27",
+      "type": "choice",
+      "q": { "ru": "Какая птица изображена на гербе Узбекистана?", "uz": "Oʻzbekiston gerbida qaysi qush tasvirlangan?" },
+      "options": [
+        { "ru": "Орёл", "uz": "Burgut" },
+        { "ru": "Лебедь", "uz": "Oqqush" },
+        { "ru": "Хумо", "uz": "Humo" },
+        { "ru": "Сокол", "uz": "Lochin" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это символ счастья и свободолюбия.", "uz": "Bu baxt va erksevarlik ramzi." },
+      "explain": { "ru": "В центре герба — птица Хумо с раскрытыми крыльями.", "uz": "Gerb markazida qanotlarini yoygan Humo qushi turadi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.28",
+      "type": "choice",
+      "q": { "ru": "Кто проверяет законы на соответствие Конституции?", "uz": "Qonunlarning Konstitutsiyaga mosligini kim tekshiradi?" },
+      "options": [
+        { "ru": "Кабинет Министров", "uz": "Vazirlar Mahkamasi" },
+        { "ru": "Конституционный суд", "uz": "Konstitutsiyaviy sud" },
+        { "ru": "Хоким области", "uz": "Viloyat hokimi" },
+        { "ru": "Премьер-министр", "uz": "Bosh vazir" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Ответ подсказывает название органа.", "uz": "Javobni organning nomi aytib turibdi." },
+      "explain": { "ru": "Соответствие законов Конституции рассматривает Конституционный суд.", "uz": "Qonunlarning Konstitutsiyaga mosligini Konstitutsiyaviy sud koʻrib chiqadi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.29",
+      "type": "choice",
+      "q": { "ru": "Кому подчиняются судьи?", "uz": "Sudyalar kimga boʻysunadi?" },
+      "options": [
+        { "ru": "Президенту", "uz": "Prezidentga" },
+        { "ru": "Хокиму", "uz": "Hokimga" },
+        { "ru": "Прокурору", "uz": "Prokurorga" },
+        { "ru": "Конституции и закону", "uz": "Konstitutsiya va qonunga" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Судьи независимы от людей и органов.", "uz": "Sudyalar odamlar va organlardan mustaqil." },
+      "explain": { "ru": "Судьи независимы и подчиняются только Конституции и закону.", "uz": "Sudyalar mustaqil va faqat Konstitutsiya hamda qonunga boʻysunadi." }
+    },
+    {
+      "id": "huq.asos.konstitutsiya.run.30",
+      "type": "choice",
+      "q": { "ru": "Какой акт имеет высшую юридическую силу?", "uz": "Qaysi hujjat oliy yuridik kuchga ega?" },
+      "options": [
+        { "ru": "Обычный закон", "uz": "Oddiy qonun" },
+        { "ru": "Решение хокима", "uz": "Hokim qarori" },
+        { "ru": "Конституция", "uz": "Konstitutsiya" },
+        { "ru": "Постановление министерства", "uz": "Vazirlik qarori" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это основной закон.", "uz": "Bu asosiy qonun." },
+      "explain": { "ru": "Высшую юридическую силу имеет Конституция, остальные акты не могут ей противоречить.", "uz": "Konstitutsiya oliy yuridik kuchga ega, boshqa hujjatlar unga zid boʻla olmaydi." }
+    }
+  ]
+}

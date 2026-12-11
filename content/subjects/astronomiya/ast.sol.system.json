@@ -1,0 +1,1725 @@
+{
+  "id": "ast.sol.system",
+  "title": {
+    "ru": "Солнечная система",
+    "uz": "Quyosh sistemasi"
+  },
+  "grade": 11,
+  "stage": "tuman",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Что входит в Солнечную систему",
+        "uz": "Quyosh sistemasiga nimalar kiradi"
+      },
+      {
+        "type": "p",
+        "ru": "Солнечная система — это Солнце и все тела, которые движутся вокруг него под действием его притяжения: восемь планет, их спутники, карликовые планеты, астероиды и кометы. Слово «система» здесь важно: эти тела не разбросаны случайно, а связаны тяготением в одно целое.",
+        "uz": "Quyosh sistemasi — bu Quyosh va uning tortishish kuchi taʼsirida atrofida harakatlanadigan barcha jismlar: sakkizta sayyora, ularning yoʻldoshlari, mitti sayyoralar, asteroidlar va kometalar. Bu yerda «sistema» soʻzi muhim: bu jismlar tasodifiy sochilib ketmagan, balki tortishish kuchi orqali yagona butunlikka bogʻlangan."
+      },
+      {
+        "type": "p",
+        "ru": "Солнце — обычная звезда, огромный раскалённый шар из газа, в основном из водорода и гелия. Его диаметр около 1,4 млн км, это примерно в 109 раз больше диаметра Земли. На Солнце приходится более 99 % массы всей системы, поэтому именно оно управляет движением остальных тел. Солнце светит само: в его центре идут термоядерные реакции, при которых водород превращается в гелий и выделяется огромная энергия. Планеты же своего видимого света не излучают, мы видим их потому, что они отражают солнечный свет.",
+        "uz": "Quyosh — oddiy yulduz, asosan vodorod va geliydan tashkil topgan ulkan choʻgʻlangan gaz shari. Uning diametri taxminan 1,4 mln km, bu Yer diametridan qariyb 109 marta katta. Butun sistema massasining 99 % dan ortigʻi Quyoshga toʻgʻri keladi, shuning uchun qolgan jismlarning harakatini aynan u boshqaradi. Quyosh oʻzi nur sochadi: uning markazida termoyadro reaksiyalari boradi, bunda vodorod geliyga aylanadi va juda katta energiya ajralib chiqadi. Sayyoralar esa oʻzidan koʻrinadigan yorugʻlik chiqarmaydi, biz ularni Quyosh nurini qaytargani uchun koʻramiz."
+      },
+      {
+        "type": "h2",
+        "ru": "Восемь планет",
+        "uz": "Sakkizta sayyora"
+      },
+      {
+        "type": "p",
+        "ru": "По удалению от Солнца планеты идут в таком порядке: Меркурий, Венера, Земля, Марс, Юпитер, Сатурн, Уран, Нептун. Все они обращаются вокруг Солнца в одном направлении и почти в одной плоскости. Планеты делят на две группы, и граница между ними проходит по поясу астероидов.",
+        "uz": "Quyoshdan uzoqlashish tartibida sayyoralar quyidagicha joylashgan: Merkuriy, Venera, Yer, Mars, Yupiter, Saturn, Uran, Neptun. Ularning barchasi Quyosh atrofida bir xil yoʻnalishda va deyarli bitta tekislikda aylanadi. Sayyoralar ikki guruhga boʻlinadi, ular orasidagi chegara asteroidlar kamaridan oʻtadi."
+      },
+      {
+        "type": "svg",
+        "markup": {
+          "ru": "<svg viewBox=\"0 0 340 244\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1\"><circle cx=\"6\" cy=\"112\" r=\"44\"/><circle cx=\"6\" cy=\"112\" r=\"68\"/><circle cx=\"6\" cy=\"112\" r=\"92\"/><path d=\"M61.2 10A116 116 0 0 1 61.2 214\"/><path d=\"M149.4 10A176 176 0 0 1 149.4 214\"/><path d=\"M200.9 10A220 220 0 0 1 200.9 214\"/><path d=\"M247.3 10A262 262 0 0 1 247.3 214\"/><path d=\"M290.3 10A302 302 0 0 1 290.3 214\"/></g><path d=\"M104.8 10A142 142 0 0 1 104.8 214\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"0.1 6\"/><circle cx=\"6\" cy=\"112\" r=\"26\" fill=\"var(--saffron)\"/><circle cx=\"33.1\" cy=\"77.3\" r=\"3\" fill=\"var(--clay)\"/><circle cx=\"59.6\" cy=\"153.9\" r=\"4.5\" fill=\"var(--clay)\"/><circle cx=\"87.2\" cy=\"68.8\" r=\"5\" fill=\"var(--clay)\"/><circle cx=\"112\" cy=\"159.2\" r=\"3.8\" fill=\"var(--clay)\"/><circle cx=\"178.2\" cy=\"75.4\" r=\"13\" fill=\"var(--turquoise)\"/><circle cx=\"220.4\" cy=\"161.5\" r=\"10.5\" fill=\"var(--turquoise)\"/><circle cx=\"264\" cy=\"66.5\" r=\"7.5\" fill=\"var(--turquoise)\"/><circle cx=\"304.3\" cy=\"159.2\" r=\"7\" fill=\"var(--turquoise)\"/><ellipse cx=\"220.4\" cy=\"161.5\" rx=\"16\" ry=\"4.5\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"1.6\" transform=\"rotate(-18 220.4 161.5)\"/><g fill=\"currentColor\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"33.1\" y=\"69.3\">1</text><text x=\"59.6\" y=\"144.4\">2</text><text x=\"87.2\" y=\"58.8\">3</text><text x=\"112\" y=\"150.4\">4</text><text x=\"178.2\" y=\"57.4\">5</text><text x=\"220.4\" y=\"143\">6</text><text x=\"264\" y=\"54\">7</text><text x=\"304.3\" y=\"147.2\">8</text></g><text x=\"170\" y=\"236\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Масштаб не соблюдён</text></svg>",
+          "uz": "<svg viewBox=\"0 0 340 244\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1\"><circle cx=\"6\" cy=\"112\" r=\"44\"/><circle cx=\"6\" cy=\"112\" r=\"68\"/><circle cx=\"6\" cy=\"112\" r=\"92\"/><path d=\"M61.2 10A116 116 0 0 1 61.2 214\"/><path d=\"M149.4 10A176 176 0 0 1 149.4 214\"/><path d=\"M200.9 10A220 220 0 0 1 200.9 214\"/><path d=\"M247.3 10A262 262 0 0 1 247.3 214\"/><path d=\"M290.3 10A302 302 0 0 1 290.3 214\"/></g><path d=\"M104.8 10A142 142 0 0 1 104.8 214\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"0.1 6\"/><circle cx=\"6\" cy=\"112\" r=\"26\" fill=\"var(--saffron)\"/><circle cx=\"33.1\" cy=\"77.3\" r=\"3\" fill=\"var(--clay)\"/><circle cx=\"59.6\" cy=\"153.9\" r=\"4.5\" fill=\"var(--clay)\"/><circle cx=\"87.2\" cy=\"68.8\" r=\"5\" fill=\"var(--clay)\"/><circle cx=\"112\" cy=\"159.2\" r=\"3.8\" fill=\"var(--clay)\"/><circle cx=\"178.2\" cy=\"75.4\" r=\"13\" fill=\"var(--turquoise)\"/><circle cx=\"220.4\" cy=\"161.5\" r=\"10.5\" fill=\"var(--turquoise)\"/><circle cx=\"264\" cy=\"66.5\" r=\"7.5\" fill=\"var(--turquoise)\"/><circle cx=\"304.3\" cy=\"159.2\" r=\"7\" fill=\"var(--turquoise)\"/><ellipse cx=\"220.4\" cy=\"161.5\" rx=\"16\" ry=\"4.5\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"1.6\" transform=\"rotate(-18 220.4 161.5)\"/><g fill=\"currentColor\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"33.1\" y=\"69.3\">1</text><text x=\"59.6\" y=\"144.4\">2</text><text x=\"87.2\" y=\"58.8\">3</text><text x=\"112\" y=\"150.4\">4</text><text x=\"178.2\" y=\"57.4\">5</text><text x=\"220.4\" y=\"143\">6</text><text x=\"264\" y=\"54\">7</text><text x=\"304.3\" y=\"147.2\">8</text></g><text x=\"170\" y=\"236\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Masshtabga rioya qilinmagan</text></svg>",
+          "en": "<svg viewBox=\"0 0 340 244\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1\"><circle cx=\"6\" cy=\"112\" r=\"44\"/><circle cx=\"6\" cy=\"112\" r=\"68\"/><circle cx=\"6\" cy=\"112\" r=\"92\"/><path d=\"M61.2 10A116 116 0 0 1 61.2 214\"/><path d=\"M149.4 10A176 176 0 0 1 149.4 214\"/><path d=\"M200.9 10A220 220 0 0 1 200.9 214\"/><path d=\"M247.3 10A262 262 0 0 1 247.3 214\"/><path d=\"M290.3 10A302 302 0 0 1 290.3 214\"/></g><path d=\"M104.8 10A142 142 0 0 1 104.8 214\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"0.1 6\"/><circle cx=\"6\" cy=\"112\" r=\"26\" fill=\"var(--saffron)\"/><circle cx=\"33.1\" cy=\"77.3\" r=\"3\" fill=\"var(--clay)\"/><circle cx=\"59.6\" cy=\"153.9\" r=\"4.5\" fill=\"var(--clay)\"/><circle cx=\"87.2\" cy=\"68.8\" r=\"5\" fill=\"var(--clay)\"/><circle cx=\"112\" cy=\"159.2\" r=\"3.8\" fill=\"var(--clay)\"/><circle cx=\"178.2\" cy=\"75.4\" r=\"13\" fill=\"var(--turquoise)\"/><circle cx=\"220.4\" cy=\"161.5\" r=\"10.5\" fill=\"var(--turquoise)\"/><circle cx=\"264\" cy=\"66.5\" r=\"7.5\" fill=\"var(--turquoise)\"/><circle cx=\"304.3\" cy=\"159.2\" r=\"7\" fill=\"var(--turquoise)\"/><ellipse cx=\"220.4\" cy=\"161.5\" rx=\"16\" ry=\"4.5\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"1.6\" transform=\"rotate(-18 220.4 161.5)\"/><g fill=\"currentColor\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"33.1\" y=\"69.3\">1</text><text x=\"59.6\" y=\"144.4\">2</text><text x=\"87.2\" y=\"58.8\">3</text><text x=\"112\" y=\"150.4\">4</text><text x=\"178.2\" y=\"57.4\">5</text><text x=\"220.4\" y=\"143\">6</text><text x=\"264\" y=\"54\">7</text><text x=\"304.3\" y=\"147.2\">8</text></g><text x=\"170\" y=\"236\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Not to scale</text></svg>",
+          "de": "<svg viewBox=\"0 0 340 244\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1\"><circle cx=\"6\" cy=\"112\" r=\"44\"/><circle cx=\"6\" cy=\"112\" r=\"68\"/><circle cx=\"6\" cy=\"112\" r=\"92\"/><path d=\"M61.2 10A116 116 0 0 1 61.2 214\"/><path d=\"M149.4 10A176 176 0 0 1 149.4 214\"/><path d=\"M200.9 10A220 220 0 0 1 200.9 214\"/><path d=\"M247.3 10A262 262 0 0 1 247.3 214\"/><path d=\"M290.3 10A302 302 0 0 1 290.3 214\"/></g><path d=\"M104.8 10A142 142 0 0 1 104.8 214\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"0.1 6\"/><circle cx=\"6\" cy=\"112\" r=\"26\" fill=\"var(--saffron)\"/><circle cx=\"33.1\" cy=\"77.3\" r=\"3\" fill=\"var(--clay)\"/><circle cx=\"59.6\" cy=\"153.9\" r=\"4.5\" fill=\"var(--clay)\"/><circle cx=\"87.2\" cy=\"68.8\" r=\"5\" fill=\"var(--clay)\"/><circle cx=\"112\" cy=\"159.2\" r=\"3.8\" fill=\"var(--clay)\"/><circle cx=\"178.2\" cy=\"75.4\" r=\"13\" fill=\"var(--turquoise)\"/><circle cx=\"220.4\" cy=\"161.5\" r=\"10.5\" fill=\"var(--turquoise)\"/><circle cx=\"264\" cy=\"66.5\" r=\"7.5\" fill=\"var(--turquoise)\"/><circle cx=\"304.3\" cy=\"159.2\" r=\"7\" fill=\"var(--turquoise)\"/><ellipse cx=\"220.4\" cy=\"161.5\" rx=\"16\" ry=\"4.5\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"1.6\" transform=\"rotate(-18 220.4 161.5)\"/><g fill=\"currentColor\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"33.1\" y=\"69.3\">1</text><text x=\"59.6\" y=\"144.4\">2</text><text x=\"87.2\" y=\"58.8\">3</text><text x=\"112\" y=\"150.4\">4</text><text x=\"178.2\" y=\"57.4\">5</text><text x=\"220.4\" y=\"143\">6</text><text x=\"264\" y=\"54\">7</text><text x=\"304.3\" y=\"147.2\">8</text></g><text x=\"170\" y=\"236\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Nicht maßstabsgetreu</text></svg>"
+        },
+        "alt": {
+          "ru": "Схема орбит, масштаб не соблюдён. Слева Солнце, вокруг него дуги восьми орбит. Цифры 1–4 отмечают планеты земной группы, цифры 5–8 — более крупные планеты-гиганты. Пунктирная дуга между орбитами 4 и 5 — пояс астероидов.",
+          "uz": "Orbitalar sxemasi, masshtabga rioya qilinmagan. Chapda Quyosh, uning atrofida sakkizta orbita yoylari. 1–4 raqamlari Yer guruhidagi sayyoralarni, 5–8 raqamlari esa yirikroq gigant sayyoralarni bildiradi. 4 va 5 orbitalar orasidagi punktir yoy — asteroidlar kamari."
+        }
+      },
+      {
+        "type": "note",
+        "ru": "Схема не в масштабе: настоящие расстояния между орбитами и размеры планет выглядели бы совсем иначе. Слева — Солнце, цифры — планеты по порядку: 1 Меркурий, 2 Венера, 3 Земля, 4 Марс, 5 Юпитер, 6 Сатурн, 7 Уран, 8 Нептун. Пунктир между 4 и 5 — пояс астероидов.",
+        "uz": "Sxemada masshtabga rioya qilinmagan: orbitalar orasidagi haqiqiy masofalar va sayyoralarning oʻlchamlari butunlay boshqacha koʻrinardi. Chapda — Quyosh, raqamlar — tartib boʻyicha sayyoralar: 1 Merkuriy, 2 Venera, 3 Yer, 4 Mars, 5 Yupiter, 6 Saturn, 7 Uran, 8 Neptun. 4 va 5 orasidagi punktir chiziq — asteroidlar kamari."
+      },
+      {
+        "type": "p",
+        "ru": "Планеты земной группы — Меркурий, Венера, Земля и Марс. Они расположены ближе к Солнцу, сравнительно невелики, состоят в основном из каменных пород и металлов, имеют твёрдую поверхность и большую среднюю плотность. Спутников у них мало: у Меркурия и Венеры их нет, у Земли один, у Марса два.",
+        "uz": "Yer guruhidagi sayyoralar — Merkuriy, Venera, Yer va Mars. Ular Quyoshga yaqinroq joylashgan, nisbatan kichik, asosan togʻ jinslari va metallardan tashkil topgan, qattiq sirtga va katta oʻrtacha zichlikka ega. Ularning yoʻldoshlari kam: Merkuriy va Venerada yoʻldosh yoʻq, Yerda bitta, Marsda ikkita."
+      },
+      {
+        "type": "p",
+        "ru": "Планеты-гиганты — Юпитер, Сатурн, Уран и Нептун. Они намного больше и массивнее земных планет, но их средняя плотность мала: у Сатурна она даже меньше плотности воды. Юпитер и Сатурн состоят в основном из водорода и гелия, а в Уране и Нептуне много льдов из воды, метана и аммиака. Твёрдой поверхности, как у Земли, у этих планет нет. У всех четырёх есть кольца и много спутников. Самая большая планета — Юпитер: его масса примерно в 318 раз больше массы Земли. Самые заметные кольца у Сатурна.",
+        "uz": "Gigant sayyoralar — Yupiter, Saturn, Uran va Neptun. Ular Yer guruhidagi sayyoralardan ancha katta va massivroq, lekin oʻrtacha zichligi kichik: Saturnda u hatto suv zichligidan ham kam. Yupiter va Saturn asosan vodorod va geliydan iborat, Uran va Neptunda esa suv, metan va ammiak muzlari koʻp. Bu sayyoralarda Yerdagidek qattiq sirt yoʻq. Toʻrttalasining ham halqalari va koʻplab yoʻldoshlari bor. Eng katta sayyora — Yupiter: uning massasi Yer massasidan taxminan 318 marta katta. Eng yaqqol koʻzga tashlanadigan halqalar Saturnda."
+      },
+      {
+        "type": "h2",
+        "ru": "Спутники и малые тела",
+        "uz": "Yoʻldoshlar va kichik jismlar"
+      },
+      {
+        "type": "p",
+        "ru": "Спутник — это тело, которое обращается вокруг планеты. Естественный спутник Земли — Луна. Четыре крупнейших спутника Юпитера (Ио, Европу, Ганимед и Каллисто) открыл Галилео Галилей в 1610 году. Ганимед — самый большой спутник в Солнечной системе, по диаметру он больше Меркурия. Спутник Сатурна Титан выделяется плотной атмосферой.",
+        "uz": "Yoʻldosh — bu sayyora atrofida aylanadigan jism. Yerning tabiiy yoʻldoshi — Oy. Yupiterning toʻrtta eng yirik yoʻldoshini (Io, Yevropa, Ganimed va Kallisto) 1610-yilda Galileo Galiley kashf etgan. Ganimed — Quyosh sistemasidagi eng katta yoʻldosh, diametri boʻyicha u Merkuriydan ham katta. Saturnning yoʻldoshi Titan zich atmosferasi bilan ajralib turadi."
+      },
+      {
+        "type": "p",
+        "ru": "Карликовая планета обращается вокруг Солнца и достаточно массивна, чтобы иметь почти шарообразную форму, но, в отличие от планеты, не расчистила окрестности своей орбиты от других тел. Кроме того, она не является спутником. Такое определение принял Международный астрономический союз в 2006 году; тогда же Плутон перестал считаться планетой. Кроме Плутона к карликовым планетам относят Цереру, Эриду, Хаумеа и Макемаке. Церера находится в поясе астероидов, а остальные движутся в основном за орбитой Нептуна.",
+        "uz": "Mitti sayyora Quyosh atrofida aylanadi va deyarli shar shaklini olishga yetarli massaga ega, lekin sayyoradan farqli oʻlaroq, oʻz orbitasi atrofini boshqa jismlardan tozalamagan. Bundan tashqari, u yoʻldosh emas. Bu taʼrifni Xalqaro astronomiya ittifoqi 2006-yilda qabul qilgan; oʻshanda Pluton sayyora hisoblanmay qoldi. Plutondan tashqari mitti sayyoralarga Serera, Erida, Xaumea va Makemake kiradi. Serera asteroidlar kamarida joylashgan, qolganlari esa asosan Neptun orbitasidan narida harakatlanadi."
+      },
+      {
+        "type": "p",
+        "ru": "Астероиды — небольшие каменистые и металлические тела, обращающиеся вокруг Солнца. Большинство известных астероидов находится в главном поясе между орбитами Марса и Юпитера. За Нептуном лежит ещё один пояс малых ледяных тел — пояс Койпера.",
+        "uz": "Asteroidlar — Quyosh atrofida aylanadigan kichik tosh va metall jismlar. Maʼlum asteroidlarning aksariyati Mars va Yupiter orbitalari orasidagi asosiy kamarda joylashgan. Neptundan narida kichik muzli jismlarning yana bir kamari — Koyper kamari bor."
+      },
+      {
+        "type": "p",
+        "ru": "Кометы — малые тела с ядром изо льда и пыли. Орбиты многих комет сильно вытянуты. Вдали от Солнца комета почти не видна, а при приближении к нему её лёд испаряется, вокруг ядра появляется оболочка из газа и пыли, а затем хвост. Давление солнечного излучения и солнечный ветер отклоняют хвост, поэтому он направлен от Солнца, а не просто тянется позади кометы. Самая известная из них, комета Галлея, возвращается примерно раз в 76 лет.",
+        "uz": "Kometalar — yadrosi muz va changdan iborat kichik jismlar. Koʻp kometalarning orbitalari kuchli choʻzilgan. Quyoshdan uzoqda kometa deyarli koʻrinmaydi, unga yaqinlashganda esa muzi bugʻlanadi, yadro atrofida gaz va chang qobigʻi, soʻngra dum hosil boʻladi. Quyosh nurlanishining bosimi va quyosh shamoli dumni ogʻdiradi, shuning uchun u kometa ortidan sudralib qolmay, Quyoshdan teskari tomonga yoʻnalgan boʻladi. Eng mashhur kometa — Galley kometasi taxminan har 76 yilda qaytib keladi."
+      },
+      {
+        "type": "h2",
+        "ru": "Астрономическая единица и свет",
+        "uz": "Astronomik birlik va yorugʻlik"
+      },
+      {
+        "type": "p",
+        "ru": "Километры для таких расстояний неудобны, поэтому используют астрономическую единицу (а. е.). Это среднее расстояние от Земли до Солнца: 1 а. е. примерно равна 149,6 млн км, а в задачах часто берут 150 млн км. Средние расстояния планет от Солнца в а. е.: Меркурий 0,39; Венера 0,72; Земля 1; Марс 1,52; Юпитер 5,2; Сатурн 9,5; Уран 19,2; Нептун 30,1.",
+        "uz": "Bunday masofalar uchun kilometr noqulay, shuning uchun astronomik birlikdan (a.b.) foydalaniladi. Bu Yerdan Quyoshgacha boʻlgan oʻrtacha masofa: 1 a.b. taxminan 149,6 mln km ga teng, masalalarda esa koʻpincha 150 mln km deb olinadi. Sayyoralarning Quyoshdan oʻrtacha uzoqligi a.b. da: Merkuriy 0,39; Venera 0,72; Yer 1; Mars 1,52; Yupiter 5,2; Saturn 9,5; Uran 19,2; Neptun 30,1."
+      },
+      {
+        "type": "p",
+        "ru": "Свет распространяется с конечной скоростью $c \\approx 300\\,000$ км/с, поэтому мы видим далёкие тела с опозданием. Время пути света на расстояние $s$ находят по формуле:",
+        "uz": "Yorugʻlik chekli tezlik bilan tarqaladi: $c \\approx 300\\,000$ km/s, shuning uchun uzoqdagi jismlarni kechikish bilan koʻramiz. Yorugʻlikning $s$ masofani bosib oʻtish vaqti quyidagi formula bilan topiladi:"
+      },
+      {
+        "type": "math",
+        "latex": "t = \\frac{s}{c}"
+      },
+      {
+        "type": "example",
+        "ru": "Пример. Сколько времени идёт свет от Солнца до Земли? Берём $s = 150\\,000\\,000$ км и $c = 300\\,000$ км/с. Тогда $t = 150\\,000\\,000 : 300\\,000 = 500$ с, то есть 8 мин 20 с. Значит, 1 а. е. свет проходит примерно за 500 с, а 30 а. е. до Нептуна — за $30 \\cdot 500 = 15\\,000$ с, это чуть больше 4 часов.",
+        "uz": "Misol. Yorugʻlik Quyoshdan Yergacha qancha vaqtda yetib keladi? $s = 150\\,000\\,000$ km va $c = 300\\,000$ km/s deb olamiz. U holda $t = 150\\,000\\,000 : 300\\,000 = 500$ s, yaʼni 8 minut 20 sekund. Demak, yorugʻlik 1 a.b. ni taxminan 500 s da, Neptungacha boʻlgan 30 a.b. ni esa $30 \\cdot 500 = 15\\,000$ s da bosib oʻtadi, bu 4 soatdan biroz koʻproq."
+      },
+      {
+        "type": "h2",
+        "ru": "Третий закон Кеплера",
+        "uz": "Keplerning uchinchi qonuni"
+      },
+      {
+        "type": "p",
+        "ru": "Иоганн Кеплер установил, что планеты движутся не по окружностям, а по эллипсам, причём Солнце находится в одном из фокусов эллипса. Орбиты планет близки к окружностям, а орбиты комет часто сильно вытянуты. Ближайшая к Солнцу точка орбиты называется перигелием, самая дальняя — афелием. Половину самого длинного диаметра эллипса называют большой полуосью $a$. Сумма расстояний от Солнца в перигелии и в афелии равна $2a$, а для круговой орбиты $a$ — это просто её радиус.",
+        "uz": "Iogann Kepler sayyoralar aylana boʻylab emas, balki ellips boʻylab harakatlanishini, Quyosh esa ellipsning fokuslaridan birida joylashganini aniqlagan. Sayyoralarning orbitalari aylanaga yaqin, kometalarning orbitalari esa koʻpincha kuchli choʻzilgan. Orbitaning Quyoshga eng yaqin nuqtasi perigeliy, eng uzoq nuqtasi esa afeliy deyiladi. Ellipsning eng uzun diametrining yarmi katta yarim oʻq $a$ deb ataladi. Perigeliy va afeliydagi Quyoshgacha masofalar yigʻindisi $2a$ ga teng, aylana shaklidagi orbita uchun esa $a$ — bu shunchaki uning radiusi."
+      },
+      {
+        "type": "p",
+        "ru": "Третий закон Кеплера связывает период обращения $T$ с размером орбиты. Если $T$ измерять в земных годах, а $a$ — в астрономических единицах, то для тел, обращающихся вокруг Солнца, закон записывается очень просто:",
+        "uz": "Keplerning uchinchi qonuni aylanish davri $T$ ni orbita oʻlchami bilan bogʻlaydi. Agar $T$ Yer yillarida, $a$ esa astronomik birliklarda oʻlchansa, Quyosh atrofida aylanadigan jismlar uchun qonun juda sodda yoziladi:"
+      },
+      {
+        "type": "math",
+        "latex": "T^2 = a^3"
+      },
+      {
+        "type": "p",
+        "ru": "Для Земли $a = 1$ и $T = 1$, и равенство верно. Закон показывает: чем дальше тело от Солнца, тем дольше его год.",
+        "uz": "Yer uchun $a = 1$ va $T = 1$, tenglik toʻgʻri. Qonun shuni koʻrsatadi: jism Quyoshdan qancha uzoq boʻlsa, uning yili shuncha uzun boʻladi."
+      },
+      {
+        "type": "example",
+        "ru": "Пример 1. У Марса $a = 1{,}52$ а. е. Тогда $T^2 = 1{,}52^3 \\approx 3{,}51$, откуда $T = \\sqrt{3{,}51} \\approx 1{,}87$ года. Это хорошо согласуется с наблюдаемым периодом около 1,88 года.",
+        "uz": "1-misol. Marsda $a = 1{,}52$ a.b. U holda $T^2 = 1{,}52^3 \\approx 3{,}51$, bundan $T = \\sqrt{3{,}51} \\approx 1{,}87$ yil. Bu kuzatilgan taxminan 1,88 yillik davrga yaxshi mos keladi."
+      },
+      {
+        "type": "example",
+        "ru": "Пример 2. Комета обращается с периодом $T = 8$ лет. Тогда $a^3 = 8^2 = 64$, откуда $a = \\sqrt[3]{64} = 4$ а. е.",
+        "uz": "2-misol. Kometaning aylanish davri $T = 8$ yil. U holda $a^3 = 8^2 = 64$, bundan $a = \\sqrt[3]{64} = 4$ a.b."
+      },
+      {
+        "type": "note",
+        "ru": "Частая ошибка — подставить километры или сутки. Формула $T^2 = a^3$ работает только в годах и а. е. и только для тел, обращающихся вокруг Солнца. Для Луны, движущейся вокруг Земли, её применять нельзя: там другое центральное тело.",
+        "uz": "Koʻp uchraydigan xato — kilometr yoki sutkani qoʻyish. $T^2 = a^3$ formulasi faqat yil va a.b. da hamda faqat Quyosh atrofida aylanadigan jismlar uchun ishlaydi. Yer atrofida aylanadigan Oy uchun uni qoʻllab boʻlmaydi: u yerda markaziy jism boshqa."
+      },
+      {
+        "type": "h2",
+        "ru": "Обсерватория Улугбека",
+        "uz": "Ulugʻbek rasadxonasi"
+      },
+      {
+        "type": "p",
+        "ru": "Точные наблюдения неба велись и на нашей земле. В 1420-х годах правитель и учёный Мирзо Улугбек построил в Самарканде обсерваторию. Её главным инструментом была огромная дуга, частично углублённая в холм, с её помощью очень точно измеряли высоту небесных светил. Астрономы Улугбека составили астрономические таблицы «Зидж» с каталогом примерно тысячи звёзд. Это было сделано более чем за 150 лет до законов Кеплера. Подземную часть инструмента нашёл в 1908 году археолог Василий Вяткин, и её можно увидеть в Самарканде и сегодня.",
+        "uz": "Osmonni aniq kuzatish bizning yurtimizda ham olib borilgan. 1420-yillarda hukmdor va olim Mirzo Ulugʻbek Samarqandda rasadxona qurdirgan. Uning asosiy asbobi qisman tepalikka chuqurlashtirilgan ulkan yoy boʻlib, u yordamida osmon yoritgichlarining balandligi juda aniq oʻlchangan. Ulugʻbek astronomlari taxminan ming yulduz katalogini oʻz ichiga olgan «Zij» astronomik jadvallarini tuzgan. Bu ishlar Kepler qonunlaridan 150 yildan koʻproq vaqt oldin bajarilgan. Asbobning yer ostidagi qismini 1908-yilda arxeolog Vasiliy Vyatkin topgan, uni bugun ham Samarqandda koʻrish mumkin."
+      }
+    ],
+    "check": [
+      {
+        "id": "ast.sol.system.check.1",
+        "type": "choice",
+        "q": {
+          "ru": "Какие планеты относятся к земной группе?",
+          "uz": "Qaysi sayyoralar Yer guruhiga kiradi?"
+        },
+        "options": [
+          {
+            "ru": "Юпитер, Сатурн, Уран, Нептун",
+            "uz": "Yupiter, Saturn, Uran, Neptun"
+          },
+          {
+            "ru": "Венера, Земля, Марс, Юпитер",
+            "uz": "Venera, Yer, Mars, Yupiter"
+          },
+          {
+            "ru": "Меркурий, Венера, Земля, Марс",
+            "uz": "Merkuriy, Venera, Yer, Mars"
+          },
+          {
+            "ru": "Меркурий, Венера, Земля, Плутон",
+            "uz": "Merkuriy, Venera, Yer, Pluton"
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Вспомните четыре планеты, расположенные ближе всего к Солнцу.",
+          "uz": "Quyoshga eng yaqin joylashgan toʻrtta sayyorani eslang."
+        },
+        "explain": {
+          "ru": "К земной группе относятся четыре ближайшие к Солнцу планеты с твёрдой поверхностью: Меркурий, Венера, Земля и Марс. Юпитер — планета-гигант, а Плутон — карликовая планета.",
+          "uz": "Yer guruhiga Quyoshga eng yaqin, qattiq sirtli toʻrtta sayyora kiradi: Merkuriy, Venera, Yer va Mars. Yupiter — gigant sayyora, Pluton esa mitti sayyora."
+        }
+      },
+      {
+        "id": "ast.sol.system.check.2",
+        "type": "choice",
+        "q": {
+          "ru": "Что такое астрономическая единица?",
+          "uz": "Astronomik birlik nima?"
+        },
+        "options": [
+          {
+            "ru": "Среднее расстояние от Земли до Солнца",
+            "uz": "Yerdan Quyoshgacha boʻlgan oʻrtacha masofa"
+          },
+          {
+            "ru": "Среднее расстояние от Земли до Луны",
+            "uz": "Yerdan Oygacha boʻlgan oʻrtacha masofa"
+          },
+          {
+            "ru": "Расстояние, которое свет проходит за год",
+            "uz": "Yorugʻlik bir yilda bosib oʻtadigan masofa"
+          },
+          {
+            "ru": "Диаметр Солнца",
+            "uz": "Quyoshning diametri"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "ru": "Вспомните, чему равна 1 а. е. в километрах.",
+          "uz": "1 a.b. kilometrda nechaga tengligini eslang."
+        },
+        "explain": {
+          "ru": "Астрономическая единица — среднее расстояние от Земли до Солнца, примерно 150 млн км. Путь света за год называют световым годом, он намного больше.",
+          "uz": "Astronomik birlik — Yerdan Quyoshgacha boʻlgan oʻrtacha masofa, taxminan 150 mln km. Yorugʻlikning bir yildagi yoʻli yorugʻlik yili deyiladi, u ancha katta."
+        }
+      },
+      {
+        "id": "ast.sol.system.check.3",
+        "type": "choice",
+        "q": {
+          "ru": "В каких единицах берут $T$ и $a$ в формуле $T^2 = a^3$?",
+          "uz": "$T^2 = a^3$ formulasida $T$ va $a$ qanday birliklarda olinadi?"
+        },
+        "options": [
+          {
+            "ru": "$T$ в сутках, $a$ в километрах",
+            "uz": "$T$ sutkada, $a$ kilometrda"
+          },
+          {
+            "ru": "$T$ в секундах, $a$ в метрах",
+            "uz": "$T$ sekundda, $a$ metrda"
+          },
+          {
+            "ru": "$T$ в годах, $a$ в километрах",
+            "uz": "$T$ yilda, $a$ kilometrda"
+          },
+          {
+            "ru": "$T$ в годах, $a$ в астрономических единицах",
+            "uz": "$T$ yilda, $a$ astronomik birlikda"
+          }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Для Земли $a = 1$ и $T = 1$. Какие единицы дают такие числа?",
+          "uz": "Yer uchun $a = 1$ va $T = 1$. Qaysi birliklar bunday sonlarni beradi?"
+        },
+        "explain": {
+          "ru": "Формула в таком простом виде верна, когда период выражен в годах, а большая полуось — в астрономических единицах. Тогда для Земли получается $1^2 = 1^3$.",
+          "uz": "Formula shu sodda koʻrinishda davr yillarda, katta yarim oʻq esa astronomik birliklarda ifodalanganda toʻgʻri boʻladi. Shunda Yer uchun $1^2 = 1^3$ hosil boʻladi."
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "ast.sol.system.hw.1",
+      "type": "numeric",
+      "q": {
+        "ru": "Сатурн находится от Солнца на среднем расстоянии 9,5 а. е. Выразите это расстояние в миллионах километров. Примите, что 1 а. е. равна 150 млн км.",
+        "uz": "Saturn Quyoshdan oʻrtacha 9,5 a.b. masofada joylashgan. Bu masofani million kilometrlarda ifodalang. 1 a.b. ni 150 mln km deb oling."
+      },
+      "answer": 1425,
+      "tolerance": 5,
+      "unit": {
+        "ru": "млн км",
+        "uz": "mln km"
+      },
+      "hint": {
+        "ru": "Умножьте число астрономических единиц на 150.",
+        "uz": "Astronomik birliklar sonini 150 ga koʻpaytiring."
+      },
+      "explain": {
+        "ru": "$9{,}5 \\cdot 150 = 1425$ млн км, то есть почти 1,5 млрд км.",
+        "uz": "$9{,}5 \\cdot 150 = 1425$ mln km, yaʼni qariyb 1,5 mlrd km."
+      }
+    },
+    {
+      "id": "ast.sol.system.hw.2",
+      "type": "numeric",
+      "q": {
+        "ru": "Большая полуось орбиты астероида равна 2,5 а. е. Найдите период его обращения вокруг Солнца в годах. Ответ округлите до сотых.",
+        "uz": "Asteroid orbitasining katta yarim oʻqi 2,5 a.b. ga teng. Uning Quyosh atrofida aylanish davrini yillarda toping. Javobni yuzdan birlargacha yaxlitlang."
+      },
+      "answer": 3.95,
+      "tolerance": 0.01,
+      "unit": {
+        "ru": "лет",
+        "uz": "yil"
+      },
+      "hint": {
+        "ru": "Найдите $a^3$, затем извлеките квадратный корень.",
+        "uz": "$a^3$ ni toping, soʻngra kvadrat ildiz chiqaring."
+      },
+      "explain": {
+        "ru": "$T^2 = a^3 = 2{,}5^3 = 15{,}625$. Тогда $T = \\sqrt{15{,}625} \\approx 3{,}95$ года.",
+        "uz": "$T^2 = a^3 = 2{,}5^3 = 15{,}625$. U holda $T = \\sqrt{15{,}625} \\approx 3{,}95$ yil."
+      }
+    },
+    {
+      "id": "ast.sol.system.hw.3",
+      "type": "numeric",
+      "q": {
+        "ru": "Юпитер находится от Солнца на расстоянии 5,2 а. е. За сколько минут солнечный свет доходит до Юпитера? Примите, что 1 а. е. равна 150 млн км, а скорость света 300 000 км/с. Ответ округлите до целых.",
+        "uz": "Yupiter Quyoshdan 5,2 a.b. masofada joylashgan. Quyosh nuri Yupitergacha necha minutda yetib boradi? 1 a.b. ni 150 mln km, yorugʻlik tezligini 300 000 km/s deb oling. Javobni butun songacha yaxlitlang."
+      },
+      "answer": 43,
+      "tolerance": 1,
+      "unit": {
+        "ru": "мин",
+        "uz": "min"
+      },
+      "hint": {
+        "ru": "1 а. е. свет проходит за 500 с. Умножьте это время на 5,2 и переведите секунды в минуты.",
+        "uz": "Yorugʻlik 1 a.b. ni 500 s da bosib oʻtadi. Bu vaqtni 5,2 ga koʻpaytiring va sekundni minutga oʻtkazing."
+      },
+      "explain": {
+        "ru": "1 а. е. свет проходит за $150\\,000\\,000 : 300\\,000 = 500$ с. До Юпитера он идёт $5{,}2 \\cdot 500 = 2600$ с. В минутах это $2600 : 60 \\approx 43$ мин.",
+        "uz": "Yorugʻlik 1 a.b. ni $150\\,000\\,000 : 300\\,000 = 500$ s da bosib oʻtadi. Yupitergacha u $5{,}2 \\cdot 500 = 2600$ s yuradi. Minutda bu $2600 : 60 \\approx 43$ minut."
+      }
+    },
+    {
+      "id": "ast.sol.system.hw.4",
+      "type": "order",
+      "q": {
+        "ru": "Расположите планеты в порядке удаления от Солнца, начиная с ближайшей.",
+        "uz": "Sayyoralarni Quyoshdan uzoqlashish tartibida joylashtiring, eng yaqinidan boshlang."
+      },
+      "items": [
+        {
+          "ru": "Сатурн",
+          "uz": "Saturn"
+        },
+        {
+          "ru": "Венера",
+          "uz": "Venera"
+        },
+        {
+          "ru": "Нептун",
+          "uz": "Neptun"
+        },
+        {
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        {
+          "ru": "Юпитер",
+          "uz": "Yupiter"
+        },
+        {
+          "ru": "Меркурий",
+          "uz": "Merkuriy"
+        },
+        {
+          "ru": "Уран",
+          "uz": "Uran"
+        },
+        {
+          "ru": "Марс",
+          "uz": "Mars"
+        }
+      ],
+      "answer": [
+        5,
+        1,
+        3,
+        7,
+        4,
+        0,
+        6,
+        2
+      ],
+      "hint": {
+        "ru": "Сначала идут четыре планеты земной группы, затем четыре гиганта.",
+        "uz": "Avval Yer guruhidagi toʻrtta sayyora, keyin toʻrtta gigant keladi."
+      },
+      "explain": {
+        "ru": "Порядок такой: Меркурий, Венера, Земля, Марс, а за поясом астероидов — Юпитер, Сатурн, Уран, Нептун.",
+        "uz": "Tartib quyidagicha: Merkuriy, Venera, Yer, Mars, asteroidlar kamaridan keyin esa Yupiter, Saturn, Uran, Neptun."
+      }
+    },
+    {
+      "id": "ast.sol.system.hw.5",
+      "type": "multi",
+      "q": {
+        "ru": "Выберите все верные утверждения о планетах-гигантах.",
+        "uz": "Gigant sayyoralar haqidagi barcha toʻgʻri fikrlarni tanlang."
+      },
+      "options": [
+        {
+          "ru": "У всех четырёх есть кольца",
+          "uz": "Toʻrttalasining ham halqalari bor"
+        },
+        {
+          "ru": "У них твёрдая поверхность, как у Земли",
+          "uz": "Ularning sirti Yerniki kabi qattiq"
+        },
+        {
+          "ru": "Они находятся дальше от Солнца, чем пояс астероидов",
+          "uz": "Ular Quyoshdan asteroidlar kamariga qaraganda uzoqroqda joylashgan"
+        },
+        {
+          "ru": "Их средняя плотность больше, чем у Земли",
+          "uz": "Ularning oʻrtacha zichligi Yernikidan katta"
+        },
+        {
+          "ru": "Средняя плотность Сатурна меньше плотности воды",
+          "uz": "Saturnning oʻrtacha zichligi suv zichligidan kichik"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "hint": {
+        "ru": "Вспомните, чем гиганты отличаются от планет земной группы: составом, плотностью, кольцами и положением.",
+        "uz": "Gigantlar Yer guruhidagi sayyoralardan nimasi bilan farq qilishini eslang: tarkibi, zichligi, halqalari va joylashuvi."
+      },
+      "explain": {
+        "ru": "Верны утверждения о кольцах, о положении за поясом астероидов и о плотности Сатурна. Твёрдой поверхности, как у Земли, у гигантов нет, а их средняя плотность меньше земной.",
+        "uz": "Halqalar, asteroidlar kamaridan narida joylashuv va Saturn zichligi haqidagi fikrlar toʻgʻri. Gigantlarda Yerdagidek qattiq sirt yoʻq, ularning oʻrtacha zichligi esa Yernikidan kichik."
+      }
+    },
+    {
+      "id": "ast.sol.system.hw.6",
+      "type": "short",
+      "q": {
+        "ru": "Как называется карликовая планета, которая находится в поясе астероидов?",
+        "uz": "Asteroidlar kamarida joylashgan mitti sayyora qanday ataladi?"
+      },
+      "accept": [
+        "Церера",
+        "Serera",
+        "Tserera",
+        "Ceres",
+        "Seres"
+      ],
+      "hint": {
+        "ru": "Из пяти названных в теории карликовых планет только одна лежит между Марсом и Юпитером.",
+        "uz": "Nazariyada nomi keltirilgan beshta mitti sayyoradan faqat bittasi Mars va Yupiter orasida joylashgan."
+      },
+      "explain": {
+        "ru": "Это Церера. Остальные названные карликовые планеты — Плутон, Эрида, Хаумеа и Макемаке — движутся в основном за орбитой Нептуна.",
+        "uz": "Bu Serera. Nomi keltirilgan boshqa mitti sayyoralar — Pluton, Erida, Xaumea va Makemake — asosan Neptun orbitasidan narida harakatlanadi."
+      }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "ast.sol.system.ol-m.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Уран находится от Солнца на расстоянии 19,2 а. е. Примите, что 1 а. е. равна 150 млн км, а скорость света 300 000 км/с. Сколько часов солнечный свет идёт до Урана? Ответ округлите до сотых.",
+          "uz": "Uran Quyoshdan 19,2 a.b. masofada joylashgan. 1 a.b. ni 150 mln km, yorugʻlik tezligini 300 000 km/s deb oling. Quyosh nuri Urangacha necha soatda yetib boradi? Javobni yuzdan birlargacha yaxlitlang."
+        },
+        "answer": 2.67,
+        "tolerance": 0.01,
+        "unit": {
+          "ru": "ч",
+          "uz": "soat"
+        },
+        "hint": {
+          "ru": "Найдите расстояние в километрах, разделите его на скорость света, а секунды переведите в часы.",
+          "uz": "Masofani kilometrda toping, uni yorugʻlik tezligiga boʻling, sekundni esa soatga oʻtkazing."
+        },
+        "explain": {
+          "ru": "Шаг 1. Находим расстояние: $19{,}2 \\cdot 150 = 2880$ млн км. Шаг 2. Находим время в секундах: $2\\,880\\,000\\,000 : 300\\,000 = 9600$ с. Шаг 3. Переводим в часы: $9600 : 3600 \\approx 2{,}67$ ч. Ответ: примерно 2,67 ч.",
+          "uz": "1-qadam. Masofani topamiz: $19{,}2 \\cdot 150 = 2880$ mln km. 2-qadam. Vaqtni sekundlarda topamiz: $2\\,880\\,000\\,000 : 300\\,000 = 9600$ s. 3-qadam. Soatga oʻtkazamiz: $9600 : 3600 \\approx 2{,}67$ soat. Javob: taxminan 2,67 soat."
+        }
+      },
+      {
+        "id": "ast.sol.system.ol-m.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Комета обращается вокруг Солнца с периодом 64 года. Найдите большую полуось её орбиты.",
+          "uz": "Kometa Quyosh atrofida 64 yil davr bilan aylanadi. Uning orbitasining katta yarim oʻqini toping."
+        },
+        "answer": 16,
+        "tolerance": 0.1,
+        "unit": {
+          "ru": "а. е.",
+          "uz": "a.b."
+        },
+        "hint": {
+          "ru": "Запишите $a^3 = 64^2$ и представьте $64$ как $4^3$.",
+          "uz": "$a^3 = 64^2$ deb yozing va $64$ ni $4^3$ koʻrinishida ifodalang."
+        },
+        "explain": {
+          "ru": "Шаг 1. По третьему закону Кеплера $a^3 = T^2 = 64^2$. Шаг 2. Так как $64 = 4^3$, получаем $a^3 = (4^3)^2 = (4^2)^3 = 16^3$. Шаг 3. Значит, $a = 16$ а. е. Проверка: $16^3 = 4096$ и $64^2 = 4096$. Ответ: 16 а. е.",
+          "uz": "1-qadam. Keplerning uchinchi qonuniga koʻra $a^3 = T^2 = 64^2$. 2-qadam. $64 = 4^3$ boʻlgani uchun $a^3 = (4^3)^2 = (4^2)^3 = 16^3$ ni olamiz. 3-qadam. Demak, $a = 16$ a.b. Tekshirish: $16^3 = 4096$ va $64^2 = 4096$. Javob: 16 a.b."
+        }
+      },
+      {
+        "id": "ast.sol.system.ol-m.3",
+        "type": "choice",
+        "q": {
+          "ru": "Почему Венеру никогда не видно на небе в стороне, прямо противоположной Солнцу?",
+          "uz": "Nima uchun Venera osmonda hech qachon Quyoshga roppa-rosa qarama-qarshi tomonda koʻrinmaydi?"
+        },
+        "options": [
+          {
+            "ru": "Венера меньше Земли",
+            "uz": "Venera Yerdan kichik"
+          },
+          {
+            "ru": "Орбита Венеры лежит внутри орбиты Земли",
+            "uz": "Venera orbitasi Yer orbitasining ichida joylashgan"
+          },
+          {
+            "ru": "Венера не отражает солнечный свет",
+            "uz": "Venera Quyosh nurini qaytarmaydi"
+          },
+          {
+            "ru": "Венера обращается вокруг Земли",
+            "uz": "Venera Yer atrofida aylanadi"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "ru": "Что должно оказаться между телом и Солнцем, чтобы мы видели тело напротив Солнца?",
+          "uz": "Jismni Quyoshga qarama-qarshi tomonda koʻrishimiz uchun jism bilan Quyosh orasida nima boʻlishi kerak?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Чтобы тело было на небе напротив Солнца, Земля должна оказаться между этим телом и Солнцем. Шаг 2. Радиус орбиты Венеры 0,72 а. е., а Земли 1 а. е., поэтому Венера всегда ближе к Солнцу, чем Земля, и Земля никогда не окажется между ними. Шаг 3. Значит, с Земли Венера всегда видна не слишком далеко от Солнца. Остальные варианты неверны: размер планеты здесь ни при чём, солнечный свет Венера отражает, а обращается она вокруг Солнца.",
+          "uz": "1-qadam. Jism osmonda Quyoshga qarama-qarshi tomonda boʻlishi uchun Yer shu jism bilan Quyosh orasida boʻlishi kerak. 2-qadam. Venera orbitasining radiusi 0,72 a.b., Yerniki esa 1 a.b., shuning uchun Venera doim Quyoshga Yerdan yaqinroq turadi va Yer hech qachon ular orasiga tushmaydi. 3-qadam. Demak, Yerdan Venera doim Quyoshdan uncha uzoq boʻlmagan joyda koʻrinadi. Qolgan variantlar notoʻgʻri: sayyoraning oʻlchami bunga aloqador emas, Venera Quyosh nurini qaytaradi va Quyosh atrofida aylanadi."
+        }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "ast.sol.system.ol-t.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Большая полуось орбиты астероида A вдвое больше, чем у астероида B. Оба обращаются вокруг Солнца. Во сколько раз период обращения астероида A больше периода астероида B? Ответ округлите до сотых.",
+          "uz": "A asteroid orbitasining katta yarim oʻqi B asteroidnikidan ikki marta katta. Ikkalasi ham Quyosh atrofida aylanadi. A asteroidning aylanish davri B asteroidnikidan necha marta katta? Javobni yuzdan birlargacha yaxlitlang."
+        },
+        "answer": 2.83,
+        "tolerance": 0.01,
+        "unit": {
+          "ru": "раз",
+          "uz": "marta"
+        },
+        "hint": {
+          "ru": "Запишите закон Кеплера для каждого астероида и разделите одно равенство на другое.",
+          "uz": "Har bir asteroid uchun Kepler qonunini yozing va bir tenglikni ikkinchisiga boʻling."
+        },
+        "explain": {
+          "ru": "Шаг 1. Для каждого астероида верно $T^2 = a^3$. Шаг 2. Делим равенства: $\\left(\\frac{T_A}{T_B}\\right)^2 = \\left(\\frac{a_A}{a_B}\\right)^3 = 2^3 = 8$. Шаг 3. Извлекаем корень: $\\frac{T_A}{T_B} = \\sqrt{8} \\approx 2{,}83$. Ответ: примерно в 2,83 раза. Заметим, что период растёт быстрее, чем размер орбиты.",
+          "uz": "1-qadam. Har bir asteroid uchun $T^2 = a^3$ toʻgʻri. 2-qadam. Tengliklarni boʻlamiz: $\\left(\\frac{T_A}{T_B}\\right)^2 = \\left(\\frac{a_A}{a_B}\\right)^3 = 2^3 = 8$. 3-qadam. Ildiz chiqaramiz: $\\frac{T_A}{T_B} = \\sqrt{8} \\approx 2{,}83$. Javob: taxminan 2,83 marta. Eʼtibor bering, davr orbita oʻlchamiga qaraganda tezroq oʻsadi."
+        }
+      },
+      {
+        "id": "ast.sol.system.ol-t.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Комета обращается вокруг Солнца с периодом 27 лет. В перигелии она находится на расстоянии 0,6 а. е. от Солнца. На каком расстоянии от Солнца она окажется в афелии?",
+          "uz": "Kometa Quyosh atrofida 27 yil davr bilan aylanadi. Perigeliyda u Quyoshdan 0,6 a.b. masofada boʻladi. Afeliyda u Quyoshdan qanday masofada boʻladi?"
+        },
+        "answer": 17.4,
+        "tolerance": 0.05,
+        "unit": {
+          "ru": "а. е.",
+          "uz": "a.b."
+        },
+        "hint": {
+          "ru": "По периоду найдите $a$. Сумма расстояний в перигелии и афелии равна $2a$.",
+          "uz": "Davr boʻyicha $a$ ni toping. Perigeliy va afeliydagi masofalar yigʻindisi $2a$ ga teng."
+        },
+        "explain": {
+          "ru": "Шаг 1. По закону Кеплера $a^3 = T^2 = 27^2 = 729$, откуда $a = \\sqrt[3]{729} = 9$ а. е. Шаг 2. Сумма расстояний в перигелии и афелии равна $2a = 18$ а. е. Шаг 3. Расстояние в афелии: $18 - 0{,}6 = 17{,}4$ а. е. Ответ: 17,4 а. е.",
+          "uz": "1-qadam. Kepler qonuniga koʻra $a^3 = T^2 = 27^2 = 729$, bundan $a = \\sqrt[3]{729} = 9$ a.b. 2-qadam. Perigeliy va afeliydagi masofalar yigʻindisi $2a = 18$ a.b. ga teng. 3-qadam. Afeliydagi masofa: $18 - 0{,}6 = 17{,}4$ a.b. Javob: 17,4 a.b."
+        }
+      },
+      {
+        "id": "ast.sol.system.ol-t.3",
+        "type": "numeric",
+        "q": {
+          "ru": "Считайте орбиты Земли и Марса окружностями радиусов 1 а. е. и 1,5 а. е. с центром в Солнце, лежащими в одной плоскости. Радиосигнал идёт со скоростью света, а 1 а. е. свет проходит за 500 с. На сколько минут дольше идёт сигнал с Марса на Землю при наибольшем расстоянии между планетами, чем при наименьшем? Ответ округлите до десятых.",
+          "uz": "Yer va Mars orbitalarini markazi Quyoshda boʻlgan, bitta tekislikda yotuvchi, radiuslari 1 a.b. va 1,5 a.b. boʻlgan aylanalar deb hisoblang. Radiosignal yorugʻlik tezligida tarqaladi, yorugʻlik esa 1 a.b. ni 500 s da bosib oʻtadi. Sayyoralar orasidagi masofa eng katta boʻlganda signal Marsdan Yerga eng kichik masofadagiga qaraganda necha minut koʻproq yuradi? Javobni oʻndan birlargacha yaxlitlang."
+        },
+        "answer": 16.7,
+        "tolerance": 0.1,
+        "unit": {
+          "ru": "мин",
+          "uz": "min"
+        },
+        "hint": {
+          "ru": "Наименьшее расстояние бывает, когда планеты по одну сторону от Солнца, наибольшее — когда по разные.",
+          "uz": "Masofa sayyoralar Quyoshning bir tomonida boʻlganda eng kichik, turli tomonida boʻlganda eng katta boʻladi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Наименьшее расстояние: планеты по одну сторону от Солнца, $1{,}5 - 1 = 0{,}5$ а. е. Шаг 2. Наибольшее расстояние: планеты по разные стороны от Солнца, $1{,}5 + 1 = 2{,}5$ а. е. Шаг 3. Разность расстояний $2{,}5 - 0{,}5 = 2$ а. е., сигнал проходит её за $2 \\cdot 500 = 1000$ с. Шаг 4. Переводим в минуты: $1000 : 60 \\approx 16{,}7$ мин. Ответ: примерно на 16,7 мин.",
+          "uz": "1-qadam. Eng kichik masofa: sayyoralar Quyoshning bir tomonida, $1{,}5 - 1 = 0{,}5$ a.b. 2-qadam. Eng katta masofa: sayyoralar Quyoshning turli tomonida, $1{,}5 + 1 = 2{,}5$ a.b. 3-qadam. Masofalar ayirmasi $2{,}5 - 0{,}5 = 2$ a.b., signal uni $2 \\cdot 500 = 1000$ s da bosib oʻtadi. 4-qadam. Minutga oʻtkazamiz: $1000 : 60 \\approx 16{,}7$ minut. Javob: taxminan 16,7 minut koʻproq."
+        }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "ast.sol.system.ol-v.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Астероид движется вокруг Солнца по круговой орбите радиусом 4 а. е. в плоскости орбиты Земли и в ту же сторону, что и Земля. Орбиту Земли считайте окружностью. Через сколько лет повторяются противостояния астероида, то есть моменты, когда Земля оказывается точно между Солнцем и астероидом? Ответ округлите до сотых.",
+          "uz": "Asteroid Quyosh atrofida radiusi 4 a.b. boʻlgan aylana orbita boʻylab Yer orbitasi tekisligida va Yer bilan bir tomonga harakatlanadi. Yer orbitasini aylana deb hisoblang. Asteroidning qarama-qarshi turishlari, yaʼni Yer Quyosh bilan asteroid oʻrtasida aniq turib qoladigan paytlar necha yildan keyin takrorlanadi? Javobni yuzdan birlargacha yaxlitlang."
+        },
+        "answer": 1.14,
+        "tolerance": 0.01,
+        "unit": {
+          "ru": "лет",
+          "uz": "yil"
+        },
+        "hint": {
+          "ru": "Найдите период астероида. Между двумя противостояниями Земля должна обогнать астероид ровно на один оборот.",
+          "uz": "Asteroidning davrini toping. Ikki qarama-qarshi turish orasida Yer asteroiddan roppa-rosa bir aylanishga oʻzib ketishi kerak."
+        },
+        "explain": {
+          "ru": "Шаг 1. Период астероида: $T = \\sqrt{a^3} = \\sqrt{64} = 8$ лет. Шаг 2. За год Земля делает 1 оборот, а астероид $\\frac{1}{8}$ оборота, значит, за год Земля обгоняет его на $1 - \\frac{1}{8} = \\frac{7}{8}$ оборота. Шаг 3. Следующее противостояние наступит, когда Земля обгонит астероид ровно на один оборот: $S = 1 : \\frac{7}{8} = \\frac{8}{7} \\approx 1{,}14$ года. Ответ: примерно 1,14 года.",
+          "uz": "1-qadam. Asteroidning davri: $T = \\sqrt{a^3} = \\sqrt{64} = 8$ yil. 2-qadam. Bir yilda Yer 1 marta, asteroid esa $\\frac{1}{8}$ marta aylanadi, demak, Yer bir yilda undan $1 - \\frac{1}{8} = \\frac{7}{8}$ aylanishga oʻzadi. 3-qadam. Keyingi qarama-qarshi turish Yer asteroiddan roppa-rosa bir aylanishga oʻzganda boʻladi: $S = 1 : \\frac{7}{8} = \\frac{8}{7} \\approx 1{,}14$ yil. Javob: taxminan 1,14 yil."
+        }
+      },
+      {
+        "id": "ast.sol.system.ol-v.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Аппарат летит от Земли к Марсу с выключенным двигателем по половине эллипса вокруг Солнца: перигелий эллипса лежит на орбите Земли, афелий — на орбите Марса. Считайте орбиты планет окружностями радиусов 1 а. е. и 1,5 а. е. Сколько лет длится перелёт? Ответ округлите до сотых.",
+          "uz": "Apparat Yerdan Marsga dvigateli oʻchirilgan holda Quyosh atrofidagi ellipsning yarmi boʻylab uchadi: ellipsning perigeliysi Yer orbitasida, afeliysi esa Mars orbitasida yotadi. Sayyoralar orbitalarini radiuslari 1 a.b. va 1,5 a.b. boʻlgan aylanalar deb hisoblang. Parvoz necha yil davom etadi? Javobni yuzdan birlargacha yaxlitlang."
+        },
+        "answer": 0.7,
+        "tolerance": 0.01,
+        "unit": {
+          "ru": "лет",
+          "uz": "yil"
+        },
+        "hint": {
+          "ru": "Сумма расстояний в перигелии и афелии равна $2a$. Перелёт занимает половину периода такой орбиты.",
+          "uz": "Perigeliy va afeliydagi masofalar yigʻindisi $2a$ ga teng. Parvoz shunday orbita davrining yarmini oladi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Аппарат с выключенным двигателем обращается вокруг Солнца как малое тело, поэтому закон Кеплера применим. Шаг 2. $2a = 1 + 1{,}5 = 2{,}5$ а. е., значит, $a = 1{,}25$ а. е. Шаг 3. $T^2 = 1{,}25^3 \\approx 1{,}953$, откуда $T \\approx 1{,}398$ года. Шаг 4. От перигелия до афелия проходит половина периода: $1{,}398 : 2 \\approx 0{,}70$ года, это примерно 255 суток. Ответ: примерно 0,70 года.",
+          "uz": "1-qadam. Dvigateli oʻchirilgan apparat Quyosh atrofida kichik jism kabi aylanadi, shuning uchun Kepler qonunini qoʻllash mumkin. 2-qadam. $2a = 1 + 1{,}5 = 2{,}5$ a.b., demak, $a = 1{,}25$ a.b. 3-qadam. $T^2 = 1{,}25^3 \\approx 1{,}953$, bundan $T \\approx 1{,}398$ yil. 4-qadam. Perigeliydan afeliygacha davrning yarmi oʻtadi: $1{,}398 : 2 \\approx 0{,}70$ yil, bu taxminan 255 sutka. Javob: taxminan 0,70 yil."
+        }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "ast.sol.system.ol-r.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Представим, что Земля мгновенно остановилась на круговой орбите радиусом 1 а. е. и начала падать на Солнце. Считая Солнце точкой, а год равным 365 суткам, оцените время падения. Ответ округлите до целых суток.",
+          "uz": "Tasavvur qiling, Yer radiusi 1 a.b. boʻlgan aylana orbitada bir zumda toʻxtab, Quyoshga tusha boshladi. Quyoshni nuqta, yilni esa 365 sutka deb hisoblab, tushish vaqtini baholang. Javobni butun sutkagacha yaxlitlang."
+        },
+        "answer": 65,
+        "tolerance": 1,
+        "unit": {
+          "ru": "суток",
+          "uz": "sutka"
+        },
+        "hint": {
+          "ru": "Падение по прямой — предельный случай очень вытянутого эллипса: афелий в начальной точке, перигелий почти у самого Солнца.",
+          "uz": "Toʻgʻri chiziq boʻylab tushish — juda choʻzilgan ellipsning chegaraviy holi: afeliy boshlangʻich nuqtada, perigeliy esa deyarli Quyoshning oʻzida."
+        },
+        "explain": {
+          "ru": "Шаг 1. Движение по прямой к Солнцу можно считать движением по очень вытянутому эллипсу, у которого афелий находится в 1 а. е., а перигелий почти у Солнца. Шаг 2. Сумма расстояний в перигелии и афелии равна $2a = 1$ а. е., значит, $a = 0{,}5$ а. е. Шаг 3. $T^2 = 0{,}5^3 = 0{,}125$, откуда $T \\approx 0{,}354$ года. Шаг 4. Падение от афелия до перигелия занимает половину периода: $0{,}354 : 2 = 0{,}177$ года. Шаг 5. Переводим в сутки: $0{,}177 \\cdot 365 \\approx 65$ суток. Ответ: примерно 65 суток.",
+          "uz": "1-qadam. Quyoshga tomon toʻgʻri chiziqli harakatni afeliysi 1 a.b. da, perigeliysi esa deyarli Quyoshda boʻlgan juda choʻzilgan ellips boʻylab harakat deb hisoblash mumkin. 2-qadam. Perigeliy va afeliydagi masofalar yigʻindisi $2a = 1$ a.b., demak, $a = 0{,}5$ a.b. 3-qadam. $T^2 = 0{,}5^3 = 0{,}125$, bundan $T \\approx 0{,}354$ yil. 4-qadam. Afeliydan perigeliygacha tushish davrning yarmini oladi: $0{,}354 : 2 = 0{,}177$ yil. 5-qadam. Sutkaga oʻtkazamiz: $0{,}177 \\cdot 365 \\approx 65$ sutka. Javob: taxminan 65 sutka."
+        }
+      },
+      {
+        "id": "ast.sol.system.ol-r.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Планета движется вокруг Солнца по круговой орбите внутри орбиты Земли, в той же плоскости и в ту же сторону. Орбиту Земли считайте окружностью. Наибольшее угловое удаление планеты от Солнца при наблюдении с Земли равно $30^\\circ$. Через сколько лет повторяются её нижние соединения, то есть моменты, когда планета проходит точно между Землёй и Солнцем? Ответ округлите до сотых.",
+          "uz": "Sayyora Quyosh atrofida Yer orbitasining ichidagi aylana orbita boʻylab, xuddi shu tekislikda va Yer bilan bir tomonga harakatlanadi. Yer orbitasini aylana deb hisoblang. Yerdan kuzatilganda sayyoraning Quyoshdan eng katta burchakli uzoqlashishi $30^\\circ$ ga teng. Uning quyi birikishlari, yaʼni sayyora Yer bilan Quyosh oʻrtasidan aniq oʻtadigan paytlar necha yildan keyin takrorlanadi? Javobni yuzdan birlargacha yaxlitlang."
+        },
+        "answer": 0.55,
+        "tolerance": 0.01,
+        "unit": {
+          "ru": "лет",
+          "uz": "yil"
+        },
+        "hint": {
+          "ru": "При наибольшем удалении луч зрения с Земли касается орбиты планеты, поэтому треугольник Солнце – планета – Земля прямоугольный. Затем найдите период и подумайте, на сколько оборотов планета обгоняет Землю за год.",
+          "uz": "Eng katta uzoqlashishda Yerdan qarash chizigʻi sayyora orbitasiga urinadi, shuning uchun Quyosh – sayyora – Yer uchburchagi toʻgʻri burchakli. Soʻngra davrni toping va sayyora bir yilda Yerdan necha aylanishga oʻzishini oʻylab koʻring."
+        },
+        "explain": {
+          "ru": "Шаг 1. При наибольшем угловом удалении прямая Земля – планета касается круговой орбиты планеты. Радиус, проведённый в точку касания, перпендикулярен касательной, поэтому в треугольнике Солнце – планета – Земля прямой угол при планете. Шаг 2. Гипотенуза равна 1 а. е., значит, $a = 1 \\cdot \\sin 30^\\circ = 0{,}5$ а. е. Шаг 3. $T = \\sqrt{0{,}5^3} = \\sqrt{0{,}125} \\approx 0{,}3536$ года. Шаг 4. За год планета делает $1 : 0{,}3536 \\approx 2{,}83$ оборота, а Земля 1 оборот, то есть планета обгоняет Землю на $2{,}83 - 1 = 1{,}83$ оборота в год. Шаг 5. Между соседними нижними соединениями планета обгоняет Землю ровно на один оборот: $S = 1 : 1{,}83 \\approx 0{,}55$ года. Ответ: примерно 0,55 года.",
+          "uz": "1-qadam. Eng katta burchakli uzoqlashishda Yer – sayyora toʻgʻri chizigʻi sayyoraning aylana orbitasiga urinadi. Urinish nuqtasiga oʻtkazilgan radius urinmaga perpendikulyar, shuning uchun Quyosh – sayyora – Yer uchburchagida sayyora uchidagi burchak toʻgʻri burchak. 2-qadam. Gipotenuza 1 a.b. ga teng, demak, $a = 1 \\cdot \\sin 30^\\circ = 0{,}5$ a.b. 3-qadam. $T = \\sqrt{0{,}5^3} = \\sqrt{0{,}125} \\approx 0{,}3536$ yil. 4-qadam. Bir yilda sayyora $1 : 0{,}3536 \\approx 2{,}83$ marta, Yer esa 1 marta aylanadi, yaʼni sayyora bir yilda Yerdan $2{,}83 - 1 = 1{,}83$ aylanishga oʻzadi. 5-qadam. Qoʻshni quyi birikishlar orasida sayyora Yerdan roppa-rosa bir aylanishga oʻzadi: $S = 1 : 1{,}83 \\approx 0{,}55$ yil. Javob: taxminan 0,55 yil."
+        }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "ast.sol.system.run.1",
+      "type": "choice",
+      "q": {
+        "ru": "Какая планета ближе всего к Солнцу?",
+        "uz": "Qaysi sayyora Quyoshga eng yaqin?"
+      },
+      "options": [
+        {
+          "ru": "Венера",
+          "uz": "Venera"
+        },
+        {
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        {
+          "ru": "Меркурий",
+          "uz": "Merkuriy"
+        },
+        {
+          "ru": "Марс",
+          "uz": "Mars"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Она первая в списке планет.",
+        "uz": "U sayyoralar roʻyxatida birinchi."
+      },
+      "explain": {
+        "ru": "Первая планета от Солнца — Меркурий, он находится примерно в 0,39 а. е. от него.",
+        "uz": "Quyoshdan birinchi sayyora — Merkuriy, u undan taxminan 0,39 a.b. uzoqlikda joylashgan."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.2",
+      "type": "choice",
+      "q": {
+        "ru": "Какая планета самая большая?",
+        "uz": "Qaysi sayyora eng katta?"
+      },
+      "options": [
+        {
+          "ru": "Юпитер",
+          "uz": "Yupiter"
+        },
+        {
+          "ru": "Сатурн",
+          "uz": "Saturn"
+        },
+        {
+          "ru": "Нептун",
+          "uz": "Neptun"
+        },
+        {
+          "ru": "Земля",
+          "uz": "Yer"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Это пятая планета от Солнца.",
+        "uz": "Bu Quyoshdan beshinchi sayyora."
+      },
+      "explain": {
+        "ru": "Самая большая планета — Юпитер, его масса примерно в 318 раз больше земной.",
+        "uz": "Eng katta sayyora — Yupiter, uning massasi Yernikidan taxminan 318 marta katta."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.3",
+      "type": "choice",
+      "q": {
+        "ru": "Сколько планет в Солнечной системе?",
+        "uz": "Quyosh sistemasida nechta sayyora bor?"
+      },
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Четыре земные и четыре гиганта.",
+        "uz": "Toʻrttasi Yer guruhidan, toʻrttasi gigant."
+      },
+      "explain": {
+        "ru": "Четыре планеты земной группы и четыре планеты-гиганта, всего 8.",
+        "uz": "Yer guruhidagi toʻrtta va toʻrtta gigant sayyora, jami 8 ta."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.4",
+      "type": "choice",
+      "q": {
+        "ru": "Какая планета третья от Солнца?",
+        "uz": "Qaysi sayyora Quyoshdan uchinchi?"
+      },
+      "options": [
+        {
+          "ru": "Венера",
+          "uz": "Venera"
+        },
+        {
+          "ru": "Марс",
+          "uz": "Mars"
+        },
+        {
+          "ru": "Меркурий",
+          "uz": "Merkuriy"
+        },
+        {
+          "ru": "Земля",
+          "uz": "Yer"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Считайте: Меркурий, Венера, …",
+        "uz": "Sanang: Merkuriy, Venera, …"
+      },
+      "explain": {
+        "ru": "Порядок такой: Меркурий, Венера, Земля.",
+        "uz": "Tartib quyidagicha: Merkuriy, Venera, Yer."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.5",
+      "type": "choice",
+      "q": {
+        "ru": "Какая планета идёт сразу за Марсом?",
+        "uz": "Marsdan keyin qaysi sayyora keladi?"
+      },
+      "options": [
+        {
+          "ru": "Сатурн",
+          "uz": "Saturn"
+        },
+        {
+          "ru": "Юпитер",
+          "uz": "Yupiter"
+        },
+        {
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        {
+          "ru": "Уран",
+          "uz": "Uran"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Между ними лежит пояс астероидов.",
+        "uz": "Ular orasida asteroidlar kamari joylashgan."
+      },
+      "explain": {
+        "ru": "За Марсом идёт пояс астероидов, а затем Юпитер.",
+        "uz": "Marsdan keyin asteroidlar kamari, undan soʻng Yupiter keladi."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.6",
+      "type": "choice",
+      "q": {
+        "ru": "Какая планета дальше всех от Солнца?",
+        "uz": "Qaysi sayyora Quyoshdan eng uzoq?"
+      },
+      "options": [
+        {
+          "ru": "Уран",
+          "uz": "Uran"
+        },
+        {
+          "ru": "Сатурн",
+          "uz": "Saturn"
+        },
+        {
+          "ru": "Плутон",
+          "uz": "Pluton"
+        },
+        {
+          "ru": "Нептун",
+          "uz": "Neptun"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Это восьмая планета.",
+        "uz": "Bu sakkizinchi sayyora."
+      },
+      "explain": {
+        "ru": "Восьмая планета — Нептун, примерно 30 а. е. от Солнца. Плутон — карликовая планета.",
+        "uz": "Sakkizinchi sayyora — Neptun, Quyoshdan taxminan 30 a.b. uzoqlikda. Pluton esa mitti sayyora."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.7",
+      "type": "choice",
+      "q": {
+        "ru": "Чему примерно равна 1 а. е.?",
+        "uz": "1 a.b. taxminan nechaga teng?"
+      },
+      "options": [
+        {
+          "ru": "150 млн км",
+          "uz": "150 mln km"
+        },
+        {
+          "ru": "15 млн км",
+          "uz": "15 mln km"
+        },
+        {
+          "ru": "1,5 млрд км",
+          "uz": "1,5 mlrd km"
+        },
+        {
+          "ru": "150 тыс. км",
+          "uz": "150 ming km"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Это расстояние от Земли до Солнца.",
+        "uz": "Bu Yerdan Quyoshgacha boʻlgan masofa."
+      },
+      "explain": {
+        "ru": "1 а. е. — среднее расстояние от Земли до Солнца, около 150 млн км.",
+        "uz": "1 a.b. — Yerdan Quyoshgacha boʻlgan oʻrtacha masofa, taxminan 150 mln km."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.8",
+      "type": "choice",
+      "q": {
+        "ru": "Чему примерно равна скорость света?",
+        "uz": "Yorugʻlik tezligi taxminan nechaga teng?"
+      },
+      "options": [
+        {
+          "ru": "30 000 км/с",
+          "uz": "30 000 km/s"
+        },
+        {
+          "ru": "3 000 км/с",
+          "uz": "3 000 km/s"
+        },
+        {
+          "ru": "300 000 км/с",
+          "uz": "300 000 km/s"
+        },
+        {
+          "ru": "300 км/с",
+          "uz": "300 km/s"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "За секунду свет проходит сотни тысяч километров.",
+        "uz": "Yorugʻlik bir sekundda yuz minglab kilometr bosib oʻtadi."
+      },
+      "explain": {
+        "ru": "Скорость света близка к 300 000 км/с.",
+        "uz": "Yorugʻlik tezligi 300 000 km/s ga yaqin."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.9",
+      "type": "choice",
+      "q": {
+        "ru": "Сколько свет идёт от Солнца до Земли?",
+        "uz": "Yorugʻlik Quyoshdan Yergacha qancha yuradi?"
+      },
+      "options": [
+        {
+          "ru": "1 с",
+          "uz": "1 sekund"
+        },
+        {
+          "ru": "8 мин 20 с",
+          "uz": "8 minut 20 sekund"
+        },
+        {
+          "ru": "1 ч",
+          "uz": "1 soat"
+        },
+        {
+          "ru": "1 сутки",
+          "uz": "1 sutka"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Разделите 150 млн км на 300 000 км/с.",
+        "uz": "150 mln km ni 300 000 km/s ga boʻling."
+      },
+      "explain": {
+        "ru": "$150\\,000\\,000 : 300\\,000 = 500$ с, то есть 8 мин 20 с.",
+        "uz": "$150\\,000\\,000 : 300\\,000 = 500$ s, yaʼni 8 minut 20 sekund."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.10",
+      "type": "choice",
+      "q": {
+        "ru": "$a = 4$ а. е. Чему равен $T$?",
+        "uz": "$a = 4$ a.b. $T$ nechaga teng?"
+      },
+      "options": [
+        {
+          "ru": "2 года",
+          "uz": "2 yil"
+        },
+        {
+          "ru": "4 года",
+          "uz": "4 yil"
+        },
+        {
+          "ru": "16 лет",
+          "uz": "16 yil"
+        },
+        {
+          "ru": "8 лет",
+          "uz": "8 yil"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Используйте $T^2 = a^3$.",
+        "uz": "$T^2 = a^3$ dan foydalaning."
+      },
+      "explain": {
+        "ru": "$T^2 = 4^3 = 64$, значит, $T = 8$ лет.",
+        "uz": "$T^2 = 4^3 = 64$, demak, $T = 8$ yil."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.11",
+      "type": "choice",
+      "q": {
+        "ru": "$a = 9$ а. е. Чему равен $T$?",
+        "uz": "$a = 9$ a.b. $T$ nechaga teng?"
+      },
+      "options": [
+        {
+          "ru": "9 лет",
+          "uz": "9 yil"
+        },
+        {
+          "ru": "3 года",
+          "uz": "3 yil"
+        },
+        {
+          "ru": "27 лет",
+          "uz": "27 yil"
+        },
+        {
+          "ru": "81 год",
+          "uz": "81 yil"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Используйте $T^2 = a^3$.",
+        "uz": "$T^2 = a^3$ dan foydalaning."
+      },
+      "explain": {
+        "ru": "$T^2 = 9^3 = 729$, значит, $T = 27$ лет.",
+        "uz": "$T^2 = 9^3 = 729$, demak, $T = 27$ yil."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.12",
+      "type": "choice",
+      "q": {
+        "ru": "$T = 8$ лет. Чему равно $a$?",
+        "uz": "$T = 8$ yil. $a$ nechaga teng?"
+      },
+      "options": [
+        {
+          "ru": "4 а. е.",
+          "uz": "4 a.b."
+        },
+        {
+          "ru": "8 а. е.",
+          "uz": "8 a.b."
+        },
+        {
+          "ru": "2 а. е.",
+          "uz": "2 a.b."
+        },
+        {
+          "ru": "64 а. е.",
+          "uz": "64 a.b."
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Найдите $T^2$ и извлеките кубический корень.",
+        "uz": "$T^2$ ni toping va kub ildiz chiqaring."
+      },
+      "explain": {
+        "ru": "$a^3 = 8^2 = 64$, значит, $a = 4$ а. е.",
+        "uz": "$a^3 = 8^2 = 64$, demak, $a = 4$ a.b."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.13",
+      "type": "choice",
+      "q": {
+        "ru": "$T = 125$ лет. Чему равно $a$?",
+        "uz": "$T = 125$ yil. $a$ nechaga teng?"
+      },
+      "options": [
+        {
+          "ru": "5 а. е.",
+          "uz": "5 a.b."
+        },
+        {
+          "ru": "25 а. е.",
+          "uz": "25 a.b."
+        },
+        {
+          "ru": "125 а. е.",
+          "uz": "125 a.b."
+        },
+        {
+          "ru": "625 а. е.",
+          "uz": "625 a.b."
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Заметьте, что $125 = 5^3$.",
+        "uz": "$125 = 5^3$ ekanini eʼtiborga oling."
+      },
+      "explain": {
+        "ru": "$a^3 = 125^2 = (5^3)^2 = (5^2)^3 = 25^3$, значит, $a = 25$ а. е.",
+        "uz": "$a^3 = 125^2 = (5^3)^2 = (5^2)^3 = 25^3$, demak, $a = 25$ a.b."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.14",
+      "type": "choice",
+      "q": {
+        "ru": "У какой планеты самые заметные кольца?",
+        "uz": "Qaysi sayyoraning halqalari eng yaqqol koʻrinadi?"
+      },
+      "options": [
+        {
+          "ru": "Юпитер",
+          "uz": "Yupiter"
+        },
+        {
+          "ru": "Марс",
+          "uz": "Mars"
+        },
+        {
+          "ru": "Сатурн",
+          "uz": "Saturn"
+        },
+        {
+          "ru": "Венера",
+          "uz": "Venera"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Это шестая планета от Солнца.",
+        "uz": "Bu Quyoshdan oltinchi sayyora."
+      },
+      "explain": {
+        "ru": "Кольца есть у всех гигантов, но самые заметные — у Сатурна.",
+        "uz": "Halqalar barcha gigantlarda bor, lekin eng yaqqoli Saturnda."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.15",
+      "type": "choice",
+      "q": {
+        "ru": "Какая планета не из земной группы?",
+        "uz": "Qaysi sayyora Yer guruhiga kirmaydi?"
+      },
+      "options": [
+        {
+          "ru": "Марс",
+          "uz": "Mars"
+        },
+        {
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        {
+          "ru": "Меркурий",
+          "uz": "Merkuriy"
+        },
+        {
+          "ru": "Юпитер",
+          "uz": "Yupiter"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Ищите планету-гигант.",
+        "uz": "Gigant sayyorani qidiring."
+      },
+      "explain": {
+        "ru": "Юпитер — планета-гигант, остальные три относятся к земной группе.",
+        "uz": "Yupiter — gigant sayyora, qolgan uchtasi Yer guruhiga kiradi."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.16",
+      "type": "choice",
+      "q": {
+        "ru": "Какая из этих планет — гигант?",
+        "uz": "Bu sayyoralardan qaysi biri gigant?"
+      },
+      "options": [
+        {
+          "ru": "Уран",
+          "uz": "Uran"
+        },
+        {
+          "ru": "Марс",
+          "uz": "Mars"
+        },
+        {
+          "ru": "Венера",
+          "uz": "Venera"
+        },
+        {
+          "ru": "Меркурий",
+          "uz": "Merkuriy"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Гиганты находятся за поясом астероидов.",
+        "uz": "Gigantlar asteroidlar kamaridan narida joylashgan."
+      },
+      "explain": {
+        "ru": "Уран — один из четырёх гигантов; Марс, Венера и Меркурий — планеты земной группы.",
+        "uz": "Uran — toʻrtta gigantdan biri; Mars, Venera va Merkuriy Yer guruhiga kiradi."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.17",
+      "type": "choice",
+      "q": {
+        "ru": "Как называется спутник Земли?",
+        "uz": "Yerning yoʻldoshi qanday ataladi?"
+      },
+      "options": [
+        {
+          "ru": "Фобос",
+          "uz": "Fobos"
+        },
+        {
+          "ru": "Титан",
+          "uz": "Titan"
+        },
+        {
+          "ru": "Луна",
+          "uz": "Oy"
+        },
+        {
+          "ru": "Ио",
+          "uz": "Io"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Его видно на ночном небе невооружённым глазом.",
+        "uz": "U tungi osmonda oddiy koʻz bilan koʻrinadi."
+      },
+      "explain": {
+        "ru": "Естественный спутник Земли — Луна. Фобос — спутник Марса, Титан — Сатурна, Ио — Юпитера.",
+        "uz": "Yerning tabiiy yoʻldoshi — Oy. Fobos Marsning, Titan Saturnning, Io Yupiterning yoʻldoshi."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.18",
+      "type": "choice",
+      "q": {
+        "ru": "Какой спутник самый большой в Солнечной системе?",
+        "uz": "Quyosh sistemasidagi eng katta yoʻldosh qaysi?"
+      },
+      "options": [
+        {
+          "ru": "Титан",
+          "uz": "Titan"
+        },
+        {
+          "ru": "Луна",
+          "uz": "Oy"
+        },
+        {
+          "ru": "Ио",
+          "uz": "Io"
+        },
+        {
+          "ru": "Ганимед",
+          "uz": "Ganimed"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Это спутник Юпитера, он больше Меркурия.",
+        "uz": "Bu Yupiterning yoʻldoshi, u Merkuriydan katta."
+      },
+      "explain": {
+        "ru": "Самый большой спутник в Солнечной системе — Ганимед, спутник Юпитера.",
+        "uz": "Quyosh sistemasidagi eng katta yoʻldosh — Yupiterning yoʻldoshi Ganimed."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.19",
+      "type": "choice",
+      "q": {
+        "ru": "Вокруг какой планеты обращается Титан?",
+        "uz": "Titan qaysi sayyora atrofida aylanadi?"
+      },
+      "options": [
+        {
+          "ru": "Сатурн",
+          "uz": "Saturn"
+        },
+        {
+          "ru": "Юпитер",
+          "uz": "Yupiter"
+        },
+        {
+          "ru": "Марс",
+          "uz": "Mars"
+        },
+        {
+          "ru": "Нептун",
+          "uz": "Neptun"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Это планета с самыми заметными кольцами.",
+        "uz": "Bu halqalari eng yaqqol koʻrinadigan sayyora."
+      },
+      "explain": {
+        "ru": "Титан — спутник Сатурна с плотной атмосферой.",
+        "uz": "Titan — Saturnning zich atmosferali yoʻldoshi."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.20",
+      "type": "choice",
+      "q": {
+        "ru": "Сколько спутников у Марса?",
+        "uz": "Marsning nechta yoʻldoshi bor?"
+      },
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Их зовут Фобос и Деймос.",
+        "uz": "Ularning nomi Fobos va Deymos."
+      },
+      "explain": {
+        "ru": "У Марса два спутника: Фобос и Деймос.",
+        "uz": "Marsning ikkita yoʻldoshi bor: Fobos va Deymos."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.21",
+      "type": "choice",
+      "q": {
+        "ru": "Сколько спутников у Венеры?",
+        "uz": "Veneraning nechta yoʻldoshi bor?"
+      },
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Вспомните Меркурий и Венеру.",
+        "uz": "Merkuriy va Venerani eslang."
+      },
+      "explain": {
+        "ru": "У Меркурия и Венеры спутников нет.",
+        "uz": "Merkuriy va Venerada yoʻldosh yoʻq."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.22",
+      "type": "choice",
+      "q": {
+        "ru": "Где главный пояс астероидов?",
+        "uz": "Asosiy asteroidlar kamari qayerda?"
+      },
+      "options": [
+        {
+          "ru": "Между Землёй и Марсом",
+          "uz": "Yer va Mars orasida"
+        },
+        {
+          "ru": "Между Марсом и Юпитером",
+          "uz": "Mars va Yupiter orasida"
+        },
+        {
+          "ru": "Между Венерой и Землёй",
+          "uz": "Venera va Yer orasida"
+        },
+        {
+          "ru": "За орбитой Нептуна",
+          "uz": "Neptun orbitasidan narida"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Он разделяет земные планеты и гиганты.",
+        "uz": "U Yer guruhidagi sayyoralar bilan gigantlarni ajratib turadi."
+      },
+      "explain": {
+        "ru": "Главный пояс астероидов лежит между орбитами Марса и Юпитера.",
+        "uz": "Asosiy asteroidlar kamari Mars va Yupiter orbitalari orasida joylashgan."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.23",
+      "type": "choice",
+      "q": {
+        "ru": "Какое тело — карликовая планета?",
+        "uz": "Qaysi jism mitti sayyora?"
+      },
+      "options": [
+        {
+          "ru": "Нептун",
+          "uz": "Neptun"
+        },
+        {
+          "ru": "Луна",
+          "uz": "Oy"
+        },
+        {
+          "ru": "Титан",
+          "uz": "Titan"
+        },
+        {
+          "ru": "Плутон",
+          "uz": "Pluton"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "С 2006 года его не считают планетой.",
+        "uz": "2006-yildan beri u sayyora hisoblanmaydi."
+      },
+      "explain": {
+        "ru": "Плутон с 2006 года относят к карликовым планетам. Луна и Титан — спутники.",
+        "uz": "Pluton 2006-yildan beri mitti sayyoralarga kiritiladi. Oy va Titan — yoʻldoshlar."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.24",
+      "type": "choice",
+      "q": {
+        "ru": "Куда направлен хвост кометы?",
+        "uz": "Kometaning dumi qayerga yoʻnalgan?"
+      },
+      "options": [
+        {
+          "ru": "К Солнцу",
+          "uz": "Quyoshga tomon"
+        },
+        {
+          "ru": "К Земле",
+          "uz": "Yerga tomon"
+        },
+        {
+          "ru": "От Солнца",
+          "uz": "Quyoshdan teskari tomonga"
+        },
+        {
+          "ru": "К Юпитеру",
+          "uz": "Yupiterga tomon"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Хвост отклоняют излучение и солнечный ветер.",
+        "uz": "Dumni nurlanish va quyosh shamoli ogʻdiradi."
+      },
+      "explain": {
+        "ru": "Давление излучения и солнечный ветер отклоняют хвост, поэтому он направлен от Солнца.",
+        "uz": "Nurlanish bosimi va quyosh shamoli dumni ogʻdiradi, shuning uchun u Quyoshdan teskari tomonga yoʻnalgan."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.25",
+      "type": "choice",
+      "q": {
+        "ru": "Из чего состоит ядро кометы?",
+        "uz": "Kometaning yadrosi nimadan iborat?"
+      },
+      "options": [
+        {
+          "ru": "Лёд и пыль",
+          "uz": "Muz va chang"
+        },
+        {
+          "ru": "Жидкий металл",
+          "uz": "Suyuq metall"
+        },
+        {
+          "ru": "Водород и гелий",
+          "uz": "Vodorod va geliy"
+        },
+        {
+          "ru": "Гранит",
+          "uz": "Granit"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "При нагревании оно испаряется.",
+        "uz": "Qizdirilganda u bugʻlanadi."
+      },
+      "explain": {
+        "ru": "Ядро кометы состоит изо льда и пыли, поэтому у Солнца оно испаряется.",
+        "uz": "Kometa yadrosi muz va changdan iborat, shuning uchun Quyosh yaqinida bugʻlanadi."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.26",
+      "type": "choice",
+      "q": {
+        "ru": "Что такое Солнце?",
+        "uz": "Quyosh nima?"
+      },
+      "options": [
+        {
+          "ru": "Планета",
+          "uz": "Sayyora"
+        },
+        {
+          "ru": "Звезда",
+          "uz": "Yulduz"
+        },
+        {
+          "ru": "Комета",
+          "uz": "Kometa"
+        },
+        {
+          "ru": "Спутник",
+          "uz": "Yoʻldosh"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Оно светит само за счёт термоядерных реакций.",
+        "uz": "U termoyadro reaksiyalari hisobiga oʻzi nur sochadi."
+      },
+      "explain": {
+        "ru": "Солнце — звезда, раскалённый газовый шар с термоядерными реакциями в центре.",
+        "uz": "Quyosh — yulduz, markazida termoyadro reaksiyalari boradigan choʻgʻlangan gaz shari."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.27",
+      "type": "choice",
+      "q": {
+        "ru": "Где была обсерватория Улугбека?",
+        "uz": "Ulugʻbek rasadxonasi qayerda boʻlgan?"
+      },
+      "options": [
+        {
+          "ru": "Бухара",
+          "uz": "Buxoro"
+        },
+        {
+          "ru": "Хива",
+          "uz": "Xiva"
+        },
+        {
+          "ru": "Самарканд",
+          "uz": "Samarqand"
+        },
+        {
+          "ru": "Ташкент",
+          "uz": "Toshkent"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Её остатки можно увидеть в городе, где стоит Регистан.",
+        "uz": "Uning qoldiqlarini Registon joylashgan shaharda koʻrish mumkin."
+      },
+      "explain": {
+        "ru": "Мирзо Улугбек построил обсерваторию в Самарканде в 1420-х годах.",
+        "uz": "Mirzo Ulugʻbek rasadxonani 1420-yillarda Samarqandda qurdirgan."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.28",
+      "type": "choice",
+      "q": {
+        "ru": "Какую форму имеют орбиты планет?",
+        "uz": "Sayyoralarning orbitalari qanday shaklda?"
+      },
+      "options": [
+        {
+          "ru": "Квадрат",
+          "uz": "Kvadrat"
+        },
+        {
+          "ru": "Спираль",
+          "uz": "Spiral"
+        },
+        {
+          "ru": "Прямая",
+          "uz": "Toʻgʻri chiziq"
+        },
+        {
+          "ru": "Эллипс",
+          "uz": "Ellips"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Это установил Кеплер.",
+        "uz": "Buni Kepler aniqlagan."
+      },
+      "explain": {
+        "ru": "Кеплер установил, что планеты движутся по эллипсам, а Солнце находится в фокусе.",
+        "uz": "Kepler sayyoralar ellips boʻylab harakatlanishini, Quyosh esa fokusda ekanini aniqlagan."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.29",
+      "type": "choice",
+      "q": {
+        "ru": "Как меняется период обращения с удалением от Солнца?",
+        "uz": "Quyoshdan uzoqlashgan sari aylanish davri qanday oʻzgaradi?"
+      },
+      "options": [
+        {
+          "ru": "Растёт",
+          "uz": "Ortadi"
+        },
+        {
+          "ru": "Уменьшается",
+          "uz": "Kamayadi"
+        },
+        {
+          "ru": "Не меняется",
+          "uz": "Oʻzgarmaydi"
+        },
+        {
+          "ru": "Равен нулю",
+          "uz": "Nolga teng"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Сравните Землю и Юпитер.",
+        "uz": "Yer bilan Yupiterni solishtiring."
+      },
+      "explain": {
+        "ru": "По закону $T^2 = a^3$ с ростом $a$ растёт и $T$: у Земли 1 год, у Юпитера почти 12 лет.",
+        "uz": "$T^2 = a^3$ qonuniga koʻra $a$ ortishi bilan $T$ ham ortadi: Yerda 1 yil, Yupiterda qariyb 12 yil."
+      }
+    },
+    {
+      "id": "ast.sol.system.run.30",
+      "type": "choice",
+      "q": {
+        "ru": "Свет идёт 1 а. е. за 500 с. А 3 а. е.?",
+        "uz": "Yorugʻlik 1 a.b. ni 500 s da oʻtadi. 3 a.b. ni qancha vaqtda oʻtadi?"
+      },
+      "options": [
+        {
+          "ru": "500 с",
+          "uz": "500 s"
+        },
+        {
+          "ru": "1500 с",
+          "uz": "1500 s"
+        },
+        {
+          "ru": "3000 с",
+          "uz": "3000 s"
+        },
+        {
+          "ru": "166 с",
+          "uz": "166 s"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Время пропорционально расстоянию.",
+        "uz": "Vaqt masofaga proporsional."
+      },
+      "explain": {
+        "ru": "$3 \\cdot 500 = 1500$ с.",
+        "uz": "$3 \\cdot 500 = 1500$ s."
+      }
+    }
+  ]
+}

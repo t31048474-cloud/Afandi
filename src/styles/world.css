@@ -1,0 +1,349 @@
+/* World: the 3D villa behind every page. The router's outlet docks on the surface the camera
+   looks at (data-panel: caption | board | tablet | wall | table | none; data-dock: flying |
+   docked | free). The compass, the HUD and the settings corner stay on top. Without WebGL
+   body.no-world, and none of this applies. */
+
+.world-host {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  /* Seen while a scene loads and where a place has no scene. */
+  background: linear-gradient(#2c2f55 0%, #8c5a7a 48%, #f0a868 78%, #f6d29a 100%);
+}
+
+.world-host canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+body.world-off .world-host,
+.has-world .home-backdrop {
+  display: none;
+}
+
+/* ---------- the outlet as a panel ---------- */
+.has-world .outlet:is([data-panel='caption'], [data-dock]) {
+  position: fixed;
+  z-index: 5;
+  margin: 0;
+  max-width: none;
+  overflow: auto;
+  overscroll-behavior: contain;
+  container: panel / inline-size;
+  transition: opacity 0.3s var(--ease);
+}
+
+.has-world .outlet[data-dock] {
+  padding: clamp(14px, 2vw, 28px);
+}
+
+/* Clear of the HUD and settings corner above and the compass below: the ✦ is 64px tall,
+   16px off the bottom, and keeps a 24px gap to the panel's corner. */
+.has-world .outlet[data-dock='docked'] {
+  left: var(--panel-x);
+  top: max(var(--panel-y), 64px);
+  width: var(--panel-w);
+  height: min(var(--panel-h), calc(100dvh - max(var(--panel-y), 64px) - 104px));
+}
+
+/* "Back to the villa" sits top-left, away from the purse in the top-right corner. */
+.has-world .outlet[data-dock] .world-bar {
+  justify-content: flex-start;
+}
+
+/* No surface big enough on screen (or still on the way): a sheet on the right, clear of the
+   HUD and the compass, with the scene beside it. */
+.has-world .outlet:is([data-dock='free'], [data-dock='flying']) {
+  top: 72px;
+  bottom: 104px;
+  right: max(16px, env(safe-area-inset-right));
+  width: min(560px, calc(100vw - 32px));
+}
+
+/* Hidden by opacity only, so the heading the router focused keeps its focus. */
+.has-world .outlet[data-dock='flying'] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.has-world .outlet[data-panel] .view {
+  animation: none;
+}
+
+/* Headings sized to the surface, not to the window. */
+.has-world .outlet[data-dock] h1 {
+  font-size: clamp(1.4rem, 5cqi, 2.8rem);
+}
+
+/* ---------- caption: a side sheet over the villa ---------- */
+.has-world .outlet[data-panel='caption'] {
+  top: 72px;
+  left: max(16px, env(safe-area-inset-left));
+  width: min(360px, calc(100vw - 32px));
+  max-height: calc(100dvh - 88px);
+  padding: 20px 22px;
+  border-radius: var(--r-3);
+  /* Nearly opaque: the muted lead keeps 4.5:1 even over the darkest part of the scene. */
+  background: color-mix(in srgb, var(--bg) 97%, transparent);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-2);
+}
+
+.has-world .outlet[data-panel='caption'][data-sheet='closed'] [data-caption-hide] {
+  display: none !important;
+}
+
+.has-world .outlet[data-panel='caption'] h1 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+/* Home's story chapters become plain blocks inside the sheet: no room kept for the compass
+   (the phone layout's 90px), or the collapsed sheet ends in a dead gap. */
+.has-world .outlet[data-panel='caption'] .chapter {
+  display: block;
+  min-height: 0;
+  margin: 0 0 18px;
+  padding: 0;
+}
+
+.has-world .outlet[data-panel='caption'] .chapter:last-child {
+  margin-bottom: 0;
+}
+
+.has-world .outlet[data-panel='caption'] .chapter-card {
+  max-width: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  box-shadow: none;
+  rotate: none;
+}
+
+.has-world .outlet[data-panel='caption'] .chapter-card .lead {
+  color: var(--muted);
+}
+
+/* ---------- the bar: back to the villa, show / hide the list ---------- */
+.world-bar {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.outlet[data-panel='caption'] .world-bar {
+  justify-content: flex-start;
+  margin: 16px 0 0;
+}
+
+.world-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--fg);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.world-back:hover {
+  background: var(--line);
+}
+
+/* ---------- board: dark slate, chalk-white text, a section at a time ---------- */
+.has-world .outlet[data-panel='board'] {
+  --bg: #26352e;
+  --fg: #f3f1e8;
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-2: rgba(255, 255, 255, 0.1);
+  --muted: #c5ccc2;
+  --line: rgba(243, 241, 232, 0.22);
+  --link: #a9d3ff;
+  --accent: #f2b134;
+  --accent-fg: #1e1b18;
+  --ok: #8fe0a8;
+  --warn: #ffd27a;
+  --bad: #ff9c94;
+  /* Dark slate in either theme: the light theme's ink ring would vanish on it. */
+  --focus-ring: var(--saffron);
+  --focus-band: transparent;
+  color: var(--fg);
+  background:
+    radial-gradient(120% 90% at 30% 20%, rgba(255, 255, 255, 0.06), transparent 60%),
+    var(--bg);
+  border-radius: 4px;
+  box-shadow:
+    inset 0 0 0 2px rgba(0, 0, 0, 0.35),
+    inset 0 0 60px rgba(0, 0, 0, 0.3);
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 12px;
+}
+
+.has-world .outlet[data-panel='board'] :is(h1, h2) {
+  color: #fffdf4;
+  letter-spacing: 0.02em;
+}
+
+.has-world .outlet[data-panel='board'] :is(.world-bar, .view, .theory-section, .theory-check) {
+  scroll-snap-align: start;
+}
+
+.has-world .outlet[data-panel='board'] .theory-section {
+  padding-bottom: 24px;
+  border-bottom: 1px dashed var(--line);
+}
+
+.has-world .outlet[data-panel='board'] .theory-section .theory-h2 {
+  margin-top: 0.8em;
+}
+
+/* Drawings keep their own ink on a sheet of paper pinned to the slate. */
+.has-world .outlet[data-panel='board'] .theory-figure {
+  padding: 10px;
+  border-radius: 8px;
+  background: #f4efe6;
+  color: #1e1b18;
+}
+
+/* Pages laid out for a wide window stack up on a narrower surface. */
+@container panel (max-width: 900px) {
+  .theory-layout,
+  .subject-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .outlet[data-panel] .stage-map {
+    position: static;
+  }
+
+  .outlet[data-panel] .road {
+    display: none;
+  }
+}
+
+/* ---------- tablet: a rounded device frame ---------- */
+.has-world .outlet[data-panel='tablet'] {
+  background: var(--bg);
+  border: 10px solid #15171c;
+  border-radius: 26px;
+  box-shadow:
+    0 0 0 2px #3b3f48,
+    0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- wall: paper; table: light wood ---------- */
+.has-world .outlet:is([data-panel='wall'], [data-panel='table']) {
+  --bg: #f7f1e3;
+  --fg: #231e19;
+  --surface: #fffdf8;
+  --surface-2: #efe6d3;
+  --muted: #6b625a;
+  --line: rgba(35, 30, 25, 0.16);
+  --link: #1f4fa3;
+  --accent: #a8452a;
+  --accent-fg: #ffffff;
+  --ok: #2f7a4a;
+  --warn: #9a5b00;
+  --bad: #b3261e;
+  /* Light paper in either theme: the dark theme's saffron ring would vanish on it, and form
+     controls keep their light look. */
+  --focus-ring: var(--ink);
+  --focus-band: var(--saffron);
+  color-scheme: light;
+  color: var(--fg);
+}
+
+.has-world .outlet[data-panel='wall'] {
+  background:
+    radial-gradient(rgba(30, 27, 24, 0.035) 1px, transparent 1px) 0 0 / 7px 7px,
+    linear-gradient(#fbf6ea, #f1e8d6);
+  border-radius: 3px;
+  box-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.08),
+    0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+/* Wood is darker than paper: every text colour a step darker, 4.5:1 on the darkest grain. */
+.has-world .outlet[data-panel='table'] {
+  --fg: #2a1b10;
+  --muted: #3f2c1a;
+  --link: #123070;
+  --accent: #5c2210;
+  --ok: #143d25;
+  --warn: #4f3000;
+  --bad: #68140f;
+  background:
+    repeating-linear-gradient(92deg, rgba(90, 52, 22, 0.1) 0 2px, transparent 2px 9px),
+    linear-gradient(#dcb683, #c99a63);
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 0 6px rgba(96, 58, 26, 0.35),
+    0 18px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- phones and portrait screens: sheets from the bottom, the scene above ----------
+   Wherever the camera frames the scene above a bottom sheet (director.js takes its portrait eye
+   on any screen taller than wide, aspect < 1; a square is not one) and on phones, every page is
+   a sheet: the caption, a free page and a page docked on its surface, whose surface the camera
+   framed small, above the sheet. The query is panel.js's SHEET_QUERY, exactly, so the scene
+   hides a surface's title only where the page really covers it. */
+@media (max-width: 640px), (aspect-ratio < 1/1) {
+  .has-world .outlet[data-panel='caption'] {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: min(58dvh, 470px);
+    padding: 18px 16px calc(18px + env(safe-area-inset-bottom));
+    border-radius: var(--r-3) var(--r-3) 0 0;
+  }
+
+  /* Open, the page scrolls to its end clear of the compass in the corner. */
+  .has-world .outlet[data-panel='caption'][data-sheet='open'] {
+    max-height: 72dvh;
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+
+  .has-world .outlet[data-panel='caption'] .chapter-card .lead {
+    font-size: 1rem;
+  }
+
+  /* Long theory sections scroll freely in a sheet instead of jumping block to block. */
+  .has-world .outlet[data-panel='board'] {
+    scroll-snap-type: y proximity;
+  }
+
+  .has-world .outlet[data-dock] {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    height: 62dvh;
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+    translate: none;
+    border-radius: var(--r-3) var(--r-3) 0 0;
+  }
+
+  .has-world .outlet[data-panel='tablet'] {
+    border-width: 8px 8px 0;
+  }
+
+  /* Clear of the compass in the bottom-right corner. */
+  .has-world .outlet[data-panel] .world-bar {
+    padding-right: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-world .outlet[data-panel] {
+    transition: none;
+  }
+}

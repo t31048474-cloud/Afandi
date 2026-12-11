@@ -1,0 +1,648 @@
+{
+  "id": "kim.gen.periodic",
+  "title": { "ru": "Периодическая система", "uz": "Davriy sistema" },
+  "grade": 8,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Периодический закон",
+        "uz": "Davriy qonun"
+      },
+      {
+        "type": "p",
+        "ru": "К 1860-м годам химики знали более шестидесяти элементов, но общего порядка среди них не видели. В 1869 году русский учёный Дмитрий Иванович Менделеев расположил элементы по возрастанию атомной массы и заметил, что их свойства через определённые промежутки повторяются. Например, литий, натрий и калий — мягкие активные металлы, а фтор и хлор — очень активные неметаллы. Так появились периодический закон и таблица элементов.",
+        "uz": "1860-yillarga kelib kimyogarlar oltmishdan ortiq elementni bilishardi, ammo ular orasida umumiy tartibni koʻrmas edilar. 1869-yilda rus olimi Dmitriy Ivanovich Mendeleyev elementlarni atom massasi ortib borishi tartibida joylashtirdi va ularning xossalari maʼlum oraliqlarda takrorlanishini payqadi. Masalan, litiy, natriy va kaliy — yumshoq faol metallar, ftor va xlor esa juda faol metallmaslar. Shu tariqa davriy qonun va elementlar jadvali paydo boʻldi."
+      },
+      {
+        "type": "p",
+        "ru": "Менделеев не просто упорядочил известное. Он оставил в таблице пустые клетки для ещё не открытых элементов и заранее описал их свойства. Прогноз сбылся: галлий открыли в 1875 году, скандий в 1879 году, германий в 1886 году, и их свойства оказались близки к предсказанным.",
+        "uz": "Mendeleyev maʼlum elementlarni tartibga solish bilan cheklanmadi. U jadvalda hali kashf etilmagan elementlar uchun boʻsh kataklar qoldirdi va ularning xossalarini oldindan tasvirlab berdi. Bashorat toʻgʻri chiqdi: galliy 1875-yilda, skandiy 1879-yilda, germaniy 1886-yilda kashf etildi va ularning xossalari oldindan aytilganiga yaqin boʻlib chiqdi."
+      },
+      {
+        "type": "p",
+        "ru": "Позже выяснилось, что главная величина — не масса, а заряд ядра атома. Поэтому сегодня закон формулируют так: свойства химических элементов и их соединений находятся в периодической зависимости от заряда ядра атома. Это объясняет, почему аргон с массой $39{,}9$ стоит перед калием с массой $39{,}1$: заряд ядра у аргона $+18$, а у калия $+19$.",
+        "uz": "Keyinroq asosiy kattalik massa emas, balki atom yadrosining zaryadi ekani aniqlandi. Shu sababli bugun qonun quyidagicha taʼriflanadi: kimyoviy elementlar va ularning birikmalari xossalari atom yadrosi zaryadiga davriy ravishda bogʻliq. Massasi $39{,}9$ boʻlgan argon nima uchun massasi $39{,}1$ boʻlgan kaliydan oldin turishi shu bilan tushuntiriladi: argon yadrosining zaryadi $+18$, kaliyniki esa $+19$."
+      },
+      {
+        "type": "h2",
+        "ru": "Как устроена таблица",
+        "uz": "Jadval qanday tuzilgan"
+      },
+      {
+        "type": "p",
+        "ru": "Каждая клетка таблицы — один элемент. В ней указаны символ, порядковый номер и относительная атомная масса. Горизонтальные ряды называют периодами, их семь. Вертикальные столбцы называют группами. В короткой форме таблицы, которая используется в этой теме, групп восемь, и каждая делится на главную подгруппу A и побочную подгруппу B. Есть и длинная форма, где групп 18. Элементы одной главной подгруппы похожи друг на друга: в IA находятся щелочные металлы (кроме водорода), в VIIA — галогены, в VIIIA — благородные газы.",
+        "uz": "Jadvalning har bir katagi — bitta element. Unda belgi, tartib raqami va nisbiy atom massa koʻrsatiladi. Gorizontal qatorlar davrlar deb ataladi, ular yettita. Vertikal ustunlar guruhlar deb ataladi. Ushbu mavzuda foydalaniladigan qisqa jadvalda sakkizta guruh bor va har biri A bosh guruhcha hamda B yonaki guruhchaga boʻlinadi. Guruhlar soni 18 ta boʻlgan uzun jadval ham mavjud. Bitta bosh guruhcha elementlari bir-biriga oʻxshaydi: IA da ishqoriy metallar (vodoroddan tashqari), VIIA da galogenlar, VIIIA da nodir gazlar joylashgan."
+      },
+      {
+        "type": "p",
+        "ru": "На рисунке показаны первые 20 элементов. В каждой клетке сверху стоит порядковый номер, в центре символ, внизу число электронов по слоям. Красноватые клетки — металлы, жёлтые — амфотерные металлы (о них ниже), синие — неметаллы, бирюзовые — благородные газы.",
+        "uz": "Rasmda dastlabki 20 ta element koʻrsatilgan. Har bir katakda yuqorida tartib raqami, oʻrtada belgi, pastda qavatlar boʻyicha elektronlar soni yozilgan. Qizgʻish kataklar — metallar, sariq kataklar — amfoter metallar (ular haqida quyida aytiladi), koʻk kataklar — metallmaslar, feruza rangli kataklar — nodir gazlar."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 472 280\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"currentColor\"><text x=\"49\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">I</text><text x=\"105\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">II</text><text x=\"161\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">III</text><text x=\"217\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">IV</text><text x=\"273\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">V</text><text x=\"329\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">VI</text><text x=\"385\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">VII</text><text x=\"441\" y=\"15\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">VIII</text><text x=\"9\" y=\"58\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"9\" y=\"122\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"9\" y=\"186\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"9\" y=\"250\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">4</text><rect x=\"22\" y=\"22\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"27\" y=\"36\" font-size=\"11\">1</text><text x=\"49\" y=\"59\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">H</text><text x=\"49\" y=\"77\" font-size=\"11\" text-anchor=\"middle\">1</text><rect x=\"414\" y=\"22\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--turquoise)\" fill-opacity=\"0.3\" stroke=\"var(--turquoise)\" stroke-width=\"1.5\"/><text x=\"419\" y=\"36\" font-size=\"11\">2</text><text x=\"441\" y=\"59\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">He</text><text x=\"441\" y=\"77\" font-size=\"11\" text-anchor=\"middle\">2</text><rect x=\"22\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--clay)\" fill-opacity=\"0.3\" stroke=\"var(--clay)\" stroke-width=\"1.5\"/><text x=\"27\" y=\"100\" font-size=\"11\">3</text><text x=\"49\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Li</text><text x=\"49\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,1</text><rect x=\"78\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--saffron)\" fill-opacity=\"0.3\" stroke=\"var(--saffron)\" stroke-width=\"1.5\"/><text x=\"83\" y=\"100\" font-size=\"11\">4</text><text x=\"105\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Be</text><text x=\"105\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,2</text><rect x=\"134\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"139\" y=\"100\" font-size=\"11\">5</text><text x=\"161\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">B</text><text x=\"161\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,3</text><rect x=\"190\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"195\" y=\"100\" font-size=\"11\">6</text><text x=\"217\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">C</text><text x=\"217\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,4</text><rect x=\"246\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"251\" y=\"100\" font-size=\"11\">7</text><text x=\"273\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">N</text><text x=\"273\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,5</text><rect x=\"302\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"307\" y=\"100\" font-size=\"11\">8</text><text x=\"329\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">O</text><text x=\"329\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,6</text><rect x=\"358\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"363\" y=\"100\" font-size=\"11\">9</text><text x=\"385\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">F</text><text x=\"385\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,7</text><rect x=\"414\" y=\"86\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--turquoise)\" fill-opacity=\"0.3\" stroke=\"var(--turquoise)\" stroke-width=\"1.5\"/><text x=\"419\" y=\"100\" font-size=\"11\">10</text><text x=\"441\" y=\"123\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Ne</text><text x=\"441\" y=\"141\" font-size=\"11\" text-anchor=\"middle\">2,8</text><rect x=\"22\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--clay)\" fill-opacity=\"0.3\" stroke=\"var(--clay)\" stroke-width=\"1.5\"/><text x=\"27\" y=\"164\" font-size=\"11\">11</text><text x=\"49\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Na</text><text x=\"49\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,1</text><rect x=\"78\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--clay)\" fill-opacity=\"0.3\" stroke=\"var(--clay)\" stroke-width=\"1.5\"/><text x=\"83\" y=\"164\" font-size=\"11\">12</text><text x=\"105\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Mg</text><text x=\"105\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,2</text><rect x=\"134\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--saffron)\" fill-opacity=\"0.3\" stroke=\"var(--saffron)\" stroke-width=\"1.5\"/><text x=\"139\" y=\"164\" font-size=\"11\">13</text><text x=\"161\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Al</text><text x=\"161\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,3</text><rect x=\"190\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"195\" y=\"164\" font-size=\"11\">14</text><text x=\"217\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Si</text><text x=\"217\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,4</text><rect x=\"246\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"251\" y=\"164\" font-size=\"11\">15</text><text x=\"273\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">P</text><text x=\"273\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,5</text><rect x=\"302\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"307\" y=\"164\" font-size=\"11\">16</text><text x=\"329\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">S</text><text x=\"329\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,6</text><rect x=\"358\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"1.5\"/><text x=\"363\" y=\"164\" font-size=\"11\">17</text><text x=\"385\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Cl</text><text x=\"385\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,7</text><rect x=\"414\" y=\"150\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--turquoise)\" fill-opacity=\"0.3\" stroke=\"var(--turquoise)\" stroke-width=\"1.5\"/><text x=\"419\" y=\"164\" font-size=\"11\">18</text><text x=\"441\" y=\"187\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Ar</text><text x=\"441\" y=\"205\" font-size=\"11\" text-anchor=\"middle\">2,8,8</text><rect x=\"22\" y=\"214\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--clay)\" fill-opacity=\"0.3\" stroke=\"var(--clay)\" stroke-width=\"1.5\"/><text x=\"27\" y=\"228\" font-size=\"11\">19</text><text x=\"49\" y=\"251\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">K</text><text x=\"49\" y=\"269\" font-size=\"11\" text-anchor=\"middle\">2,8,8,1</text><rect x=\"78\" y=\"214\" width=\"54\" height=\"62\" rx=\"4\" fill=\"var(--clay)\" fill-opacity=\"0.3\" stroke=\"var(--clay)\" stroke-width=\"1.5\"/><text x=\"83\" y=\"228\" font-size=\"11\">20</text><text x=\"105\" y=\"251\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Ca</text><text x=\"105\" y=\"269\" font-size=\"11\" text-anchor=\"middle\">2,8,8,2</text></g></svg>",
+        "alt": { "ru": "Первые 20 элементов в таблице из восьми групп и четырёх периодов. Электроны по слоям: H 1; He 2; Li 2,1; Be 2,2; B 2,3; C 2,4; N 2,5; O 2,6; F 2,7; Ne 2,8; Na 2,8,1; Mg 2,8,2; Al 2,8,3; Si 2,8,4; P 2,8,5; S 2,8,6; Cl 2,8,7; Ar 2,8,8; K 2,8,8,1; Ca 2,8,8,2.", "uz": "Sakkizta guruh va toʻrtta davrdan iborat jadvalda dastlabki 20 ta element. Qavatlar boʻyicha elektronlar: H 1; He 2; Li 2,1; Be 2,2; B 2,3; C 2,4; N 2,5; O 2,6; F 2,7; Ne 2,8; Na 2,8,1; Mg 2,8,2; Al 2,8,3; Si 2,8,4; P 2,8,5; S 2,8,6; Cl 2,8,7; Ar 2,8,8; K 2,8,8,1; Ca 2,8,8,2." }
+      },
+      {
+        "type": "h2",
+        "ru": "Протоны, нейтроны, электроны",
+        "uz": "Protonlar, neytronlar, elektronlar"
+      },
+      {
+        "type": "p",
+        "ru": "Атом состоит из крошечного ядра и электронов вокруг него. В ядре есть протоны с зарядом $+1$ и нейтроны без заряда, масса каждого примерно равна $1$. Электрон имеет заряд $-1$ и очень маленькую массу. Порядковый номер $Z$ равен числу протонов и заряду ядра. Атом в целом нейтрален, поэтому электронов в нём столько же, сколько протонов. Сумму протонов и нейтронов называют массовым числом $A$, отсюда число нейтронов $N$:",
+        "uz": "Atom juda kichik yadrodan va uning atrofidagi elektronlardan iborat. Yadroda zaryadi $+1$ boʻlgan protonlar va zaryadsiz neytronlar bor, ularning har birining massasi taxminan $1$ ga teng. Elektronning zaryadi $-1$, massasi esa juda kichik. Tartib raqami $Z$ protonlar soniga va yadro zaryadiga teng. Atom umuman neytral, shuning uchun unda elektronlar soni protonlar soniga teng. Protonlar va neytronlar yigʻindisi massa soni $A$ deb ataladi, bundan neytronlar soni $N$ kelib chiqadi:"
+      },
+      {
+        "type": "math",
+        "latex": "N = A - Z"
+      },
+      {
+        "type": "example",
+        "ru": "Запись ${}^{23}_{11}\\mathrm{Na}$ означает атом натрия с $A = 23$ и $Z = 11$. Протонов $11$, электронов $11$, нейтронов $N = 23 - 11 = 12$.",
+        "uz": "${}^{23}_{11}\\mathrm{Na}$ yozuvi $A = 23$ va $Z = 11$ boʻlgan natriy atomini bildiradi. Protonlar $11$ ta, elektronlar $11$ ta, neytronlar $N = 23 - 11 = 12$ ta."
+      },
+      {
+        "type": "p",
+        "ru": "Ион — это атом, который отдал или принял электроны. Число протонов при этом не меняется. Положительный ион образуется при отдаче электронов: в $\\mathrm{Mg^{2+}}$ ($Z = 12$) их $12 - 2 = 10$. Отрицательный ион образуется при приёме электронов: в $\\mathrm{Cl^{-}}$ ($Z = 17$) их $17 + 1 = 18$.",
+        "uz": "Ion — bu elektron bergan yoki qabul qilgan atom. Bunda protonlar soni oʻzgarmaydi. Musbat ion elektron berganda hosil boʻladi: $\\mathrm{Mg^{2+}}$ da ($Z = 12$) elektronlar $12 - 2 = 10$ ta. Manfiy ion elektron qabul qilganda hosil boʻladi: $\\mathrm{Cl^{-}}$ da ($Z = 17$) elektronlar $17 + 1 = 18$ ta."
+      },
+      {
+        "type": "p",
+        "ru": "Изотопы — атомы одного элемента с одинаковым числом протонов, но разным числом нейтронов. Например, в ядре ${}^{1}\\mathrm{H}$ нейтронов нет, в ${}^{2}\\mathrm{H}$ один, в ${}^{3}\\mathrm{H}$ два. Атомная масса в таблице — это среднее значение с учётом доли каждого изотопа в природе. Для двух изотопов с массовыми числами $A_1$, $A_2$ и долями $x_1$, $x_2$:",
+        "uz": "Izotoplar — protonlar soni bir xil, neytronlar soni esa turlicha boʻlgan bitta element atomlari. Masalan, ${}^{1}\\mathrm{H}$ yadrosida neytron yoʻq, ${}^{2}\\mathrm{H}$ da bitta, ${}^{3}\\mathrm{H}$ da ikkita. Jadvaldagi atom massa har bir izotopning tabiatdagi ulushini hisobga olgan oʻrtacha qiymatdir. Massa sonlari $A_1$, $A_2$ va ulushlari $x_1$, $x_2$ boʻlgan ikki izotop uchun:"
+      },
+      {
+        "type": "math",
+        "latex": "A_r = x_1 A_1 + x_2 A_2"
+      },
+      {
+        "type": "example",
+        "ru": "В природном хлоре примерно 75% атомов ${}^{35}\\mathrm{Cl}$ и 25% атомов ${}^{37}\\mathrm{Cl}$. Значит, $x_1 = 0{,}75$ и $x_2 = 0{,}25$. Считаем: $A_r = 0{,}75 \\cdot 35 + 0{,}25 \\cdot 37 = 26{,}25 + 9{,}25 = 35{,}5$.",
+        "uz": "Tabiiy xlorda taxminan 75% ${}^{35}\\mathrm{Cl}$ atomlari va 25% ${}^{37}\\mathrm{Cl}$ atomlari bor. Demak, $x_1 = 0{,}75$ va $x_2 = 0{,}25$. Hisoblaymiz: $A_r = 0{,}75 \\cdot 35 + 0{,}25 \\cdot 37 = 26{,}25 + 9{,}25 = 35{,}5$."
+      },
+      {
+        "type": "h2",
+        "ru": "Электронные слои",
+        "uz": "Elektron qavatlar"
+      },
+      {
+        "type": "p",
+        "ru": "Электроны расположены вокруг ядра слоями. Номер периода равен числу слоёв у атома. На слое с номером $n$ помещается не больше $2n^2$ электронов: на первом $2$, на втором $8$, на третьем $18$. У первых 20 элементов заполнение идёт просто: сначала $2$ электрона на первый слой, потом $8$ на второй, потом $8$ на третий, а остаток на четвёртый.",
+        "uz": "Elektronlar yadro atrofida qavatlar boʻylab joylashgan. Davr raqami atomdagi qavatlar soniga teng. $n$ raqamli qavatga koʻpi bilan $2n^2$ ta elektron sigʻadi: birinchisiga $2$ ta, ikkinchisiga $8$ ta, uchinchisiga $18$ ta. Dastlabki 20 ta elementda qavatlar sodda toʻladi: avval birinchi qavatga $2$ ta elektron, soʻng ikkinchisiga $8$ ta, keyin uchinchisiga $8$ ta, qolgani esa toʻrtinchisiga joylashadi."
+      },
+      {
+        "type": "example",
+        "ru": "Кальций, $Z = 20$. Распределяем $20$ электронов: $2$, затем $8$, затем $8$, остаётся $2$. Получаем $2, 8, 8, 2$. Слоёв четыре, значит, это IV период. На внешнем слое $2$ электрона, значит, это группа IIA.",
+        "uz": "Kalsiy, $Z = 20$. $20$ ta elektronni taqsimlaymiz: $2$, soʻng $8$, keyin $8$, $2$ ta qoladi. Natijada $2, 8, 8, 2$ hosil boʻladi. Qavatlar toʻrtta, demak, bu IV davr. Tashqi qavatda $2$ ta elektron bor, demak, bu IIA guruh."
+      },
+      {
+        "type": "note",
+        "ru": "Типичная ошибка: написать для калия $2, 8, 9$. Третий слой вмещает $18$ электронов, но 19-й электрон идёт на четвёртый слой, и у калия получается $2, 8, 8, 1$. Третий слой дополняется позже, начиная со скандия.",
+        "uz": "Koʻp uchraydigan xato: kaliy uchun $2, 8, 9$ deb yozish. Uchinchi qavatga $18$ ta elektron sigʻadi, lekin 19-elektron toʻrtinchi qavatga oʻtadi va kaliyda $2, 8, 8, 1$ hosil boʻladi. Uchinchi qavat keyinroq, skandiydan boshlab toʻldiriladi."
+      },
+      {
+        "type": "p",
+        "ru": "У элементов главных подгрупп число электронов на внешнем слое равно номеру группы. Исключение — гелий: он в VIII группе, но у него всего $2$ электрона. Именно внешние электроны участвуют в реакциях, поэтому элементы одной главной подгруппы похожи. На рисунке у лития, натрия и калия разное число слоёв, но на внешнем слое по одному электрону.",
+        "uz": "Bosh guruhcha elementlarida tashqi qavatdagi elektronlar soni guruh raqamiga teng. Geliy bundan mustasno: u VIII guruhda, ammo unda atigi $2$ ta elektron bor. Reaksiyalarda aynan tashqi elektronlar qatnashadi, shuning uchun bitta bosh guruhcha elementlari oʻxshash boʻladi. Rasmda litiy, natriy va kaliyning qavatlari soni har xil, lekin tashqi qavatida bittadan elektron bor."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 480 166\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"66\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"80.0\" cy=\"48.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"80.0\" cy=\"84.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"80\" cy=\"66\" r=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"80.0\" cy=\"36.0\" r=\"4\" fill=\"var(--clay)\"/><circle cx=\"80\" cy=\"66\" r=\"11\" fill=\"var(--saffron)\" fill-opacity=\"0.3\" stroke=\"var(--saffron)\" stroke-width=\"1.5\"/><text x=\"80\" y=\"70\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">+3</text><text x=\"80\" y=\"141\" fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">Li</text><text x=\"80\" y=\"158\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">2, 1</text><circle cx=\"240\" cy=\"66\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"240.0\" cy=\"48.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"240.0\" cy=\"84.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"66\" r=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"240.0\" cy=\"36.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"261.2\" cy=\"44.8\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"270.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"261.2\" cy=\"87.2\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"240.0\" cy=\"96.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"218.8\" cy=\"87.2\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"210.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"218.8\" cy=\"44.8\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"66\" r=\"42\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"240.0\" cy=\"24.0\" r=\"4\" fill=\"var(--clay)\"/><circle cx=\"240\" cy=\"66\" r=\"11\" fill=\"var(--saffron)\" fill-opacity=\"0.3\" stroke=\"var(--saffron)\" stroke-width=\"1.5\"/><text x=\"240\" y=\"70\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">+11</text><text x=\"240\" y=\"141\" fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">Na</text><text x=\"240\" y=\"158\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">2, 8, 1</text><circle cx=\"400\" cy=\"66\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"400.0\" cy=\"48.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"400.0\" cy=\"84.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"400\" cy=\"66\" r=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"400.0\" cy=\"36.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"421.2\" cy=\"44.8\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"430.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"421.2\" cy=\"87.2\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"400.0\" cy=\"96.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"378.8\" cy=\"87.2\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"370.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"378.8\" cy=\"44.8\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"400\" cy=\"66\" r=\"42\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"400.0\" cy=\"24.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"429.7\" cy=\"36.3\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"442.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"429.7\" cy=\"95.7\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"400.0\" cy=\"108.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"370.3\" cy=\"95.7\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"358.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"370.3\" cy=\"36.3\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"400\" cy=\"66\" r=\"54\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/><circle cx=\"400.0\" cy=\"12.0\" r=\"4\" fill=\"var(--clay)\"/><circle cx=\"400\" cy=\"66\" r=\"11\" fill=\"var(--saffron)\" fill-opacity=\"0.3\" stroke=\"var(--saffron)\" stroke-width=\"1.5\"/><text x=\"400\" y=\"70\" fill=\"currentColor\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">+19</text><text x=\"400\" y=\"141\" fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">K</text><text x=\"400\" y=\"158\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">2, 8, 8, 1</text></svg>",
+        "alt": { "ru": "Строение атомов лития, натрия и калия: ядра с зарядами +3, +11 и +19, два, три и четыре электронных слоя. На внешнем слое каждого атома один электрон, он выделен цветом.", "uz": "Litiy, natriy va kaliy atomlarining tuzilishi: zaryadi +3, +11 va +19 boʻlgan yadrolar, ikkita, uchta va toʻrtta elektron qavat. Har bir atomning tashqi qavatida bitta elektron bor, u rang bilan ajratilgan." }
+      },
+      {
+        "type": "h2",
+        "ru": "Как меняются свойства",
+        "uz": "Xossalar qanday oʻzgaradi"
+      },
+      {
+        "type": "p",
+        "ru": "Металлические свойства — это способность атома отдавать внешние электроны, неметаллические — способность принимать их. Обе способности зависят от заряда ядра и от расстояния между ядром и внешним слоем.",
+        "uz": "Metallik xossalar — atomning tashqi elektronlarini berish qobiliyati, metallmaslik xossalar esa ularni qabul qilish qobiliyati. Bu ikkala qobiliyat yadro zaryadiga va yadro bilan tashqi qavat orasidagi masofaga bogʻliq."
+      },
+      {
+        "type": "p",
+        "ru": "В периоде слева направо заряд ядра растёт, а число слоёв не меняется. Ядро сильнее притягивает электроны, радиус атома уменьшается, а внешних электронов становится больше. Поэтому металлические свойства ослабевают, а неметаллические усиливаются. Третий период начинается активными металлами натрием и магнием. Алюминий амфотерен: его оксид реагирует и с кислотами, и со щелочами. Затем идут неметаллы от кремния до самого активного в периоде хлора, а заканчивается период благородным газом аргоном.",
+        "uz": "Davrda chapdan oʻngga yadro zaryadi ortadi, qavatlar soni esa oʻzgarmaydi. Yadro elektronlarni kuchliroq tortadi, atom radiusi kichrayadi, tashqi elektronlar esa koʻpayadi. Shu sababli metallik xossalar susayadi, metallmaslik xossalar esa kuchayadi. Uchinchi davr faol metallar natriy va magniy bilan boshlanadi. Alyuminiy amfoter: uning oksidi kislotalar bilan ham, ishqorlar bilan ham reaksiyaga kirishadi. Soʻng kremniydan davrdagi eng faol xlorgacha metallmaslar keladi, davr esa nodir gaz argon bilan tugaydi."
+      },
+      {
+        "type": "p",
+        "ru": "В главной подгруппе сверху вниз растёт число слоёв, поэтому радиус атома увеличивается. Внешние электроны оказываются дальше от ядра и отрываются легче. Значит, металлические свойства усиливаются, а неметаллические ослабевают. Так, калий активнее натрия, а хлор активнее брома. Самый активный неметалл — фтор: если не считать благородные газы, он стоит в правом верхнем углу таблицы.",
+        "uz": "Bosh guruhchada yuqoridan pastga qavatlar soni ortadi, shuning uchun atom radiusi kattalashadi. Tashqi elektronlar yadrodan uzoqroq boʻladi va osonroq ajraladi. Demak, metallik xossalar kuchayadi, metallmaslik xossalar esa susayadi. Masalan, kaliy natriydan faolroq, xlor esa bromdan faolroq. Eng faol metallmas — ftor: nodir gazlarni hisobga olmasak, u jadvalning oʻng yuqori burchagida turadi."
+      },
+      {
+        "type": "h2",
+        "ru": "Валентность",
+        "uz": "Valentlik"
+      },
+      {
+        "type": "p",
+        "ru": "Валентность показывает, сколько химических связей образует атом. Высшая валентность элемента главной подгруппы обычно равна номеру группы. Это видно по высшим оксидам элементов третьего периода: $\\mathrm{Na_2O}$ (I), $\\mathrm{MgO}$ (II), $\\mathrm{Al_2O_3}$ (III), $\\mathrm{SiO_2}$ (IV), $\\mathrm{P_2O_5}$ (V), $\\mathrm{SO_3}$ (VI), $\\mathrm{Cl_2O_7}$ (VII).",
+        "uz": "Valentlik atom nechta kimyoviy bogʻ hosil qilishini koʻrsatadi. Bosh guruhcha elementining eng yuqori valentligi odatda guruh raqamiga teng. Buni uchinchi davr elementlarining yuqori oksidlarida koʻrish mumkin: $\\mathrm{Na_2O}$ (I), $\\mathrm{MgO}$ (II), $\\mathrm{Al_2O_3}$ (III), $\\mathrm{SiO_2}$ (IV), $\\mathrm{P_2O_5}$ (V), $\\mathrm{SO_3}$ (VI), $\\mathrm{Cl_2O_7}$ (VII)."
+      },
+      {
+        "type": "p",
+        "ru": "Неметаллы групп IV–VII образуют соединения с водородом. В них валентность неметалла равна разности $8$ и номера группы: $\\mathrm{CH_4}$ (IV), $\\mathrm{NH_3}$ (III), $\\mathrm{H_2O}$ (II), $\\mathrm{HF}$ (I).",
+        "uz": "IV–VII guruh metallmaslari vodorod bilan birikmalar hosil qiladi. Ularda metallmasning valentligi $8$ bilan guruh raqamining ayirmasiga teng: $\\mathrm{CH_4}$ (IV), $\\mathrm{NH_3}$ (III), $\\mathrm{H_2O}$ (II), $\\mathrm{HF}$ (I)."
+      },
+      {
+        "type": "example",
+        "ru": "Фосфор находится в группе VA. Его высшая валентность V, поэтому высший оксид $\\mathrm{P_2O_5}$. С водородом валентность равна $8 - 5 = 3$, поэтому формула $\\mathrm{PH_3}$.",
+        "uz": "Fosfor VA guruhda joylashgan. Uning eng yuqori valentligi V, shuning uchun yuqori oksidi $\\mathrm{P_2O_5}$. Vodorod bilan valentligi $8 - 5 = 3$ ga teng, shuning uchun formulasi $\\mathrm{PH_3}$."
+      },
+      {
+        "type": "note",
+        "ru": "Есть исключения. Фтор всегда одновалентен, а кислород обычно двухвалентен, хотя они стоят в группах VII и VI.",
+        "uz": "Istisnolar bor. Ftor doim bir valentli, kislorod esa odatda ikki valentli, garchi ular VII va VI guruhlarda tursa ham."
+      }
+    ],
+    "check": [
+      {
+        "id": "kim.gen.periodic.check.1",
+        "type": "choice",
+        "q": { "ru": "Какая величина определяет место элемента в современной таблице?", "uz": "Zamonaviy jadvalda elementning oʻrnini qaysi kattalik belgilaydi?" },
+        "options": [
+          { "ru": "Число нейтронов в ядре", "uz": "Yadrodagi neytronlar soni" },
+          { "ru": "Атомная масса", "uz": "Atom massasi" },
+          { "ru": "Заряд ядра атома", "uz": "Atom yadrosining zaryadi" },
+          { "ru": "Валентность", "uz": "Valentlik" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Вспомните, почему аргон стоит перед калием, хотя его масса больше.", "uz": "Argonning massasi katta boʻlsa ham, nima uchun u kaliydan oldin turishini eslang." },
+        "explain": { "ru": "Современный периодический закон связывает свойства элементов с зарядом ядра. Поэтому аргон с зарядом $+18$ стоит перед калием с зарядом $+19$, хотя масса аргона больше.", "uz": "Zamonaviy davriy qonun elementlarning xossalarini yadro zaryadi bilan bogʻlaydi. Shuning uchun zaryadi $+18$ boʻlgan argon, massasi katta boʻlsa ham, zaryadi $+19$ boʻlgan kaliydan oldin turadi." }
+      },
+      {
+        "id": "kim.gen.periodic.check.2",
+        "type": "choice",
+        "q": { "ru": "Сколько нейтронов в атоме ${}^{39}_{19}\\mathrm{K}$?", "uz": "${}^{39}_{19}\\mathrm{K}$ atomida nechta neytron bor?" },
+        "options": ["19", "39", "58", "20"],
+        "answer": 3,
+        "hint": { "ru": "Воспользуйтесь формулой $N = A - Z$.", "uz": "$N = A - Z$ formulasidan foydalaning." },
+        "explain": { "ru": "Верхнее число $A = 39$, нижнее число $Z = 19$. Поэтому $N = 39 - 19 = 20$.", "uz": "Yuqoridagi son $A = 39$, pastdagi son $Z = 19$. Shuning uchun $N = 39 - 19 = 20$." }
+      },
+      {
+        "id": "kim.gen.periodic.check.3",
+        "type": "choice",
+        "q": { "ru": "Как меняются металлические свойства в главной подгруппе сверху вниз?", "uz": "Bosh guruhchada yuqoridan pastga metallik xossalar qanday oʻzgaradi?" },
+        "options": [
+          { "ru": "Усиливаются", "uz": "Kuchayadi" },
+          { "ru": "Ослабевают", "uz": "Susayadi" },
+          { "ru": "Не меняются", "uz": "Oʻzgarmaydi" },
+          { "ru": "Сначала ослабевают, затем усиливаются", "uz": "Avval susayadi, keyin kuchayadi" }
+        ],
+        "answer": 0,
+        "hint": { "ru": "Подумайте, что происходит с радиусом атома и внешними электронами.", "uz": "Atom radiusi va tashqi elektronlar bilan nima sodir boʻlishini oʻylang." },
+        "explain": { "ru": "Сверху вниз растёт число слоёв, внешние электроны оказываются дальше от ядра и отрываются легче. Поэтому металлические свойства усиливаются.", "uz": "Yuqoridan pastga qavatlar soni ortadi, tashqi elektronlar yadrodan uzoqroq boʻladi va osonroq ajraladi. Shuning uchun metallik xossalar kuchayadi." }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "kim.gen.periodic.hw.1",
+      "type": "numeric",
+      "q": { "ru": "Сколько нейтронов в атоме железа ${}^{56}_{26}\\mathrm{Fe}$?", "uz": "${}^{56}_{26}\\mathrm{Fe}$ temir atomida nechta neytron bor?" },
+      "answer": 30,
+      "hint": { "ru": "Из массового числа вычтите порядковый номер.", "uz": "Massa sonidan tartib raqamini ayiring." },
+      "explain": { "ru": "$A = 56$, $Z = 26$, поэтому $N = A - Z = 56 - 26 = 30$.", "uz": "$A = 56$, $Z = 26$, shuning uchun $N = A - Z = 56 - 26 = 30$." }
+    },
+    {
+      "id": "kim.gen.periodic.hw.2",
+      "type": "numeric",
+      "q": { "ru": "Порядковый номер алюминия равен $13$. Сколько электронов в ионе $\\mathrm{Al^{3+}}$?", "uz": "Alyuminiyning tartib raqami $13$ ga teng. $\\mathrm{Al^{3+}}$ ionida nechta elektron bor?" },
+      "answer": 10,
+      "hint": { "ru": "Заряд $3+$ означает, что атом отдал три электрона.", "uz": "$3+$ zaryad atom uchta elektron berganini bildiradi." },
+      "explain": { "ru": "В нейтральном атоме алюминия $13$ электронов. Ион $\\mathrm{Al^{3+}}$ отдал три из них: $13 - 3 = 10$.", "uz": "Neytral alyuminiy atomida $13$ ta elektron bor. $\\mathrm{Al^{3+}}$ ioni ulardan uchtasini bergan: $13 - 3 = 10$." }
+    },
+    {
+      "id": "kim.gen.periodic.hw.3",
+      "type": "choice",
+      "q": { "ru": "Элемент находится в III периоде, в группе VIA. Какова формула его высшего оксида?", "uz": "Element III davrda, VIA guruhda joylashgan. Uning yuqori oksidi formulasi qanday?" },
+      "options": ["$\\mathrm{SO_2}$", "$\\mathrm{H_2S}$", "$\\mathrm{SO_3}$", "$\\mathrm{P_2O_5}$"],
+      "answer": 2,
+      "hint": { "ru": "Найдите элемент по периоду и группе. Высшая валентность равна номеру группы.", "uz": "Davr va guruh boʻyicha elementni toping. Eng yuqori valentlik guruh raqamiga teng." },
+      "explain": { "ru": "В III периоде и группе VIA стоит сера. Её высшая валентность VI. Кислород двухвалентен, поэтому на один атом серы приходится три атома кислорода: $\\mathrm{SO_3}$. В $\\mathrm{SO_2}$ валентность серы только IV, $\\mathrm{H_2S}$ не оксид, а $\\mathrm{P_2O_5}$ — оксид другого элемента.", "uz": "III davr va VIA guruhda oltingugurt turadi. Uning eng yuqori valentligi VI. Kislorod ikki valentli, shuning uchun bitta oltingugurt atomiga uchta kislorod atomi toʻgʻri keladi: $\\mathrm{SO_3}$. $\\mathrm{SO_2}$ da oltingugurtning valentligi atigi IV, $\\mathrm{H_2S}$ oksid emas, $\\mathrm{P_2O_5}$ esa boshqa elementning oksidi." }
+    },
+    {
+      "id": "kim.gen.periodic.hw.4",
+      "type": "multi",
+      "q": { "ru": "Какие утверждения верны для элементов одного периода? Выберите все верные.", "uz": "Bitta davr elementlari uchun qaysi fikrlar toʻgʻri? Barcha toʻgʻri javoblarni tanlang." },
+      "options": [
+        { "ru": "Слева направо усиливаются металлические свойства", "uz": "Chapdan oʻngga metallik xossalar kuchayadi" },
+        { "ru": "У атомов одинаковое число электронных слоёв", "uz": "Atomlarda elektron qavatlar soni bir xil" },
+        { "ru": "Слева направо растёт заряд ядра", "uz": "Chapdan oʻngga yadro zaryadi ortadi" },
+        { "ru": "У атомов одинаковое число внешних электронов", "uz": "Atomlarda tashqi elektronlar soni bir xil" },
+        { "ru": "Слева направо усиливаются неметаллические свойства", "uz": "Chapdan oʻngga metallmaslik xossalar kuchayadi" }
+      ],
+      "answer": [1, 2, 4],
+      "hint": { "ru": "Сравните натрий и хлор: оба в III периоде.", "uz": "Natriy va xlorni solishtiring: ikkalasi ham III davrda." },
+      "explain": { "ru": "Номер периода равен числу слоёв, поэтому слоёв у всех поровну. Слева направо заряд ядра растёт, металлические свойства ослабевают, а неметаллические усиливаются. Число внешних электронов одинаково не в периоде, а в главной подгруппе.", "uz": "Davr raqami qavatlar soniga teng, shuning uchun barchasida qavatlar soni bir xil. Chapdan oʻngga yadro zaryadi ortadi, metallik xossalar susayadi, metallmaslik xossalar esa kuchayadi. Tashqi elektronlar soni davrda emas, bosh guruhchada bir xil boʻladi." }
+    },
+    {
+      "id": "kim.gen.periodic.hw.5",
+      "type": "short",
+      "q": { "ru": "Атом элемента имеет электронное строение $2, 8, 7$. Напишите символ или название этого элемента.", "uz": "Element atomining elektron tuzilishi $2, 8, 7$. Shu elementning belgisini yoki nomini yozing." },
+      "accept": ["Cl", "хлор", "xlor"],
+      "hint": { "ru": "Сложите все электроны: так вы найдёте порядковый номер.", "uz": "Barcha elektronlarni qoʻshing: shunda tartib raqamini topasiz." },
+      "explain": { "ru": "Всего электронов $2 + 8 + 7 = 17$, значит, $Z = 17$. Это хлор Cl. Три слоя показывают III период, семь внешних электронов показывают группу VIIA.", "uz": "Jami elektronlar $2 + 8 + 7 = 17$ ta, demak, $Z = 17$. Bu xlor Cl. Uchta qavat III davrni, tashqi yettita elektron VIIA guruhni koʻrsatadi." }
+    },
+    {
+      "id": "kim.gen.periodic.hw.6",
+      "type": "order",
+      "q": { "ru": "Расположите элементы в порядке усиления металлических свойств: от самого слабого металла к самому сильному.", "uz": "Elementlarni metallik xossalari kuchayib borishi tartibida joylashtiring: eng kuchsiz metalldan eng kuchlisiga." },
+      "items": ["Mg", "K", "Al", "Na"],
+      "answer": [2, 0, 3, 1],
+      "hint": { "ru": "В периоде металлические свойства сильнее слева, в главной подгруппе сильнее внизу.", "uz": "Davrda metallik xossalar chapda kuchliroq, bosh guruhchada esa pastda kuchliroq." },
+      "explain": { "ru": "В III периоде слева направо идут Na, Mg, Al, поэтому Al слабее Mg, а Mg слабее Na. Калий стоит в той же подгруппе IA, что и натрий, но ниже, поэтому K сильнее Na. Порядок: Al, Mg, Na, K.", "uz": "III davrda chapdan oʻngga Na, Mg, Al keladi, shuning uchun Al Mg dan, Mg esa Na dan kuchsizroq. Kaliy natriy bilan bitta IA guruhchada, lekin undan pastda turadi, shuning uchun K Na dan kuchliroq. Tartib: Al, Mg, Na, K." }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "kim.gen.periodic.ol-m.1",
+        "type": "numeric",
+        "q": { "ru": "В природном боре примерно 20% атомов ${}^{10}\\mathrm{B}$ и 80% атомов ${}^{11}\\mathrm{B}$. Считая массу изотопа равной его массовому числу, найдите среднюю относительную атомную массу бора.", "uz": "Tabiiy borda taxminan 20% ${}^{10}\\mathrm{B}$ atomlari va 80% ${}^{11}\\mathrm{B}$ atomlari bor. Izotop massasini uning massa soniga teng deb hisoblab, borning oʻrtacha nisbiy atom massasini toping." },
+        "answer": 10.8,
+        "hint": { "ru": "Переведите проценты в доли и умножьте каждую долю на массовое число.", "uz": "Foizlarni ulushga aylantiring va har bir ulushni massa soniga koʻpaytiring." },
+        "explain": { "ru": "Шаг 1. Переводим проценты в доли: $x_1 = 0{,}2$, $x_2 = 0{,}8$. Шаг 2. Подставляем в формулу: $A_r = 0{,}2 \\cdot 10 + 0{,}8 \\cdot 11$. Шаг 3. Считаем: $2 + 8{,}8 = 10{,}8$. Проверка: результат лежит между $10$ и $11$ и ближе к $11$, потому что тяжёлого изотопа больше. Ответ: $10{,}8$.", "uz": "1-qadam. Foizlarni ulushga aylantiramiz: $x_1 = 0{,}2$, $x_2 = 0{,}8$. 2-qadam. Formulaga qoʻyamiz: $A_r = 0{,}2 \\cdot 10 + 0{,}8 \\cdot 11$. 3-qadam. Hisoblaymiz: $2 + 8{,}8 = 10{,}8$. Tekshirish: natija $10$ va $11$ orasida va $11$ ga yaqinroq, chunki ogʻir izotop koʻproq. Javob: $10{,}8$." }
+      },
+      {
+        "id": "kim.gen.periodic.ol-m.2",
+        "type": "numeric",
+        "q": { "ru": "Ион $\\mathrm{X^{2+}}$ содержит $18$ электронов, а массовое число атома X равно $40$. Сколько нейтронов в ядре этого атома?", "uz": "$\\mathrm{X^{2+}}$ ionida $18$ ta elektron bor, X atomining massa soni esa $40$ ga teng. Bu atom yadrosida nechta neytron bor?" },
+        "answer": 20,
+        "hint": { "ru": "Ион отдал два электрона. Найдите, сколько электронов было в нейтральном атоме.", "uz": "Ion ikkita elektron bergan. Neytral atomda nechta elektron boʻlganini toping." },
+        "explain": { "ru": "Шаг 1. Заряд $2+$ означает, что атом отдал два электрона. Шаг 2. Значит, в нейтральном атоме было $18 + 2 = 20$ электронов. Шаг 3. В нейтральном атоме протонов столько же, сколько электронов, поэтому $Z = 20$. Шаг 4. Число нейтронов: $N = 40 - 20 = 20$. Ответ: $20$ нейтронов. Это изотоп ${}^{40}\\mathrm{Ca}$.", "uz": "1-qadam. $2+$ zaryad atom ikkita elektron berganini bildiradi. 2-qadam. Demak, neytral atomda $18 + 2 = 20$ ta elektron boʻlgan. 3-qadam. Neytral atomda protonlar soni elektronlar soniga teng, shuning uchun $Z = 20$. 4-qadam. Neytronlar soni: $N = 40 - 20 = 20$. Javob: $20$ ta neytron. Bu ${}^{40}\\mathrm{Ca}$ izotopi." }
+      },
+      {
+        "id": "kim.gen.periodic.ol-m.3",
+        "type": "choice",
+        "q": { "ru": "У атома элемента три электронных слоя, а на внешнем слое $5$ электронов. Какова формула высшего оксида этого элемента?", "uz": "Element atomida uchta elektron qavat bor, tashqi qavatida esa $5$ ta elektron joylashgan. Bu elementning yuqori oksidi formulasi qanday?" },
+        "options": ["$\\mathrm{N_2O_5}$", "$\\mathrm{SO_3}$", "$\\mathrm{P_2O_3}$", "$\\mathrm{P_2O_5}$"],
+        "answer": 3,
+        "hint": { "ru": "Число слоёв даёт период, число внешних электронов даёт группу.", "uz": "Qavatlar soni davrni, tashqi elektronlar soni guruhni koʻrsatadi." },
+        "explain": { "ru": "Шаг 1. Три слоя означают III период. Шаг 2. Пять внешних электронов означают группу VA. Шаг 3. В III периоде и группе VA стоит фосфор, его электронное строение $2, 8, 5$. Шаг 4. Высшая валентность равна номеру группы, то есть V. Шаг 5. Кислород двухвалентен, поэтому формула $\\mathrm{P_2O_5}$: $2 \\cdot 5 = 5 \\cdot 2$. В $\\mathrm{P_2O_3}$ валентность фосфора только III, азот стоит в другом периоде, а сера в другой группе. Ответ: $\\mathrm{P_2O_5}$.", "uz": "1-qadam. Uchta qavat III davrni bildiradi. 2-qadam. Beshta tashqi elektron VA guruhni bildiradi. 3-qadam. III davr va VA guruhda fosfor turadi, uning elektron tuzilishi $2, 8, 5$. 4-qadam. Eng yuqori valentlik guruh raqamiga teng, yaʼni V. 5-qadam. Kislorod ikki valentli, shuning uchun formula $\\mathrm{P_2O_5}$: $2 \\cdot 5 = 5 \\cdot 2$. $\\mathrm{P_2O_3}$ da fosforning valentligi atigi III, azot boshqa davrda, oltingugurt esa boshqa guruhda turadi. Javob: $\\mathrm{P_2O_5}$." }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "kim.gen.periodic.ol-t.1",
+        "type": "numeric",
+        "q": { "ru": "Будем считать, что природный неон состоит только из изотопов ${}^{20}\\mathrm{Ne}$ и ${}^{22}\\mathrm{Ne}$, а масса изотопа равна его массовому числу. Средняя относительная атомная масса неона равна $20{,}2$. Какой процент атомов составляет изотоп ${}^{20}\\mathrm{Ne}$?", "uz": "Tabiiy neon faqat ${}^{20}\\mathrm{Ne}$ va ${}^{22}\\mathrm{Ne}$ izotoplaridan iborat, izotop massasi esa uning massa soniga teng deb hisoblaymiz. Neonning oʻrtacha nisbiy atom massasi $20{,}2$ ga teng. ${}^{20}\\mathrm{Ne}$ izotopi atomlarning necha foizini tashkil qiladi?" },
+        "answer": 90,
+        "unit": { "ru": "%", "uz": "%" },
+        "hint": { "ru": "Обозначьте долю лёгкого изотопа буквой $x$. Тогда доля тяжёлого равна $1 - x$.", "uz": "Yengil izotop ulushini $x$ harfi bilan belgilang. U holda ogʻir izotop ulushi $1 - x$ ga teng." },
+        "explain": { "ru": "Шаг 1. Пусть доля ${}^{20}\\mathrm{Ne}$ равна $x$, тогда доля ${}^{22}\\mathrm{Ne}$ равна $1 - x$. Шаг 2. Составляем уравнение: $20x + 22(1 - x) = 20{,}2$. Шаг 3. Раскрываем скобки: $22 - 2x = 20{,}2$. Шаг 4. Находим $2x = 1{,}8$, откуда $x = 0{,}9$, то есть 90%. Проверка: $0{,}9 \\cdot 20 + 0{,}1 \\cdot 22 = 18 + 2{,}2 = 20{,}2$. Ответ: 90%.", "uz": "1-qadam. ${}^{20}\\mathrm{Ne}$ ulushi $x$ boʻlsin, u holda ${}^{22}\\mathrm{Ne}$ ulushi $1 - x$ ga teng. 2-qadam. Tenglama tuzamiz: $20x + 22(1 - x) = 20{,}2$. 3-qadam. Qavsni ochamiz: $22 - 2x = 20{,}2$. 4-qadam. $2x = 1{,}8$ ni topamiz, bundan $x = 0{,}9$, yaʼni 90%. Tekshirish: $0{,}9 \\cdot 20 + 0{,}1 \\cdot 22 = 18 + 2{,}2 = 20{,}2$. Javob: 90%." }
+      },
+      {
+        "id": "kim.gen.periodic.ol-t.2",
+        "type": "numeric",
+        "q": { "ru": "В атоме всего $40$ частиц: протонов, нейтронов и электронов. Нейтронов на $1$ больше, чем протонов. Найдите массовое число этого атома.", "uz": "Atomda jami $40$ ta zarra bor: protonlar, neytronlar va elektronlar. Neytronlar protonlardan $1$ ta koʻp. Shu atomning massa sonini toping." },
+        "answer": 27,
+        "hint": { "ru": "В нейтральном атоме протонов и электронов поровну. Обозначьте их число буквой $Z$.", "uz": "Neytral atomda protonlar va elektronlar soni teng. Ularning sonini $Z$ harfi bilan belgilang." },
+        "explain": { "ru": "Шаг 1. Пусть протонов $Z$. Тогда электронов тоже $Z$, а нейтронов $Z + 1$. Шаг 2. Составляем уравнение: $Z + Z + (Z + 1) = 40$. Шаг 3. Получаем $3Z + 1 = 40$, откуда $3Z = 39$ и $Z = 13$. Шаг 4. Нейтронов $13 + 1 = 14$. Шаг 5. Массовое число равно $A = 13 + 14 = 27$. Проверка: $13 + 14 + 13 = 40$. Ответ: $27$. Это атом алюминия ${}^{27}\\mathrm{Al}$.", "uz": "1-qadam. Protonlar soni $Z$ boʻlsin. U holda elektronlar ham $Z$ ta, neytronlar esa $Z + 1$ ta. 2-qadam. Tenglama tuzamiz: $Z + Z + (Z + 1) = 40$. 3-qadam. $3Z + 1 = 40$ hosil boʻladi, bundan $3Z = 39$ va $Z = 13$. 4-qadam. Neytronlar soni $13 + 1 = 14$. 5-qadam. Massa soni $A = 13 + 14 = 27$. Tekshirish: $13 + 14 + 13 = 40$. Javob: $27$. Bu ${}^{27}\\mathrm{Al}$ alyuminiy atomi." }
+      },
+      {
+        "id": "kim.gen.periodic.ol-t.3",
+        "type": "multi",
+        "q": { "ru": "Какие ионы имеют такое же электронное строение, как атом аргона ($2, 8, 8$)? Порядковые номера: Na $11$, Cl $17$, O $8$, Ca $20$, K $19$. Выберите все верные.", "uz": "Qaysi ionlarning elektron tuzilishi argon atomining tuzilishi ($2, 8, 8$) bilan bir xil? Tartib raqamlari: Na $11$, Cl $17$, O $8$, Ca $20$, K $19$. Barcha toʻgʻri javoblarni tanlang." },
+        "options": ["$\\mathrm{Na^{+}}$", "$\\mathrm{Cl^{-}}$", "$\\mathrm{O^{2-}}$", "$\\mathrm{Ca^{2+}}$", "$\\mathrm{K^{+}}$"],
+        "answer": [1, 3, 4],
+        "hint": { "ru": "Посчитайте электроны в каждом ионе и сравните с числом $18$.", "uz": "Har bir iondagi elektronlarni sanang va $18$ soni bilan solishtiring." },
+        "explain": { "ru": "Шаг 1. В атоме аргона $2 + 8 + 8 = 18$ электронов. Шаг 2. Считаем электроны в ионах: $\\mathrm{Na^{+}}$: $11 - 1 = 10$; $\\mathrm{Cl^{-}}$: $17 + 1 = 18$; $\\mathrm{O^{2-}}$: $8 + 2 = 10$; $\\mathrm{Ca^{2+}}$: $20 - 2 = 18$; $\\mathrm{K^{+}}$: $19 - 1 = 18$. Шаг 3. Подходят ионы с $18$ электронами. У $\\mathrm{Na^{+}}$ и $\\mathrm{O^{2-}}$ строение $2, 8$, как у неона. Ответ: $\\mathrm{Cl^{-}}$, $\\mathrm{Ca^{2+}}$, $\\mathrm{K^{+}}$.", "uz": "1-qadam. Argon atomida $2 + 8 + 8 = 18$ ta elektron bor. 2-qadam. Ionlardagi elektronlarni sanaymiz: $\\mathrm{Na^{+}}$: $11 - 1 = 10$; $\\mathrm{Cl^{-}}$: $17 + 1 = 18$; $\\mathrm{O^{2-}}$: $8 + 2 = 10$; $\\mathrm{Ca^{2+}}$: $20 - 2 = 18$; $\\mathrm{K^{+}}$: $19 - 1 = 18$. 3-qadam. $18$ ta elektronli ionlar mos keladi. $\\mathrm{Na^{+}}$ va $\\mathrm{O^{2-}}$ ning tuzilishi $2, 8$, xuddi neondagi kabi. Javob: $\\mathrm{Cl^{-}}$, $\\mathrm{Ca^{2+}}$, $\\mathrm{K^{+}}$." }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "kim.gen.periodic.ol-v.1",
+        "type": "numeric",
+        "q": { "ru": "Природный магний состоит из трёх изотопов: примерно 79% ${}^{24}\\mathrm{Mg}$, 10% ${}^{25}\\mathrm{Mg}$, остальное ${}^{26}\\mathrm{Mg}$. Считая массу изотопа равной его массовому числу, найдите среднюю относительную атомную массу магния с точностью до сотых.", "uz": "Tabiiy magniy uchta izotopdan iborat: taxminan 79% ${}^{24}\\mathrm{Mg}$, 10% ${}^{25}\\mathrm{Mg}$, qolgani ${}^{26}\\mathrm{Mg}$. Izotop massasini uning massa soniga teng deb hisoblab, magniyning oʻrtacha nisbiy atom massasini yuzdan bir aniqlikda toping." },
+        "answer": 24.32,
+        "hint": { "ru": "Сначала найдите долю третьего изотопа. Формула для трёх изотопов устроена так же, как для двух.", "uz": "Avval uchinchi izotop ulushini toping. Uchta izotop uchun formula ikkitasi uchun boʻlgani kabi tuzilgan." },
+        "explain": { "ru": "Шаг 1. Доля ${}^{26}\\mathrm{Mg}$ равна $100 - 79 - 10 = 11$ процентам. Шаг 2. Записываем сумму: $A_r = 0{,}79 \\cdot 24 + 0{,}10 \\cdot 25 + 0{,}11 \\cdot 26$. Шаг 3. Считаем слагаемые: $18{,}96$, $2{,}5$ и $2{,}86$. Шаг 4. Складываем: $18{,}96 + 2{,}5 + 2{,}86 = 24{,}32$. Проверка: результат близок к $24$, потому что этого изотопа больше всего. Ответ: $24{,}32$.", "uz": "1-qadam. ${}^{26}\\mathrm{Mg}$ ulushi $100 - 79 - 10 = 11$ foizga teng. 2-qadam. Yigʻindini yozamiz: $A_r = 0{,}79 \\cdot 24 + 0{,}10 \\cdot 25 + 0{,}11 \\cdot 26$. 3-qadam. Qoʻshiluvchilarni hisoblaymiz: $18{,}96$, $2{,}5$ va $2{,}86$. 4-qadam. Qoʻshamiz: $18{,}96 + 2{,}5 + 2{,}86 = 24{,}32$. Tekshirish: natija $24$ ga yaqin, chunki bu izotop eng koʻp. Javob: $24{,}32$." }
+      },
+      {
+        "id": "kim.gen.periodic.ol-v.2",
+        "type": "numeric",
+        "q": { "ru": "Ион $\\mathrm{XO_4^{2-}}$ содержит всего $50$ электронов. Порядковый номер кислорода равен $8$. Сколько электронов на внешнем слое атома X?", "uz": "$\\mathrm{XO_4^{2-}}$ ionida jami $50$ ta elektron bor. Kislorodning tartib raqami $8$ ga teng. X atomining tashqi qavatida nechta elektron bor?" },
+        "answer": 6,
+        "hint": { "ru": "Сложите электроны всех атомов и учтите заряд иона. Так вы найдёте $Z$ элемента X.", "uz": "Barcha atomlarning elektronlarini qoʻshing va ion zaryadini hisobga oling. Shunda X elementining $Z$ sonini topasiz." },
+        "explain": { "ru": "Шаг 1. Четыре атома кислорода дают $4 \\cdot 8 = 32$ электрона. Шаг 2. Заряд $2-$ означает ещё $2$ принятых электрона. Шаг 3. Составляем уравнение: $Z + 32 + 2 = 50$, откуда $Z = 16$. Шаг 4. Распределяем $16$ электронов по слоям: $2, 8, 6$. Шаг 5. На внешнем слое $6$ электронов. Это сера, а частица — сульфат-ион $\\mathrm{SO_4^{2-}}$. Ответ: $6$.", "uz": "1-qadam. Toʻrtta kislorod atomi $4 \\cdot 8 = 32$ ta elektron beradi. 2-qadam. $2-$ zaryad yana $2$ ta qabul qilingan elektronni bildiradi. 3-qadam. Tenglama tuzamiz: $Z + 32 + 2 = 50$, bundan $Z = 16$. 4-qadam. $16$ ta elektronni qavatlarga taqsimlaymiz: $2, 8, 6$. 5-qadam. Tashqi qavatda $6$ ta elektron bor. Bu oltingugurt, zarra esa sulfat-ion $\\mathrm{SO_4^{2-}}$. Javob: $6$." }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "kim.gen.periodic.ol-r.1",
+        "type": "numeric",
+        "q": { "ru": "В природном хлоре 75% атомов ${}^{35}\\mathrm{Cl}$ и 25% атомов ${}^{37}\\mathrm{Cl}$. Считая, что атомы соединяются в молекулы $\\mathrm{Cl_2}$ случайно, а масса изотопа равна его массовому числу, найдите, какой процент молекул имеет массу $72$.", "uz": "Tabiiy xlorda 75% ${}^{35}\\mathrm{Cl}$ atomlari va 25% ${}^{37}\\mathrm{Cl}$ atomlari bor. Atomlar $\\mathrm{Cl_2}$ molekulalariga tasodifiy birikadi, izotop massasi esa uning massa soniga teng deb hisoblab, molekulalarning necha foizi $72$ massaga ega ekanini toping." },
+        "answer": 37.5,
+        "unit": { "ru": "%", "uz": "%" },
+        "hint": { "ru": "Масса $72$ получается только как $35 + 37$. Лёгкий атом может оказаться и первым, и вторым.", "uz": "$72$ massa faqat $35 + 37$ dan hosil boʻladi. Yengil atom birinchi ham, ikkinchi ham boʻlishi mumkin." },
+        "explain": { "ru": "Шаг 1. Масса $72$ получается только из одного атома ${}^{35}\\mathrm{Cl}$ и одного атома ${}^{37}\\mathrm{Cl}$. Шаг 2. Выбираем атомы по очереди. Первый ${}^{35}\\mathrm{Cl}$, второй ${}^{37}\\mathrm{Cl}$: доля $0{,}75 \\cdot 0{,}25 = 0{,}1875$. Шаг 3. Первый ${}^{37}\\mathrm{Cl}$, второй ${}^{35}\\mathrm{Cl}$: снова $0{,}1875$. Шаг 4. Складываем: $0{,}1875 + 0{,}1875 = 0{,}375$, то есть 37,5%. Проверка: доля молекул массой $70$ равна $0{,}75^2 = 0{,}5625$, массой $74$ равна $0{,}25^2 = 0{,}0625$, а всего получается $0{,}5625 + 0{,}375 + 0{,}0625 = 1$. Средняя масса молекулы $70 \\cdot 0{,}5625 + 72 \\cdot 0{,}375 + 74 \\cdot 0{,}0625 = 71$, это как раз $2 \\cdot 35{,}5$. Ответ: 37,5%.", "uz": "1-qadam. $72$ massa faqat bitta ${}^{35}\\mathrm{Cl}$ va bitta ${}^{37}\\mathrm{Cl}$ atomidan hosil boʻladi. 2-qadam. Atomlarni navbat bilan tanlaymiz. Birinchisi ${}^{35}\\mathrm{Cl}$, ikkinchisi ${}^{37}\\mathrm{Cl}$: ulush $0{,}75 \\cdot 0{,}25 = 0{,}1875$. 3-qadam. Birinchisi ${}^{37}\\mathrm{Cl}$, ikkinchisi ${}^{35}\\mathrm{Cl}$: yana $0{,}1875$. 4-qadam. Qoʻshamiz: $0{,}1875 + 0{,}1875 = 0{,}375$, yaʼni 37,5%. Tekshirish: massasi $70$ boʻlgan molekulalar ulushi $0{,}75^2 = 0{,}5625$, massasi $74$ boʻlganlari $0{,}25^2 = 0{,}0625$, jami esa $0{,}5625 + 0{,}375 + 0{,}0625 = 1$. Molekulaning oʻrtacha massasi $70 \\cdot 0{,}5625 + 72 \\cdot 0{,}375 + 74 \\cdot 0{,}0625 = 71$, bu aynan $2 \\cdot 35{,}5$. Javob: 37,5%." }
+      },
+      {
+        "id": "kim.gen.periodic.ol-r.2",
+        "type": "numeric",
+        "q": { "ru": "Атом элемента X имеет электронное строение $2, 8, 18, 3$. У X два изотопа, их массовые числа отличаются на $2$. Лёгкого изотопа 60%, средняя относительная атомная масса равна $69{,}8$. Считая массу изотопа равной его массовому числу, найдите число нейтронов в лёгком изотопе.", "uz": "X element atomining elektron tuzilishi $2, 8, 18, 3$. X ning ikkita izotopi bor, ularning massa sonlari $2$ ga farq qiladi. Yengil izotop 60%, oʻrtacha nisbiy atom massa $69{,}8$ ga teng. Izotop massasini uning massa soniga teng deb hisoblab, yengil izotopdagi neytronlar sonini toping." },
+        "answer": 38,
+        "hint": { "ru": "Сначала найдите $Z$ по числу электронов. Затем обозначьте массовое число лёгкого изотопа буквой $A$.", "uz": "Avval elektronlar soni boʻyicha $Z$ ni toping. Soʻng yengil izotopning massa sonini $A$ harfi bilan belgilang." },
+        "explain": { "ru": "Шаг 1. В атоме $2 + 8 + 18 + 3 = 31$ электрон, значит, $Z = 31$. Шаг 2. Пусть массовое число лёгкого изотопа равно $A$, тогда у тяжёлого $A + 2$, а его доля равна $0{,}4$. Шаг 3. Составляем уравнение: $0{,}6A + 0{,}4(A + 2) = 69{,}8$. Шаг 4. Раскрываем скобки: $A + 0{,}8 = 69{,}8$, откуда $A = 69$. Шаг 5. Число нейтронов: $N = 69 - 31 = 38$. Проверка: $0{,}6 \\cdot 69 + 0{,}4 \\cdot 71 = 41{,}4 + 28{,}4 = 69{,}8$. Ответ: $38$. Это галлий, один из элементов, которые предсказал Менделеев.", "uz": "1-qadam. Atomda $2 + 8 + 18 + 3 = 31$ ta elektron bor, demak, $Z = 31$. 2-qadam. Yengil izotopning massa soni $A$ boʻlsin, u holda ogʻir izotopniki $A + 2$, uning ulushi esa $0{,}4$. 3-qadam. Tenglama tuzamiz: $0{,}6A + 0{,}4(A + 2) = 69{,}8$. 4-qadam. Qavsni ochamiz: $A + 0{,}8 = 69{,}8$, bundan $A = 69$. 5-qadam. Neytronlar soni: $N = 69 - 31 = 38$. Tekshirish: $0{,}6 \\cdot 69 + 0{,}4 \\cdot 71 = 41{,}4 + 28{,}4 = 69{,}8$. Javob: $38$. Bu galliy, Mendeleyev oldindan aytgan elementlardan biri." }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "kim.gen.periodic.run.1",
+      "type": "choice",
+      "q": { "ru": "Сколько протонов в атоме ${}^{23}_{11}\\mathrm{Na}$?", "uz": "${}^{23}_{11}\\mathrm{Na}$ atomida nechta proton bor?" },
+      "options": ["12", "23", "11", "34"],
+      "answer": 2,
+      "hint": { "ru": "Нижнее число — порядковый номер.", "uz": "Pastki son — tartib raqami." },
+      "explain": { "ru": "Нижнее число $Z = 11$, значит, протонов $11$.", "uz": "Pastki son $Z = 11$, demak, protonlar $11$ ta." }
+    },
+    {
+      "id": "kim.gen.periodic.run.2",
+      "type": "choice",
+      "q": { "ru": "Сколько нейтронов в атоме ${}^{19}_{9}\\mathrm{F}$?", "uz": "${}^{19}_{9}\\mathrm{F}$ atomida nechta neytron bor?" },
+      "options": ["9", "10", "19", "28"],
+      "answer": 1,
+      "hint": { "ru": "$N = A - Z$.", "uz": "$N = A - Z$." },
+      "explain": { "ru": "$N = 19 - 9 = 10$.", "uz": "$N = 19 - 9 = 10$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.3",
+      "type": "choice",
+      "q": { "ru": "Сколько электронов в атоме кальция ($Z = 20$)?", "uz": "Kalsiy atomida ($Z = 20$) nechta elektron bor?" },
+      "options": ["20", "18", "22", "40"],
+      "answer": 0,
+      "hint": { "ru": "Атом нейтрален.", "uz": "Atom neytral." },
+      "explain": { "ru": "В нейтральном атоме электронов столько же, сколько протонов: $20$.", "uz": "Neytral atomda elektronlar soni protonlar soniga teng: $20$ ta." }
+    },
+    {
+      "id": "kim.gen.periodic.run.4",
+      "type": "choice",
+      "q": { "ru": "Сколько электронов в ионе $\\mathrm{Na^{+}}$ ($Z = 11$)?", "uz": "$\\mathrm{Na^{+}}$ ionida ($Z = 11$) nechta elektron bor?" },
+      "options": ["11", "12", "9", "10"],
+      "answer": 3,
+      "hint": { "ru": "Положительный ион отдал электрон.", "uz": "Musbat ion elektron bergan." },
+      "explain": { "ru": "Атом отдал один электрон: $11 - 1 = 10$.", "uz": "Atom bitta elektron bergan: $11 - 1 = 10$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.5",
+      "type": "choice",
+      "q": { "ru": "Сколько электронов в ионе $\\mathrm{S^{2-}}$ ($Z = 16$)?", "uz": "$\\mathrm{S^{2-}}$ ionida ($Z = 16$) nechta elektron bor?" },
+      "options": ["14", "16", "18", "20"],
+      "answer": 2,
+      "hint": { "ru": "Отрицательный ион принял электроны.", "uz": "Manfiy ion elektron qabul qilgan." },
+      "explain": { "ru": "Атом принял два электрона: $16 + 2 = 18$.", "uz": "Atom ikkita elektron qabul qilgan: $16 + 2 = 18$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.6",
+      "type": "choice",
+      "q": { "ru": "Сколько нейтронов в атоме ${}^{14}_{6}\\mathrm{C}$?", "uz": "${}^{14}_{6}\\mathrm{C}$ atomida nechta neytron bor?" },
+      "options": ["6", "14", "20", "8"],
+      "answer": 3,
+      "hint": { "ru": "$N = A - Z$.", "uz": "$N = A - Z$." },
+      "explain": { "ru": "$N = 14 - 6 = 8$.", "uz": "$N = 14 - 6 = 8$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.7",
+      "type": "choice",
+      "q": { "ru": "Сколько периодов в таблице элементов?", "uz": "Elementlar jadvalida nechta davr bor?" },
+      "options": ["7", "8", "10", "18"],
+      "answer": 0,
+      "hint": { "ru": "Периоды — горизонтальные ряды.", "uz": "Davrlar — gorizontal qatorlar." },
+      "explain": { "ru": "В таблице $7$ периодов. Число $8$ — это группы короткой формы, $18$ — группы длинной формы.", "uz": "Jadvalda $7$ ta davr bor. $8$ soni qisqa jadvaldagi, $18$ soni uzun jadvaldagi guruhlar sonidir." }
+    },
+    {
+      "id": "kim.gen.periodic.run.8",
+      "type": "choice",
+      "q": { "ru": "В каком году Менделеев открыл периодический закон?", "uz": "Mendeleyev davriy qonunni qaysi yilda kashf etgan?" },
+      "options": ["1769", "1869", "1896", "1913"],
+      "answer": 1,
+      "hint": { "ru": "Это вторая половина XIX века.", "uz": "Bu XIX asrning ikkinchi yarmi." },
+      "explain": { "ru": "Менделеев опубликовал закон и таблицу в 1869 году.", "uz": "Mendeleyev qonun va jadvalni 1869-yilda eʼlon qilgan." }
+    },
+    {
+      "id": "kim.gen.periodic.run.9",
+      "type": "choice",
+      "q": { "ru": "Какой заряд у нейтрона?", "uz": "Neytronning zaryadi qanday?" },
+      "options": ["+1", "-1", "0", "+2"],
+      "answer": 2,
+      "hint": { "ru": "Название подсказывает ответ.", "uz": "Nomining oʻzi javobni aytib turibdi." },
+      "explain": { "ru": "Нейтрон нейтрален, его заряд равен $0$.", "uz": "Neytron neytral, uning zaryadi $0$ ga teng." }
+    },
+    {
+      "id": "kim.gen.periodic.run.10",
+      "type": "choice",
+      "q": { "ru": "Какой элемент заранее предсказал Менделеев?", "uz": "Mendeleyev qaysi elementni oldindan aytgan?" },
+      "options": [
+        { "ru": "Кислород", "uz": "Kislorod" },
+        { "ru": "Галлий", "uz": "Galliy" },
+        { "ru": "Железо", "uz": "Temir" },
+        { "ru": "Водород", "uz": "Vodorod" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Этот элемент открыли в 1875 году.", "uz": "Bu element 1875-yilda kashf etilgan." },
+      "explain": { "ru": "Галлий открыли в 1875 году, Менделеев заранее описал его свойства. Остальные элементы к 1869 году уже были известны.", "uz": "Galliy 1875-yilda kashf etilgan, Mendeleyev uning xossalarini oldindan tasvirlab bergan. Qolgan elementlar 1869-yilga kelib allaqachon maʼlum edi." }
+    },
+    {
+      "id": "kim.gen.periodic.run.11",
+      "type": "choice",
+      "q": { "ru": "Какой из этих элементов — галоген?", "uz": "Bu elementlardan qaysi biri galogen?" },
+      "options": ["Na", "Ar", "Cl", "Ca"],
+      "answer": 2,
+      "hint": { "ru": "Галогены находятся в группе VIIA.", "uz": "Galogenlar VIIA guruhda joylashgan." },
+      "explain": { "ru": "Хлор стоит в группе VIIA, это галоген.", "uz": "Xlor VIIA guruhda turadi, u galogen." }
+    },
+    {
+      "id": "kim.gen.periodic.run.12",
+      "type": "choice",
+      "q": { "ru": "Какой из этих элементов — щелочной металл?", "uz": "Bu elementlardan qaysi biri ishqoriy metall?" },
+      "options": ["K", "Mg", "Al", "Si"],
+      "answer": 0,
+      "hint": { "ru": "Щелочные металлы находятся в группе IA.", "uz": "Ishqoriy metallar IA guruhda joylashgan." },
+      "explain": { "ru": "Калий стоит в группе IA, это щелочной металл.", "uz": "Kaliy IA guruhda turadi, u ishqoriy metall." }
+    },
+    {
+      "id": "kim.gen.periodic.run.13",
+      "type": "choice",
+      "q": { "ru": "Электронное строение магния ($Z = 12$):", "uz": "Magniyning ($Z = 12$) elektron tuzilishi:" },
+      "options": ["2, 8, 1", "2, 8, 2", "2, 6, 4", "2, 10"],
+      "answer": 1,
+      "hint": { "ru": "На втором слое не больше $8$ электронов.", "uz": "Ikkinchi qavatda koʻpi bilan $8$ ta elektron boʻladi." },
+      "explain": { "ru": "$12 = 2 + 8 + 2$, поэтому $2, 8, 2$.", "uz": "$12 = 2 + 8 + 2$, shuning uchun $2, 8, 2$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.14",
+      "type": "choice",
+      "q": { "ru": "Электронное строение азота ($Z = 7$):", "uz": "Azotning ($Z = 7$) elektron tuzilishi:" },
+      "options": ["2, 5", "2, 7", "2, 8, 5", "5, 2"],
+      "answer": 0,
+      "hint": { "ru": "Всего должно быть $7$ электронов.", "uz": "Jami $7$ ta elektron boʻlishi kerak." },
+      "explain": { "ru": "$7 = 2 + 5$, поэтому $2, 5$.", "uz": "$7 = 2 + 5$, shuning uchun $2, 5$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.15",
+      "type": "choice",
+      "q": { "ru": "Электронное строение калия ($Z = 19$):", "uz": "Kaliyning ($Z = 19$) elektron tuzilishi:" },
+      "options": ["2, 8, 9", "2, 9, 8", "2, 8, 7, 2", "2, 8, 8, 1"],
+      "answer": 3,
+      "hint": { "ru": "Калий начинает новый слой.", "uz": "Kaliy yangi qavatni boshlaydi." },
+      "explain": { "ru": "19-й электрон идёт на четвёртый слой: $2, 8, 8, 1$.", "uz": "19-elektron toʻrtinchi qavatga oʻtadi: $2, 8, 8, 1$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.16",
+      "type": "choice",
+      "q": { "ru": "Сколько внешних электронов у кремния ($Z = 14$)?", "uz": "Kremniyda ($Z = 14$) nechta tashqi elektron bor?" },
+      "options": ["2", "4", "6", "14"],
+      "answer": 1,
+      "hint": { "ru": "Кремний стоит в группе IVA.", "uz": "Kremniy IVA guruhda turadi." },
+      "explain": { "ru": "Строение $2, 8, 4$, поэтому внешних электронов $4$.", "uz": "Tuzilishi $2, 8, 4$, shuning uchun tashqi elektronlar $4$ ta." }
+    },
+    {
+      "id": "kim.gen.periodic.run.17",
+      "type": "choice",
+      "q": { "ru": "Сколько электронных слоёв у фосфора ($Z = 15$)?", "uz": "Fosforda ($Z = 15$) nechta elektron qavat bor?" },
+      "options": ["2", "5", "3", "15"],
+      "answer": 2,
+      "hint": { "ru": "Число слоёв равно номеру периода.", "uz": "Qavatlar soni davr raqamiga teng." },
+      "explain": { "ru": "Строение $2, 8, 5$, это три слоя, III период.", "uz": "Tuzilishi $2, 8, 5$, bu uchta qavat, III davr." }
+    },
+    {
+      "id": "kim.gen.periodic.run.18",
+      "type": "choice",
+      "q": { "ru": "Сколько электронов вмещает второй слой?", "uz": "Ikkinchi qavatga nechta elektron sigʻadi?" },
+      "options": ["2", "18", "32", "8"],
+      "answer": 3,
+      "hint": { "ru": "Формула $2n^2$ при $n = 2$.", "uz": "$n = 2$ da $2n^2$ formulasi." },
+      "explain": { "ru": "$2 \\cdot 2^2 = 8$.", "uz": "$2 \\cdot 2^2 = 8$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.19",
+      "type": "choice",
+      "q": { "ru": "У какого элемента сильнее металлические свойства?", "uz": "Qaysi elementda metallik xossalar kuchliroq?" },
+      "options": ["Mg", "Al", "Na", "Si"],
+      "answer": 2,
+      "hint": { "ru": "В периоде металлические свойства сильнее слева.", "uz": "Davrda metallik xossalar chapda kuchliroq." },
+      "explain": { "ru": "Все четыре в III периоде, а натрий стоит левее всех.", "uz": "Toʻrttalasi ham III davrda, natriy esa hammadan chapda turadi." }
+    },
+    {
+      "id": "kim.gen.periodic.run.20",
+      "type": "choice",
+      "q": { "ru": "Какой неметалл самый активный?", "uz": "Qaysi metallmas eng faol?" },
+      "options": ["F", "Cl", "Br", "I"],
+      "answer": 0,
+      "hint": { "ru": "В группе неметаллические свойства сильнее вверху.", "uz": "Guruhda metallmaslik xossalar yuqorida kuchliroq." },
+      "explain": { "ru": "Фтор стоит в группе VIIA выше всех, поэтому он самый активный.", "uz": "Ftor VIIA guruhda hammadan yuqorida turadi, shuning uchun u eng faol." }
+    },
+    {
+      "id": "kim.gen.periodic.run.21",
+      "type": "choice",
+      "q": { "ru": "Неметаллические свойства в периоде слева направо:", "uz": "Metallmaslik xossalar davrda chapdan oʻngga:" },
+      "options": [
+        { "ru": "Ослабевают", "uz": "Susayadi" },
+        { "ru": "Не меняются", "uz": "Oʻzgarmaydi" },
+        { "ru": "Меняются случайно", "uz": "Tasodifiy oʻzgaradi" },
+        { "ru": "Усиливаются", "uz": "Kuchayadi" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Сравните натрий и хлор.", "uz": "Natriy va xlorni solishtiring." },
+      "explain": { "ru": "Заряд ядра растёт, радиус уменьшается, поэтому атом легче принимает электроны.", "uz": "Yadro zaryadi ortadi, radius kichrayadi, shuning uchun atom elektronlarni osonroq qabul qiladi." }
+    },
+    {
+      "id": "kim.gen.periodic.run.22",
+      "type": "choice",
+      "q": { "ru": "Радиус атома в главной подгруппе сверху вниз:", "uz": "Bosh guruhchada atom radiusi yuqoridan pastga:" },
+      "options": [
+        { "ru": "Уменьшается", "uz": "Kichrayadi" },
+        { "ru": "Увеличивается", "uz": "Kattalashadi" },
+        { "ru": "Не меняется", "uz": "Oʻzgarmaydi" },
+        { "ru": "Меняется случайно", "uz": "Tasodifiy oʻzgaradi" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Подумайте о числе слоёв.", "uz": "Qavatlar soni haqida oʻylang." },
+      "explain": { "ru": "Сверху вниз растёт число слоёв, поэтому радиус увеличивается.", "uz": "Yuqoridan pastga qavatlar soni ortadi, shuning uchun radius kattalashadi." }
+    },
+    {
+      "id": "kim.gen.periodic.run.23",
+      "type": "choice",
+      "q": { "ru": "Высшая валентность серы:", "uz": "Oltingugurtning eng yuqori valentligi:" },
+      "options": ["II", "IV", "VI", "VIII"],
+      "answer": 2,
+      "hint": { "ru": "Сера стоит в группе VIA.", "uz": "Oltingugurt VIA guruhda turadi." },
+      "explain": { "ru": "Высшая валентность равна номеру группы: VI, как в $\\mathrm{SO_3}$.", "uz": "Eng yuqori valentlik guruh raqamiga teng: VI, xuddi $\\mathrm{SO_3}$ dagi kabi." }
+    },
+    {
+      "id": "kim.gen.periodic.run.24",
+      "type": "choice",
+      "q": { "ru": "Формула высшего оксида алюминия:", "uz": "Alyuminiyning yuqori oksidi formulasi:" },
+      "options": ["$\\mathrm{AlO}$", "$\\mathrm{Al_2O_3}$", "$\\mathrm{AlO_3}$", "$\\mathrm{Al_3O_2}$"],
+      "answer": 1,
+      "hint": { "ru": "Алюминий трёхвалентен, кислород двухвалентен.", "uz": "Alyuminiy uch valentli, kislorod ikki valentli." },
+      "explain": { "ru": "Валентности III и II дают $\\mathrm{Al_2O_3}$: $2 \\cdot 3 = 3 \\cdot 2$.", "uz": "III va II valentliklar $\\mathrm{Al_2O_3}$ ni beradi: $2 \\cdot 3 = 3 \\cdot 2$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.25",
+      "type": "choice",
+      "q": { "ru": "Формула соединения азота с водородом:", "uz": "Azotning vodorod bilan birikmasi formulasi:" },
+      "options": ["$\\mathrm{NH}$", "$\\mathrm{NH_2}$", "$\\mathrm{NH_3}$", "$\\mathrm{NH_4}$"],
+      "answer": 2,
+      "hint": { "ru": "Азот стоит в группе VA.", "uz": "Azot VA guruhda turadi." },
+      "explain": { "ru": "Валентность равна $8 - 5 = 3$, поэтому $\\mathrm{NH_3}$.", "uz": "Valentlik $8 - 5 = 3$ ga teng, shuning uchun $\\mathrm{NH_3}$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.26",
+      "type": "choice",
+      "q": { "ru": "Валентность хлора в $\\mathrm{HCl}$:", "uz": "$\\mathrm{HCl}$ da xlorning valentligi:" },
+      "options": ["I", "II", "V", "VII"],
+      "answer": 0,
+      "hint": { "ru": "Водород всегда одновалентен.", "uz": "Vodorod doim bir valentli." },
+      "explain": { "ru": "На один атом водорода один атом хлора, поэтому валентность I.", "uz": "Bitta vodorod atomiga bitta xlor atomi toʻgʻri keladi, shuning uchun valentlik I." }
+    },
+    {
+      "id": "kim.gen.periodic.run.27",
+      "type": "choice",
+      "q": { "ru": "Валентность кислорода в $\\mathrm{H_2O}$:", "uz": "$\\mathrm{H_2O}$ da kislorodning valentligi:" },
+      "options": ["I", "IV", "VI", "II"],
+      "answer": 3,
+      "hint": { "ru": "Кислород соединён с двумя атомами водорода.", "uz": "Kislorod ikkita vodorod atomi bilan bogʻlangan." },
+      "explain": { "ru": "Два одновалентных атома водорода, поэтому валентность кислорода II.", "uz": "Ikkita bir valentli vodorod atomi bor, shuning uchun kislorodning valentligi II." }
+    },
+    {
+      "id": "kim.gen.periodic.run.28",
+      "type": "choice",
+      "q": { "ru": "Изотопы одного элемента различаются:", "uz": "Bitta element izotoplari nimasi bilan farq qiladi?" },
+      "options": [
+        { "ru": "Числом протонов", "uz": "Protonlar soni bilan" },
+        { "ru": "Числом нейтронов", "uz": "Neytronlar soni bilan" },
+        { "ru": "Числом электронов", "uz": "Elektronlar soni bilan" },
+        { "ru": "Зарядом ядра", "uz": "Yadro zaryadi bilan" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Массовые числа у изотопов разные, а $Z$ одинаковый.", "uz": "Izotoplarning massa sonlari har xil, $Z$ esa bir xil." },
+      "explain": { "ru": "Протонов поровну, поэтому элемент один и тот же. Различается число нейтронов.", "uz": "Protonlar soni teng, shuning uchun element bitta. Neytronlar soni farq qiladi." }
+    },
+    {
+      "id": "kim.gen.periodic.run.29",
+      "type": "choice",
+      "q": { "ru": "Сколько нейтронов в ядре ${}^{3}\\mathrm{H}$?", "uz": "${}^{3}\\mathrm{H}$ yadrosida nechta neytron bor?" },
+      "options": ["3", "0", "1", "2"],
+      "answer": 3,
+      "hint": { "ru": "У водорода $Z = 1$.", "uz": "Vodorodda $Z = 1$." },
+      "explain": { "ru": "$N = 3 - 1 = 2$.", "uz": "$N = 3 - 1 = 2$." }
+    },
+    {
+      "id": "kim.gen.periodic.run.30",
+      "type": "choice",
+      "q": { "ru": "Средняя масса при 50% ${}^{79}\\mathrm{Br}$ и 50% ${}^{81}\\mathrm{Br}$:", "uz": "50% ${}^{79}\\mathrm{Br}$ va 50% ${}^{81}\\mathrm{Br}$ boʻlganda oʻrtacha massa:" },
+      "options": ["80", "79", "81", "160"],
+      "answer": 0,
+      "hint": { "ru": "Доли равны, поэтому это обычное среднее.", "uz": "Ulushlar teng, shuning uchun bu oddiy oʻrtacha." },
+      "explain": { "ru": "$0{,}5 \\cdot 79 + 0{,}5 \\cdot 81 = 80$.", "uz": "$0{,}5 \\cdot 79 + 0{,}5 \\cdot 81 = 80$." }
+    }
+  ]
+}

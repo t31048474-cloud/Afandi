@@ -1,0 +1,41 @@
+{
+  "subject": "ozbekiston-tarixi",
+  "topics": [
+    {
+      "id": "uzt.qad.states",
+      "title": {
+        "ru": "Древние государства",
+        "uz": "Qadimgi davlatlar",
+        "en": "Ancient States",
+        "de": "Antike Staaten"
+      },
+      "grade": 6,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "uzt.orta.temur",
+      "title": {
+        "ru": "Государство Амира Темура",
+        "uz": "Amir Temur davlati",
+        "en": "Amir Temur's State",
+        "de": "Der Staat Amir Temurs"
+      },
+      "grade": 7,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "uzt.yangi.mustaqillik",
+      "title": {
+        "ru": "Независимость Узбекистана",
+        "uz": "Oʻzbekiston mustaqilligi",
+        "en": "The Independence of Uzbekistan",
+        "de": "Die Unabhängigkeit Usbekistans"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

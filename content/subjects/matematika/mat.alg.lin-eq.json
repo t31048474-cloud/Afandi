@@ -1,0 +1,638 @@
+{
+  "id": "mat.alg.lin-eq",
+  "title": { "ru": "Линейные уравнения", "uz": "Chiziqli tenglamalar" },
+  "grade": 7,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Что такое уравнение",
+        "uz": "Tenglama nima"
+      },
+      {
+        "type": "p",
+        "ru": "Уравнение — это равенство, в котором есть неизвестное число. Обычно неизвестное обозначают буквой $x$, но подойдёт и любая другая буква. Например, запись $2x + 1 = 9$ — уравнение: по обе стороны от знака равенства стоят выражения, а значение $x$ нам пока не известно. То, что стоит слева от знака «=», называют левой частью уравнения, а то, что справа, — правой частью.",
+        "uz": "Tenglama — bu nomaʻlum son qatnashgan tenglik. Nomaʻlum odatda $x$ harfi bilan belgilanadi, lekin boshqa harfdan ham foydalanish mumkin. Masalan, $2x + 1 = 9$ yozuvi tenglamadir: tenglik belgisining ikki tomonida ifodalar turibdi, $x$ ning qiymati esa hozircha bizga nomaʻlum. «=» belgisidan chapda turgan qism tenglamaning chap qismi, oʻngda turgan qism esa oʻng qismi deb ataladi."
+      },
+      {
+        "type": "p",
+        "ru": "Корень уравнения — это значение неизвестного, при котором равенство становится верным. Проверим число $4$ для уравнения $2x + 1 = 9$: подставляем его вместо $x$ и получаем $2 \\cdot 4 + 1 = 9$, то есть $9 = 9$. Равенство верное, значит, $4$ — корень. Теперь проверим число $3$: получаем $2 \\cdot 3 + 1 = 7$, но $7 \\neq 9$, поэтому $3$ корнем не является. Решить уравнение — значит найти все его корни или доказать, что корней нет.",
+        "uz": "Tenglamaning ildizi — bu nomaʻlumning tenglamani toʻgʻri tenglikka aylantiradigan qiymati. $4$ sonini $2x + 1 = 9$ tenglama uchun tekshirib koʻramiz: uni $x$ oʻrniga qoʻyamiz va $2 \\cdot 4 + 1 = 9$, yaʻni $9 = 9$ ni hosil qilamiz. Tenglik toʻgʻri, demak, $4$ — ildiz. Endi $3$ sonini tekshiramiz: $2 \\cdot 3 + 1 = 7$, lekin $7 \\neq 9$, shuning uchun $3$ ildiz emas. Tenglamani yechish — bu uning barcha ildizlarini topish yoki ildizlari yoʻqligini isbotlash demakdir."
+      },
+      {
+        "type": "p",
+        "ru": "Линейным уравнением с одним неизвестным называют уравнение вида $ax + b = 0$, где $x$ — неизвестное, а $a$ и $b$ — заданные числа. Число $a$ называют коэффициентом при неизвестном, а число $b$ — свободным членом. Например, в уравнении $5x - 10 = 0$ коэффициент $a = 5$, а свободный член $b = -10$. Слово «линейное» означает, что неизвестное входит только в первой степени: в таком уравнении нет $x^2$, нет $x$ в знаменателе дроби и нет $x$ под знаком модуля. Поэтому $x^2 - 4 = 0$ и $\\frac{1}{x} = 2$ линейными уравнениями не являются.",
+        "uz": "Bir nomaʻlumli chiziqli tenglama deb $ax + b = 0$ koʻrinishidagi tenglamaga aytiladi, bu yerda $x$ — nomaʻlum, $a$ va $b$ esa berilgan sonlar. $a$ soni nomaʻlum oldidagi koeffitsiyent, $b$ soni esa ozod had deb ataladi. Masalan, $5x - 10 = 0$ tenglamada koeffitsiyent $a = 5$, ozod had esa $b = -10$. «Chiziqli» soʻzi nomaʻlum faqat birinchi darajada qatnashishini bildiradi: bunday tenglamada $x^2$ yoʻq, kasrning maxrajida $x$ yoʻq va modul belgisi ostida ham $x$ yoʻq. Shu sababli $x^2 - 4 = 0$ va $\\frac{1}{x} = 2$ chiziqli tenglama emas."
+      },
+      {
+        "type": "p",
+        "ru": "Чаще уравнение записано не в таком аккуратном виде, например $3x - 7 = 11$ или $2(x + 1) = x + 5$. Но простыми шагами его можно привести к виду $ax + b = 0$. Об этих шагах и пойдёт речь дальше.",
+        "uz": "Koʻpincha tenglama bunday ixcham koʻrinishda yozilmagan boʻladi, masalan, $3x - 7 = 11$ yoki $2(x + 1) = x + 5$. Ammo oddiy qadamlar yordamida uni $ax + b = 0$ koʻrinishiga keltirish mumkin. Quyida ana shu qadamlar haqida soʻz boradi."
+      },
+      {
+        "type": "h2",
+        "ru": "Равносильные преобразования",
+        "uz": "Teng kuchli almashtirishlar"
+      },
+      {
+        "type": "p",
+        "ru": "Два уравнения называют равносильными, если у них одни и те же корни. Решая уравнение, мы шаг за шагом заменяем его всё более простым, но равносильным уравнением, пока не станет видно, чему равен $x$. Такие шаги называют равносильными преобразованиями. Их смысл прост: уравнение похоже на весы в равновесии. Если с обеими чашами сделать одно и то же, равновесие сохранится.",
+        "uz": "Agar ikkita tenglamaning ildizlari bir xil boʻlsa, ular teng kuchli tenglamalar deb ataladi. Tenglamani yechishda biz uni qadamma-qadam soddaroq, lekin teng kuchli tenglama bilan almashtirib boramiz va oxirida $x$ nimaga tengligi koʻrinib qoladi. Bunday qadamlar teng kuchli almashtirishlar deyiladi. Ularning maʻnosi oddiy: tenglama muvozanatdagi tarozi kabi. Agar ikkala pallada bir xil amal bajarilsa, muvozanat saqlanib qoladi."
+      },
+      {
+        "type": "p",
+        "ru": "Первое правило: к обеим частям уравнения можно прибавить одно и то же число или вычесть его из них. Возьмём уравнение $x - 5 = 2$ и прибавим к обеим частям $5$: слева останется $x$, справа получится $2 + 5$, то есть $x = 7$. Слагаемое $-5$ как будто перешло из левой части в правую и сменило знак. Поэтому правило обычно формулируют так: слагаемое можно перенести из одной части уравнения в другую, изменив его знак на противоположный.",
+        "uz": "Birinchi qoida: tenglamaning ikkala qismiga bir xil sonni qoʻshish yoki ikkala qismidan bir xil sonni ayirish mumkin. $x - 5 = 2$ tenglamani olamiz va ikkala qismiga $5$ ni qoʻshamiz: chapda $x$ qoladi, oʻngda $2 + 5$ hosil boʻladi, yaʻni $x = 7$. $-5$ qoʻshiluvchi goʻyo chap qismdan oʻng qismga oʻtib, ishorasini oʻzgartirgandek boʻldi. Shuning uchun qoida odatda shunday aytiladi: qoʻshiluvchini tenglamaning bir qismidan ikkinchi qismiga qarama-qarshi ishora bilan oʻtkazish mumkin."
+      },
+      {
+        "type": "p",
+        "ru": "Второе правило: обе части уравнения можно умножить или разделить на одно и то же число, не равное нулю. Например, из $4x = 20$ после деления обеих частей на $4$ получаем $x = 5$. Вместе эти два правила дают общую схему решения:",
+        "uz": "Ikkinchi qoida: tenglamaning ikkala qismini noldan farqli bir xil songa koʻpaytirish yoki boʻlish mumkin. Masalan, $4x = 20$ tenglamaning ikkala qismini $4$ ga boʻlib, $x = 5$ ni olamiz. Bu ikki qoida birgalikda yechishning umumiy sxemasini beradi:"
+      },
+      {
+        "type": "math",
+        "latex": "ax + b = c \\;\\Rightarrow\\; ax = c - b \\;\\Rightarrow\\; x = \\frac{c - b}{a} \\quad (a \\neq 0)"
+      },
+      {
+        "type": "p",
+        "ru": "Сначала слагаемое $b$ переносим вправо с противоположным знаком, затем делим обе части на коэффициент $a$.",
+        "uz": "Avval $b$ qoʻshiluvchini qarama-qarshi ishora bilan oʻng qismga oʻtkazamiz, soʻngra ikkala qismni $a$ koeffitsiyentga boʻlamiz."
+      },
+      {
+        "type": "example",
+        "ru": "Решим уравнение $3x - 7 = 11$. Шаг 1. Переносим $-7$ в правую часть с противоположным знаком: $3x = 11 + 7$, то есть $3x = 18$. Шаг 2. Делим обе части на коэффициент $3$: $x = 18 : 3$, то есть $x = 6$. Проверка. Подставляем $x = 6$ в исходное уравнение: $3 \\cdot 6 - 7 = 18 - 7 = 11$. Равенство верное. Ответ: $x = 6$.",
+        "uz": "$3x - 7 = 11$ tenglamani yechamiz. 1-qadam. $-7$ ni qarama-qarshi ishora bilan oʻng qismga oʻtkazamiz: $3x = 11 + 7$, yaʻni $3x = 18$. 2-qadam. Ikkala qismni $3$ koeffitsiyentga boʻlamiz: $x = 18 : 3$, yaʻni $x = 6$. Tekshirish. $x = 6$ ni dastlabki tenglamaga qoʻyamiz: $3 \\cdot 6 - 7 = 18 - 7 = 11$. Tenglik toʻgʻri. Javob: $x = 6$."
+      },
+      {
+        "type": "note",
+        "ru": "Особый случай $a = 0$. Делить на ноль нельзя, поэтому схема выше работает только при $a \\neq 0$, и тогда корень ровно один. Если коэффициент при $x$ оказался равен нулю, уравнение принимает вид $0 \\cdot x = c$, а левая часть равна $0$ при любом $x$. Если $c \\neq 0$, например $0 \\cdot x = 5$, равенство неверно ни при каком $x$, и корней нет. Если $c = 0$, то есть $0 \\cdot x = 0$, равенство верно при любом $x$, и корней бесконечно много.",
+        "uz": "Maxsus hol: $a = 0$. Nolga boʻlish mumkin emas, shuning uchun yuqoridagi sxema faqat $a \\neq 0$ boʻlganda ishlaydi va bunda ildiz aynan bitta boʻladi. Agar $x$ oldidagi koeffitsiyent nolga teng boʻlib qolsa, tenglama $0 \\cdot x = c$ koʻrinishini oladi, chap qism esa har qanday $x$ da $0$ ga teng. Agar $c \\neq 0$ boʻlsa, masalan, $0 \\cdot x = 5$, tenglik hech qanday $x$ da toʻgʻri boʻlmaydi va ildizi yoʻq. Agar $c = 0$ boʻlsa, yaʻni $0 \\cdot x = 0$, tenglik har qanday $x$ da toʻgʻri va ildizlari cheksiz koʻp."
+      },
+      {
+        "type": "p",
+        "ru": "Корень удобно показать на числовой прямой: каждому числу соответствует одна точка. У уравнения $3x - 7 = 11$ корень единственный, поэтому на прямой отмечена одна точка $x = 6$.",
+        "uz": "Ildizni son oʻqida koʻrsatish qulay: har bir songa bitta nuqta mos keladi. $3x - 7 = 11$ tenglamaning ildizi bitta, shuning uchun son oʻqida bitta nuqta $x = 6$ belgilangan."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 480 100\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"12\" y1=\"62\" x2=\"456\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M456 56 L468 62 L456 68 Z\" fill=\"currentColor\"/><g stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"40\" y1=\"56\" x2=\"40\" y2=\"68\"/><line x1=\"88\" y1=\"56\" x2=\"88\" y2=\"68\"/><line x1=\"136\" y1=\"56\" x2=\"136\" y2=\"68\"/><line x1=\"184\" y1=\"56\" x2=\"184\" y2=\"68\"/><line x1=\"232\" y1=\"56\" x2=\"232\" y2=\"68\"/><line x1=\"280\" y1=\"56\" x2=\"280\" y2=\"68\"/><line x1=\"328\" y1=\"56\" x2=\"328\" y2=\"68\"/><line x1=\"376\" y1=\"56\" x2=\"376\" y2=\"68\"/><line x1=\"424\" y1=\"56\" x2=\"424\" y2=\"68\"/></g><g fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\"><text x=\"40\" y=\"90\">0</text><text x=\"88\" y=\"90\">1</text><text x=\"136\" y=\"90\">2</text><text x=\"184\" y=\"90\">3</text><text x=\"232\" y=\"90\">4</text><text x=\"280\" y=\"90\">5</text><text x=\"328\" y=\"90\" font-weight=\"700\">6</text><text x=\"376\" y=\"90\">7</text><text x=\"424\" y=\"90\">8</text><text x=\"462\" y=\"90\" font-style=\"italic\">x</text></g><line x1=\"328\" y1=\"28\" x2=\"328\" y2=\"54\" stroke=\"var(--clay)\" stroke-width=\"2\"/><circle cx=\"328\" cy=\"62\" r=\"8\" fill=\"var(--clay)\"/><text x=\"328\" y=\"20\" fill=\"currentColor\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">x = 6</text></svg>",
+        "alt": {
+          "ru": "Числовая прямая с делениями от 0 до 8. Точка 6 выделена и подписана x = 6: это корень уравнения 3x - 7 = 11.",
+          "uz": "0 dan 8 gacha boʻlinmalari bor son oʻqi. 6 nuqtasi ajratilgan va x = 6 deb yozilgan: bu 3x - 7 = 11 tenglamaning ildizi."
+        }
+      },
+      {
+        "type": "h2",
+        "ru": "Уравнения с дробями и скобками",
+        "uz": "Kasrlar va qavslar qatnashgan tenglamalar"
+      },
+      {
+        "type": "p",
+        "ru": "Если в уравнении есть скобки, сначала их раскрывают. Внимательно следите за знаками: минус перед скобкой меняет знак каждого слагаемого внутри, например $-(x - 3) = -x + 3$ и $-2(x - 2) = -2x + 4$.",
+        "uz": "Agar tenglamada qavslar boʻlsa, avval ular ochiladi. Ishoralarga diqqat qiling: qavs oldidagi minus qavs ichidagi har bir qoʻshiluvchining ishorasini oʻzgartiradi, masalan, $-(x - 3) = -x + 3$ va $-2(x - 2) = -2x + 4$."
+      },
+      {
+        "type": "example",
+        "ru": "Решим уравнение $2(x - 3) = 5 - (x + 2)$. Шаг 1. Раскрываем скобки: $2x - 6 = 5 - x - 2$. Шаг 2. Упрощаем правую часть: $2x - 6 = 3 - x$. Шаг 3. Переносим $-x$ влево, а $-6$ вправо: $2x + x = 3 + 6$, то есть $3x = 9$. Шаг 4. Делим обе части на $3$: $x = 3$. Проверка: слева $2(3 - 3) = 0$, справа $5 - (3 + 2) = 0$. Равенство верное. Ответ: $x = 3$.",
+        "uz": "$2(x - 3) = 5 - (x + 2)$ tenglamani yechamiz. 1-qadam. Qavslarni ochamiz: $2x - 6 = 5 - x - 2$. 2-qadam. Oʻng qismni soddalashtiramiz: $2x - 6 = 3 - x$. 3-qadam. $-x$ ni chapga, $-6$ ni oʻngga oʻtkazamiz: $2x + x = 3 + 6$, yaʻni $3x = 9$. 4-qadam. Ikkala qismni $3$ ga boʻlamiz: $x = 3$. Tekshirish: chapda $2(3 - 3) = 0$, oʻngda $5 - (3 + 2) = 0$. Tenglik toʻgʻri. Javob: $x = 3$."
+      },
+      {
+        "type": "p",
+        "ru": "Если в уравнении есть дроби, от них избавляются: обе части умножают на общий знаменатель всех дробей. Умножать нужно каждое слагаемое, в том числе то, что стоит без дроби. Числитель дроби при этом лучше взять в скобки, иначе легко ошибиться в знаке. Дальше порядок такой: раскрыть скобки, перенести слагаемые с $x$ в одну часть, а числа в другую, привести подобные слагаемые, разделить обе части на коэффициент при $x$ и сделать проверку.",
+        "uz": "Agar tenglamada kasrlar boʻlsa, ulardan qutuladi: ikkala qism barcha kasrlarning umumiy maxrajiga koʻpaytiriladi. Har bir qoʻshiluvchini, jumladan, kasrsiz turganini ham koʻpaytirish kerak. Bunda kasrning suratini qavsga olgan maʻqul, aks holda ishorada xato qilish oson. Keyingi tartib quyidagicha: qavslarni ochish, $x$ qatnashgan qoʻshiluvchilarni bir qismga, sonlarni esa ikkinchi qismga oʻtkazish, oʻxshash hadlarni ixchamlash, ikkala qismni $x$ oldidagi koeffitsiyentga boʻlish va tekshirish."
+      },
+      {
+        "type": "example",
+        "ru": "Решим уравнение $\\frac{x + 1}{2} - \\frac{x - 2}{3} = 2$. Шаг 1. Общий знаменатель чисел $2$ и $3$ равен $6$. Умножаем на $6$ каждое слагаемое: $3(x + 1) - 2(x - 2) = 12$. Шаг 2. Раскрываем скобки, следя за минусом: $3x + 3 - 2x + 4 = 12$. Шаг 3. Приводим подобные слагаемые: $x + 7 = 12$. Шаг 4. Переносим $7$ вправо: $x = 12 - 7$, то есть $x = 5$. Проверка: $\\frac{5 + 1}{2} - \\frac{5 - 2}{3} = 3 - 1 = 2$. Равенство верное. Ответ: $x = 5$.",
+        "uz": "$\\frac{x + 1}{2} - \\frac{x - 2}{3} = 2$ tenglamani yechamiz. 1-qadam. $2$ va $3$ sonlarining umumiy maxraji $6$ ga teng. Har bir qoʻshiluvchini $6$ ga koʻpaytiramiz: $3(x + 1) - 2(x - 2) = 12$. 2-qadam. Minusga eʻtibor berib, qavslarni ochamiz: $3x + 3 - 2x + 4 = 12$. 3-qadam. Oʻxshash hadlarni ixchamlaymiz: $x + 7 = 12$. 4-qadam. $7$ ni oʻng qismga oʻtkazamiz: $x = 12 - 7$, yaʻni $x = 5$. Tekshirish: $\\frac{5 + 1}{2} - \\frac{5 - 2}{3} = 3 - 1 = 2$. Tenglik toʻgʻri. Javob: $x = 5$."
+      },
+      {
+        "type": "note",
+        "ru": "Иногда после всех преобразований неизвестное исчезает. Так, из $2(x + 1) = 2x + 5$ получаем $2x + 2 = 2x + 5$, то есть $0 \\cdot x = 3$, и корней нет. А из $2(x + 1) = 2x + 2$ получаем $0 \\cdot x = 0$, и подходит любое число. Это не ошибка в решении, а тот самый особый случай $a = 0$.",
+        "uz": "Baʻzan barcha almashtirishlardan keyin nomaʻlum yoʻqolib qoladi. Masalan, $2(x + 1) = 2x + 5$ dan $2x + 2 = 2x + 5$ ni, yaʻni $0 \\cdot x = 3$ ni olamiz va ildizi yoʻq. $2(x + 1) = 2x + 2$ dan esa $0 \\cdot x = 0$ ni olamiz va istalgan son mos keladi. Bu yechimdagi xato emas, balki oʻsha $a = 0$ maxsus holidir."
+      },
+      {
+        "type": "p",
+        "ru": "Главная привычка сильного ученика — проверка. Подставляйте найденное число в исходное уравнение, а не в промежуточное: так вы поймаете ошибку, сделанную на любом шаге.",
+        "uz": "Kuchli oʻquvchining asosiy odati — tekshirish. Topilgan sonni oraliq tenglamaga emas, dastlabki tenglamaga qoʻying: shunda istalgan qadamda qilingan xatoni topasiz."
+      }
+    ],
+    "check": [
+      {
+        "id": "mat.alg.lin-eq.check.1",
+        "type": "choice",
+        "q": { "ru": "Что называют корнем уравнения?", "uz": "Tenglamaning ildizi deb nimaga aytiladi?" },
+        "options": [
+          { "ru": "Любое число, записанное в уравнении", "uz": "Tenglamada yozilgan istalgan son" },
+          { "ru": "Значение неизвестного, при котором равенство становится верным", "uz": "Nomaʻlumning tenglamani toʻgʻri tenglikka aylantiradigan qiymati" },
+          { "ru": "Коэффициент при неизвестном", "uz": "Nomaʻlum oldidagi koeffitsiyent" },
+          { "ru": "Число в правой части уравнения", "uz": "Tenglamaning oʻng qismidagi son" }
+        ],
+        "answer": 1,
+        "hint": { "ru": "Вспомните, как мы проверяли числа $4$ и $3$ для уравнения $2x + 1 = 9$.", "uz": "$2x + 1 = 9$ tenglama uchun $4$ va $3$ sonlarini qanday tekshirganimizni eslang." },
+        "explain": { "ru": "Корень — это значение неизвестного, при котором уравнение превращается в верное равенство. Например, $4$ — корень уравнения $2x + 1 = 9$, потому что $2 \\cdot 4 + 1 = 9$. Остальные варианты называют другие числа из записи уравнения.", "uz": "Ildiz — bu nomaʻlumning tenglamani toʻgʻri tenglikka aylantiradigan qiymati. Masalan, $4$ soni $2x + 1 = 9$ tenglamaning ildizi, chunki $2 \\cdot 4 + 1 = 9$. Qolgan variantlar tenglama yozuvidagi boshqa sonlarni bildiradi." }
+      },
+      {
+        "id": "mat.alg.lin-eq.check.2",
+        "type": "choice",
+        "q": { "ru": "Какое уравнение получится из $5x + 3 = 18$ после переноса числа $3$ в правую часть?", "uz": "$5x + 3 = 18$ tenglamada $3$ sonini oʻng qismga oʻtkazgandan keyin qaysi tenglama hosil boʻladi?" },
+        "options": ["$5x = 18 + 3$", "$5x = 3 - 18$", "$5x = 18 - 3$", "$x = 18 - 3$"],
+        "answer": 2,
+        "hint": { "ru": "При переносе слагаемое меняет знак на противоположный.", "uz": "Boshqa qismga oʻtkazilganda qoʻshiluvchi ishorasini qarama-qarshisiga oʻzgartiradi." },
+        "explain": { "ru": "Слагаемое $+3$ при переносе меняет знак и становится $-3$, поэтому получаем $5x = 18 - 3$. Это то же самое, что вычесть $3$ из обеих частей. Коэффициент $5$ при этом остаётся на месте.", "uz": "$+3$ qoʻshiluvchi oʻtkazilganda ishorasini oʻzgartirib, $-3$ ga aylanadi, shuning uchun $5x = 18 - 3$ hosil boʻladi. Bu ikkala qismdan $3$ ni ayirish bilan bir xil. $5$ koeffitsiyent esa oʻz joyida qoladi." }
+      },
+      {
+        "id": "mat.alg.lin-eq.check.3",
+        "type": "choice",
+        "q": { "ru": "Сколько корней имеет уравнение $0 \\cdot x = 0$?", "uz": "$0 \\cdot x = 0$ tenglama nechta ildizga ega?" },
+        "options": [
+          { "ru": "Бесконечно много", "uz": "Cheksiz koʻp" },
+          { "ru": "Ни одного", "uz": "Birorta ham yoʻq" },
+          { "ru": "Ровно один", "uz": "Aynan bitta" },
+          { "ru": "Ровно два", "uz": "Aynan ikkita" }
+        ],
+        "answer": 0,
+        "hint": { "ru": "Подставьте вместо $x$ несколько разных чисел и посмотрите, верно ли равенство.", "uz": "$x$ oʻrniga bir nechta turli son qoʻyib, tenglik toʻgʻri yoki yoʻqligini koʻring." },
+        "explain": { "ru": "Левая часть равна $0$ при любом $x$, и правая часть тоже равна $0$. Равенство верно для любого числа, поэтому корней бесконечно много.", "uz": "Chap qism har qanday $x$ da $0$ ga teng, oʻng qism ham $0$ ga teng. Tenglik istalgan son uchun toʻgʻri, shuning uchun ildizlar cheksiz koʻp." }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "mat.alg.lin-eq.hw.1",
+      "type": "numeric",
+      "q": { "ru": "Решите уравнение $5x - 9 = 26$.", "uz": "$5x - 9 = 26$ tenglamani yeching." },
+      "answer": 7,
+      "hint": { "ru": "Перенесите $-9$ вправо, затем разделите обе части на $5$.", "uz": "$-9$ ni oʻng qismga oʻtkazing, soʻngra ikkala qismni $5$ ga boʻling." },
+      "explain": { "ru": "Переносим $-9$ вправо с противоположным знаком: $5x = 26 + 9$, то есть $5x = 35$. Делим обе части на $5$: $x = 7$. Проверка: $5 \\cdot 7 - 9 = 35 - 9 = 26$.", "uz": "$-9$ ni qarama-qarshi ishora bilan oʻngga oʻtkazamiz: $5x = 26 + 9$, yaʻni $5x = 35$. Ikkala qismni $5$ ga boʻlamiz: $x = 7$. Tekshirish: $5 \\cdot 7 - 9 = 35 - 9 = 26$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.hw.2",
+      "type": "numeric",
+      "q": { "ru": "Решите уравнение $3(x - 2) = 2x + 5$.", "uz": "$3(x - 2) = 2x + 5$ tenglamani yeching." },
+      "answer": 11,
+      "hint": { "ru": "Сначала раскройте скобки, затем соберите слагаемые с $x$ слева, а числа справа.", "uz": "Avval qavsni oching, soʻngra $x$ qatnashgan qoʻshiluvchilarni chapga, sonlarni oʻngga oʻtkazing." },
+      "explain": { "ru": "Раскрываем скобки: $3x - 6 = 2x + 5$. Переносим $2x$ влево, а $-6$ вправо: $3x - 2x = 5 + 6$. Получаем $x = 11$. Проверка: слева $3(11 - 2) = 27$, справа $2 \\cdot 11 + 5 = 27$.", "uz": "Qavsni ochamiz: $3x - 6 = 2x + 5$. $2x$ ni chapga, $-6$ ni oʻngga oʻtkazamiz: $3x - 2x = 5 + 6$. Natijada $x = 11$. Tekshirish: chapda $3(11 - 2) = 27$, oʻngda $2 \\cdot 11 + 5 = 27$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.hw.3",
+      "type": "numeric",
+      "q": { "ru": "Решите уравнение $\\frac{x}{3} + \\frac{x}{4} = 14$.", "uz": "$\\frac{x}{3} + \\frac{x}{4} = 14$ tenglamani yeching." },
+      "answer": 24,
+      "hint": { "ru": "Умножьте каждое слагаемое на $12$, общий знаменатель чисел $3$ и $4$.", "uz": "Har bir qoʻshiluvchini $3$ va $4$ sonlarining umumiy maxraji $12$ ga koʻpaytiring." },
+      "explain": { "ru": "Умножаем каждое слагаемое на $12$: $4x + 3x = 168$. Приводим подобные слагаемые: $7x = 168$. Делим на $7$: $x = 24$. Проверка: $\\frac{24}{3} + \\frac{24}{4} = 8 + 6 = 14$.", "uz": "Har bir qoʻshiluvchini $12$ ga koʻpaytiramiz: $4x + 3x = 168$. Oʻxshash hadlarni ixchamlaymiz: $7x = 168$. $7$ ga boʻlamiz: $x = 24$. Tekshirish: $\\frac{24}{3} + \\frac{24}{4} = 8 + 6 = 14$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.hw.4",
+      "type": "choice",
+      "q": { "ru": "Какое из чисел является корнем уравнения $7 - 2x = x - 8$?", "uz": "Quyidagi sonlardan qaysi biri $7 - 2x = x - 8$ tenglamaning ildizi?" },
+      "options": ["3", "15", "-5", "5"],
+      "answer": 3,
+      "hint": { "ru": "Соберите слагаемые с $x$ в одной части, а числа в другой. Можно также подставить каждое число.", "uz": "$x$ qatnashgan qoʻshiluvchilarni bir qismga, sonlarni ikkinchi qismga yigʻing. Har bir sonni qoʻyib tekshirsa ham boʻladi." },
+      "explain": { "ru": "Переносим $-2x$ вправо, а $-8$ влево: $7 + 8 = x + 2x$, то есть $15 = 3x$, откуда $x = 5$. Проверка: слева $7 - 2 \\cdot 5 = -3$, справа $5 - 8 = -3$.", "uz": "$-2x$ ni oʻngga, $-8$ ni chapga oʻtkazamiz: $7 + 8 = x + 2x$, yaʻni $15 = 3x$, bundan $x = 5$. Tekshirish: chapda $7 - 2 \\cdot 5 = -3$, oʻngda $5 - 8 = -3$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.hw.5",
+      "type": "short",
+      "q": { "ru": "Решите уравнение $2(x + 3) = 2x + 1$. Если корень есть, запишите его. Если корней нет, напишите словами: нет корней.", "uz": "$2(x + 3) = 2x + 1$ tenglamani yeching. Agar ildiz boʻlsa, uni yozing. Agar ildiz boʻlmasa, soʻz bilan yozing: ildizi yoʻq." },
+      "accept": ["нет корней", "корней нет", "не имеет корней", "ildizi yoʻq", "ildizi yo'q", "ildizi yo‘q", "ildizi yoʼq", "ildizlari yoʻq", "ildizlari yo'q"],
+      "hint": { "ru": "Раскройте скобки и соберите слагаемые с $x$ слева. Что произойдёт с $x$?", "uz": "Qavsni oching va $x$ qatnashgan qoʻshiluvchilarni chapga yigʻing. $x$ bilan nima sodir boʻladi?" },
+      "explain": { "ru": "Раскрываем скобки: $2x + 6 = 2x + 1$. Переносим $2x$ влево, а $6$ вправо: $2x - 2x = 1 - 6$, то есть $0 \\cdot x = -5$. Левая часть равна $0$ при любом $x$, а правая равна $-5$. Равенство неверно ни при каком $x$, значит, корней нет.", "uz": "Qavsni ochamiz: $2x + 6 = 2x + 1$. $2x$ ni chapga, $6$ ni oʻngga oʻtkazamiz: $2x - 2x = 1 - 6$, yaʻni $0 \\cdot x = -5$. Chap qism har qanday $x$ da $0$ ga teng, oʻng qism esa $-5$ ga teng. Tenglik hech qanday $x$ da toʻgʻri emas, demak, ildizi yoʻq." }
+    },
+    {
+      "id": "mat.alg.lin-eq.hw.6",
+      "type": "order",
+      "q": { "ru": "Расположите шаги решения уравнения $4(x - 1) = 2x + 6$ в правильном порядке.", "uz": "$4(x - 1) = 2x + 6$ tenglamani yechish qadamlarini toʻgʻri tartibda joylashtiring." },
+      "items": [
+        { "ru": "Разделить обе части на коэффициент при $x$", "uz": "Ikkala qismni $x$ oldidagi koeffitsiyentga boʻlish" },
+        { "ru": "Раскрыть скобки", "uz": "Qavsni ochish" },
+        { "ru": "Подставить корень в уравнение и проверить", "uz": "Ildizni tenglamaga qoʻyib tekshirish" },
+        { "ru": "Перенести слагаемые с $x$ влево, а числа вправо", "uz": "$x$ qatnashgan qoʻshiluvchilarni chapga, sonlarni oʻngga oʻtkazish" },
+        { "ru": "Привести подобные слагаемые", "uz": "Oʻxshash hadlarni ixchamlash" }
+      ],
+      "answer": [1, 3, 4, 0, 2],
+      "hint": { "ru": "Пока скобки не раскрыты, переносить нечего, а проверка всегда идёт последней.", "uz": "Qavs ochilmaguncha oʻtkazadigan narsa yoʻq, tekshirish esa doim oxirida bajariladi." },
+      "explain": { "ru": "Раскрываем скобки: $4x - 4 = 2x + 6$. Переносим слагаемые: $4x - 2x = 6 + 4$. Приводим подобные: $2x = 10$. Делим на $2$: $x = 5$. Проверяем: слева $4(5 - 1) = 16$, справа $2 \\cdot 5 + 6 = 16$.", "uz": "Qavsni ochamiz: $4x - 4 = 2x + 6$. Qoʻshiluvchilarni oʻtkazamiz: $4x - 2x = 6 + 4$. Oʻxshash hadlarni ixchamlaymiz: $2x = 10$. $2$ ga boʻlamiz: $x = 5$. Tekshiramiz: chapda $4(5 - 1) = 16$, oʻngda $2 \\cdot 5 + 6 = 16$." }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "mat.alg.lin-eq.ol-m.1",
+        "type": "numeric",
+        "q": { "ru": "Сумма трёх последовательных нечётных чисел равна $105$. Найдите наименьшее из них.", "uz": "Ketma-ket kelgan uchta toq sonning yigʻindisi $105$ ga teng. Ularning eng kichigini toping." },
+        "answer": 33,
+        "hint": { "ru": "Соседние нечётные числа отличаются на $2$. Обозначьте наименьшее число буквой $n$.", "uz": "Qoʻshni toq sonlar bir-biridan $2$ ga farq qiladi. Eng kichik sonni $n$ harfi bilan belgilang." },
+        "explain": { "ru": "Шаг 1. Пусть наименьшее число равно $n$. Тогда следующие нечётные числа равны $n + 2$ и $n + 4$. Шаг 2. Составляем уравнение: $n + (n + 2) + (n + 4) = 105$. Шаг 3. Приводим подобные слагаемые: $3n + 6 = 105$. Шаг 4. Переносим $6$ вправо: $3n = 99$, откуда $n = 33$. Проверка: $33 + 35 + 37 = 105$, все три числа нечётные. Ответ: $33$.", "uz": "1-qadam. Eng kichik son $n$ boʻlsin. U holda keyingi toq sonlar $n + 2$ va $n + 4$ ga teng. 2-qadam. Tenglama tuzamiz: $n + (n + 2) + (n + 4) = 105$. 3-qadam. Oʻxshash hadlarni ixchamlaymiz: $3n + 6 = 105$. 4-qadam. $6$ ni oʻng qismga oʻtkazamiz: $3n = 99$, bundan $n = 33$. Tekshirish: $33 + 35 + 37 = 105$, uchala son ham toq. Javob: $33$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-m.2",
+        "type": "numeric",
+        "q": { "ru": "Найдите сумму корней уравнения $|x - 3| = 5$.", "uz": "$|x - 3| = 5$ tenglama ildizlarining yigʻindisini toping." },
+        "answer": 6,
+        "hint": { "ru": "Модуль числа — это его расстояние от нуля. Выражение под модулем может быть равно $5$ или $-5$.", "uz": "Sonning moduli — bu uning noldan masofasi. Modul ostidagi ifoda $5$ ga yoki $-5$ ga teng boʻlishi mumkin." },
+        "explain": { "ru": "Шаг 1. Модуль $|A|$ — это расстояние от числа $A$ до нуля на числовой прямой. Поэтому $|A| = 5$ означает, что $A = 5$ или $A = -5$. Шаг 2. Первый случай: $x - 3 = 5$, откуда $x = 8$. Шаг 3. Второй случай: $x - 3 = -5$, откуда $x = -2$. Шаг 4. Проверка: $|8 - 3| = 5$ и $|-2 - 3| = 5$, оба числа подходят. Шаг 5. Сумма корней: $8 + (-2) = 6$. Ответ: $6$.", "uz": "1-qadam. $|A|$ modul — bu son oʻqida $A$ sonidan nolgacha boʻlgan masofa. Shuning uchun $|A| = 5$ tenglik $A = 5$ yoki $A = -5$ ekanini bildiradi. 2-qadam. Birinchi hol: $x - 3 = 5$, bundan $x = 8$. 3-qadam. Ikkinchi hol: $x - 3 = -5$, bundan $x = -2$. 4-qadam. Tekshirish: $|8 - 3| = 5$ va $|-2 - 3| = 5$, ikkala son ham mos keladi. 5-qadam. Ildizlar yigʻindisi: $8 + (-2) = 6$. Javob: $6$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-m.3",
+        "type": "numeric",
+        "q": { "ru": "При каком значении $a$ число $3$ является корнем уравнения $ax + 1 = 3x + a$?", "uz": "$a$ ning qanday qiymatida $3$ soni $ax + 1 = 3x + a$ tenglamaning ildizi boʻladi?" },
+        "answer": 4,
+        "hint": { "ru": "Корень превращает уравнение в верное равенство. Подставьте $x = 3$ и решите получившееся уравнение относительно $a$.", "uz": "Ildiz tenglamani toʻgʻri tenglikka aylantiradi. $x = 3$ ni qoʻying va hosil boʻlgan tenglamani $a$ ga nisbatan yeching." },
+        "explain": { "ru": "Шаг 1. Подставляем $x = 3$: $3a + 1 = 9 + a$. Шаг 2. Переносим $a$ влево, а $1$ вправо: $3a - a = 9 - 1$. Шаг 3. Получаем $2a = 8$, откуда $a = 4$. Проверка: при $a = 4$ уравнение имеет вид $4x + 1 = 3x + 4$, и $x = 3$ его корень, потому что $4 \\cdot 3 + 1 = 13$ и $3 \\cdot 3 + 4 = 13$. Ответ: $a = 4$.", "uz": "1-qadam. $x = 3$ ni qoʻyamiz: $3a + 1 = 9 + a$. 2-qadam. $a$ ni chapga, $1$ ni oʻngga oʻtkazamiz: $3a - a = 9 - 1$. 3-qadam. $2a = 8$ hosil boʻladi, bundan $a = 4$. Tekshirish: $a = 4$ boʻlganda tenglama $4x + 1 = 3x + 4$ koʻrinishini oladi va $x = 3$ uning ildizi, chunki $4 \\cdot 3 + 1 = 13$ va $3 \\cdot 3 + 4 = 13$. Javob: $a = 4$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-m.4",
+        "type": "numeric",
+        "q": { "ru": "Дедушке $65$ лет, а внуку $11$ лет. Через сколько лет дедушка будет старше внука ровно в $4$ раза?", "uz": "Bobo $65$ yoshda, nevarasi esa $11$ yoshda. Necha yildan keyin bobo nevarasidan aynan $4$ marta katta boʻladi?" },
+        "answer": 7,
+        "unit": { "ru": "лет", "uz": "yil" },
+        "hint": { "ru": "Через $t$ лет возраст каждого из них увеличится на $t$.", "uz": "$t$ yildan keyin ularning har birining yoshi $t$ ga ortadi." },
+        "explain": { "ru": "Шаг 1. Пусть пройдёт $t$ лет. Тогда дедушке будет $65 + t$ лет, а внуку $11 + t$ лет. Шаг 2. По условию $65 + t = 4(11 + t)$. Шаг 3. Раскрываем скобки: $65 + t = 44 + 4t$. Шаг 4. Переносим слагаемые: $65 - 44 = 4t - t$, то есть $21 = 3t$, откуда $t = 7$. Проверка: через $7$ лет им будет $72$ и $18$ лет, и $72 = 4 \\cdot 18$. Ответ: $7$ лет.", "uz": "1-qadam. $t$ yil oʻtsin. U holda bobo $65 + t$ yoshda, nevara esa $11 + t$ yoshda boʻladi. 2-qadam. Shartga koʻra $65 + t = 4(11 + t)$. 3-qadam. Qavsni ochamiz: $65 + t = 44 + 4t$. 4-qadam. Qoʻshiluvchilarni oʻtkazamiz: $65 - 44 = 4t - t$, yaʻni $21 = 3t$, bundan $t = 7$. Tekshirish: $7$ yildan keyin ular $72$ va $18$ yoshda boʻladi va $72 = 4 \\cdot 18$. Javob: $7$ yil." }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "mat.alg.lin-eq.ol-t.1",
+        "type": "choice",
+        "q": { "ru": "Решите уравнение $|x - 4| = 2x + 1$.", "uz": "$|x - 4| = 2x + 1$ tenglamani yeching." },
+        "options": [
+          { "ru": "только $x = -5$", "uz": "faqat $x = -5$" },
+          { "ru": "$x = 1$ и $x = -5$", "uz": "$x = 1$ va $x = -5$" },
+          { "ru": "только $x = 1$", "uz": "faqat $x = 1$" },
+          { "ru": "корней нет", "uz": "ildizi yoʻq" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Рассмотрите два случая: $x \\geq 4$ и $x < 4$. Каждое найденное значение проверьте: оно должно подходить под свой случай.", "uz": "Ikki holni koʻrib chiqing: $x \\geq 4$ va $x < 4$. Topilgan har bir qiymatni tekshiring: u oʻz holiga mos kelishi kerak." },
+        "explain": { "ru": "Шаг 1. Если $x \\geq 4$, то $x - 4 \\geq 0$ и $|x - 4| = x - 4$. Уравнение принимает вид $x - 4 = 2x + 1$, откуда $x = -5$. Но $-5 < 4$, это значение не подходит под рассматриваемый случай, поэтому отбрасываем его. Шаг 2. Если $x < 4$, то $x - 4 < 0$ и $|x - 4| = 4 - x$. Уравнение принимает вид $4 - x = 2x + 1$, откуда $3 = 3x$, то есть $x = 1$. Условие $1 < 4$ выполнено. Шаг 3. Проверка: $|1 - 4| = 3$ и $2 \\cdot 1 + 1 = 3$, равенство верное. А при $x = -5$ слева $|-5 - 4| = 9$, справа $2 \\cdot (-5) + 1 = -9$, значит, $-5$ не корень. Ответ: только $x = 1$.", "uz": "1-qadam. Agar $x \\geq 4$ boʻlsa, $x - 4 \\geq 0$ va $|x - 4| = x - 4$. Tenglama $x - 4 = 2x + 1$ koʻrinishini oladi, bundan $x = -5$. Lekin $-5 < 4$, bu qiymat qaralayotgan holga mos kelmaydi, shuning uchun uni tashlab yuboramiz. 2-qadam. Agar $x < 4$ boʻlsa, $x - 4 < 0$ va $|x - 4| = 4 - x$. Tenglama $4 - x = 2x + 1$ koʻrinishini oladi, bundan $3 = 3x$, yaʻni $x = 1$. $1 < 4$ sharti bajariladi. 3-qadam. Tekshirish: $|1 - 4| = 3$ va $2 \\cdot 1 + 1 = 3$, tenglik toʻgʻri. $x = -5$ da esa chapda $|-5 - 4| = 9$, oʻngda $2 \\cdot (-5) + 1 = -9$, demak, $-5$ ildiz emas. Javob: faqat $x = 1$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-t.2",
+        "type": "numeric",
+        "q": { "ru": "При каком значении $a$ уравнение $a(x - 2) = 3x + 1$ не имеет корней?", "uz": "$a$ ning qanday qiymatida $a(x - 2) = 3x + 1$ tenglamaning ildizi yoʻq?" },
+        "answer": 3,
+        "hint": { "ru": "Приведите уравнение к виду $(\\ldots) \\cdot x = \\ldots$ и выясните, когда коэффициент при $x$ равен нулю.", "uz": "Tenglamani $(\\ldots) \\cdot x = \\ldots$ koʻrinishiga keltiring va $x$ oldidagi koeffitsiyent qachon nolga teng boʻlishini aniqlang." },
+        "explain": { "ru": "Шаг 1. Раскрываем скобки: $ax - 2a = 3x + 1$. Шаг 2. Собираем слагаемые с $x$ слева, остальное справа: $ax - 3x = 2a + 1$, то есть $(a - 3)x = 2a + 1$. Шаг 3. Если $a \\neq 3$, обе части можно разделить на $a - 3$, и корень ровно один. Шаг 4. Если $a = 3$, получаем $0 \\cdot x = 7$. Это равенство неверно ни при каком $x$, поэтому корней нет. Ответ: $a = 3$.", "uz": "1-qadam. Qavsni ochamiz: $ax - 2a = 3x + 1$. 2-qadam. $x$ qatnashgan qoʻshiluvchilarni chapga, qolganini oʻngga yigʻamiz: $ax - 3x = 2a + 1$, yaʻni $(a - 3)x = 2a + 1$. 3-qadam. Agar $a \\neq 3$ boʻlsa, ikkala qismni $a - 3$ ga boʻlish mumkin va ildiz aynan bitta. 4-qadam. Agar $a = 3$ boʻlsa, $0 \\cdot x = 7$ hosil boʻladi. Bu tenglik hech qanday $x$ da toʻgʻri emas, shuning uchun ildizi yoʻq. Javob: $a = 3$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-t.3",
+        "type": "numeric",
+        "q": { "ru": "Лодка за $3$ часа по течению проходит такое же расстояние, как за $5$ часов против течения. Скорость течения равна $2$ км/ч. Найдите собственную скорость лодки.", "uz": "Qayiq oqim boʻyicha $3$ soatda oqimga qarshi $5$ soatda oʻtadigan masofani bosib oʻtadi. Oqim tezligi $2$ km/soat. Qayiqning oʻz tezligini toping." },
+        "answer": 8,
+        "unit": { "ru": "км/ч", "uz": "km/soat" },
+        "hint": { "ru": "Если собственная скорость равна $v$, то по течению лодка идёт со скоростью $v + 2$, а против течения со скоростью $v - 2$. Расстояния равны.", "uz": "Agar oʻz tezligi $v$ boʻlsa, qayiq oqim boʻyicha $v + 2$, oqimga qarshi $v - 2$ tezlik bilan yuradi. Masofalar teng." },
+        "explain": { "ru": "Шаг 1. Пусть собственная скорость лодки равна $v$ км/ч. Тогда скорость по течению равна $v + 2$ км/ч, а против течения $v - 2$ км/ч. Шаг 2. Расстояние равно скорости, умноженной на время, и оба расстояния одинаковы: $3(v + 2) = 5(v - 2)$. Шаг 3. Раскрываем скобки: $3v + 6 = 5v - 10$. Шаг 4. Переносим слагаемые: $6 + 10 = 5v - 3v$, то есть $16 = 2v$, откуда $v = 8$. Проверка: $3 \\cdot 10 = 30$ км и $5 \\cdot 6 = 30$ км. Ответ: $8$ км/ч.", "uz": "1-qadam. Qayiqning oʻz tezligi $v$ km/soat boʻlsin. U holda oqim boʻyicha tezligi $v + 2$ km/soat, oqimga qarshi tezligi $v - 2$ km/soat. 2-qadam. Masofa tezlik bilan vaqtning koʻpaytmasiga teng va ikkala masofa bir xil: $3(v + 2) = 5(v - 2)$. 3-qadam. Qavslarni ochamiz: $3v + 6 = 5v - 10$. 4-qadam. Qoʻshiluvchilarni oʻtkazamiz: $6 + 10 = 5v - 3v$, yaʻni $16 = 2v$, bundan $v = 8$. Tekshirish: $3 \\cdot 10 = 30$ km va $5 \\cdot 6 = 30$ km. Javob: $8$ km/soat." }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "mat.alg.lin-eq.ol-v.1",
+        "type": "choice",
+        "q": { "ru": "При каком значении $a$ уравнение $(a^2 - 16)x = a + 4$ имеет бесконечно много корней?", "uz": "$a$ ning qanday qiymatida $(a^2 - 16)x = a + 4$ tenglamaning ildizlari cheksiz koʻp boʻladi?" },
+        "options": ["$a = 4$", "$a = \\pm 4$", "$a = 0$", "$a = -4$"],
+        "answer": 3,
+        "hint": { "ru": "Бесконечно много корней будет только тогда, когда уравнение примет вид $0 \\cdot x = 0$. Нулю должны быть равны и коэффициент при $x$, и правая часть.", "uz": "Ildizlar faqat tenglama $0 \\cdot x = 0$ koʻrinishini olganda cheksiz koʻp boʻladi. $x$ oldidagi koeffitsiyent ham, oʻng qism ham nolga teng boʻlishi kerak." },
+        "explain": { "ru": "Шаг 1. Уравнение имеет вид $kx = m$, где $k = a^2 - 16$ и $m = a + 4$. Бесконечно много корней будет только при $k = 0$ и $m = 0$ одновременно. Шаг 2. Равенство $a^2 - 16 = 0$ выполнено при $a = 4$ и при $a = -4$. Шаг 3. Проверяем правую часть. При $a = 4$ имеем $m = 8$, уравнение $0 \\cdot x = 8$ корней не имеет. При $a = -4$ имеем $m = 0$, уравнение $0 \\cdot x = 0$ верно при любом $x$. Шаг 4. При всех остальных $a$ коэффициент $k \\neq 0$, и корень один. Ответ: $a = -4$.", "uz": "1-qadam. Tenglama $kx = m$ koʻrinishida, bunda $k = a^2 - 16$ va $m = a + 4$. Ildizlar faqat bir vaqtda $k = 0$ va $m = 0$ boʻlganda cheksiz koʻp boʻladi. 2-qadam. $a^2 - 16 = 0$ tenglik $a = 4$ va $a = -4$ da bajariladi. 3-qadam. Oʻng qismni tekshiramiz. $a = 4$ boʻlganda $m = 8$, $0 \\cdot x = 8$ tenglamaning ildizi yoʻq. $a = -4$ boʻlganda $m = 0$, $0 \\cdot x = 0$ tenglik har qanday $x$ da toʻgʻri. 4-qadam. Qolgan barcha $a$ larda $k \\neq 0$ va ildiz bitta. Javob: $a = -4$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-v.2",
+        "type": "numeric",
+        "q": { "ru": "Найдите произведение корней уравнения $|x - 1| + |x + 2| = 7$.", "uz": "$|x - 1| + |x + 2| = 7$ tenglama ildizlarining koʻpaytmasini toping." },
+        "answer": -12,
+        "hint": { "ru": "Выражения под модулями обращаются в ноль при $x = 1$ и $x = -2$. Эти точки делят числовую прямую на три промежутка.", "uz": "Modul ostidagi ifodalar $x = 1$ va $x = -2$ da nolga aylanadi. Bu nuqtalar son oʻqini uchta oraliqqa ajratadi." },
+        "explain": { "ru": "Шаг 1. Выражения под модулями равны нулю при $x = 1$ и $x = -2$. Эти точки делят прямую на три промежутка, на каждом раскрываем модули отдельно. Шаг 2. Пусть $x < -2$. Оба выражения отрицательны: $(1 - x) + (-x - 2) = 7$, то есть $-2x - 1 = 7$, откуда $x = -4$. Подходит, потому что $-4 < -2$. Шаг 3. Пусть $-2 \\leq x < 1$. Тогда $(1 - x) + (x + 2) = 7$, то есть $3 = 7$. Это неверно, на этом промежутке корней нет. Шаг 4. Пусть $x \\geq 1$. Тогда $(x - 1) + (x + 2) = 7$, то есть $2x + 1 = 7$, откуда $x = 3$. Подходит. Шаг 5. Проверка: $|-4 - 1| + |-4 + 2| = 5 + 2 = 7$ и $|3 - 1| + |3 + 2| = 2 + 5 = 7$. Шаг 6. Произведение корней: $(-4) \\cdot 3 = -12$. Ответ: $-12$.", "uz": "1-qadam. Modul ostidagi ifodalar $x = 1$ va $x = -2$ da nolga teng. Bu nuqtalar son oʻqini uchta oraliqqa ajratadi, har birida modullarni alohida ochamiz. 2-qadam. $x < -2$ boʻlsin. Ikkala ifoda manfiy: $(1 - x) + (-x - 2) = 7$, yaʻni $-2x - 1 = 7$, bundan $x = -4$. Bu mos keladi, chunki $-4 < -2$. 3-qadam. $-2 \\leq x < 1$ boʻlsin. U holda $(1 - x) + (x + 2) = 7$, yaʻni $3 = 7$. Bu notoʻgʻri, demak, bu oraliqda ildiz yoʻq. 4-qadam. $x \\geq 1$ boʻlsin. U holda $(x - 1) + (x + 2) = 7$, yaʻni $2x + 1 = 7$, bundan $x = 3$. Bu mos keladi. 5-qadam. Tekshirish: $|-4 - 1| + |-4 + 2| = 5 + 2 = 7$ va $|3 - 1| + |3 + 2| = 2 + 5 = 7$. 6-qadam. Ildizlar koʻpaytmasi: $(-4) \\cdot 3 = -12$. Javob: $-12$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-v.3",
+        "type": "numeric",
+        "q": { "ru": "Велосипедист должен приехать в город к назначенному времени. Если он поедет со скоростью $12$ км/ч, то опоздает на $1$ час, а если со скоростью $18$ км/ч, то приедет на $1$ час раньше. Найдите расстояние до города.", "uz": "Velosipedchi shaharga belgilangan vaqtda yetib borishi kerak. Agar u $12$ km/soat tezlik bilan yursa, $1$ soat kechikadi, agar $18$ km/soat tezlik bilan yursa, $1$ soat erta yetib keladi. Shahargacha boʻlgan masofani toping." },
+        "answer": 72,
+        "unit": { "ru": "км", "uz": "km" },
+        "hint": { "ru": "Обозначьте расстояние буквой $s$ и выразите назначенное время двумя способами.", "uz": "Masofani $s$ harfi bilan belgilang va belgilangan vaqtni ikki usulda ifodalang." },
+        "explain": { "ru": "Шаг 1. Пусть расстояние равно $s$ км. При скорости $12$ км/ч на дорогу уйдёт $\\frac{s}{12}$ ч. Это на $1$ ч больше назначенного времени, значит, назначенное время равно $\\frac{s}{12} - 1$ ч. Шаг 2. При скорости $18$ км/ч на дорогу уйдёт $\\frac{s}{18}$ ч. Это на $1$ ч меньше назначенного времени, значит, оно равно $\\frac{s}{18} + 1$ ч. Шаг 3. Оба выражения обозначают одно и то же время: $\\frac{s}{12} - 1 = \\frac{s}{18} + 1$. Шаг 4. Умножаем обе части на $36$: $3s - 36 = 2s + 36$. Шаг 5. Переносим слагаемые: $3s - 2s = 36 + 36$, откуда $s = 72$. Проверка: $72 : 12 = 6$ ч и $72 : 18 = 4$ ч, назначенное время $5$ ч, при этом $6 = 5 + 1$ и $4 = 5 - 1$. Ответ: $72$ км.", "uz": "1-qadam. Masofa $s$ km boʻlsin. $12$ km/soat tezlikda yoʻlga $\\frac{s}{12}$ soat ketadi. Bu belgilangan vaqtdan $1$ soat koʻp, demak, belgilangan vaqt $\\frac{s}{12} - 1$ soatga teng. 2-qadam. $18$ km/soat tezlikda yoʻlga $\\frac{s}{18}$ soat ketadi. Bu belgilangan vaqtdan $1$ soat kam, demak, u $\\frac{s}{18} + 1$ soatga teng. 3-qadam. Ikkala ifoda bir xil vaqtni bildiradi: $\\frac{s}{12} - 1 = \\frac{s}{18} + 1$. 4-qadam. Ikkala qismni $36$ ga koʻpaytiramiz: $3s - 36 = 2s + 36$. 5-qadam. Qoʻshiluvchilarni oʻtkazamiz: $3s - 2s = 36 + 36$, bundan $s = 72$. Tekshirish: $72 : 12 = 6$ soat va $72 : 18 = 4$ soat, belgilangan vaqt $5$ soat, bunda $6 = 5 + 1$ va $4 = 5 - 1$. Javob: $72$ km." }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "mat.alg.lin-eq.ol-r.1",
+        "type": "numeric",
+        "q": { "ru": "Найдите значение $a$, при котором уравнение $||x - 1| - 4| = a$ имеет ровно три различных корня.", "uz": "$a$ ning qanday qiymatida $||x - 1| - 4| = a$ tenglama aynan uchta turli ildizga ega boʻladi?" },
+        "answer": 4,
+        "hint": { "ru": "Раскройте внешний модуль: $|x - 1| = 4 + a$ или $|x - 1| = 4 - a$. Сколько корней даёт каждое из этих уравнений?", "uz": "Tashqi modulni oching: $|x - 1| = 4 + a$ yoki $|x - 1| = 4 - a$. Bu tenglamalarning har biri nechta ildiz beradi?" },
+        "explain": { "ru": "Шаг 1. При $a < 0$ корней нет, потому что модуль не бывает отрицательным. При $a = 0$ получаем $|x - 1| = 4$, и корней два: $x = 5$ и $x = -3$. Шаг 2. Пусть $a > 0$. Раскрываем внешний модуль: $|x - 1| - 4 = a$ или $|x - 1| - 4 = -a$, то есть $|x - 1| = 4 + a$ или $|x - 1| = 4 - a$. Шаг 3. Уравнение $|x - 1| = m$ имеет два корня при $m > 0$, один корень при $m = 0$ и ни одного при $m < 0$. Шаг 4. При $a > 0$ верно $4 + a > 0$, поэтому первое уравнение всегда даёт два корня. Корни второго уравнения от них отличаются, потому что $4 - a \\neq 4 + a$. Чтобы всего было три корня, второе уравнение должно дать ровно один корень, то есть $4 - a = 0$, откуда $a = 4$. Шаг 5. Проверка: при $a = 4$ получаем $|x - 1| = 8$ или $|x - 1| = 0$, откуда $x = 9$, $x = -7$, $x = 1$. Это три различных корня. Ответ: $a = 4$.", "uz": "1-qadam. $a < 0$ boʻlganda ildiz yoʻq, chunki modul manfiy boʻlmaydi. $a = 0$ boʻlganda $|x - 1| = 4$ hosil boʻladi va ikkita ildiz bor: $x = 5$ va $x = -3$. 2-qadam. $a > 0$ boʻlsin. Tashqi modulni ochamiz: $|x - 1| - 4 = a$ yoki $|x - 1| - 4 = -a$, yaʻni $|x - 1| = 4 + a$ yoki $|x - 1| = 4 - a$. 3-qadam. $|x - 1| = m$ tenglama $m > 0$ da ikkita, $m = 0$ da bitta ildizga ega, $m < 0$ da esa ildizi yoʻq. 4-qadam. $a > 0$ da $4 + a > 0$, shuning uchun birinchi tenglama doim ikkita ildiz beradi. Ikkinchi tenglamaning ildizlari ulardan farq qiladi, chunki $4 - a \\neq 4 + a$. Jami uchta ildiz boʻlishi uchun ikkinchi tenglama aynan bitta ildiz berishi kerak, yaʻni $4 - a = 0$, bundan $a = 4$. 5-qadam. Tekshirish: $a = 4$ boʻlganda $|x - 1| = 8$ yoki $|x - 1| = 0$, bundan $x = 9$, $x = -7$, $x = 1$. Bu uchta turli ildiz. Javob: $a = 4$." }
+      },
+      {
+        "id": "mat.alg.lin-eq.ol-r.2",
+        "type": "numeric",
+        "q": { "ru": "Найдите сумму всех целых значений $a$, при которых уравнение $(a + 1)x = a + 7$ имеет целый корень.", "uz": "$a$ ning $(a + 1)x = a + 7$ tenglama butun ildizga ega boʻladigan barcha butun qiymatlari yigʻindisini toping." },
+        "answer": -8,
+        "hint": { "ru": "Выразите $x$ через $a$ и выделите из дроби целую часть. Не забудьте про отрицательные делители.", "uz": "$x$ ni $a$ orqali ifodalang va kasrning butun qismini ajrating. Manfiy boʻluvchilarni unutmang." },
+        "explain": { "ru": "Шаг 1. При $a = -1$ получаем $0 \\cdot x = 6$, корней нет, поэтому это значение не подходит. Шаг 2. При $a \\neq -1$ имеем $x = \\frac{a + 7}{a + 1}$. Шаг 3. Выделяем целую часть: $\\frac{a + 7}{a + 1} = \\frac{(a + 1) + 6}{a + 1} = 1 + \\frac{6}{a + 1}$. Шаг 4. Число $x$ целое только тогда, когда $a + 1$ является делителем числа $6$, то есть равно $\\pm 1$, $\\pm 2$, $\\pm 3$ или $\\pm 6$. Шаг 5. Вычитая $1$, получаем значения $a$: $0, -2, 1, -3, 2, -4, 5, -7$. Шаг 6. Их сумма: $0 - 2 + 1 - 3 + 2 - 4 + 5 - 7 = -8$. Ответ: $-8$.", "uz": "1-qadam. $a = -1$ boʻlganda $0 \\cdot x = 6$ hosil boʻladi, ildizi yoʻq, shuning uchun bu qiymat mos kelmaydi. 2-qadam. $a \\neq -1$ boʻlganda $x = \\frac{a + 7}{a + 1}$. 3-qadam. Butun qismini ajratamiz: $\\frac{a + 7}{a + 1} = \\frac{(a + 1) + 6}{a + 1} = 1 + \\frac{6}{a + 1}$. 4-qadam. $x$ faqat $a + 1$ soni $6$ ning boʻluvchisi boʻlganda butun boʻladi, yaʻni $a + 1$ qiymatlari $\\pm 1$, $\\pm 2$, $\\pm 3$ yoki $\\pm 6$. 5-qadam. $1$ ni ayirib, $a$ ning qiymatlarini olamiz: $0, -2, 1, -3, 2, -4, 5, -7$. 6-qadam. Ularning yigʻindisi: $0 - 2 + 1 - 3 + 2 - 4 + 5 - 7 = -8$. Javob: $-8$." }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "mat.alg.lin-eq.run.1",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $x + 7 = 12$", "uz": "$x$ ni toping: $x + 7 = 12$" },
+      "options": ["5", "19", "-5", "7"],
+      "answer": 0,
+      "hint": { "ru": "Вычтите $7$ из обеих частей.", "uz": "Ikkala qismdan $7$ ni ayiring." },
+      "explain": { "ru": "$x = 12 - 7 = 5$.", "uz": "$x = 12 - 7 = 5$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.2",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $x - 4 = 9$", "uz": "$x$ ni toping: $x - 4 = 9$" },
+      "options": ["5", "-5", "13", "36"],
+      "answer": 2,
+      "hint": { "ru": "Прибавьте $4$ к обеим частям.", "uz": "Ikkala qismga $4$ ni qoʻshing." },
+      "explain": { "ru": "$x = 9 + 4 = 13$.", "uz": "$x = 9 + 4 = 13$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.3",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $3x = 21$", "uz": "$x$ ni toping: $3x = 21$" },
+      "options": ["18", "7", "63", "24"],
+      "answer": 1,
+      "hint": { "ru": "Разделите обе части на $3$.", "uz": "Ikkala qismni $3$ ga boʻling." },
+      "explain": { "ru": "$x = 21 : 3 = 7$.", "uz": "$x = 21 : 3 = 7$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.4",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $5x = -35$", "uz": "$x$ ni toping: $5x = -35$" },
+      "options": ["7", "-30", "-40", "-7"],
+      "answer": 3,
+      "hint": { "ru": "Разделите на $5$, знак минус сохранится.", "uz": "$5$ ga boʻling, minus ishorasi saqlanadi." },
+      "explain": { "ru": "$x = -35 : 5 = -7$.", "uz": "$x = -35 : 5 = -7$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.5",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $\\frac{x}{4} = 3$", "uz": "$x$ ni toping: $\\frac{x}{4} = 3$" },
+      "options": ["7", "1", "12", "-1"],
+      "answer": 2,
+      "hint": { "ru": "Умножьте обе части на $4$.", "uz": "Ikkala qismni $4$ ga koʻpaytiring." },
+      "explain": { "ru": "$x = 3 \\cdot 4 = 12$.", "uz": "$x = 3 \\cdot 4 = 12$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.6",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $2x + 1 = 9$", "uz": "$x$ ni toping: $2x + 1 = 9$" },
+      "options": ["3", "5", "8", "4"],
+      "answer": 3,
+      "hint": { "ru": "Сначала перенесите $1$ вправо.", "uz": "Avval $1$ ni oʻngga oʻtkazing." },
+      "explain": { "ru": "$2x = 9 - 1 = 8$, откуда $x = 4$.", "uz": "$2x = 9 - 1 = 8$, bundan $x = 4$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.7",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $3x - 2 = 13$", "uz": "$x$ ni toping: $3x - 2 = 13$" },
+      "options": ["5", "11", "3", "15"],
+      "answer": 0,
+      "hint": { "ru": "Перенесите $-2$ вправо со знаком плюс.", "uz": "$-2$ ni plyus ishorasi bilan oʻngga oʻtkazing." },
+      "explain": { "ru": "$3x = 13 + 2 = 15$, откуда $x = 5$.", "uz": "$3x = 13 + 2 = 15$, bundan $x = 5$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.8",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $10 - x = 3$", "uz": "$x$ ni toping: $10 - x = 3$" },
+      "options": ["13", "7", "-7", "30"],
+      "answer": 1,
+      "hint": { "ru": "Перенесите $x$ вправо, а $3$ влево.", "uz": "$x$ ni oʻngga, $3$ ni chapga oʻtkazing." },
+      "explain": { "ru": "$10 - 3 = x$, откуда $x = 7$.", "uz": "$10 - 3 = x$, bundan $x = 7$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.9",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $7 - 2x = 1$", "uz": "$x$ ni toping: $7 - 2x = 1$" },
+      "options": ["4", "-3", "6", "3"],
+      "answer": 3,
+      "hint": { "ru": "Перенесите $2x$ вправо, а $1$ влево.", "uz": "$2x$ ni oʻngga, $1$ ni chapga oʻtkazing." },
+      "explain": { "ru": "$7 - 1 = 2x$, то есть $2x = 6$, откуда $x = 3$.", "uz": "$7 - 1 = 2x$, yaʻni $2x = 6$, bundan $x = 3$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.10",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $-x = 8$", "uz": "$x$ ni toping: $-x = 8$" },
+      "options": ["8", "0", "-8", "1"],
+      "answer": 2,
+      "hint": { "ru": "Умножьте обе части на $-1$.", "uz": "Ikkala qismni $-1$ ga koʻpaytiring." },
+      "explain": { "ru": "$x = 8 \\cdot (-1) = -8$.", "uz": "$x = 8 \\cdot (-1) = -8$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.11",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $-3x = 12$", "uz": "$x$ ni toping: $-3x = 12$" },
+      "options": ["-4", "4", "15", "-9"],
+      "answer": 0,
+      "hint": { "ru": "Разделите обе части на $-3$.", "uz": "Ikkala qismni $-3$ ga boʻling." },
+      "explain": { "ru": "$x = 12 : (-3) = -4$.", "uz": "$x = 12 : (-3) = -4$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.12",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $2x = 3$", "uz": "$x$ ni toping: $2x = 3$" },
+      "options": ["6", "1,5", "1", "5"],
+      "answer": 1,
+      "hint": { "ru": "Разделите $3$ на $2$, ответ может быть дробным.", "uz": "$3$ ni $2$ ga boʻling, javob kasr boʻlishi mumkin." },
+      "explain": { "ru": "$x = 3 : 2 = 1{,}5$.", "uz": "$x = 3 : 2 = 1{,}5$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.13",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $x + x = 10$", "uz": "$x$ ni toping: $x + x = 10$" },
+      "options": ["20", "2", "10", "5"],
+      "answer": 3,
+      "hint": { "ru": "Сложите слагаемые: $x + x = 2x$.", "uz": "Qoʻshiluvchilarni qoʻshing: $x + x = 2x$." },
+      "explain": { "ru": "$2x = 10$, откуда $x = 5$.", "uz": "$2x = 10$, bundan $x = 5$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.14",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $3x + 2x = 20$", "uz": "$x$ ni toping: $3x + 2x = 20$" },
+      "options": ["10", "15", "4", "25"],
+      "answer": 2,
+      "hint": { "ru": "Приведите подобные слагаемые слева.", "uz": "Chap qismdagi oʻxshash hadlarni ixchamlang." },
+      "explain": { "ru": "$5x = 20$, откуда $x = 4$.", "uz": "$5x = 20$, bundan $x = 4$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.15",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $5x = 2x + 9$", "uz": "$x$ ni toping: $5x = 2x + 9$" },
+      "options": ["3", "9", "-3", "7"],
+      "answer": 0,
+      "hint": { "ru": "Перенесите $2x$ влево.", "uz": "$2x$ ni chapga oʻtkazing." },
+      "explain": { "ru": "$5x - 2x = 9$, то есть $3x = 9$, откуда $x = 3$.", "uz": "$5x - 2x = 9$, yaʻni $3x = 9$, bundan $x = 3$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.16",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $4x - 1 = 3x + 6$", "uz": "$x$ ni toping: $4x - 1 = 3x + 6$" },
+      "options": ["5", "7", "-7", "1"],
+      "answer": 1,
+      "hint": { "ru": "Соберите $x$ слева, а числа справа.", "uz": "$x$ larni chapga, sonlarni oʻngga yigʻing." },
+      "explain": { "ru": "$4x - 3x = 6 + 1$, откуда $x = 7$.", "uz": "$4x - 3x = 6 + 1$, bundan $x = 7$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.17",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $2(x + 1) = 8$", "uz": "$x$ ni toping: $2(x + 1) = 8$" },
+      "options": ["7", "4", "6", "3"],
+      "answer": 3,
+      "hint": { "ru": "Разделите обе части на $2$.", "uz": "Ikkala qismni $2$ ga boʻling." },
+      "explain": { "ru": "$x + 1 = 4$, откуда $x = 3$.", "uz": "$x + 1 = 4$, bundan $x = 3$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.18",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $3(x - 2) = 9$", "uz": "$x$ ni toping: $3(x - 2) = 9$" },
+      "options": ["1", "3", "5", "4"],
+      "answer": 2,
+      "hint": { "ru": "Разделите обе части на $3$.", "uz": "Ikkala qismni $3$ ga boʻling." },
+      "explain": { "ru": "$x - 2 = 3$, откуда $x = 5$.", "uz": "$x - 2 = 3$, bundan $x = 5$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.19",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $\\frac{x + 1}{2} = 4$", "uz": "$x$ ni toping: $\\frac{x + 1}{2} = 4$" },
+      "options": ["7", "9", "3", "5"],
+      "answer": 0,
+      "hint": { "ru": "Умножьте обе части на $2$.", "uz": "Ikkala qismni $2$ ga koʻpaytiring." },
+      "explain": { "ru": "$x + 1 = 8$, откуда $x = 7$.", "uz": "$x + 1 = 8$, bundan $x = 7$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.20",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$: $\\frac{x}{2} + 1 = 5$", "uz": "$x$ ni toping: $\\frac{x}{2} + 1 = 5$" },
+      "options": ["12", "8", "4", "2"],
+      "answer": 1,
+      "hint": { "ru": "Сначала перенесите $1$ вправо.", "uz": "Avval $1$ ni oʻngga oʻtkazing." },
+      "explain": { "ru": "$\\frac{x}{2} = 4$, откуда $x = 8$.", "uz": "$\\frac{x}{2} = 4$, bundan $x = 8$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.21",
+      "type": "choice",
+      "q": { "ru": "Сколько корней у уравнения $5x = 5x$?", "uz": "$5x = 5x$ tenglamaning nechta ildizi bor?" },
+      "options": [
+        { "ru": "Один", "uz": "Bitta" },
+        { "ru": "Ни одного", "uz": "Birorta ham yoʻq" },
+        { "ru": "Пять", "uz": "Beshta" },
+        { "ru": "Бесконечно много", "uz": "Cheksiz koʻp" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Верно ли равенство при любом $x$?", "uz": "Tenglik har qanday $x$ da toʻgʻrimi?" },
+      "explain": { "ru": "После переноса получаем $0 \\cdot x = 0$: подходит любое число.", "uz": "Oʻtkazgandan keyin $0 \\cdot x = 0$ hosil boʻladi: istalgan son mos keladi." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.22",
+      "type": "choice",
+      "q": { "ru": "Сколько корней у уравнения $0 \\cdot x = 3$?", "uz": "$0 \\cdot x = 3$ tenglamaning nechta ildizi bor?" },
+      "options": [
+        { "ru": "Ни одного", "uz": "Birorta ham yoʻq" },
+        { "ru": "Один", "uz": "Bitta" },
+        { "ru": "Три", "uz": "Uchta" },
+        { "ru": "Бесконечно много", "uz": "Cheksiz koʻp" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Чему равна левая часть при любом $x$?", "uz": "Chap qism har qanday $x$ da nimaga teng?" },
+      "explain": { "ru": "Слева всегда $0$, а справа $3$: равенство невозможно, корней нет.", "uz": "Chapda doim $0$, oʻngda esa $3$: tenglik boʻlishi mumkin emas, ildizi yoʻq." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.23",
+      "type": "choice",
+      "q": { "ru": "Сколько корней у уравнения $2x = 0$?", "uz": "$2x = 0$ tenglamaning nechta ildizi bor?" },
+      "options": [
+        { "ru": "Ни одного", "uz": "Birorta ham yoʻq" },
+        { "ru": "Один", "uz": "Bitta" },
+        { "ru": "Два", "uz": "Ikkita" },
+        { "ru": "Бесконечно много", "uz": "Cheksiz koʻp" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Здесь коэффициент $a = 2$ не равен нулю.", "uz": "Bu yerda $a = 2$ koeffitsiyent nolga teng emas." },
+      "explain": { "ru": "При $a \\neq 0$ корень ровно один: $x = 0$. Ноль тоже бывает корнем.", "uz": "$a \\neq 0$ boʻlganda ildiz aynan bitta: $x = 0$. Nol ham ildiz boʻlishi mumkin." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.24",
+      "type": "choice",
+      "q": { "ru": "Сколько корней у уравнения $x + 1 = x + 2$?", "uz": "$x + 1 = x + 2$ tenglamaning nechta ildizi bor?" },
+      "options": [
+        { "ru": "Один", "uz": "Bitta" },
+        { "ru": "Два", "uz": "Ikkita" },
+        { "ru": "Ни одного", "uz": "Birorta ham yoʻq" },
+        { "ru": "Бесконечно много", "uz": "Cheksiz koʻp" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Перенесите $x$ влево, а $1$ вправо.", "uz": "$x$ ni chapga, $1$ ni oʻngga oʻtkazing." },
+      "explain": { "ru": "Получаем $0 \\cdot x = 1$: равенство невозможно, корней нет.", "uz": "$0 \\cdot x = 1$ hosil boʻladi: tenglik boʻlishi mumkin emas, ildizi yoʻq." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.25",
+      "type": "choice",
+      "q": { "ru": "Сколько корней у уравнения $|x| = 5$?", "uz": "$|x| = 5$ tenglamaning nechta ildizi bor?" },
+      "options": [
+        { "ru": "Один", "uz": "Bitta" },
+        { "ru": "Два", "uz": "Ikkita" },
+        { "ru": "Ни одного", "uz": "Birorta ham yoʻq" },
+        { "ru": "Пять", "uz": "Beshta" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Какие числа находятся на расстоянии $5$ от нуля?", "uz": "Qaysi sonlar noldan $5$ masofada joylashgan?" },
+      "explain": { "ru": "Подходят $x = 5$ и $x = -5$: два корня.", "uz": "$x = 5$ va $x = -5$ mos keladi: ikkita ildiz." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.26",
+      "type": "choice",
+      "q": { "ru": "Найдите больший корень: $|x - 1| = 3$", "uz": "Katta ildizni toping: $|x - 1| = 3$" },
+      "options": ["-2", "3", "2", "4"],
+      "answer": 3,
+      "hint": { "ru": "Либо $x - 1 = 3$, либо $x - 1 = -3$.", "uz": "Yoki $x - 1 = 3$, yoki $x - 1 = -3$." },
+      "explain": { "ru": "Корни $x = 4$ и $x = -2$, больший из них равен $4$.", "uz": "Ildizlar $x = 4$ va $x = -2$, ularning kattasi $4$ ga teng." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.27",
+      "type": "choice",
+      "q": { "ru": "При каком $a$ корень уравнения $ax = 6$ равен $2$?", "uz": "$a$ ning qanday qiymatida $ax = 6$ tenglamaning ildizi $2$ ga teng?" },
+      "options": ["3", "12", "4", "8"],
+      "answer": 0,
+      "hint": { "ru": "Подставьте $x = 2$.", "uz": "$x = 2$ ni qoʻying." },
+      "explain": { "ru": "$2a = 6$, откуда $a = 3$.", "uz": "$2a = 6$, bundan $a = 3$." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.28",
+      "type": "choice",
+      "q": { "ru": "Какое уравнение линейное?", "uz": "Qaysi tenglama chiziqli?" },
+      "options": ["$x^2 = 4$", "$2x - 3 = 0$", "$1/x = 2$", "$|x| = 1$"],
+      "answer": 1,
+      "hint": { "ru": "В линейном уравнении $x$ стоит только в первой степени.", "uz": "Chiziqli tenglamada $x$ faqat birinchi darajada qatnashadi." },
+      "explain": { "ru": "Только в $2x - 3 = 0$ нет квадрата, знаменателя с $x$ и модуля.", "uz": "Faqat $2x - 3 = 0$ da kvadrat, $x$ li maxraj va modul yoʻq." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.29",
+      "type": "choice",
+      "q": { "ru": "Что происходит со слагаемым при переносе в другую часть?", "uz": "Qoʻshiluvchi boshqa qismga oʻtkazilganda nima boʻladi?" },
+      "options": [
+        { "ru": "не меняется", "uz": "oʻzgarmaydi" },
+        { "ru": "удваивается", "uz": "ikki baravar ortadi" },
+        { "ru": "меняет знак", "uz": "ishorasini oʻzgartiradi" },
+        { "ru": "становится нулём", "uz": "nolga aylanadi" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Вспомните: $x - 5 = 2$ превращается в $x = 2 + 5$.", "uz": "Eslang: $x - 5 = 2$ tenglama $x = 2 + 5$ ga aylanadi." },
+      "explain": { "ru": "При переносе слагаемое меняет знак на противоположный.", "uz": "Oʻtkazilganda qoʻshiluvchi ishorasini qarama-qarshisiga oʻzgartiradi." }
+    },
+    {
+      "id": "mat.alg.lin-eq.run.30",
+      "type": "choice",
+      "q": { "ru": "Число утроили и прибавили $2$, получилось $14$. Какое это число?", "uz": "Son $3$ ga koʻpaytirilib, unga $2$ qoʻshildi va $14$ hosil boʻldi. Bu qaysi son?" },
+      "options": ["5", "12", "16", "4"],
+      "answer": 3,
+      "hint": { "ru": "Составьте уравнение $3x + 2 = 14$.", "uz": "$3x + 2 = 14$ tenglamani tuzing." },
+      "explain": { "ru": "$3x = 12$, откуда $x = 4$.", "uz": "$3x = 12$, bundan $x = 4$." }
+    }
+  ]
+}

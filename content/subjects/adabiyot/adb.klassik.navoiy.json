@@ -1,0 +1,821 @@
+{
+  "id": "adb.klassik.navoiy",
+  "title": { "ru": "Алишер Навои", "uz": "Alisher Navoiy" },
+  "grade": 7,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Кто такой Алишер Навои",
+        "uz": "Alisher Navoiy kim"
+      },
+      {
+        "type": "p",
+        "ru": "Алишер Навои — великий поэт, мыслитель и государственный деятель XV века. Он писал на старом тюркском литературном языке Средней Азии, который учёные называют чагатайским, а в Узбекистане — староузбекским. В Узбекистане Навои считают основоположником узбекского литературного языка.",
+        "uz": "Alisher Navoiy — XV asrning buyuk shoiri, mutafakkiri va davlat arbobi. U Oʻrta Osiyoning eski turkiy adabiy tilida ijod qilgan. Olimlar bu tilni chigʻatoy tili, Oʻzbekistonda esa eski oʻzbek tili deb atashadi. Oʻzbekistonda Navoiy oʻzbek adabiy tilining asoschisi hisoblanadi."
+      },
+      {
+        "type": "p",
+        "ru": "Навои родился 9 февраля 1441 года в Герате. Сегодня этот город находится на северо-западе Афганистана, а тогда он был одним из главных городов державы Тимуридов. Отец поэта, Гиясиддин Кичкина, служил Тимуридам. Мальчик рано полюбил стихи и учился в одной школе с Хусейном Байкарой, будущим правителем. Эта дружба прошла через всю его жизнь. Позже Навои учился в Мешхеде и Самарканде.",
+        "uz": "Navoiy 1441-yil 9-fevralda Hirotda tugʻilgan. Bugun bu shahar Afgʻonistonning shimoli-gʻarbida joylashgan, oʻsha paytda esa Temuriylar davlatining eng muhim shaharlaridan biri edi. Shoirning otasi Gʻiyosiddin Kichkina temuriylar xizmatida boʻlgan. Bola sheʼriyatni erta sevib qolgan va boʻlajak hukmdor Husayn Boyqaro bilan bir maktabda oʻqigan. Bu doʻstlik butun umri davomida saqlanib qolgan. Keyinchalik Navoiy Mashhad va Samarqandda tahsil olgan."
+      },
+      {
+        "type": "p",
+        "ru": "В 1469 году Хусейн Байкара стал правителем Герата, и Навои приехал к нему на службу из Самарканда. Сначала он был хранителем государственной печати (мухрдором), а в 1472 году получил чин визиря и титул эмира. В конце 1480-х годов он некоторое время управлял Астрабадом, а потом вернулся в Герат. Своё влияние и богатство Навои обращал на пользу людям: поддерживал учёных, поэтов и художников, строил медресе, больницы и мосты. Его другом и наставником был великий поэт Абдурахман Джами. Навои умер в Герате 3 января 1501 года.",
+        "uz": "1469-yilda Husayn Boyqaro Hirot hukmdori boʻldi va Navoiy Samarqanddan uning xizmatiga keldi. Avval u davlat muhrini saqlovchi muhrdor boʻlgan, 1472-yilda esa vazirlik mansabi va amir unvonini olgan. 1480-yillar oxirida u bir muddat Astrobodni boshqargan, soʻng Hirotga qaytgan. Navoiy oʻz nufuzi va boyligini xalq foydasiga ishlatgan: olimlar, shoirlar va musavvirlarni qoʻllab-quvvatlagan, madrasa, shifoxona va koʻpriklar qurdirgan. Uning doʻsti va ustozi buyuk shoir Abdurahmon Jomiy edi. Navoiy 1501-yil 3-yanvarda Hirotda vafot etgan."
+      },
+      {
+        "type": "note",
+        "ru": "Тахаллус — это поэтический псевдоним. Навои, то есть «мелодичный», — тахаллус для тюркских стихов. Для персидских стихов поэт брал тахаллус Фани, то есть «бренный». Поэта, который пишет на двух языках, называют зуллисанайн.",
+        "uz": "Taxallus — shoirning adabiy nomi. Navoiy, yaʼni «kuyli, navoli», — turkiy sheʼrlar uchun taxallus. Forsiy sheʼrlar uchun shoir Foniy, yaʼni «oʻtkinchi» taxallusini olgan. Ikki tilda ijod qiladigan shoir zullisonayn deb ataladi."
+      },
+      {
+        "type": "h2",
+        "ru": "«Хамса» и её пять дастанов",
+        "uz": "«Xamsa» va uning besh dostoni"
+      },
+      {
+        "type": "p",
+        "ru": "Слово «хамса» по-арабски значит «пять». Так называют свод из пяти больших поэм-дастанов. Эту традицию начал в XII веке Низами Гянджеви, писавший по-персидски, а продолжил Хосров Дехлеви. Навои создал свою «Хамсу» в 1483–1485 годах, и это была первая полная «Хамса» на тюркском языке. Запомните порядок дастанов: он часто встречается в задачах.",
+        "uz": "«Xamsa» soʻzi arabchada «besh» degan maʼnoni bildiradi. Beshta yirik dostondan iborat toʻplam shunday ataladi. Bu anʼanani XII asrda forsiy tilda ijod qilgan Nizomiy Ganjaviy boshlab bergan, Xusrav Dehlaviy davom ettirgan. Navoiy oʻz «Xamsa»sini 1483–1485-yillarda yaratgan va bu turkiy tildagi birinchi toʻliq «Xamsa» boʻlgan. Dostonlar tartibini eslab qoling: u masalalarda tez-tez uchraydi."
+      },
+      {
+        "type": "p",
+        "ru": "Первый дастан — «Хайрат ул-аброр», «Смятение праведных» (1483). В нём нет единого сюжета. Это поучительный и философский дастан, в который входят 20 бесед (макалатов) о вере, справедливости, щедрости и других качествах человека.",
+        "uz": "Birinchi doston — «Hayrat ul-abror», yaʼni «Yaxshi kishilarning hayratlanishi» (1483). Unda yagona syujet yoʻq. Bu taʼlimiy-falsafiy doston boʻlib, unda imon, adolat, saxovat va insonning boshqa fazilatlari haqida 20 ta maqolat bor."
+      },
+      {
+        "type": "p",
+        "ru": "Второй дастан — «Фархад и Ширин». Фархад, сын китайского правителя (хакана), видит Ширин в волшебном зеркале и отправляется в Армению. Там он показывает своё мастерство: завершает канал, который роют для Ширин. Иранский шах Хосров вторгается в страну, хитростью захватывает Фархада, и тот гибнет. Ширин умирает у его тела. У Низами в центре стоял шах Хосров, а Навои сделал главным героем Фархада.",
+        "uz": "Ikkinchi doston — «Farhod va Shirin». Xitoy xoqonining oʻgʻli Farhod sehrli oynada Shirinni koʻradi va Armanistonga yoʻl oladi. U yerda oʻz mahoratini koʻrsatib, Shirin uchun qazilayotgan ariqni oxiriga yetkazadi. Eron shohi Xisrav yurtga bostirib keladi, hiyla bilan Farhodni asir oladi va Farhod halok boʻladi. Shirin uning jasadi yonida jon beradi. Nizomiyda markazda Xisrav shoh turgan, Navoiy esa Farhodni bosh qahramon qilgan."
+      },
+      {
+        "type": "p",
+        "ru": "Третий дастан — «Лейли и Меджнун». Юноша Кайс из арабского племени полюбил Лейли, но им не дают быть вместе. От горя разлуки Кайс теряет рассудок, и его прозывают Меджнуном, то есть «безумным». Лейли выдают замуж за Ибн Салома. Навфал пытается помочь влюблённым, а верный Зайд помогает им встретиться. Конец трагичен: Лейли умирает, и рядом с ней умирает Меджнун.",
+        "uz": "Uchinchi doston — «Layli va Majnun». Arab qabilasidan boʻlgan yigit Qays Laylini sevib qoladi, lekin ularga birga boʻlishga yoʻl qoʻyishmaydi. Ayriliq dardidan Qays aqldan ozadi va uni Majnun, yaʼni «devona» deb atay boshlaydilar. Laylini Ibn Salomga uzatishadi. Navfal sevishganlarga yordam berishga urinadi, vafodor Zayd esa ularning uchrashishiga koʻmaklashadi. Yakuni fojiali: Layli vafot etadi, uning yonida Majnun ham jon beradi."
+      },
+      {
+        "type": "p",
+        "ru": "Четвёртый дастан — «Сабъаи сайёр». Его название переводят как «Семь странников» или «Семь планет». Шах Бахром влюбляется в красавицу Дилором, забывает о делах государства, а после ссоры теряет её. Чтобы излечить его от тоски, строят семь дворцов разного цвета. Семь дней подряд, каждый день в новом дворце, странник рассказывает ему историю. На седьмой день Бахром узнаёт, где Дилором, и находит её, но позже гибнет на охоте вместе со свитой. Это рамочная композиция: внутри одной большой истории находятся семь других.",
+        "uz": "Toʻrtinchi doston — «Sabʼai sayyor». Uning nomi «Yetti sayyoh» yoki «Yetti sayyora» deb tarjima qilinadi. Bahrom shoh goʻzal Diloromni sevib qoladi, davlat ishlarini unutadi, janjaldan soʻng esa uni yoʻqotadi. Uni gʻamdan davolash uchun turli rangdagi yetti qasr quriladi. Ketma-ket yetti kun, har kuni yangi qasrda bir musofir unga hikoya aytib beradi. Yettinchi kuni Bahrom Dilorom qayerdaligini bilib, uni topadi, lekin keyinroq ovda butun mulozimlari bilan halok boʻladi. Bu ramkali kompozitsiya: bitta katta hikoya ichida yana yettita hikoya bor."
+      },
+      {
+        "type": "p",
+        "ru": "Пятый дастан — «Садди Искандарий», «Стена Искандера» (1485), самый большой в «Хамсе». Образ Искандера восходит к Александру Македонскому. Это справедливый правитель Рума, ученик мудреца Арасту (Аристотеля). Он побеждает иранского шаха Доро, а затем по просьбе жителей одной страны строит между двумя горами стену, которая защищает их от Яджудж и Маджудж. Слово «садд» и значит «стена». Перед смертью Искандер понимает, что даже покоритель мира уходит ни с чем.",
+        "uz": "Beshinchi doston — «Saddi Iskandariy», yaʼni «Iskandar devori» (1485), «Xamsa»dagi eng katta doston. Iskandar obrazi Aleksandr Makedonskiyga borib taqaladi. U Rumning adolatli hukmdori, donishmand Arastuning shogirdi. Iskandar Eron shohi Doroni yengadi, soʻng bir yurt aholisining iltimosi bilan ikki togʻ orasida ularni Yajuj va Majujdan himoya qiladigan devor quradi. «Sadd» soʻzi «devor» degan maʼnoni bildiradi. Oʻlimi oldidan Iskandar dunyoni zabt etgan odam ham hech narsasiz ketishini anglaydi."
+      },
+      {
+        "type": "h2",
+        "ru": "Другие важные произведения",
+        "uz": "Boshqa muhim asarlar"
+      },
+      {
+        "type": "p",
+        "ru": "«Хазаин ул-маани» («Сокровищница мыслей») — свод лирики, который Навои завершил к концу 1490-х годов. Он состоит из четырёх диванов (диван — это сборник стихов поэта), и каждый связан с возрастом человека: «Гароиб ус-сигар» — детство, «Наводир уш-шабоб» — юность, «Бадоеъ ул-васат» — средний возраст, «Фавоид ул-кибар» — старость.",
+        "uz": "«Xazoyin ul-maoniy» («Maʼnolar xazinasi») — Navoiy 1490-yillar oxiriga kelib yakunlagan lirik toʻplam. U toʻrtta devondan iborat (devon — shoirning sheʼrlar toʻplami) va har biri inson yoshi bilan bogʻliq: «Gʻaroyib us-sigʻar» — bolalik, «Navodir ush-shabob» — yigitlik, «Badoyeʼ ul-vasat» — oʻrta yosh, «Favoyid ul-kibar» — keksalik."
+      },
+      {
+        "type": "p",
+        "ru": "«Махбуб ул-кулуб» («Возлюбленный сердец», 1500) — последнее крупное произведение Навои, книга о людях и обществе. В первой части описаны люди разных занятий и положений, во второй — хорошие и дурные качества, в третьей собраны притчи и мудрые изречения.",
+        "uz": "«Mahbub ul-qulub» («Koʻngillarning sevgani», 1500) — Navoiyning soʻnggi yirik asari, inson va jamiyat haqidagi kitob. Birinchi qismda turli kasb va mavqedagi odamlar tasvirlangan, ikkinchi qismda yaxshi va yomon xislatlar haqida soʻz boradi, uchinchi qismda masal va hikmatlar jamlangan."
+      },
+      {
+        "type": "p",
+        "ru": "«Мухакамат ул-лугатайн» («Суждение о двух языках», 1499) — сочинение, где Навои сравнивает тюркский и персидский языки. Он приводит около ста тюркских глаголов, у которых нет точного соответствия в персидском, и доказывает, что тюркский язык богат и подходит для высокой поэзии.",
+        "uz": "«Muhokamat ul-lugʻatayn» («Ikki til muhokamasi», 1499) — Navoiy turkiy va forsiy tillarni qiyoslagan asar. U forsiy tilda aniq muqobili boʻlmagan yuzga yaqin turkiy feʼlni keltiradi va turkiy til boy ekanini, yuksak sheʼriyatga mos kelishini isbotlaydi."
+      },
+      {
+        "type": "p",
+        "ru": "Полезно знать ещё три книги: «Маджалис ун-нафаис» рассказывает о поэтах, «Мезон ул-авзон» — о стихотворных размерах, а «Лисон ут-тайр» («Язык птиц») — аллегорический дастан, который не входит в «Хамсу».",
+        "uz": "Yana uchta kitobni bilish foydali: «Majolis un-nafois» shoirlar haqida, «Mezon ul-avzon» sheʼr vaznlari haqida hikoya qiladi, «Lison ut-tayr» («Qush tili») esa «Xamsa»ga kirmaydigan ramziy dostondir."
+      },
+      {
+        "type": "h2",
+        "ru": "Почему важно, что он писал по-тюркски",
+        "uz": "Turkiy tilda yozganining ahamiyati"
+      },
+      {
+        "type": "p",
+        "ru": "Во времена Навои языком высокой поэзии считался персидский, а языком науки и религии — арабский. Многие тюркские поэты писали по-персидски. Навои и сам прекрасно писал на персидском, но главные книги создал на тюркском. «Хамса» и «Хазаин ул-маани» показали, что на этом языке можно выразить самые сложные мысли и чувства. Так тюркская литература получила образцы, на которые опирались следующие поколения поэтов.",
+        "uz": "Navoiy davrida yuksak sheʼriyat tili forsiy, ilm va din tili esa arab tili hisoblangan. Koʻplab turkiy shoirlar forsiy tilda yozgan. Navoiyning oʻzi ham forsiy tilda ajoyib yozgan, lekin asosiy kitoblarini turkiy tilda yaratgan. «Xamsa» va «Xazoyin ul-maoniy» bu tilda eng murakkab fikr va tuygʻularni ham ifodalash mumkinligini koʻrsatdi. Shu tariqa turkiy adabiyot keyingi avlod shoirlari tayanadigan namunalarga ega boʻldi."
+      },
+      {
+        "type": "h2",
+        "ru": "Формы классической поэзии",
+        "uz": "Mumtoz sheʼriyat shakllari"
+      },
+      {
+        "type": "p",
+        "ru": "Строка стиха называется мисра, а две строки вместе — бейт. Чтобы показать рифму, используют буквы: одинаковые буквы обозначают строки, которые рифмуются между собой.",
+        "uz": "Sheʼr satri misra, ikki misra esa bayt deb ataladi. Qofiyani koʻrsatish uchun harflardan foydalaniladi: bir xil harflar oʻzaro qofiyadosh misralarni bildiradi."
+      },
+      {
+        "type": "p",
+        "ru": "Газель — лирическое стихотворение из нескольких бейтов, чаще всего о любви, но также на философские и нравственные темы. Рифма: aa, ba, ca, da… Первый бейт называется матлаъ, последний — мактаъ. В мактаъ поэт обычно называет свой тахаллус.",
+        "uz": "Gʻazal — bir necha baytdan iborat lirik sheʼr. U koʻpincha ishq haqida, lekin falsafiy va axloqiy mavzularda ham yoziladi. Qofiyasi: aa, ba, ca, da… Birinchi bayt matlaʼ, oxirgisi maqtaʼ deb ataladi. Maqtaʼda shoir odatda oʻz taxallusini keltiradi."
+      },
+      {
+        "type": "p",
+        "ru": "Рубаи — законченное стихотворение из четырёх строк, часто с философской мыслью. Рифма a-a-b-a, реже a-a-a-a. Рубаи пишут особыми размерами (вариантами хазаджа), а тахаллус в нём обычно не указывают.",
+        "uz": "Ruboiy — toʻrt misradan iborat tugal sheʼr, koʻpincha falsafiy fikrni ifodalaydi. Qofiyasi a-a-b-a, kamroq a-a-a-a. Ruboiy maxsus vaznlarda (hazaj bahrining turlarida) yoziladi, taxallus odatda keltirilmaydi."
+      },
+      {
+        "type": "p",
+        "ru": "Туюг — тоже стихотворение из четырёх строк с рифмой a-a-b-a, но эта форма характерна именно для тюркской поэзии. Обычно туюг строится на таджнисе: рифмуются слова, которые звучат одинаково, но имеют разный смысл. Навои описал туюг в книге «Мезон ул-авзон».",
+        "uz": "Tuyuq ham toʻrt misrali, a-a-b-a qofiyali sheʼr, lekin bu shakl aynan turkiy sheʼriyatga xos. Tuyuq odatda tajnisga quriladi: talaffuzi bir xil, maʼnosi har xil soʻzlar qofiyalanadi. Navoiy tuyuqni «Mezon ul-avzon» asarida tavsiflagan."
+      },
+      {
+        "type": "p",
+        "ru": "Дастан — большая стихотворная повесть. Обычно его пишут формой маснави: у каждого бейта своя рифма, aa, bb, cc… Поэтому поэт может рассказывать длинную историю, не ища одну рифму на сотни строк.",
+        "uz": "Doston — katta sheʼriy qissa. U odatda masnaviy shaklida yoziladi: har bir baytning oʻz qofiyasi bor, aa, bb, cc… Shu sababli shoir yuzlab misralar uchun bitta qofiya qidirmasdan, uzun voqeani hikoya qila oladi."
+      },
+      {
+        "type": "p",
+        "ru": "На схеме слева показана газель, в середине рубаи и туюг, справа дастан. Цветом отмечены строки, которые рифмуются между собой.",
+        "uz": "Chizmada chapda gʻazal, oʻrtada ruboiy va tuyuq, oʻngda doston koʻrsatilgan. Oʻzaro qofiyadosh misralar rang bilan belgilangan."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 520 206\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"var(--clay)\"><rect x=\"24\" y=\"10\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"26\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"66\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"106\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"146\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"186\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"204\" y=\"70\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"204\" y=\"86\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"204\" y=\"126\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"384\" y=\"50\" width=\"100\" height=\"10\" rx=\"3\"/><rect x=\"384\" y=\"66\" width=\"100\" height=\"10\" rx=\"3\"/></g><g fill=\"var(--lapis)\"><rect x=\"384\" y=\"90\" width=\"100\" height=\"10\" rx=\"3\"/><rect x=\"384\" y=\"106\" width=\"100\" height=\"10\" rx=\"3\"/></g><g fill=\"var(--turquoise)\"><rect x=\"384\" y=\"130\" width=\"100\" height=\"10\" rx=\"3\"/><rect x=\"384\" y=\"146\" width=\"100\" height=\"10\" rx=\"3\"/></g><g fill=\"currentColor\" opacity=\"0.35\"><rect x=\"24\" y=\"50\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"90\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"130\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"24\" y=\"170\" width=\"110\" height=\"10\" rx=\"3\"/><rect x=\"204\" y=\"110\" width=\"110\" height=\"10\" rx=\"3\"/></g><g fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\"><text x=\"150\" y=\"20\">a</text><text x=\"150\" y=\"36\">a</text><text x=\"150\" y=\"60\">b</text><text x=\"150\" y=\"76\">a</text><text x=\"150\" y=\"100\">c</text><text x=\"150\" y=\"116\">a</text><text x=\"150\" y=\"140\">d</text><text x=\"150\" y=\"156\">a</text><text x=\"150\" y=\"180\">e</text><text x=\"150\" y=\"196\">a</text><text x=\"330\" y=\"80\">a</text><text x=\"330\" y=\"96\">a</text><text x=\"330\" y=\"120\">b</text><text x=\"330\" y=\"136\">a</text><text x=\"500\" y=\"60\">a</text><text x=\"500\" y=\"76\">a</text><text x=\"500\" y=\"100\">b</text><text x=\"500\" y=\"116\">b</text><text x=\"500\" y=\"140\">c</text><text x=\"500\" y=\"156\">c</text></g></svg>",
+        "alt": {
+          "ru": "Схема рифм. Слева газель из пяти бейтов с рифмой aa, ba, ca, da, ea. В середине четыре строки рубаи и туюга с рифмой a-a-b-a. Справа три бейта дастана с рифмой aa, bb, cc.",
+          "uz": "Qofiyalar chizmasi. Chapda besh baytli gʻazal, qofiyasi aa, ba, ca, da, ea. Oʻrtada ruboiy va tuyuqning toʻrt misrasi, qofiyasi a-a-b-a. Oʻngda dostonning uch bayti, qofiyasi aa, bb, cc."
+        }
+      },
+      {
+        "type": "example",
+        "ru": "Определим форму по описанию. Дано: четыре строки, рифма a-a-b-a, в конце первой, второй и четвёртой строк стоят слова, одинаковые по звучанию, но разные по смыслу. Шаг 1. Строк четыре, значит, это не газель и не дастан. Шаг 2. Остаются рубаи и туюг. Шаг 3. Слова, одинаковые по звучанию и разные по смыслу, — это таджнис, признак туюга. Ответ: туюг.",
+        "uz": "Shaklni tavsifiga qarab aniqlaymiz. Berilgan: toʻrt misra, qofiyasi a-a-b-a, birinchi, ikkinchi va toʻrtinchi misralar oxirida talaffuzi bir xil, maʼnosi har xil soʻzlar turibdi. 1-qadam. Misralar toʻrtta, demak, bu gʻazal ham, doston ham emas. 2-qadam. Ruboiy va tuyuq qoldi. 3-qadam. Talaffuzi bir xil, maʼnosi har xil soʻzlar — bu tajnis, tuyuqning belgisi. Javob: tuyuq."
+      },
+      {
+        "type": "note",
+        "ru": "Не путайте авторов: один сюжет встречается у разных поэтов. «Лейли и Меджнун» есть и у Низами, и у Навои. Поэма Низами называется «Хосров и Ширин», а дастан Навои — «Фархад и Ширин». Смотрите на детали: главного героя, язык и название.",
+        "uz": "Mualliflarni adashtirmang: bir syujet turli shoirlarda uchraydi. «Layli va Majnun» Nizomiyda ham, Navoiyda ham bor. Nizomiyning dostoni «Xusrav va Shirin», Navoiyniki esa «Farhod va Shirin» deb ataladi. Tafsilotlarga qarang: bosh qahramon, til va asar nomi."
+      }
+    ],
+    "check": [
+      {
+        "id": "adb.klassik.navoiy.check.1",
+        "type": "choice",
+        "q": { "ru": "В каком городе родился и умер Алишер Навои?", "uz": "Alisher Navoiy qaysi shaharda tugʻilgan va vafot etgan?" },
+        "options": [
+          { "ru": "Самарканд", "uz": "Samarqand" },
+          { "ru": "Бухара", "uz": "Buxoro" },
+          { "ru": "Герат", "uz": "Hirot" },
+          { "ru": "Мешхед", "uz": "Mashhad" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Это город, которым правил Хусейн Байкара.", "uz": "Bu Husayn Boyqaro hukmronlik qilgan shahar." },
+        "explain": { "ru": "Навои родился в Герате в 1441 году и умер там же в 1501 году. В Мешхеде и Самарканде он учился.", "uz": "Navoiy 1441-yilda Hirotda tugʻilgan va 1501-yilda shu yerda vafot etgan. Mashhad va Samarqandda u tahsil olgan." }
+      },
+      {
+        "id": "adb.klassik.navoiy.check.2",
+        "type": "choice",
+        "q": { "ru": "Что верно о «Хамсе» Навои?", "uz": "Navoiyning «Xamsa»si haqida qaysi fikr toʻgʻri?" },
+        "options": [
+          { "ru": "Пять дастанов на тюркском языке, 1483–1485 годы", "uz": "1483–1485-yillarda turkiy tilda yozilgan besh doston" },
+          { "ru": "Семь дастанов на персидском языке", "uz": "Forsiy tilda yozilgan yetti doston" },
+          { "ru": "Четыре дивана о возрастах человека", "uz": "Inson yoshlari bilan bogʻliq toʻrt devon" },
+          { "ru": "Трактат о стихотворных размерах", "uz": "Sheʼr vaznlari haqidagi risola" }
+        ],
+        "answer": 0,
+        "hint": { "ru": "Вспомните, что значит слово «хамса».", "uz": "«Xamsa» soʻzi nimani bildirishini eslang." },
+        "explain": { "ru": "«Хамса» значит «пять». Навои написал пять дастанов на тюркском языке в 1483–1485 годах. Четыре дивана составляют другой свод, «Хазаин ул-маани», а о размерах рассказывает «Мезон ул-авзон».", "uz": "«Xamsa» «besh» degan maʼnoni bildiradi. Navoiy 1483–1485-yillarda turkiy tilda besh doston yozgan. Toʻrt devon boshqa toʻplam, «Xazoyin ul-maoniy»ni tashkil etadi, vaznlar haqida esa «Mezon ul-avzon»da soʻz boradi." }
+      },
+      {
+        "id": "adb.klassik.navoiy.check.3",
+        "type": "choice",
+        "q": { "ru": "Что отличает туюг от рубаи?", "uz": "Tuyuqni ruboiydan nima farqlaydi?" },
+        "options": [
+          { "ru": "В туюге шесть строк", "uz": "Tuyuq olti misradan iborat" },
+          { "ru": "Туюг пишут только на персидском языке", "uz": "Tuyuq faqat forsiy tilda yoziladi" },
+          { "ru": "Последний бейт туюга называется матлаъ", "uz": "Tuyuqning oxirgi bayti matlaʼ deb ataladi" },
+          { "ru": "Туюг обычно строится на таджнисе", "uz": "Tuyuq odatda tajnisga quriladi" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Обе формы состоят из четырёх строк. Вспомните, какая игра слов характерна для одной из них.", "uz": "Ikkala shakl ham toʻrt misrali. Ulardan biriga qanday soʻz oʻyini xosligini eslang." },
+        "explain": { "ru": "И рубаи, и туюг состоят из четырёх строк и часто рифмуются a-a-b-a. Отличие в том, что туюг характерен для тюркской поэзии и обычно строится на таджнисе, то есть на словах, одинаковых по звучанию и разных по смыслу.", "uz": "Ruboiy ham, tuyuq ham toʻrt misrali va koʻpincha a-a-b-a tarzida qofiyalanadi. Farqi shundaki, tuyuq turkiy sheʼriyatga xos va odatda tajnisga, yaʼni talaffuzi bir xil, maʼnosi har xil soʻzlarga quriladi." }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "adb.klassik.navoiy.hw.1",
+      "type": "choice",
+      "q": { "ru": "В каком произведении Навои сравнивает тюркский и персидский языки?", "uz": "Navoiy qaysi asarida turkiy va forsiy tillarni qiyoslaydi?" },
+      "options": [
+        { "ru": "«Махбуб ул-кулуб»", "uz": "«Mahbub ul-qulub»" },
+        { "ru": "«Мухакамат ул-лугатайн»", "uz": "«Muhokamat ul-lugʻatayn»" },
+        { "ru": "«Хайрат ул-аброр»", "uz": "«Hayrat ul-abror»" },
+        { "ru": "«Мезон ул-авзон»", "uz": "«Mezon ul-avzon»" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "В названии есть слово, которое значит «два языка».", "uz": "Asar nomida «ikki til» degan maʼnoni bildiruvchi soʻz bor." },
+      "explain": { "ru": "«Мухакамат ул-лугатайн» значит «Суждение о двух языках». Это сочинение 1499 года, где Навои сравнивает тюркский и персидский языки и показывает богатство тюркского.", "uz": "«Muhokamat ul-lugʻatayn» «Ikki til muhokamasi» degan maʼnoni bildiradi. Bu 1499-yilda yozilgan asar boʻlib, Navoiy unda turkiy va forsiy tillarni qiyoslaydi va turkiy tilning boyligini koʻrsatadi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.hw.2",
+      "type": "multi",
+      "q": { "ru": "Какие произведения входят в «Хамсу» Навои? Выберите все верные варианты.", "uz": "Navoiyning «Xamsa»siga qaysi asarlar kiradi? Barcha toʻgʻri variantlarni tanlang." },
+      "options": [
+        { "ru": "«Хайрат ул-аброр»", "uz": "«Hayrat ul-abror»" },
+        { "ru": "«Махбуб ул-кулуб»", "uz": "«Mahbub ul-qulub»" },
+        { "ru": "«Лейли и Меджнун»", "uz": "«Layli va Majnun»" },
+        { "ru": "«Хазаин ул-маани»", "uz": "«Xazoyin ul-maoniy»" },
+        { "ru": "«Садди Искандарий»", "uz": "«Saddi Iskandariy»" }
+      ],
+      "answer": [0, 2, 4],
+      "hint": { "ru": "«Хамса» состоит только из дастанов. Исключите книгу о людях и обществе и свод лирики.", "uz": "«Xamsa» faqat dostonlardan iborat. Inson va jamiyat haqidagi kitobni hamda lirik toʻplamni chiqarib tashlang." },
+      "explain": { "ru": "В «Хамсу» входят «Хайрат ул-аброр», «Фархад и Ширин», «Лейли и Меджнун», «Сабъаи сайёр» и «Садди Искандарий». «Махбуб ул-кулуб» — отдельная книга о людях и обществе, а «Хазаин ул-маани» — свод из четырёх диванов.", "uz": "«Xamsa»ga «Hayrat ul-abror», «Farhod va Shirin», «Layli va Majnun», «Sabʼai sayyor» va «Saddi Iskandariy» kiradi. «Mahbub ul-qulub» inson va jamiyat haqidagi alohida kitob, «Xazoyin ul-maoniy» esa toʻrt devondan iborat toʻplam." }
+    },
+    {
+      "id": "adb.klassik.navoiy.hw.3",
+      "type": "numeric",
+      "q": { "ru": "Сложите число дастанов в «Хамсе» Навои и число диванов в «Хазаин ул-маани». Сколько получится?", "uz": "Navoiy «Xamsa»sidagi dostonlar sonini va «Xazoyin ul-maoniy»dagi devonlar sonini qoʻshing. Qancha chiqadi?" },
+      "answer": 9,
+      "hint": { "ru": "Вспомните, что значит слово «хамса», и сколько возрастов человека отражают диваны.", "uz": "«Xamsa» soʻzining maʼnosini va devonlar inson umrining nechta davriga mos kelishini eslang." },
+      "explain": { "ru": "В «Хамсе» пять дастанов. В «Хазаин ул-маани» четыре дивана: детство, юность, средний возраст и старость. Складываем: $5 + 4 = 9$.", "uz": "«Xamsa»da beshta doston bor. «Xazoyin ul-maoniy»da toʻrtta devon bor: bolalik, yigitlik, oʻrta yosh va keksalik. Qoʻshamiz: $5 + 4 = 9$." }
+    },
+    {
+      "id": "adb.klassik.navoiy.hw.4",
+      "type": "short",
+      "q": { "ru": "Как называется последний бейт газели, в котором поэт обычно называет свой тахаллус? Напишите одно слово.", "uz": "Gʻazalning shoir odatda oʻz taxallusini keltiradigan oxirgi bayti nima deb ataladi? Bitta soʻz yozing." },
+      "accept": ["мактаъ", "макта", "мактаь", "мақтаъ", "мақта", "maqtaʼ", "maqtaʻ", "maqta'", "maqta"],
+      "hint": { "ru": "Первый бейт называется матлаъ. Название последнего похоже на него.", "uz": "Birinchi bayt matlaʼ deb ataladi. Oxirgisining nomi unga oʻxshaydi." },
+      "explain": { "ru": "Первый бейт газели — матлаъ, последний — мактаъ. Именно в мактаъ поэт обычно называет свой тахаллус.", "uz": "Gʻazalning birinchi bayti matlaʼ, oxirgi bayti maqtaʼ deb ataladi. Shoir odatda aynan maqtaʼda oʻz taxallusini keltiradi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.hw.5",
+      "type": "order",
+      "q": { "ru": "Расположите дастаны «Хамсы» Навои в том порядке, в каком они идут в своде.", "uz": "Navoiy «Xamsa»sidagi dostonlarni toʻplamdagi tartibida joylashtiring." },
+      "items": [
+        { "ru": "«Лейли и Меджнун»", "uz": "«Layli va Majnun»" },
+        { "ru": "«Садди Искандарий»", "uz": "«Saddi Iskandariy»" },
+        { "ru": "«Хайрат ул-аброр»", "uz": "«Hayrat ul-abror»" },
+        { "ru": "«Сабъаи сайёр»", "uz": "«Sabʼai sayyor»" },
+        { "ru": "«Фархад и Ширин»", "uz": "«Farhod va Shirin»" }
+      ],
+      "answer": [2, 4, 0, 3, 1],
+      "hint": { "ru": "Первым идёт поучительный дастан без единого сюжета, последним — самый большой дастан об Искандере.", "uz": "Birinchi boʻlib yagona syujeti yoʻq taʼlimiy doston, oxirida Iskandar haqidagi eng katta doston turadi." },
+      "explain": { "ru": "Порядок такой: «Хайрат ул-аброр», «Фархад и Ширин», «Лейли и Меджнун», «Сабъаи сайёр», «Садди Искандарий».", "uz": "Tartib shunday: «Hayrat ul-abror», «Farhod va Shirin», «Layli va Majnun», «Sabʼai sayyor», «Saddi Iskandariy»." }
+    },
+    {
+      "id": "adb.klassik.navoiy.hw.6",
+      "type": "choice",
+      "q": { "ru": "В каком дастане внутри одной большой истории рассказаны семь других?", "uz": "Qaysi dostonda bitta katta hikoya ichida yana yettita hikoya aytiladi?" },
+      "options": [
+        { "ru": "«Хайрат ул-аброр»", "uz": "«Hayrat ul-abror»" },
+        { "ru": "«Лейли и Меджнун»", "uz": "«Layli va Majnun»" },
+        { "ru": "«Сабъаи сайёр»", "uz": "«Sabʼai sayyor»" },
+        { "ru": "«Фархад и Ширин»", "uz": "«Farhod va Shirin»" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Подумайте, какой дастан связан с семью дворцами.", "uz": "Qaysi doston yetti qasr bilan bogʻliqligini oʻylang." },
+      "explain": { "ru": "В «Сабъаи сайёр» семь странников рассказывают истории шаху Бахрому в семи дворцах. Рассказ о Бахроме служит рамкой для этих семи историй.", "uz": "«Sabʼai sayyor»da yetti musofir yetti qasrda Bahrom shohga hikoya aytib beradi. Bahrom haqidagi voqea shu yetti hikoya uchun ramka vazifasini oʻtaydi." }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "adb.klassik.navoiy.ol-m.1",
+        "type": "choice",
+        "q": { "ru": "Книга состоит из четырёх сборников стихов, и каждый сборник связан с определённым возрастом человека, от детства до старости. О каком произведении Навои идёт речь?", "uz": "Kitob toʻrtta sheʼrlar toʻplamidan iborat va har bir toʻplam bolalikdan keksalikkacha boʻlgan muayyan yosh bilan bogʻliq. Navoiyning qaysi asari haqida gap ketyapti?" },
+        "options": [
+          { "ru": "«Хамса»", "uz": "«Xamsa»" },
+          { "ru": "«Махбуб ул-кулуб»", "uz": "«Mahbub ul-qulub»" },
+          { "ru": "«Хазаин ул-маани»", "uz": "«Xazoyin ul-maoniy»" },
+          { "ru": "«Маджалис ун-нафаис»", "uz": "«Majolis un-nafois»" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Сборник стихов поэта называется диван. Вспомните, какой свод состоит из диванов.", "uz": "Shoirning sheʼrlar toʻplami devon deb ataladi. Qaysi toʻplam devonlardan iboratligini eslang." },
+        "explain": { "ru": "Шаг 1. Сборник стихов поэта — это диван, значит, ищем свод из четырёх диванов. Шаг 2. Исключаем лишнее: «Хамса» состоит из пяти дастанов, «Махбуб ул-кулуб» — книга из трёх частей о людях и обществе, «Маджалис ун-нафаис» рассказывает о поэтах. Шаг 3. Четыре дивана, связанные с детством, юностью, средним возрастом и старостью, составляют «Хазаин ул-маани». Ответ: «Хазаин ул-маани».", "uz": "1-qadam. Shoirning sheʼrlar toʻplami devon deb ataladi, demak, toʻrt devondan iborat toʻplamni qidiramiz. 2-qadam. Ortiqchasini chiqaramiz: «Xamsa» besh dostondan iborat, «Mahbub ul-qulub» inson va jamiyat haqidagi uch qismli kitob, «Majolis un-nafois»da shoirlar haqida hikoya qilinadi. 3-qadam. Bolalik, yigitlik, oʻrta yosh va keksalik bilan bogʻliq toʻrt devon «Xazoyin ul-maoniy»ni tashkil etadi. Javob: «Xazoyin ul-maoniy»." }
+      },
+      {
+        "id": "adb.klassik.navoiy.ol-m.2",
+        "type": "choice",
+        "q": { "ru": "Стихотворение состоит из семи бейтов. Рифма: aa, ba, ca, da, ea, fa, ga. В последнем бейте поэт называет свой тахаллус. Какая это форма?", "uz": "Sheʼr yetti baytdan iborat. Qofiyasi: aa, ba, ca, da, ea, fa, ga. Oxirgi baytda shoir oʻz taxallusini keltiradi. Bu qaysi shakl?" },
+        "options": [
+          { "ru": "Рубаи", "uz": "Ruboiy" },
+          { "ru": "Туюг", "uz": "Tuyuq" },
+          { "ru": "Дастан", "uz": "Doston" },
+          { "ru": "Газель", "uz": "Gʻazal" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Посчитайте строки и посмотрите, какая рифма повторяется через всё стихотворение.", "uz": "Misralarni sanang va qaysi qofiya butun sheʼr boʻylab takrorlanishiga qarang." },
+        "explain": { "ru": "Шаг 1. Семь бейтов — это 14 строк, значит, это не рубаи и не туюг, в них четыре строки. Шаг 2. Рифма a проходит через всё стихотворение, а в дастане у каждого бейта своя рифма: aa, bb, cc. Значит, это не дастан. Шаг 3. Схема aa, ba, ca и тахаллус в последнем бейте, мактаъ, — признаки газели. Ответ: газель.", "uz": "1-qadam. Yetti bayt — bu 14 misra, demak, bu ruboiy ham, tuyuq ham emas, chunki ular toʻrt misrali. 2-qadam. a qofiyasi butun sheʼr boʻylab takrorlanadi, dostonda esa har bir baytning oʻz qofiyasi bor: aa, bb, cc. Demak, bu doston emas. 3-qadam. aa, ba, ca tartibi va oxirgi baytda, yaʼni maqtaʼda taxallus kelishi gʻazalning belgilari. Javob: gʻazal." }
+      },
+      {
+        "id": "adb.klassik.navoiy.ol-m.3",
+        "type": "multi",
+        "q": { "ru": "Какие из этих событий происходят в дастане «Фархад и Ширин»? Выберите все верные варианты.", "uz": "Quyidagi voqealardan qaysilari «Farhod va Shirin» dostonida sodir boʻladi? Barcha toʻgʻri variantlarni tanlang." },
+        "options": [
+          { "ru": "Герой видит возлюбленную в волшебном зеркале", "uz": "Qahramon sevgilisini sehrli oynada koʻradi" },
+          { "ru": "Герой слушает истории в семи дворцах", "uz": "Qahramon yetti qasrda hikoyalar tinglaydi" },
+          { "ru": "Герой завершает канал в Армении", "uz": "Qahramon Armanistonda ariqni oxiriga yetkazadi" },
+          { "ru": "Девушку выдают замуж за Ибн Салома", "uz": "Qizni Ibn Salomga uzatishadi" },
+          { "ru": "Шах Хосров хитростью захватывает героя", "uz": "Xisrav shoh hiyla bilan qahramonni asir oladi" }
+        ],
+        "answer": [0, 2, 4],
+        "hint": { "ru": "Два варианта взяты из других дастанов «Хамсы». Найдите их.", "uz": "Ikkita variant «Xamsa»ning boshqa dostonlaridan olingan. Ularni toping." },
+        "explain": { "ru": "Шаг 1. Семь дворцов и истории странников относятся к «Сабъаи сайёр». Шаг 2. Ибн Салом — муж Лейли из дастана «Лейли и Меджнун». Шаг 3. Остаются события дастана о Фархаде: волшебное зеркало, канал в Армении и плен по вине Хосрова. Ответ: первое, третье и пятое событие.", "uz": "1-qadam. Yetti qasr va musofirlar hikoyalari «Sabʼai sayyor»ga tegishli. 2-qadam. Ibn Salom — «Layli va Majnun» dostonidagi Laylining eri. 3-qadam. Farhod haqidagi doston voqealari qoladi: sehrli oyna, Armanistondagi ariq va Xisrav tufayli asirlik. Javob: birinchi, uchinchi va beshinchi voqea." }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "adb.klassik.navoiy.ol-t.1",
+        "type": "order",
+        "q": { "ru": "Расположите события дастана «Сабъаи сайёр» в том порядке, в каком они происходят.", "uz": "«Sabʼai sayyor» dostoni voqealarini sodir boʻlish tartibida joylashtiring." },
+        "items": [
+          { "ru": "Бахром находит Дилором", "uz": "Bahrom Diloromni topadi" },
+          { "ru": "Бахром влюбляется в Дилором", "uz": "Bahrom Diloromni sevib qoladi" },
+          { "ru": "Бахром гибнет на охоте", "uz": "Bahrom ovda halok boʻladi" },
+          { "ru": "Для Бахрома строят семь дворцов", "uz": "Bahrom uchun yetti qasr quriladi" },
+          { "ru": "Бахром теряет Дилором после ссоры", "uz": "Bahrom janjaldan soʻng Diloromni yoʻqotadi" }
+        ],
+        "answer": [1, 4, 3, 0, 2],
+        "hint": { "ru": "Дворцы строят, чтобы излечить героя от тоски. Подумайте, что вызвало эту тоску.", "uz": "Qasrlar qahramonni gʻamdan davolash uchun quriladi. Bu gʻamga nima sabab boʻlganini oʻylang." },
+        "explain": { "ru": "Шаг 1. Сначала Бахром влюбляется в Дилором. Шаг 2. Он забывает о делах государства и после ссоры теряет её. Шаг 3. Чтобы излечить его от тоски, строят семь дворцов, где странники рассказывают истории. Шаг 4. На седьмой день Бахром узнаёт, где Дилором, и находит её. Шаг 5. Позже он гибнет на охоте вместе со свитой.", "uz": "1-qadam. Avval Bahrom Diloromni sevib qoladi. 2-qadam. U davlat ishlarini unutadi va janjaldan soʻng uni yoʻqotadi. 3-qadam. Uni gʻamdan davolash uchun yetti qasr quriladi, ularda musofirlar hikoya aytib beradi. 4-qadam. Yettinchi kuni Bahrom Dilorom qayerdaligini bilib, uni topadi. 5-qadam. Keyinroq u ovda butun mulozimlari bilan halok boʻladi." }
+      },
+      {
+        "id": "adb.klassik.navoiy.ol-t.2",
+        "type": "multi",
+        "q": { "ru": "Какие признаки подходят и к рубаи, и к туюгу? Выберите все верные варианты.", "uz": "Qaysi belgilar ruboiyga ham, tuyuqqa ham mos keladi? Barcha toʻgʻri variantlarni tanlang." },
+        "options": [
+          { "ru": "Законченное стихотворение из четырёх строк", "uz": "Toʻrt misradan iborat tugal sheʼr" },
+          { "ru": "Обычно строится на таджнисе", "uz": "Odatda tajnisga quriladi" },
+          { "ru": "Часто встречается рифма a-a-b-a", "uz": "Koʻpincha a-a-b-a qofiyasi uchraydi" },
+          { "ru": "Первый бейт называется матлаъ, а последний мактаъ", "uz": "Birinchi bayt matlaʼ, oxirgisi maqtaʼ deb ataladi" },
+          { "ru": "Рифма идёт по схеме aa, bb, cc", "uz": "Qofiya aa, bb, cc tartibida keladi" }
+        ],
+        "answer": [0, 2],
+        "hint": { "ru": "Проверьте каждый признак отдельно для рубаи и для туюга. Подходит только то, что верно для обеих форм.", "uz": "Har bir belgini ruboiy va tuyuq uchun alohida tekshiring. Faqat ikkala shaklga mos keladigani toʻgʻri." },
+        "explain": { "ru": "Шаг 1. Обе формы состоят из четырёх строк, значит, первый признак подходит. Шаг 2. Рифма a-a-b-a часто встречается и в рубаи, и в туюге, значит, третий признак подходит. Шаг 3. Таджнис — признак туюга, а не рубаи. Шаг 4. Матлаъ и мактаъ относятся к газели. Шаг 5. Схема aa, bb, cc — это маснави, форма дастана. Ответ: первый и третий признаки.", "uz": "1-qadam. Ikkala shakl ham toʻrt misrali, demak, birinchi belgi mos keladi. 2-qadam. a-a-b-a qofiyasi ruboiyda ham, tuyuqda ham koʻp uchraydi, demak, uchinchi belgi mos keladi. 3-qadam. Tajnis ruboiyning emas, tuyuqning belgisi. 4-qadam. Matlaʼ va maqtaʼ gʻazalga tegishli. 5-qadam. aa, bb, cc tartibi — bu masnaviy, yaʼni doston shakli. Javob: birinchi va uchinchi belgilar." }
+      },
+      {
+        "id": "adb.klassik.navoiy.ol-t.3",
+        "type": "short",
+        "q": { "ru": "Навои — тахаллус поэта для тюркских стихов. Какой тахаллус он брал для персидских стихов? Напишите одно слово.", "uz": "Navoiy — shoirning turkiy sheʼrlar uchun taxallusi. Forsiy sheʼrlar uchun u qaysi taxallusni olgan? Bitta soʻz yozing." },
+        "accept": ["Фани", "Фоний", "Фони", "Foniy", "Foni", "Fani"],
+        "hint": { "ru": "Это слово значит «бренный, преходящий».", "uz": "Bu soʻz «oʻtkinchi» degan maʼnoni bildiradi." },
+        "explain": { "ru": "Шаг 1. Тахаллус — это поэтический псевдоним. Шаг 2. Навои, «мелодичный», поэт использовал для тюркских стихов. Шаг 3. Для персидских стихов он брал тахаллус Фани, «бренный». Ответ: Фани.", "uz": "1-qadam. Taxallus — shoirning adabiy nomi. 2-qadam. Navoiy, yaʼni «kuyli» taxallusini shoir turkiy sheʼrlar uchun ishlatgan. 3-qadam. Forsiy sheʼrlar uchun u Foniy, yaʼni «oʻtkinchi» taxallusini olgan. Javob: Foniy." }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "adb.klassik.navoiy.ol-v.1",
+        "type": "choice",
+        "q": { "ru": "В одном из дастанов Навои по-новому подошёл к сюжету Низами: в центре оказался не шах, а влюблённый, который трудится ради любимой. О какой паре произведений идёт речь?", "uz": "Dostonlaridan birida Navoiy Nizomiy syujetiga yangicha yondashgan: markazda shoh emas, sevgilisi uchun mehnat qiladigan oshiq turadi. Qaysi ikki asar haqida gap ketyapti?" },
+        "options": [
+          { "ru": "«Лейли и Меджнун» Навои и «Лейли и Меджнун» Низами", "uz": "Navoiyning «Layli va Majnun»i va Nizomiyning «Layli va Majnun»i" },
+          { "ru": "«Садди Искандарий» Навои и «Искандер-наме» Низами", "uz": "Navoiyning «Saddi Iskandariy»si va Nizomiyning «Iskandarnoma»si" },
+          { "ru": "«Фархад и Ширин» Навои и «Хосров и Ширин» Низами", "uz": "Navoiyning «Farhod va Shirin»i va Nizomiyning «Xusrav va Shirin»i" },
+          { "ru": "«Сабъаи сайёр» Навои и «Семь красавиц» Низами", "uz": "Navoiyning «Sabʼai sayyor»i va Nizomiyning «Haft paykar»i" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Сравните названия двух поэм: чьё имя в заглавии заменил Навои?", "uz": "Ikki doston nomini solishtiring: Navoiy sarlavhadagi kimning ismini almashtirgan?" },
+        "explain": { "ru": "Шаг 1. Ищем пару, где в поэме предшественника в центре стоит шах, а у Навои нет. Шаг 2. В дастанах об Искандере и Бахроме главные герои остаются правителями у обоих поэтов, а в «Лейли и Меджнун» шах не главный герой и у Низами. Шаг 3. Поэма Низами названа именем шаха Хосрова, а Навои поставил в заглавие Фархада, который завершает канал ради Ширин. Ответ: «Фархад и Ширин» Навои и «Хосров и Ширин» Низами.", "uz": "1-qadam. Oldingi shoir dostonida markazda shoh turgan, Navoiyda esa unday boʻlmagan juftlikni qidiramiz. 2-qadam. Iskandar va Bahrom haqidagi dostonlarda bosh qahramonlar ikkala shoirda ham hukmdor boʻlib qoladi, «Layli va Majnun»da esa Nizomiyda ham bosh qahramon shoh emas. 3-qadam. Nizomiy dostoni Xisrav shoh nomi bilan atalgan, Navoiy esa sarlavhaga Shirin uchun ariqni oxiriga yetkazgan Farhodni qoʻygan. Javob: Navoiyning «Farhod va Shirin»i va Nizomiyning «Xusrav va Shirin»i." }
+      },
+      {
+        "id": "adb.klassik.navoiy.ol-v.2",
+        "type": "multi",
+        "q": { "ru": "Какие утверждения о произведениях Навои верны? Выберите все верные варианты.", "uz": "Navoiy asarlari haqidagi qaysi fikrlar toʻgʻri? Barcha toʻgʻri variantlarni tanlang." },
+        "options": [
+          { "ru": "«Маджалис ун-нафаис» рассказывает о поэтах", "uz": "«Majolis un-nafois»da shoirlar haqida hikoya qilinadi" },
+          { "ru": "«Мезон ул-авзон» посвящён стихотворным размерам", "uz": "«Mezon ul-avzon» sheʼr vaznlariga bagʻishlangan" },
+          { "ru": "«Лисон ут-тайр» — свод из четырёх диванов", "uz": "«Lison ut-tayr» toʻrt devondan iborat toʻplam" },
+          { "ru": "«Махбуб ул-кулуб» — дастан о любви Бахрома", "uz": "«Mahbub ul-qulub» Bahrom ishqi haqidagi doston" },
+          { "ru": "«Мухакамат ул-лугатайн» сравнивает два языка", "uz": "«Muhokamat ul-lugʻatayn»da ikki til qiyoslanadi" }
+        ],
+        "answer": [0, 1, 4],
+        "hint": { "ru": "Проверьте каждое название. Ложных утверждений два: в них жанр или содержание взяты от другой книги.", "uz": "Har bir nomni tekshiring. Notoʻgʻri fikrlar ikkita: ularda janr yoki mazmun boshqa kitobdan olingan." },
+        "explain": { "ru": "Шаг 1. «Маджалис ун-нафаис» — книга о поэтах, утверждение верно. Шаг 2. «Мезон ул-авзон» посвящён стихотворным размерам, утверждение верно. Шаг 3. «Лисон ут-тайр» — аллегорический дастан, а четыре дивана составляют «Хазаин ул-маани», утверждение неверно. Шаг 4. «Махбуб ул-кулуб» — книга о людях и обществе, а о Бахроме рассказывает «Сабъаи сайёр», утверждение неверно. Шаг 5. «Мухакамат ул-лугатайн» сравнивает тюркский и персидский языки, утверждение верно. Ответ: первое, второе и пятое.", "uz": "1-qadam. «Majolis un-nafois» shoirlar haqidagi kitob, fikr toʻgʻri. 2-qadam. «Mezon ul-avzon» sheʼr vaznlariga bagʻishlangan, fikr toʻgʻri. 3-qadam. «Lison ut-tayr» ramziy doston, toʻrt devon esa «Xazoyin ul-maoniy»ni tashkil etadi, fikr notoʻgʻri. 4-qadam. «Mahbub ul-qulub» inson va jamiyat haqidagi kitob, Bahrom haqida esa «Sabʼai sayyor»da hikoya qilinadi, fikr notoʻgʻri. 5-qadam. «Muhokamat ul-lugʻatayn»da turkiy va forsiy tillar qiyoslanadi, fikr toʻgʻri. Javob: birinchi, ikkinchi va beshinchi fikr." }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "adb.klassik.navoiy.ol-r.1",
+        "type": "order",
+        "q": { "ru": "Расположите события в хронологическом порядке, от самого раннего к самому позднему.", "uz": "Voqealarni xronologik tartibda, eng avvalgisidan eng keyingisigacha joylashtiring." },
+        "items": [
+          { "ru": "Навои пишет «Мухакамат ул-лугатайн»", "uz": "Navoiy «Muhokamat ul-lugʻatayn»ni yozadi" },
+          { "ru": "Навои получает чин визиря", "uz": "Navoiy vazirlik mansabini oladi" },
+          { "ru": "Навои завершает «Садди Искандарий»", "uz": "Navoiy «Saddi Iskandariy»ni yakunlaydi" },
+          { "ru": "Хусейн Байкара становится правителем Герата", "uz": "Husayn Boyqaro Hirot hukmdori boʻladi" },
+          { "ru": "Навои пишет «Махбуб ул-кулуб»", "uz": "Navoiy «Mahbub ul-qulub»ni yozadi" },
+          { "ru": "Навои пишет «Хайрат ул-аброр»", "uz": "Navoiy «Hayrat ul-abror»ni yozadi" }
+        ],
+        "answer": [3, 1, 5, 2, 0, 4],
+        "hint": { "ru": "Сначала разделите события на службу при дворе и книги. Служба началась раньше «Хамсы», а «Махбуб ул-кулуб» — последняя крупная книга.", "uz": "Avval voqealarni saroy xizmati va kitoblarga ajrating. Xizmat «Xamsa»dan oldin boshlangan, «Mahbub ul-qulub» esa soʻnggi yirik kitob." },
+        "explain": { "ru": "Шаг 1. Вспоминаем годы: 1469 — Хусейн Байкара становится правителем Герата, 1472 — чин визиря. Шаг 2. «Хамса» создана в 1483–1485 годах: первым написан «Хайрат ул-аброр» (1483), последним «Садди Искандарий» (1485). Шаг 3. Поздние книги: «Мухакамат ул-лугатайн» (1499) и «Махбуб ул-кулуб» (1500). Шаг 4. Выстраиваем годы по возрастанию: 1469, 1472, 1483, 1485, 1499, 1500.", "uz": "1-qadam. Yillarni eslaymiz: 1469 — Husayn Boyqaro Hirot hukmdori boʻladi, 1472 — vazirlik mansabi. 2-qadam. «Xamsa» 1483–1485-yillarda yaratilgan: birinchi «Hayrat ul-abror» (1483), oxirgi «Saddi Iskandariy» (1485) yozilgan. 3-qadam. Keyingi kitoblar: «Muhokamat ul-lugʻatayn» (1499) va «Mahbub ul-qulub» (1500). 4-qadam. Yillarni oʻsish tartibida joylashtiramiz: 1469, 1472, 1483, 1485, 1499, 1500." }
+      },
+      {
+        "id": "adb.klassik.navoiy.ol-r.2",
+        "type": "choice",
+        "q": { "ru": "В какой строке все три соответствия «персонаж — дастан» верны?", "uz": "Qaysi qatorda «personaj — doston» moslikning uchalasi ham toʻgʻri?" },
+        "options": [
+          { "ru": "Ибн Салом — «Фархад и Ширин»; Дилором — «Сабъаи сайёр»; Доро — «Садди Искандарий»", "uz": "Ibn Salom — «Farhod va Shirin»; Dilorom — «Sabʼai sayyor»; Doro — «Saddi Iskandariy»" },
+          { "ru": "Зайд — «Лейли и Меджнун»; Дилором — «Сабъаи сайёр»; Арасту — «Садди Искандарий»", "uz": "Zayd — «Layli va Majnun»; Dilorom — «Sabʼai sayyor»; Arastu — «Saddi Iskandariy»" },
+          { "ru": "Навфал — «Лейли и Меджнун»; Хосров — «Садди Искандарий»; Дилором — «Сабъаи сайёр»", "uz": "Navfal — «Layli va Majnun»; Xisrav — «Saddi Iskandariy»; Dilorom — «Sabʼai sayyor»" },
+          { "ru": "Навфал — «Сабъаи сайёр»; Дилором — «Лейли и Меджнун»; Арасту — «Садди Искандарий»", "uz": "Navfal — «Sabʼai sayyor»; Dilorom — «Layli va Majnun»; Arastu — «Saddi Iskandariy»" }
+        ],
+        "answer": 1,
+        "hint": { "ru": "Достаточно одного неверного соответствия, чтобы отбросить всю строку.", "uz": "Butun qatorni chiqarib tashlash uchun bitta notoʻgʻri moslik yetarli." },
+        "explain": { "ru": "Шаг 1. Первая строка неверна: Ибн Салом действует в «Лейли и Меджнун», а не в «Фархад и Ширин». Шаг 2. Третья строка неверна: Хосров — соперник Фархада, а не герой дастана об Искандере. Шаг 3. Четвёртая строка неверна: Навфал действует в «Лейли и Меджнун», а Дилором — в «Сабъаи сайёр». Шаг 4. Проверяем вторую строку: Зайд помогает влюблённым в «Лейли и Меджнун», Дилором — возлюбленная Бахрома, Арасту — учитель Искандера. Всё верно. Ответ: вторая строка.", "uz": "1-qadam. Birinchi qator notoʻgʻri: Ibn Salom «Farhod va Shirin»da emas, «Layli va Majnun»da uchraydi. 2-qadam. Uchinchi qator notoʻgʻri: Xisrav Iskandar haqidagi doston qahramoni emas, Farhodning raqibi. 3-qadam. Toʻrtinchi qator notoʻgʻri: Navfal «Layli va Majnun»da, Dilorom esa «Sabʼai sayyor»da uchraydi. 4-qadam. Ikkinchi qatorni tekshiramiz: Zayd «Layli va Majnun»da sevishganlarga yordam beradi, Dilorom Bahromning sevgilisi, Arastu Iskandarning ustozi. Hammasi toʻgʻri. Javob: ikkinchi qator." }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "adb.klassik.navoiy.run.1",
+      "type": "choice",
+      "q": { "ru": "В каком году родился Навои?", "uz": "Navoiy qaysi yilda tugʻilgan?" },
+      "options": ["1336", "1441", "1483", "1501"],
+      "answer": 1,
+      "hint": { "ru": "Он умер в 1501 году, не дожив до 60 лет.", "uz": "U 1501-yilda, 60 yoshga yetmasdan vafot etgan." },
+      "explain": { "ru": "Навои родился 9 февраля 1441 года в Герате.", "uz": "Navoiy 1441-yil 9-fevralda Hirotda tugʻilgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.2",
+      "type": "choice",
+      "q": { "ru": "В каком городе родился Навои?", "uz": "Navoiy qaysi shaharda tugʻilgan?" },
+      "options": [
+        { "ru": "Герат", "uz": "Hirot" },
+        { "ru": "Самарканд", "uz": "Samarqand" },
+        { "ru": "Бухара", "uz": "Buxoro" },
+        { "ru": "Мешхед", "uz": "Mashhad" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Сегодня этот город находится в Афганистане.", "uz": "Bugun bu shahar Afgʻonistonda joylashgan." },
+      "explain": { "ru": "Навои родился и умер в Герате, а в Мешхеде и Самарканде учился.", "uz": "Navoiy Hirotda tugʻilgan va vafot etgan, Mashhad va Samarqandda esa tahsil olgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.3",
+      "type": "choice",
+      "q": { "ru": "Как называется первый бейт газели?", "uz": "Gʻazalning birinchi bayti nima deb ataladi?" },
+      "options": [
+        { "ru": "Мисра", "uz": "Misra" },
+        { "ru": "Мактаъ", "uz": "Maqtaʼ" },
+        { "ru": "Тахаллус", "uz": "Taxallus" },
+        { "ru": "Матлаъ", "uz": "Matlaʼ" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Последний бейт называется мактаъ.", "uz": "Oxirgi bayt maqtaʼ deb ataladi." },
+      "explain": { "ru": "Первый бейт газели — матлаъ, последний — мактаъ. Мисра — это одна строка.", "uz": "Gʻazalning birinchi bayti matlaʼ, oxirgisi maqtaʼ. Misra esa bitta satr." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.4",
+      "type": "choice",
+      "q": { "ru": "С кем Навои учился в одной школе?", "uz": "Navoiy kim bilan bir maktabda oʻqigan?" },
+      "options": [
+        { "ru": "Улугбек", "uz": "Ulugʻbek" },
+        { "ru": "Бабур", "uz": "Bobur" },
+        { "ru": "Хусейн Байкара", "uz": "Husayn Boyqaro" },
+        { "ru": "Джами", "uz": "Jomiy" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Позже этот человек стал правителем Герата.", "uz": "Keyinchalik bu inson Hirot hukmdori boʻlgan." },
+      "explain": { "ru": "Навои учился вместе с Хусейном Байкарой, будущим правителем Герата. Джами был его другом и наставником.", "uz": "Navoiy boʻlajak Hirot hukmdori Husayn Boyqaro bilan birga oʻqigan. Jomiy esa uning doʻsti va ustozi edi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.5",
+      "type": "choice",
+      "q": { "ru": "Кем стал Навои при дворе в 1469 году?", "uz": "1469-yilda Navoiy saroyda kim boʻlgan?" },
+      "options": [
+        { "ru": "Хранителем печати", "uz": "Muhrdor" },
+        { "ru": "Судьёй", "uz": "Qozi" },
+        { "ru": "Полководцем", "uz": "Sarkarda" },
+        { "ru": "Придворным врачом", "uz": "Saroy tabibi" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Эта должность связана с государственной печатью.", "uz": "Bu mansab davlat muhri bilan bogʻliq." },
+      "explain": { "ru": "В 1469 году Навои стал хранителем печати, мухрдором, а в 1472 году получил чин визиря.", "uz": "1469-yilda Navoiy muhrdor boʻlgan, 1472-yilda esa vazirlik mansabini olgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.6",
+      "type": "choice",
+      "q": { "ru": "Что значит слово «хамса»?", "uz": "«Xamsa» soʻzi nimani bildiradi?" },
+      "options": [
+        { "ru": "Семь", "uz": "Yetti" },
+        { "ru": "Сокровище", "uz": "Xazina" },
+        { "ru": "Пять", "uz": "Besh" },
+        { "ru": "Стена", "uz": "Devor" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Посчитайте дастаны в своде.", "uz": "Toʻplamdagi dostonlarni sanang." },
+      "explain": { "ru": "«Хамса» по-арабски значит «пять»: это свод из пяти дастанов.", "uz": "«Xamsa» arabchada «besh» degan maʼnoni bildiradi: bu besh dostondan iborat toʻplam." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.7",
+      "type": "choice",
+      "q": { "ru": "Сколько дастанов в «Хамсе» Навои?", "uz": "Navoiy «Xamsa»sida nechta doston bor?" },
+      "options": ["3", "4", "7", "5"],
+      "answer": 3,
+      "hint": { "ru": "Вспомните значение слова «хамса».", "uz": "«Xamsa» soʻzining maʼnosini eslang." },
+      "explain": { "ru": "В «Хамсе» пять дастанов: от «Хайрат ул-аброр» до «Садди Искандарий».", "uz": "«Xamsa»da beshta doston bor: «Hayrat ul-abror»dan «Saddi Iskandariy»gacha." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.8",
+      "type": "choice",
+      "q": { "ru": "Когда Навои создал «Хамсу»?", "uz": "Navoiy «Xamsa»ni qachon yaratgan?" },
+      "options": ["1469–1472", "1483–1485", "1490–1492", "1498–1500"],
+      "answer": 1,
+      "hint": { "ru": "Это было в 1480-е годы.", "uz": "Bu 1480-yillarda boʻlgan." },
+      "explain": { "ru": "«Хамса» создана в 1483–1485 годах.", "uz": "«Xamsa» 1483–1485-yillarda yaratilgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.9",
+      "type": "choice",
+      "q": { "ru": "Какой дастан открывает «Хамсу»?", "uz": "Qaysi doston «Xamsa»ni boshlab beradi?" },
+      "options": [
+        { "ru": "Лейли и Меджнун", "uz": "Layli va Majnun" },
+        { "ru": "Фархад и Ширин", "uz": "Farhod va Shirin" },
+        { "ru": "Садди Искандарий", "uz": "Saddi Iskandariy" },
+        { "ru": "Хайрат ул-аброр", "uz": "Hayrat ul-abror" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Это поучительный дастан без единого сюжета.", "uz": "Bu yagona syujeti yoʻq taʼlimiy doston." },
+      "explain": { "ru": "Первым идёт «Хайрат ул-аброр» (1483), поучительный и философский дастан.", "uz": "Birinchi boʻlib «Hayrat ul-abror» (1483) turadi, bu taʼlimiy-falsafiy doston." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.10",
+      "type": "choice",
+      "q": { "ru": "Какой дастан завершает «Хамсу»?", "uz": "Qaysi doston «Xamsa»ni yakunlaydi?" },
+      "options": [
+        { "ru": "Сабъаи сайёр", "uz": "Sabʼai sayyor" },
+        { "ru": "Хайрат ул-аброр", "uz": "Hayrat ul-abror" },
+        { "ru": "Садди Искандарий", "uz": "Saddi Iskandariy" },
+        { "ru": "Фархад и Ширин", "uz": "Farhod va Shirin" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это самый большой дастан, о мудром правителе.", "uz": "Bu dono hukmdor haqidagi eng katta doston." },
+      "explain": { "ru": "Последним идёт «Садди Искандарий» (1485), дастан об Искандере.", "uz": "Oxirida «Saddi Iskandariy» (1485) turadi, bu Iskandar haqidagi doston." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.11",
+      "type": "choice",
+      "q": { "ru": "Кто начал традицию хамсы?", "uz": "Xamsa anʼanasini kim boshlagan?" },
+      "options": [
+        { "ru": "Низами Гянджеви", "uz": "Nizomiy Ganjaviy" },
+        { "ru": "Хафиз", "uz": "Hofiz" },
+        { "ru": "Омар Хайям", "uz": "Umar Xayyom" },
+        { "ru": "Бабур", "uz": "Bobur" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Этот поэт жил в XII веке и писал по-персидски.", "uz": "Bu shoir XII asrda yashagan va forsiy tilda yozgan." },
+      "explain": { "ru": "Традицию начал Низами Гянджеви, а Навои создал первую полную «Хамсу» на тюркском языке.", "uz": "Anʼanani Nizomiy Ganjaviy boshlagan, Navoiy esa turkiy tilda birinchi toʻliq «Xamsa»ni yaratgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.12",
+      "type": "choice",
+      "q": { "ru": "Сколько строк в рубаи?", "uz": "Ruboiyda nechta misra bor?" },
+      "options": ["2", "4", "5", "8"],
+      "answer": 1,
+      "hint": { "ru": "Столько же строк в туюге.", "uz": "Tuyuqda ham shuncha misra bor." },
+      "explain": { "ru": "Рубаи состоит из четырёх строк, как и туюг.", "uz": "Ruboiy ham, tuyuq ham toʻrt misradan iborat." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.13",
+      "type": "choice",
+      "q": { "ru": "Откуда родом Фархад?", "uz": "Farhod qayerdan?" },
+      "options": [
+        { "ru": "Из Ирана", "uz": "Erondan" },
+        { "ru": "Из Армении", "uz": "Armanistondan" },
+        { "ru": "Из Китая", "uz": "Xitoydan" },
+        { "ru": "Из Рума", "uz": "Rumdan" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Его отец — хакан, а в Армению он только приезжает.", "uz": "Uning otasi xoqon, Armanistonga esa u keyin boradi." },
+      "explain": { "ru": "Фархад — сын китайского правителя. В Армению он отправляется к Ширин.", "uz": "Farhod Xitoy xoqonining oʻgʻli. Armanistonga u Shirin uchun boradi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.14",
+      "type": "choice",
+      "q": { "ru": "Что завершает Фархад в Армении?", "uz": "Farhod Armanistonda nimani oxiriga yetkazadi?" },
+      "options": [
+        { "ru": "Мост", "uz": "Koʻprik" },
+        { "ru": "Дворец", "uz": "Qasr" },
+        { "ru": "Стену", "uz": "Devor" },
+        { "ru": "Канал", "uz": "Ariq" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Это сооружение роют, и по нему течёт вода.", "uz": "Buni qazishadi va undan suv oqadi." },
+      "explain": { "ru": "Фархад завершает канал, который роют для Ширин. Стену строит Искандер.", "uz": "Farhod Shirin uchun qazilayotgan ariqni oxiriga yetkazadi. Devorni esa Iskandar quradi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.15",
+      "type": "choice",
+      "q": { "ru": "Кто соперник Фархада?", "uz": "Farhodning raqibi kim?" },
+      "options": [
+        { "ru": "Хосров", "uz": "Xisrav" },
+        { "ru": "Доро", "uz": "Doro" },
+        { "ru": "Навфал", "uz": "Navfal" },
+        { "ru": "Бахром", "uz": "Bahrom" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Это иранский шах, его именем Низами назвал свою поэму.", "uz": "Bu Eron shohi, Nizomiy dostonini uning nomi bilan atagan." },
+      "explain": { "ru": "Соперник Фархада — иранский шах Хосров. Доро действует в дастане об Искандере.", "uz": "Farhodning raqibi Eron shohi Xisrav. Doro esa Iskandar haqidagi dostonda uchraydi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.16",
+      "type": "choice",
+      "q": { "ru": "Как настоящее имя Меджнуна?", "uz": "Majnunning asl ismi nima?" },
+      "options": [
+        { "ru": "Зайд", "uz": "Zayd" },
+        { "ru": "Кайс", "uz": "Qays" },
+        { "ru": "Навфал", "uz": "Navfal" },
+        { "ru": "Фархад", "uz": "Farhod" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Меджнун — это прозвище юноши, а не имя.", "uz": "Majnun yigitning ismi emas, laqabi." },
+      "explain": { "ru": "Юношу зовут Кайс. Меджнуном его прозвали, когда он потерял рассудок от горя разлуки.", "uz": "Yigitning ismi Qays. Ayriliq dardidan aqldan ozgach, uni Majnun deb atay boshlaganlar." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.17",
+      "type": "choice",
+      "q": { "ru": "Что значит прозвище Меджнун?", "uz": "Majnun laqabi nimani bildiradi?" },
+      "options": [
+        { "ru": "Верный", "uz": "Vafodor" },
+        { "ru": "Храбрый", "uz": "Botir" },
+        { "ru": "Странник", "uz": "Musofir" },
+        { "ru": "Безумный", "uz": "Devona" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Вспомните, что случилось с Кайсом от горя разлуки.", "uz": "Ayriliq dardidan Qaysning holi nima boʻlganini eslang." },
+      "explain": { "ru": "Меджнун значит «безумный»: от горя разлуки Кайс потерял рассудок.", "uz": "Majnun «devona» degan maʼnoni bildiradi: ayriliq dardidan Qays aqldan ozgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.18",
+      "type": "choice",
+      "q": { "ru": "За кого выдают Лейли?", "uz": "Laylini kimga uzatishadi?" },
+      "options": [
+        { "ru": "Ибн Салом", "uz": "Ibn Salom" },
+        { "ru": "Навфал", "uz": "Navfal" },
+        { "ru": "Зайд", "uz": "Zayd" },
+        { "ru": "Хосров", "uz": "Xisrav" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Навфал и Зайд помогают влюблённым.", "uz": "Navfal va Zayd sevishganlarga yordam beradi." },
+      "explain": { "ru": "Лейли выдают замуж за Ибн Салома, а Навфал и Зайд стараются помочь влюблённым.", "uz": "Laylini Ibn Salomga uzatishadi, Navfal va Zayd esa sevishganlarga yordam berishga harakat qiladi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.19",
+      "type": "choice",
+      "q": { "ru": "Кто герой «Сабъаи сайёр»?", "uz": "«Sabʼai sayyor»ning qahramoni kim?" },
+      "options": [
+        { "ru": "Искандер", "uz": "Iskandar" },
+        { "ru": "Фархад", "uz": "Farhod" },
+        { "ru": "Бахром", "uz": "Bahrom" },
+        { "ru": "Кайс", "uz": "Qays" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это шах, который слушает семь историй в семи дворцах.", "uz": "Bu yetti qasrda yetti hikoya tinglaydigan shoh." },
+      "explain": { "ru": "Герой дастана — шах Бахром, влюблённый в Дилором.", "uz": "Doston qahramoni Diloromni sevib qolgan Bahrom shoh." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.20",
+      "type": "choice",
+      "q": { "ru": "Кого полюбил Бахром?", "uz": "Bahrom kimni sevib qoladi?" },
+      "options": [
+        { "ru": "Ширин", "uz": "Shirin" },
+        { "ru": "Дилором", "uz": "Dilorom" },
+        { "ru": "Лейли", "uz": "Layli" },
+        { "ru": "Равшанак", "uz": "Ravshanak" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Ширин и Лейли — героини других дастанов.", "uz": "Shirin va Layli boshqa dostonlarning qahramonlari." },
+      "explain": { "ru": "Бахром влюбляется в красавицу Дилором, теряет её и позже находит.", "uz": "Bahrom goʻzal Diloromni sevib qoladi, uni yoʻqotadi va keyin topadi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.21",
+      "type": "choice",
+      "q": { "ru": "Сколько дворцов строят для Бахрома?", "uz": "Bahrom uchun nechta qasr quriladi?" },
+      "options": ["3", "4", "5", "7"],
+      "answer": 3,
+      "hint": { "ru": "Столько же странников рассказывают ему истории.", "uz": "Unga shuncha musofir hikoya aytib beradi." },
+      "explain": { "ru": "Для Бахрома строят семь дворцов разного цвета, и семь странников рассказывают ему семь историй.", "uz": "Bahrom uchun turli rangdagi yetti qasr quriladi va yetti musofir unga yetti hikoya aytib beradi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.22",
+      "type": "choice",
+      "q": { "ru": "Что значит «садд» в названии дастана?", "uz": "Doston nomidagi «sadd» nimani bildiradi?" },
+      "options": [
+        { "ru": "Стена", "uz": "Devor" },
+        { "ru": "Дворец", "uz": "Qasr" },
+        { "ru": "Поход", "uz": "Yurish" },
+        { "ru": "Меч", "uz": "Qilich" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Искандер строит это между двумя горами.", "uz": "Iskandar buni ikki togʻ orasida quradi." },
+      "explain": { "ru": "«Садди Искандарий» значит «Стена Искандера».", "uz": "«Saddi Iskandariy» «Iskandar devori» degan maʼnoni bildiradi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.23",
+      "type": "choice",
+      "q": { "ru": "От кого защищает стена Искандера?", "uz": "Iskandar devori kimdan himoya qiladi?" },
+      "options": [
+        { "ru": "От войск Доро", "uz": "Doro qoʻshinidan" },
+        { "ru": "От Хосрова", "uz": "Xisravdan" },
+        { "ru": "От Яджудж и Маджудж", "uz": "Yajuj va Majujdan" },
+        { "ru": "От жителей Рума", "uz": "Rum aholisidan" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Доро Искандер побеждает в бою, стена для него не нужна.", "uz": "Doroni Iskandar jangda yengadi, unga qarshi devor kerak emas." },
+      "explain": { "ru": "Жители одной страны просят Искандера защитить их от Яджудж и Маджудж, и он строит стену между двумя горами.", "uz": "Bir yurt aholisi Iskandardan Yajuj va Majujdan himoya qilishni soʻraydi va u ikki togʻ orasida devor quradi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.24",
+      "type": "choice",
+      "q": { "ru": "Кто учитель Искандера?", "uz": "Iskandarning ustozi kim?" },
+      "options": [
+        { "ru": "Джами", "uz": "Jomiy" },
+        { "ru": "Арасту", "uz": "Arastu" },
+        { "ru": "Сукрот", "uz": "Suqrot" },
+        { "ru": "Моний", "uz": "Moniy" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Так на Востоке называли Аристотеля.", "uz": "Sharqda Aristotelni shunday atashgan." },
+      "explain": { "ru": "Арасту, то есть Аристотель, — учитель и советник Искандера.", "uz": "Arastu, yaʼni Aristotel, Iskandarning ustozi va maslahatchisi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.25",
+      "type": "choice",
+      "q": { "ru": "Сколько диванов в «Хазаин ул-маани»?", "uz": "«Xazoyin ul-maoniy»da nechta devon bor?" },
+      "options": ["2", "4", "5", "7"],
+      "answer": 1,
+      "hint": { "ru": "Детство, юность, средний возраст, старость.", "uz": "Bolalik, yigitlik, oʻrta yosh, keksalik." },
+      "explain": { "ru": "В своде четыре дивана, и каждый связан с возрастом человека.", "uz": "Toʻplamda toʻrtta devon bor va har biri inson yoshi bilan bogʻliq." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.26",
+      "type": "choice",
+      "q": { "ru": "Какой диван связан со старостью?", "uz": "Qaysi devon keksalik bilan bogʻliq?" },
+      "options": [
+        { "ru": "Гароиб ус-сигар", "uz": "Gʻaroyib us-sigʻar" },
+        { "ru": "Наводир уш-шабоб", "uz": "Navodir ush-shabob" },
+        { "ru": "Бадоеъ ул-васат", "uz": "Badoyeʼ ul-vasat" },
+        { "ru": "Фавоид ул-кибар", "uz": "Favoyid ul-kibar" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Это последний, четвёртый диван.", "uz": "Bu oxirgi, toʻrtinchi devon." },
+      "explain": { "ru": "«Фавоид ул-кибар» — четвёртый диван, он связан со старостью.", "uz": "«Favoyid ul-kibar» toʻrtinchi devon, u keksalik bilan bogʻliq." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.27",
+      "type": "choice",
+      "q": { "ru": "Какая книга написана в 1500 году?", "uz": "Qaysi kitob 1500-yilda yozilgan?" },
+      "options": [
+        { "ru": "Хайрат ул-аброр", "uz": "Hayrat ul-abror" },
+        { "ru": "Мезон ул-авзон", "uz": "Mezon ul-avzon" },
+        { "ru": "Махбуб ул-кулуб", "uz": "Mahbub ul-qulub" },
+        { "ru": "Садди Искандарий", "uz": "Saddi Iskandariy" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это последнее крупное произведение Навои.", "uz": "Bu Navoiyning soʻnggi yirik asari." },
+      "explain": { "ru": "«Махбуб ул-кулуб» написан в 1500 году, за год до смерти поэта.", "uz": "«Mahbub ul-qulub» 1500-yilda, shoir vafotidan bir yil oldin yozilgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.28",
+      "type": "choice",
+      "q": { "ru": "Что сравнивается в «Мухакамат ул-лугатайн»?", "uz": "«Muhokamat ul-lugʻatayn»da nimalar qiyoslanadi?" },
+      "options": [
+        { "ru": "Тюркский и персидский", "uz": "Turkiy va forsiy" },
+        { "ru": "Арабский и персидский", "uz": "Arab va forsiy" },
+        { "ru": "Тюркский и арабский", "uz": "Turkiy va arab" },
+        { "ru": "Тюркский и китайский", "uz": "Turkiy va xitoy" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Навои писал стихи именно на этих двух языках.", "uz": "Navoiy aynan shu ikki tilda sheʼr yozgan." },
+      "explain": { "ru": "Навои сравнивает тюркский и персидский языки и показывает богатство тюркского.", "uz": "Navoiy turkiy va forsiy tillarni qiyoslaydi va turkiy tilning boyligini koʻrsatadi." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.29",
+      "type": "choice",
+      "q": { "ru": "Тахаллус Навои в персидских стихах?", "uz": "Navoiyning forsiy sheʼrlardagi taxallusi?" },
+      "options": [
+        { "ru": "Хусайни", "uz": "Husayniy" },
+        { "ru": "Фани", "uz": "Foniy" },
+        { "ru": "Джами", "uz": "Jomiy" },
+        { "ru": "Машраб", "uz": "Mashrab" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Это слово значит «бренный».", "uz": "Bu soʻz «oʻtkinchi» degan maʼnoni bildiradi." },
+      "explain": { "ru": "Для тюркских стихов поэт брал тахаллус Навои, для персидских — Фани.", "uz": "Shoir turkiy sheʼrlar uchun Navoiy, forsiy sheʼrlar uchun Foniy taxallusini olgan." }
+    },
+    {
+      "id": "adb.klassik.navoiy.run.30",
+      "type": "choice",
+      "q": { "ru": "Какая форма строится на таджнисе?", "uz": "Qaysi shakl tajnisga quriladi?" },
+      "options": [
+        { "ru": "Газель", "uz": "Gʻazal" },
+        { "ru": "Дастан", "uz": "Doston" },
+        { "ru": "Маснави", "uz": "Masnaviy" },
+        { "ru": "Туюг", "uz": "Tuyuq" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Это четырёхстрочная форма, характерная для тюркской поэзии.", "uz": "Bu turkiy sheʼriyatga xos toʻrt misrali shakl." },
+      "explain": { "ru": "Таджнис — рифма на словах, одинаковых по звучанию и разных по смыслу. На ней обычно строится туюг.", "uz": "Tajnis — talaffuzi bir xil, maʼnosi har xil soʻzlardagi qofiya. Tuyuq odatda shunga quriladi." }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "subject": "huquq",
+  "topics": [
+    {
+      "id": "huq.asos.konstitutsiya",
+      "title": {
+        "ru": "Конституция Узбекистана",
+        "uz": "Oʻzbekiston Konstitutsiyasi",
+        "en": "The Constitution of Uzbekistan",
+        "de": "Die Verfassung Usbekistans"
+      },
+      "grade": 9,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "huq.asos.rights",
+      "title": {
+        "ru": "Права и обязанности",
+        "uz": "Huquq va burchlar",
+        "en": "Rights and Duties",
+        "de": "Rechte und Pflichten"
+      },
+      "grade": 9,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "huq.asos.state",
+      "title": {
+        "ru": "Государство и право",
+        "uz": "Davlat va huquq",
+        "en": "State and Law",
+        "de": "Staat und Recht"
+      },
+      "grade": 10,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

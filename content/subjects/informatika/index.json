@@ -1,0 +1,65 @@
+{
+  "subject": "informatika",
+  "topics": [
+    {
+      "id": "inf.num.systems",
+      "title": {
+        "ru": "Системы счисления",
+        "uz": "Sanoq sistemalari",
+        "en": "Number Systems",
+        "de": "Zahlensysteme"
+      },
+      "grade": 8,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "inf.log.boolean",
+      "title": {
+        "ru": "Логика и таблицы истинности",
+        "uz": "Mantiq va rostlik jadvallari",
+        "en": "Logic and Truth Tables",
+        "de": "Logik und Wahrheitstabellen"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "inf.algo.basics",
+      "title": {
+        "ru": "Основы алгоритмов",
+        "uz": "Algoritmlar asoslari",
+        "en": "Algorithm Basics",
+        "de": "Grundlagen der Algorithmen"
+      },
+      "grade": 9,
+      "stage": "maktab",
+      "available": false
+    },
+    {
+      "id": "inf.algo.sorting",
+      "title": {
+        "ru": "Сортировка и поиск",
+        "uz": "Saralash va qidirish",
+        "en": "Sorting and Searching",
+        "de": "Sortieren und Suchen"
+      },
+      "grade": 10,
+      "stage": "viloyat",
+      "available": false
+    },
+    {
+      "id": "inf.algo.graphs",
+      "title": {
+        "ru": "Графы и обходы",
+        "uz": "Graflar va aylanib chiqish",
+        "en": "Graphs and Traversals",
+        "de": "Graphen und Durchläufe"
+      },
+      "grade": 10,
+      "stage": "respublika",
+      "available": false
+    }
+  ]
+}

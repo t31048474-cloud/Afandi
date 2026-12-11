@@ -1,0 +1,681 @@
+{
+  "id": "inf.num.systems",
+  "title": { "ru": "Системы счисления", "uz": "Sanoq sistemalari" },
+  "grade": 8,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      { "type": "h2", "ru": "Что такое система счисления", "uz": "Sanoq sistemasi nima" },
+      {
+        "type": "p",
+        "ru": "Система счисления — это правило записи чисел с помощью ограниченного набора знаков, которые называются цифрами. Мы привыкли к десятичной системе с десятью цифрами от 0 до 9, но компьютер работает с двоичной системой, а программисты часто пользуются восьмеричной и шестнадцатеричной. Все эти системы устроены по одному принципу, и, поняв его, вы сможете работать с числами в любой системе.",
+        "uz": "Sanoq sistemasi — bu sonlarni raqam deb ataladigan cheklangan belgilar toʻplami yordamida yozish qoidasi. Biz 0 dan 9 gacha boʻlgan oʻnta raqamli oʻnlik sistemaga oʻrganganmiz, ammo kompyuter ikkilik sistemada ishlaydi, dasturchilar esa koʻpincha sakkizlik va oʻn oltilik sistemalardan foydalanadi. Bu sistemalarning barchasi bitta tamoyilga asoslangan: uni tushunib olsangiz, istalgan sistemadagi sonlar bilan ishlay olasiz."
+      },
+      {
+        "type": "p",
+        "ru": "Системы бывают непозиционными и позиционными. В непозиционной системе значение знака не зависит от его места: в римском числе XXX каждый знак X равен десяти. В позиционной системе значение цифры зависит от её позиции: в числе 555 первая пятёрка означает 500, вторая 50, а третья 5. Дальше мы говорим только о позиционных системах.",
+        "uz": "Sanoq sistemalari pozitsion va pozitsion boʻlmagan turlarga boʻlinadi. Pozitsion boʻlmagan sistemada belgining qiymati uning oʻrniga bogʻliq emas: rimcha XXX sonida har bir X belgisi oʻnga teng. Pozitsion sistemada raqamning qiymati uning oʻrniga bogʻliq: 555 sonida birinchi beshlik 500 ni, ikkinchisi 50 ni, uchinchisi esa 5 ni bildiradi. Bundan keyin faqat pozitsion sistemalar haqida gapiramiz."
+      },
+      {
+        "type": "p",
+        "ru": "Основание системы — это количество цифр в ней. Система с основанием $b$ использует цифры от $0$ до $b-1$: в двоичной системе это 0 и 1, в восьмеричной — от 0 до 7. В шестнадцатеричной десяти обычных цифр не хватает, поэтому добавляют буквы: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Основание записывают маленьким числом справа внизу: $1011_2$, $75_8$, $2F_{16}$. Цифра всегда меньше основания, поэтому записи $129_8$ существовать не может: в восьмеричной системе нет цифры 9.",
+        "uz": "Sistemaning asosi — bu undagi raqamlar soni. Asosi $b$ boʻlgan sistemada $0$ dan $b-1$ gacha raqamlar ishlatiladi: ikkilik sistemada bular 0 va 1, sakkizlik sistemada 0 dan 7 gacha. Oʻn oltilik sistemada oddiy oʻnta raqam yetmaydi, shuning uchun harflar qoʻshiladi: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Asos sonning oʻng tomoniga, pastroqqa, kichik qilib yoziladi: $1011_2$, $75_8$, $2F_{16}$. Raqam doim asosdan kichik boʻladi, shuning uchun $129_8$ yozuvi mavjud boʻla olmaydi: sakkizlik sistemada 9 raqami yoʻq."
+      },
+      { "type": "h2", "ru": "Развёрнутая форма записи", "uz": "Sonning yoyilgan shakli" },
+      {
+        "type": "p",
+        "ru": "Позиции нумеруют справа налево, начиная с нуля. Цифра в позиции $k$ умножается на $b^k$, а все произведения складываются. Напомним, что $b^0 = 1$. Получается развёрнутая форма числа:",
+        "uz": "Xonalar oʻngdan chapga qarab noldan boshlab raqamlanadi. $k$ xonadagi raqam $b^k$ ga koʻpaytiriladi, soʻng barcha koʻpaytmalar qoʻshiladi. Eslatib oʻtamiz: $b^0 = 1$. Natijada sonning yoyilgan shakli hosil boʻladi:"
+      },
+      { "type": "math", "latex": "\\overline{a_n a_{n-1} \\dots a_1 a_0}_{\\,b} = a_n b^n + a_{n-1} b^{n-1} + \\dots + a_1 b + a_0" },
+      {
+        "type": "p",
+        "ru": "Десятичное число устроено так же: $347 = 3\\cdot 10^2 + 4\\cdot 10^1 + 7\\cdot 10^0$. Чтобы перевести число из любой системы в десятичную, запишите его развёрнутую форму и вычислите значение.",
+        "uz": "Oʻnlik son ham xuddi shunday tuzilgan: $347 = 3\\cdot 10^2 + 4\\cdot 10^1 + 7\\cdot 10^0$. Sonni istalgan sistemadan oʻnlik sistemaga oʻtkazish uchun uning yoyilgan shaklini yozing va qiymatini hisoblang."
+      },
+      {
+        "type": "example",
+        "ru": "Пример. $1011_2 = 1\\cdot 2^3 + 0\\cdot 2^2 + 1\\cdot 2^1 + 1\\cdot 2^0 = 8 + 0 + 2 + 1 = 11$. Другой пример: $347_8 = 3\\cdot 8^2 + 4\\cdot 8 + 7 = 192 + 32 + 7 = 231$. И ещё один: $2F_{16} = 2\\cdot 16 + 15 = 47$.",
+        "uz": "Misol. $1011_2 = 1\\cdot 2^3 + 0\\cdot 2^2 + 1\\cdot 2^1 + 1\\cdot 2^0 = 8 + 0 + 2 + 1 = 11$. Yana bir misol: $347_8 = 3\\cdot 8^2 + 4\\cdot 8 + 7 = 192 + 32 + 7 = 231$. Yana biri: $2F_{16} = 2\\cdot 16 + 15 = 47$."
+      },
+      {
+        "type": "p",
+        "ru": "В двоичной системе постоянно встречаются степени двойки, поэтому полезно помнить их наизусть. Особенно важно равенство $2^{10} = 1024$: это число близко к тысяче.",
+        "uz": "Ikkilik sistemada ikkining darajalari doim uchrab turadi, shuning uchun ularni yoddan bilish foydali. Ayniqsa $2^{10} = 1024$ tengligi muhim: bu son mingga yaqin."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 640 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" fill=\"currentColor\" font-size=\"22\" text-anchor=\"middle\"><path d=\"M8 8h624v44H8zM8 116h624v44H8z\" fill=\"var(--lapis)\" fill-opacity=\"0.18\"/><path d=\"M8 52h624v44H8zM8 160h624v44H8z\" fill=\"var(--saffron)\" fill-opacity=\"0.22\"/><text x=\"54\" y=\"38\" font-style=\"italic\">n</text><text x=\"144\" y=\"38\">0</text><text x=\"232\" y=\"38\">1</text><text x=\"320\" y=\"38\">2</text><text x=\"408\" y=\"38\">3</text><text x=\"496\" y=\"38\">4</text><text x=\"584\" y=\"38\">5</text><text x=\"54\" y=\"82\">2<tspan dy=\"-8\" font-size=\"15\" font-style=\"italic\">n</tspan></text><g font-weight=\"700\"><text x=\"144\" y=\"82\">1</text><text x=\"232\" y=\"82\">2</text><text x=\"320\" y=\"82\">4</text><text x=\"408\" y=\"82\">8</text><text x=\"496\" y=\"82\">16</text><text x=\"584\" y=\"82\">32</text></g><text x=\"54\" y=\"146\" font-style=\"italic\">n</text><text x=\"144\" y=\"146\">6</text><text x=\"232\" y=\"146\">7</text><text x=\"320\" y=\"146\">8</text><text x=\"408\" y=\"146\">9</text><text x=\"496\" y=\"146\">10</text><text x=\"584\" y=\"146\">11</text><text x=\"54\" y=\"190\">2<tspan dy=\"-8\" font-size=\"15\" font-style=\"italic\">n</tspan></text><g font-weight=\"700\"><text x=\"144\" y=\"190\">64</text><text x=\"232\" y=\"190\">128</text><text x=\"320\" y=\"190\">256</text><text x=\"408\" y=\"190\">512</text><text x=\"496\" y=\"190\">1024</text><text x=\"584\" y=\"190\">2048</text></g></svg>",
+        "alt": {
+          "ru": "Таблица степеней двойки для показателей от 0 до 11: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048.",
+          "uz": "0 dan 11 gacha koʻrsatkichlar uchun ikkining darajalari jadvali: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048."
+        }
+      },
+      { "type": "h2", "ru": "Из десятичной системы в другую: деление с остатком", "uz": "Oʻnlik sistemadan boshqa sistemaga: qoldiqli boʻlish" },
+      {
+        "type": "p",
+        "ru": "Чтобы перевести целое число из десятичной системы в систему с основанием $b$, делим его на $b$ с остатком, затем делим на $b$ полученное неполное частное и так далее, пока частное не станет равным нулю. Записанные остатки, прочитанные снизу вверх, то есть от последнего к первому, и есть цифры ответа. Почему так? Остаток от деления на $b$ — это последняя цифра числа в системе с основанием $b$, а неполное частное — то же число без последней цифры. В десятичной системе это хорошо видно: $347 : 10 = 34$, остаток 7.",
+        "uz": "Butun sonni oʻnlik sistemadan asosi $b$ boʻlgan sistemaga oʻtkazish uchun uni $b$ ga qoldiqli boʻlamiz, keyin hosil boʻlgan toʻliqsiz boʻlinmani yana $b$ ga boʻlamiz va shu tariqa boʻlinma nolga teng boʻlguncha davom etamiz. Yozib borilgan qoldiqlar pastdan yuqoriga, yaʻni oxirgisidan birinchisiga qarab oʻqilsa, javobning raqamlari hosil boʻladi. Nega shunday? $b$ ga boʻlishdagi qoldiq sonning asosi $b$ boʻlgan sistemadagi oxirgi raqamidir, toʻliqsiz boʻlinma esa oʻsha sonning oxirgi raqamsiz koʻrinishidir. Oʻnlik sistemada buni yaqqol koʻrish mumkin: $347 : 10 = 34$, qoldiq 7."
+      },
+      {
+        "type": "example",
+        "ru": "Пример. Переведём 25 в двоичную систему (см. схему). Читаем остатки снизу вверх и получаем $25 = 11001_2$. Проверка: $16 + 8 + 1 = 25$.",
+        "uz": "Misol. 25 sonini ikkilik sistemaga oʻtkazamiz (sxemaga qarang). Qoldiqlarni pastdan yuqoriga oʻqib, $25 = 11001_2$ ni olamiz. Tekshirish: $16 + 8 + 1 = 25$."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" fill=\"currentColor\" font-size=\"22\"><text x=\"24\" y=\"44\">25 : 2 = 12</text><text x=\"24\" y=\"88\">12 : 2 = 6</text><text x=\"24\" y=\"132\">6 : 2 = 3</text><text x=\"24\" y=\"176\">3 : 2 = 1</text><text x=\"24\" y=\"220\">1 : 2 = 0</text><path d=\"M170 36H262M170 80H262M170 124H262M170 168H262M170 212H262\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-dasharray=\"4 6\"/><g fill=\"var(--saffron)\" fill-opacity=\"0.25\" stroke=\"var(--saffron)\"><circle cx=\"290\" cy=\"36\" r=\"18\"/><circle cx=\"290\" cy=\"80\" r=\"18\"/><circle cx=\"290\" cy=\"124\" r=\"18\"/><circle cx=\"290\" cy=\"168\" r=\"18\"/><circle cx=\"290\" cy=\"212\" r=\"18\"/></g><g text-anchor=\"middle\" font-weight=\"700\"><text x=\"290\" y=\"44\">1</text><text x=\"290\" y=\"88\">0</text><text x=\"290\" y=\"132\">0</text><text x=\"290\" y=\"176\">1</text><text x=\"290\" y=\"220\">1</text></g><path d=\"M338 226V44h-9l11-20 11 20h-9V226z\" fill=\"var(--clay)\"/><text x=\"24\" y=\"272\" font-weight=\"700\">25 = 11001<tspan dy=\"6\" font-size=\"15\">2</tspan></text></svg>",
+        "alt": {
+          "ru": "Перевод числа 25 в двоичную систему: 25 делим на 2, получаем 12 и остаток 1; 12 на 2 даёт 6 и остаток 0; 6 на 2 даёт 3 и остаток 0; 3 на 2 даёт 1 и остаток 1; 1 на 2 даёт 0 и остаток 1. Стрелка показывает, что остатки читают снизу вверх: получается 11001.",
+          "uz": "25 sonini ikkilik sistemaga oʻtkazish: 25 ni 2 ga boʻlsak, 12 va qoldiq 1 chiqadi; 12 ni 2 ga boʻlsak, 6 va qoldiq 0; 6 ni 2 ga boʻlsak, 3 va qoldiq 0; 3 ni 2 ga boʻlsak, 1 va qoldiq 1; 1 ni 2 ga boʻlsak, 0 va qoldiq 1. Strelka qoldiqlar pastdan yuqoriga oʻqilishini koʻrsatadi: 11001 hosil boʻladi."
+        }
+      },
+      {
+        "type": "example",
+        "ru": "Пример. Переведём 156 в восьмеричную систему: $156 : 8 = 19$, остаток 4; $19 : 8 = 2$, остаток 3; $2 : 8 = 0$, остаток 2. Снизу вверх: $156 = 234_8$. Проверка: $2\\cdot 64 + 3\\cdot 8 + 4 = 156$.",
+        "uz": "Misol. 156 sonini sakkizlik sistemaga oʻtkazamiz: $156 : 8 = 19$, qoldiq 4; $19 : 8 = 2$, qoldiq 3; $2 : 8 = 0$, qoldiq 2. Pastdan yuqoriga oʻqiymiz: $156 = 234_8$. Tekshirish: $2\\cdot 64 + 3\\cdot 8 + 4 = 156$."
+      },
+      {
+        "type": "example",
+        "ru": "Пример. Переведём 175 в шестнадцатеричную систему: $175 : 16 = 10$, остаток 15, то есть цифра F; $10 : 16 = 0$, остаток 10, то есть цифра A. Снизу вверх: $175 = AF_{16}$. Проверка: $10\\cdot 16 + 15 = 175$.",
+        "uz": "Misol. 175 sonini oʻn oltilik sistemaga oʻtkazamiz: $175 : 16 = 10$, qoldiq 15, yaʻni F raqami; $10 : 16 = 0$, qoldiq 10, yaʻni A raqami. Pastdan yuqoriga oʻqiymiz: $175 = AF_{16}$. Tekshirish: $10\\cdot 16 + 15 = 175$."
+      },
+      { "type": "h2", "ru": "Быстрый переход между системами 2, 8 и 16", "uz": "2, 8 va 16 asosli sistemalar orasida tez oʻtish" },
+      {
+        "type": "p",
+        "ru": "Так как $8 = 2^3$ и $16 = 2^4$, одна восьмеричная цифра соответствует ровно трём двоичным, а одна шестнадцатеричная — ровно четырём. Поэтому двоичное число разбивают на группы справа налево: по три цифры для восьмеричной системы и по четыре для шестнадцатеричной. Каждую группу заменяют одной цифрой. Обратный перевод ещё проще: каждую цифру заменяют группой из трёх или четырёх двоичных цифр.",
+        "uz": "$8 = 2^3$ va $16 = 2^4$ boʻlgani uchun bitta sakkizlik raqam aynan uchta ikkilik raqamga, bitta oʻn oltilik raqam esa aynan toʻrtta ikkilik raqamga mos keladi. Shuning uchun ikkilik son oʻngdan chapga qarab guruhlarga ajratiladi: sakkizlik sistema uchun uchtadan, oʻn oltilik sistema uchun toʻrttadan. Har bir guruh bitta raqam bilan almashtiriladi. Teskari oʻtkazish yanada oson: har bir raqam uchta yoki toʻrtta ikkilik raqamdan iborat guruh bilan almashtiriladi."
+      },
+      {
+        "type": "example",
+        "ru": "Пример. Возьмём $1101011_2$. Группы по три: 1, 101, 011, это цифры 1, 5, 3, значит, получаем $153_8$. Группы по четыре: 110, 1011, это цифры 6 и B, значит, получаем $6B_{16}$. Все три записи обозначают число 107.",
+        "uz": "Misol. $1101011_2$ sonini olamiz. Uchtadan guruhlar: 1, 101, 011, bular 1, 5, 3 raqamlari, demak, $153_8$ hosil boʻladi. Toʻrttadan guruhlar: 110, 1011, bular 6 va B raqamlari, demak, $6B_{16}$ hosil boʻladi. Uchala yozuv ham 107 sonini bildiradi."
+      },
+      { "type": "h2", "ru": "Двоичная арифметика", "uz": "Ikkilik arifmetika" },
+      {
+        "type": "p",
+        "ru": "В двоичной системе считают столбиком так же, как в десятичной, только перенос в следующий разряд происходит, когда сумма достигает двух. Правила сложения:",
+        "uz": "Ikkilik sistemada ustun usulida hisoblash oʻnlik sistemadagi kabi bajariladi, faqat yigʻindi ikkiga yetganda keyingi xonaga bir oʻtkaziladi. Qoʻshish qoidalari:"
+      },
+      { "type": "math", "latex": "0+0=0,\\quad 0+1=1,\\quad 1+1=10_2,\\quad 1+1+1=11_2" },
+      {
+        "type": "example",
+        "ru": "Пример. Сложим $1011_2 + 110_2$ справа налево. Первый разряд: $1 + 0 = 1$. Второй: $1 + 1 = 10_2$, пишем 0 и переносим 1. Третий: $0 + 1 + 1 = 10_2$, пишем 0 и переносим 1. Четвёртый: $1 + 0 + 1 = 10_2$, пишем 0 и переносим 1. Перенесённая единица становится старшей цифрой, и получается $10001_2$. Проверка: $11 + 6 = 17$.",
+        "uz": "Misol. $1011_2 + 110_2$ ni oʻngdan chapga qarab qoʻshamiz. Birinchi xona: $1 + 0 = 1$. Ikkinchi xona: $1 + 1 = 10_2$, 0 ni yozamiz va 1 ni oʻtkazamiz. Uchinchi xona: $0 + 1 + 1 = 10_2$, 0 ni yozamiz va 1 ni oʻtkazamiz. Toʻrtinchi xona: $1 + 0 + 1 = 10_2$, 0 ni yozamiz va 1 ni oʻtkazamiz. Oʻtkazilgan bir eng yuqori xonaga yoziladi va $10001_2$ hosil boʻladi. Tekshirish: $11 + 6 = 17$."
+      },
+      {
+        "type": "p",
+        "ru": "При вычитании можно занять единицу из старшего разряда, и в младшем разряде она превращается в две единицы, поэтому $10_2 - 1_2 = 1_2$. Умножение ещё проще, чем в десятичной системе: умножать надо только на 0 и 1. Умножение на $10_2$ просто дописывает справа ноль, точно как умножение на 10 в десятичной системе. Например, $101_2 \\cdot 11_2 = 101_2 + 1010_2 = 1111_2$, то есть $5\\cdot 3 = 15$.",
+        "uz": "Ayirishda yuqori xonadan bir olish mumkin, u quyi xonada ikkita birga aylanadi, shuning uchun $10_2 - 1_2 = 1_2$. Koʻpaytirish oʻnlik sistemadagidan ham oson: faqat 0 va 1 ga koʻpaytirish kerak boʻladi. $10_2$ ga koʻpaytirish sonning oʻng tomoniga bitta nol yozishdan iborat, xuddi oʻnlik sistemada 10 ga koʻpaytirish kabi. Masalan, $101_2 \\cdot 11_2 = 101_2 + 1010_2 = 1111_2$, yaʻni $5\\cdot 3 = 15$."
+      },
+      {
+        "type": "note",
+        "ru": "Почему компьютеры используют двоичную систему. Элемент памяти проще всего сделать с двумя устойчивыми состояниями: есть заряд или нет, намагничен участок или нет. Два состояния легко различить даже при помехах, а правила двоичной арифметики настолько просты, что их легко реализовать в электронной схеме. Одна двоичная цифра называется битом, восемь битов составляют байт. Шестнадцатеричная система нужна людям: один байт записывается всего двумя шестнадцатеричными цифрами.",
+        "uz": "Nima uchun kompyuterlar ikkilik sistemadan foydalanadi. Xotira elementini ikkita barqaror holat bilan yasash eng osondir: zaryad bor yoki yoʻq, sirt qismi magnitlangan yoki magnitlanmagan. Ikki holatni halaqitlar boʻlganda ham ajratish oson, ikkilik arifmetika qoidalari esa shunchalik soddaki, ularni elektron sxemada amalga oshirish qiyin emas. Bitta ikkilik raqam bit deb ataladi, sakkiz bit bir baytni tashkil qiladi. Oʻn oltilik sistema odamlar uchun qulay: bir bayt atigi ikkita oʻn oltilik raqam bilan yoziladi."
+      },
+      { "type": "h2", "ru": "Полезные приёмы для олимпиад", "uz": "Olimpiada uchun foydali usullar" },
+      {
+        "type": "p",
+        "ru": "Из $n$ цифр в системе с основанием $b$ можно составить $b^n$ разных записей: это числа от $0$ до $b^n - 1$. Поэтому наибольшее $n$-значное двоичное число, записанное $n$ единицами, равно $2^n - 1$. Число $N$ имеет в системе с основанием $b$ ровно $n$ цифр, когда $b^{n-1} \\le N < b^n$. Последняя цифра числа в системе с основанием $b$ равна остатку от деления этого числа на $b$, поэтому чётность числа видна по его последней двоичной цифре.",
+        "uz": "Asosi $b$ boʻlgan sistemada $n$ ta raqamdan $b^n$ ta turli yozuv tuzish mumkin: bular $0$ dan $b^n - 1$ gacha boʻlgan sonlar. Shuning uchun $n$ ta birdan iborat eng katta $n$ xonali ikkilik son $2^n - 1$ ga teng. $N$ soni asosi $b$ boʻlgan sistemada aynan $n$ ta raqamga ega boʻlishi uchun $b^{n-1} \\le N < b^n$ boʻlishi kerak. Sonning asosi $b$ boʻlgan sistemadagi oxirgi raqami uni $b$ ga boʻlishdagi qoldiqqa teng, shu sababli sonning juft yoki toqligini oxirgi ikkilik raqamidan bilish mumkin."
+      },
+      {
+        "type": "p",
+        "ru": "В уравнениях с неизвестным основанием запишите обе части в развёрнутой форме и решите полученное уравнение. Затем обязательно проверьте, что основание — натуральное число, которое больше каждой цифры в условии.",
+        "uz": "Nomaʻlum asosli tenglamalarda ikkala tomonni yoyilgan shaklda yozing va hosil boʻlgan tenglamani yeching. Soʻngra asos natural son ekanini va shartdagi har bir raqamdan katta ekanini albatta tekshiring."
+      },
+      {
+        "type": "example",
+        "ru": "Пример. Найдём $x$, если $121_x = 49$, где 49 записано в десятичной системе. Развёрнутая форма даёт $x^2 + 2x + 1 = 49$, то есть $(x + 1)^2 = 49$. Основание положительно, поэтому $x + 1 = 7$ и $x = 6$. Цифра 2 меньше 6, значит, ответ подходит.",
+        "uz": "Misol. Agar $121_x = 49$ boʻlsa (49 soni oʻnlik sistemada yozilgan), $x$ ni topamiz. Yoyilgan shakl $x^2 + 2x + 1 = 49$ ni beradi, yaʻni $(x + 1)^2 = 49$. Asos musbat boʻlgani uchun $x + 1 = 7$ va $x = 6$. 2 raqami 6 dan kichik, demak, javob mos keladi."
+      }
+    ],
+    "check": [
+      {
+        "id": "inf.num.systems.check.1",
+        "type": "choice",
+        "q": { "ru": "Какая из этих записей невозможна в восьмеричной системе?", "uz": "Quyidagi yozuvlardan qaysi biri sakkizlik sistemada boʻlishi mumkin emas?" },
+        "options": ["1777", "7070", "2048", "1234"],
+        "answer": 2,
+        "hint": { "ru": "Вспомните, какие цифры есть в системе с основанием 8.", "uz": "8 asosli sistemada qaysi raqamlar borligini eslang." },
+        "explain": {
+          "ru": "В восьмеричной системе используются только цифры от 0 до 7. В записи 2048 есть цифра 8, которой в этой системе нет. Остальные записи состоят из допустимых цифр.",
+          "uz": "Sakkizlik sistemada faqat 0 dan 7 gacha raqamlar ishlatiladi. 2048 yozuvida bu sistemada mavjud boʻlmagan 8 raqami bor. Qolgan yozuvlar mumkin boʻlgan raqamlardan tuzilgan."
+        }
+      },
+      {
+        "id": "inf.num.systems.check.2",
+        "type": "choice",
+        "q": { "ru": "Чему равно $1101_2$ в десятичной системе?", "uz": "$1101_2$ oʻnlik sistemada nechaga teng?" },
+        "options": ["13", "11", "14", "26"],
+        "answer": 0,
+        "hint": { "ru": "Умножьте цифры на 8, 4, 2 и 1 и сложите.", "uz": "Raqamlarni 8, 4, 2 va 1 ga koʻpaytirib, qoʻshing." },
+        "explain": {
+          "ru": "Запишем развёрнутую форму: $1101_2 = 1\\cdot 8 + 1\\cdot 4 + 0\\cdot 2 + 1\\cdot 1 = 13$.",
+          "uz": "Yoyilgan shaklni yozamiz: $1101_2 = 1\\cdot 8 + 1\\cdot 4 + 0\\cdot 2 + 1\\cdot 1 = 13$."
+        }
+      },
+      {
+        "id": "inf.num.systems.check.3",
+        "type": "choice",
+        "q": {
+          "ru": "Число переводят из десятичной системы в двоичную делением на 2. Как получить ответ из записанных остатков?",
+          "uz": "Son oʻnlik sistemadan ikkilik sistemaga 2 ga boʻlish orqali oʻtkaziladi. Yozilgan qoldiqlardan javob qanday olinadi?"
+        },
+        "options": [
+          { "ru": "Сложить все остатки между собой", "uz": "Barcha qoldiqlarni oʻzaro qoʻshish" },
+          { "ru": "Прочитать сверху вниз, от первого к последнему", "uz": "Yuqoridan pastga, birinchisidan oxirgisiga oʻqish" },
+          { "ru": "Оставить только единицы, а нули отбросить", "uz": "Faqat birlarni qoldirib, nollarni tashlab yuborish" },
+          { "ru": "Прочитать снизу вверх, от последнего к первому", "uz": "Pastdan yuqoriga, oxirgisidan birinchisiga oʻqish" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Подумайте, какую цифру числа даёт самый первый остаток.", "uz": "Eng birinchi qoldiq sonning qaysi raqamini berishini oʻylang." },
+        "explain": {
+          "ru": "Первый остаток — это последняя цифра числа, поэтому он должен стоять справа. Значит, остатки читают снизу вверх, от последнего к первому. Например, у числа 6 остатки 0, 1, 1, а ответ $110_2$.",
+          "uz": "Birinchi qoldiq sonning oxirgi raqamidir, shuning uchun u oʻng tomonda turishi kerak. Demak, qoldiqlar pastdan yuqoriga, oxirgisidan birinchisiga qarab oʻqiladi. Masalan, 6 sonining qoldiqlari 0, 1, 1, javob esa $110_2$."
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "inf.num.systems.hw.1",
+      "type": "numeric",
+      "q": { "ru": "Переведите $101101_2$ в десятичную систему.", "uz": "$101101_2$ sonini oʻnlik sistemaga oʻtkazing." },
+      "answer": 45,
+      "hint": { "ru": "Выпишите над цифрами степени двойки справа налево: 1, 2, 4, 8, 16, 32.", "uz": "Raqamlar ustiga oʻngdan chapga qarab ikkining darajalarini yozing: 1, 2, 4, 8, 16, 32." },
+      "explain": {
+        "ru": "Складываем только те степени двойки, которым соответствует цифра 1: $101101_2 = 32 + 8 + 4 + 1 = 45$.",
+        "uz": "Faqat 1 raqamiga mos keladigan ikkining darajalarini qoʻshamiz: $101101_2 = 32 + 8 + 4 + 1 = 45$."
+      }
+    },
+    {
+      "id": "inf.num.systems.hw.2",
+      "type": "numeric",
+      "q": { "ru": "Переведите $375_8$ в десятичную систему.", "uz": "$375_8$ sonini oʻnlik sistemaga oʻtkazing." },
+      "answer": 253,
+      "hint": { "ru": "Цифры умножаются на $8^2$, $8^1$ и $8^0$.", "uz": "Raqamlar $8^2$, $8^1$ va $8^0$ ga koʻpaytiriladi." },
+      "explain": {
+        "ru": "Запишем развёрнутую форму: $375_8 = 3\\cdot 64 + 7\\cdot 8 + 5\\cdot 1 = 192 + 56 + 5 = 253$.",
+        "uz": "Yoyilgan shaklni yozamiz: $375_8 = 3\\cdot 64 + 7\\cdot 8 + 5\\cdot 1 = 192 + 56 + 5 = 253$."
+      }
+    },
+    {
+      "id": "inf.num.systems.hw.3",
+      "type": "numeric",
+      "q": { "ru": "Переведите $3A7_{16}$ в десятичную систему.", "uz": "$3A7_{16}$ sonini oʻnlik sistemaga oʻtkazing." },
+      "answer": 935,
+      "hint": { "ru": "Цифра A равна 10, а цифры умножаются на $16^2 = 256$, $16$ и $1$.", "uz": "A raqami 10 ga teng, raqamlar esa $16^2 = 256$, $16$ va $1$ ga koʻpaytiriladi." },
+      "explain": {
+        "ru": "Цифра A равна 10, поэтому $3A7_{16} = 3\\cdot 256 + 10\\cdot 16 + 7 = 768 + 160 + 7 = 935$.",
+        "uz": "A raqami 10 ga teng, shuning uchun $3A7_{16} = 3\\cdot 256 + 10\\cdot 16 + 7 = 768 + 160 + 7 = 935$."
+      }
+    },
+    {
+      "id": "inf.num.systems.hw.4",
+      "type": "short",
+      "q": { "ru": "Переведите число 58 в двоичную систему. Запишите ответ цифрами 0 и 1.", "uz": "58 sonini ikkilik sistemaga oʻtkazing. Javobni 0 va 1 raqamlari bilan yozing." },
+      "accept": ["111010"],
+      "hint": { "ru": "Делите на 2 с остатком, пока частное не станет равным 0, и читайте остатки снизу вверх.", "uz": "Boʻlinma 0 ga teng boʻlguncha 2 ga qoldiqli boʻling va qoldiqlarni pastdan yuqoriga oʻqing." },
+      "explain": {
+        "ru": "$58 : 2 = 29$, остаток 0; $29 : 2 = 14$, остаток 1; $14 : 2 = 7$, остаток 0; $7 : 2 = 3$, остаток 1; $3 : 2 = 1$, остаток 1; $1 : 2 = 0$, остаток 1. Снизу вверх: $111010_2$. Проверка: $32 + 16 + 8 + 2 = 58$.",
+        "uz": "$58 : 2 = 29$, qoldiq 0; $29 : 2 = 14$, qoldiq 1; $14 : 2 = 7$, qoldiq 0; $7 : 2 = 3$, qoldiq 1; $3 : 2 = 1$, qoldiq 1; $1 : 2 = 0$, qoldiq 1. Pastdan yuqoriga oʻqiymiz: $111010_2$. Tekshirish: $32 + 16 + 8 + 2 = 58$."
+      }
+    },
+    {
+      "id": "inf.num.systems.hw.5",
+      "type": "short",
+      "q": { "ru": "Сложите столбиком $10110_2 + 1101_2$. Ответ запишите в двоичной системе.", "uz": "$10110_2 + 1101_2$ ni ustun usulida qoʻshing. Javobni ikkilik sistemada yozing." },
+      "accept": ["100011"],
+      "hint": { "ru": "Запишите числа друг под другом, выровняв по правому краю, и помните: $1 + 1 = 10_2$.", "uz": "Sonlarni oʻng cheti boʻyicha tekislab, bir-birining ostiga yozing va esda tuting: $1 + 1 = 10_2$." },
+      "explain": {
+        "ru": "Складываем $10110_2$ и $01101_2$ справа налево. Первый разряд: $0 + 1 = 1$. Второй: $1 + 0 = 1$. Третий: $1 + 1 = 10_2$, пишем 0 и переносим 1. Четвёртый: $0 + 1 + 1 = 10_2$, пишем 0 и переносим 1. Пятый: $1 + 0 + 1 = 10_2$, пишем 0 и переносим 1. Перенесённая единица становится старшей цифрой, и получается $100011_2$. Проверка: $22 + 13 = 35$ и $32 + 2 + 1 = 35$.",
+        "uz": "$10110_2$ va $01101_2$ ni oʻngdan chapga qarab qoʻshamiz. Birinchi xona: $0 + 1 = 1$. Ikkinchi xona: $1 + 0 = 1$. Uchinchi xona: $1 + 1 = 10_2$, 0 ni yozamiz va 1 ni oʻtkazamiz. Toʻrtinchi xona: $0 + 1 + 1 = 10_2$, 0 ni yozamiz va 1 ni oʻtkazamiz. Beshinchi xona: $1 + 0 + 1 = 10_2$, 0 ni yozamiz va 1 ni oʻtkazamiz. Oʻtkazilgan bir eng yuqori xonaga yoziladi va $100011_2$ hosil boʻladi. Tekshirish: $22 + 13 = 35$ va $32 + 2 + 1 = 35$."
+      }
+    },
+    {
+      "id": "inf.num.systems.hw.6",
+      "type": "order",
+      "q": { "ru": "Расставьте шаги перевода десятичного числа в двоичную систему в правильном порядке.", "uz": "Oʻnlik sonni ikkilik sistemaga oʻtkazish bosqichlarini toʻgʻri tartibda joylashtiring." },
+      "items": [
+        { "ru": "Прочитать остатки от последнего к первому", "uz": "Qoldiqlarni oxirgisidan birinchisiga qarab oʻqish" },
+        { "ru": "Заменить текущее число неполным частным", "uz": "Joriy sonni toʻliqsiz boʻlinma bilan almashtirish" },
+        { "ru": "Взять исходное десятичное число как текущее", "uz": "Berilgan oʻnlik sonni joriy son sifatida olish" },
+        { "ru": "Повторять деление, пока частное не станет равным 0", "uz": "Boʻlinma 0 ga teng boʻlguncha boʻlishni takrorlash" },
+        { "ru": "Разделить текущее число на 2 и записать остаток", "uz": "Joriy sonni 2 ga boʻlib, qoldiqni yozib qoʻyish" }
+      ],
+      "answer": [2, 4, 1, 3, 0],
+      "hint": { "ru": "Начинаем с исходного числа, а чтение результата — самое последнее действие.", "uz": "Berilgan sondan boshlaymiz, natijani oʻqish esa eng oxirgi amal." },
+      "explain": {
+        "ru": "Сначала берём исходное число как текущее. Затем делим его на 2 и записываем остаток, после чего заменяем текущее число неполным частным. Эти действия повторяем, пока частное не станет равным 0. В самом конце читаем остатки от последнего к первому, потому что первый остаток — это последняя цифра ответа.",
+        "uz": "Avval berilgan sonni joriy son sifatida olamiz. Keyin uni 2 ga boʻlib, qoldiqni yozib qoʻyamiz, soʻng joriy sonni toʻliqsiz boʻlinma bilan almashtiramiz. Bu amallarni boʻlinma 0 ga teng boʻlguncha takrorlaymiz. Eng oxirida qoldiqlarni oxirgisidan birinchisiga qarab oʻqiymiz, chunki birinchi qoldiq javobning oxirgi raqamidir."
+      }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "inf.num.systems.ol-m.1",
+        "type": "numeric",
+        "q": { "ru": "Найдите основание $x$, если $25_x = 21$ (число 21 записано в десятичной системе).", "uz": "Agar $25_x = 21$ boʻlsa, $x$ asosni toping (21 soni oʻnlik sistemada yozilgan)." },
+        "answer": 8,
+        "hint": { "ru": "Запишите $25_x$ в развёрнутой форме.", "uz": "$25_x$ ni yoyilgan shaklda yozing." },
+        "explain": {
+          "ru": "Шаг 1. Развёрнутая форма: $25_x = 2x + 5$. Шаг 2. Решаем уравнение $2x + 5 = 21$: $2x = 16$, $x = 8$. Шаг 3. Цифры 2 и 5 меньше основания 8, значит, такая система существует. Проверка: $2\\cdot 8 + 5 = 21$. Ответ: 8.",
+          "uz": "1-qadam. Yoyilgan shakl: $25_x = 2x + 5$. 2-qadam. $2x + 5 = 21$ tenglamani yechamiz: $2x = 16$, $x = 8$. 3-qadam. 2 va 5 raqamlari 8 asosdan kichik, demak, bunday sistema mavjud. Tekshirish: $2\\cdot 8 + 5 = 21$. Javob: 8."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-m.2",
+        "type": "numeric",
+        "q": { "ru": "Сколько единиц в двоичной записи числа 1000?", "uz": "1000 sonining ikkilik yozuvida nechta bir raqami bor?" },
+        "answer": 6,
+        "hint": { "ru": "Разложите 1000 в сумму разных степеней двойки, начиная с наибольшей.", "uz": "1000 ni eng kattasidan boshlab ikkining turli darajalari yigʻindisiga yoying." },
+        "explain": {
+          "ru": "Шаг 1. Наибольшая степень двойки, не превосходящая 1000, равна 512. Остаётся 488. Шаг 2. Дальше берём 256 (остаётся 232), 128 (остаётся 104), 64 (остаётся 40), 32 (остаётся 8), 8 (остаётся 0). Шаг 3. Получили $1000 = 512 + 256 + 128 + 64 + 32 + 8$. Это шесть разных степеней двойки, и каждая даёт одну единицу: $1000 = 1111101000_2$. Ответ: 6.",
+          "uz": "1-qadam. 1000 dan oshmaydigan eng katta ikki darajasi 512 ga teng. 488 qoladi. 2-qadam. Keyin 256 ni olamiz (232 qoladi), 128 ni (104 qoladi), 64 ni (40 qoladi), 32 ni (8 qoladi), 8 ni (0 qoladi). 3-qadam. $1000 = 512 + 256 + 128 + 64 + 32 + 8$ hosil boʻldi. Bu ikkining oltita turli darajasi, har biri bitta bir raqamini beradi: $1000 = 1111101000_2$. Javob: 6."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-m.3",
+        "type": "numeric",
+        "q": { "ru": "Чему равно в десятичной системе наибольшее трёхзначное число системы с основанием 5?", "uz": "Asosi 5 boʻlgan sistemadagi eng katta uch xonali son oʻnlik sistemada nechaga teng?" },
+        "answer": 124,
+        "hint": { "ru": "Какая цифра самая большая в этой системе?", "uz": "Bu sistemada eng katta raqam qaysi?" },
+        "explain": {
+          "ru": "Шаг 1. Самая большая цифра в этой системе равна 4, значит, наибольшее трёхзначное число — это $444_5$. Шаг 2. Считаем: $4\\cdot 25 + 4\\cdot 5 + 4 = 100 + 20 + 4 = 124$. Шаг 3. Проверим другим способом: следующее число $1000_5 = 125$, а $125 - 1 = 124$. Ответ: 124.",
+          "uz": "1-qadam. Bu sistemada eng katta raqam 4, demak, eng katta uch xonali son $444_5$. 2-qadam. Hisoblaymiz: $4\\cdot 25 + 4\\cdot 5 + 4 = 100 + 20 + 4 = 124$. 3-qadam. Boshqa usul bilan tekshiramiz: keyingi son $1000_5 = 125$, $125 - 1 = 124$. Javob: 124."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-m.4",
+        "type": "choice",
+        "q": { "ru": "Какое из этих чисел самое большое?", "uz": "Bu sonlardan qaysi biri eng katta?" },
+        "options": ["$1111_2$", "$E_{16}$", "$21_8$", "$100_4$"],
+        "answer": 2,
+        "hint": { "ru": "Переведите все числа в десятичную систему.", "uz": "Barcha sonlarni oʻnlik sistemaga oʻtkazing." },
+        "explain": {
+          "ru": "Шаг 1. $1111_2 = 8 + 4 + 2 + 1 = 15$. Шаг 2. $E_{16} = 14$. Шаг 3. $21_8 = 2\\cdot 8 + 1 = 17$. Шаг 4. $100_4 = 4^2 = 16$. Шаг 5. Наибольшее из чисел 15, 14, 17 и 16 — это 17, то есть $21_8$. Ответ: $21_8$.",
+          "uz": "1-qadam. $1111_2 = 8 + 4 + 2 + 1 = 15$. 2-qadam. $E_{16} = 14$. 3-qadam. $21_8 = 2\\cdot 8 + 1 = 17$. 4-qadam. $100_4 = 4^2 = 16$. 5-qadam. 15, 14, 17 va 16 sonlari ichida eng kattasi 17, yaʻni $21_8$. Javob: $21_8$."
+        }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "inf.num.systems.ol-t.1",
+        "type": "numeric",
+        "q": { "ru": "Найдите основание $x$, при котором верно равенство $34_x + 25_x = 103_x$.", "uz": "$34_x + 25_x = 103_x$ tenglik toʻgʻri boʻladigan $x$ asosni toping." },
+        "answer": 6,
+        "hint": { "ru": "Запишите все три числа в развёрнутой форме. Получится квадратное уравнение.", "uz": "Uchala sonni yoyilgan shaklda yozing. Kvadrat tenglama hosil boʻladi." },
+        "explain": {
+          "ru": "Шаг 1. $34_x = 3x + 4$, $25_x = 2x + 5$, $103_x = x^2 + 3$. Шаг 2. Уравнение: $5x + 9 = x^2 + 3$, то есть $x^2 - 5x - 6 = 0$. Шаг 3. Разложим на множители: $(x - 6)(x + 1) = 0$, корни $x = 6$ и $x = -1$. Шаг 4. Основание должно быть положительным и больше наибольшей цифры 5, поэтому подходит только $x = 6$. Проверка: $34_6 = 22$, $25_6 = 17$, сумма равна 39, и $103_6 = 36 + 3 = 39$. Ответ: 6.",
+          "uz": "1-qadam. $34_x = 3x + 4$, $25_x = 2x + 5$, $103_x = x^2 + 3$. 2-qadam. Tenglama: $5x + 9 = x^2 + 3$, yaʻni $x^2 - 5x - 6 = 0$. 3-qadam. Koʻpaytuvchilarga ajratamiz: $(x - 6)(x + 1) = 0$, ildizlari $x = 6$ va $x = -1$. 4-qadam. Asos musbat va eng katta raqam 5 dan katta boʻlishi kerak, shuning uchun faqat $x = 6$ mos keladi. Tekshirish: $34_6 = 22$, $25_6 = 17$, yigʻindi 39 ga teng, $103_6 = 36 + 3 = 39$. Javob: 6."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-t.2",
+        "type": "numeric",
+        "q": { "ru": "Сколько единиц в двоичной записи числа $4^{10} + 2^{10} - 1$?", "uz": "$4^{10} + 2^{10} - 1$ sonining ikkilik yozuvida nechta bir raqami bor?" },
+        "answer": 11,
+        "hint": { "ru": "Запишите $4^{10}$ как степень двойки. Как выглядит $2^{10} - 1$ в двоичной системе?", "uz": "$4^{10}$ ni ikkining darajasi koʻrinishida yozing. $2^{10} - 1$ ikkilik sistemada qanday koʻrinadi?" },
+        "explain": {
+          "ru": "Шаг 1. $4^{10} = (2^2)^{10} = 2^{20}$. В двоичной записи это единица и 20 нулей. Шаг 2. $2^{10} - 1$ в двоичной записи — это десять единиц подряд: $1111111111_2 = 1023$. Шаг 3. При сложении эти десять единиц встают на место последних десяти нулей числа $2^{20}$, и переносов не возникает. Шаг 4. Всего единиц: $1 + 10 = 11$. Ответ: 11.",
+          "uz": "1-qadam. $4^{10} = (2^2)^{10} = 2^{20}$. Ikkilik yozuvda bu bir va undan keyin 20 ta nol. 2-qadam. $2^{10} - 1$ ikkilik yozuvda ketma-ket oʻnta bir: $1111111111_2 = 1023$. 3-qadam. Qoʻshganda bu oʻnta bir $2^{20}$ sonining oxirgi oʻnta noli oʻrniga tushadi, oʻtkazishlar boʻlmaydi. 4-qadam. Jami birlar soni: $1 + 10 = 11$. Javob: 11."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-t.3",
+        "type": "numeric",
+        "q": { "ru": "Сколько цифр в шестнадцатеричной записи числа $8^{12} \\cdot 4^{7}$?", "uz": "$8^{12} \\cdot 4^{7}$ sonining oʻn oltilik yozuvida nechta raqam bor?" },
+        "answer": 13,
+        "hint": { "ru": "Запишите число как степень двойки, а затем выделите степень числа 16.", "uz": "Sonni ikkining darajasi koʻrinishida yozing, soʻng 16 sonining darajasini ajrating." },
+        "explain": {
+          "ru": "Шаг 1. $8^{12} \\cdot 4^7 = 2^{36} \\cdot 2^{14} = 2^{50}$. Шаг 2. Так как $16 = 2^4$, имеем $2^{50} = 2^2 \\cdot 2^{48} = 4 \\cdot 16^{12}$. Шаг 3. Значит, в шестнадцатеричной записи стоит цифра 4, а за ней 12 нулей. Шаг 4. Всего $1 + 12 = 13$ цифр. Ответ: 13.",
+          "uz": "1-qadam. $8^{12} \\cdot 4^7 = 2^{36} \\cdot 2^{14} = 2^{50}$. 2-qadam. $16 = 2^4$ boʻlgani uchun $2^{50} = 2^2 \\cdot 2^{48} = 4 \\cdot 16^{12}$. 3-qadam. Demak, oʻn oltilik yozuvda 4 raqami va undan keyin 12 ta nol turadi. 4-qadam. Jami $1 + 12 = 13$ ta raqam. Javob: 13."
+        }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "inf.num.systems.ol-v.1",
+        "type": "numeric",
+        "q": { "ru": "Сколько натуральных чисел, не превосходящих 255, содержат в двоичной записи ровно три единицы?", "uz": "255 dan oshmaydigan nechta natural sonning ikkilik yozuvida aynan uchta bir raqami bor?" },
+        "answer": 56,
+        "hint": { "ru": "$255 = 11111111_2$. Любое число до 255 можно записать восемью цифрами, добавив нули слева.", "uz": "$255 = 11111111_2$. 255 gacha boʻlgan har qanday sonni chapga nollar qoʻshib, sakkizta raqam bilan yozish mumkin." },
+        "explain": {
+          "ru": "Шаг 1. $255 = 2^8 - 1$, поэтому числа от 0 до 255 — это в точности все записи из восьми двоичных цифр, если разрешить нули слева. Шаг 2. Числу с тремя единицами соответствует выбор трёх позиций из восьми, и разные выборы дают разные числа. Шаг 3. Считаем выборы: первую позицию можно выбрать 8 способами, вторую 7, третью 6, всего $8\\cdot 7\\cdot 6 = 336$ упорядоченных выборов. Шаг 4. Одна и та же тройка позиций посчитана $3\\cdot 2\\cdot 1 = 6$ раз, поэтому делим: $336 : 6 = 56$. Ответ: 56.",
+          "uz": "1-qadam. $255 = 2^8 - 1$, shuning uchun chapdagi nollarga ruxsat berilsa, 0 dan 255 gacha sonlar aynan sakkiz raqamli barcha ikkilik yozuvlardir. 2-qadam. Uchta birli son sakkizta oʻrindan uchtasini tanlashga mos keladi, turli tanlovlar esa turli sonlarni beradi. 3-qadam. Tanlovlarni sanaymiz: birinchi oʻrinni 8 usulda, ikkinchisini 7 usulda, uchinchisini 6 usulda tanlash mumkin, jami $8\\cdot 7\\cdot 6 = 336$ ta tartiblangan tanlov. 4-qadam. Bir xil uchta oʻrin $3\\cdot 2\\cdot 1 = 6$ marta sanalgan, shuning uchun boʻlamiz: $336 : 6 = 56$. Javob: 56."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-v.2",
+        "type": "multi",
+        "q": { "ru": "Какие утверждения верны при любом целом основании $b > 4$? Выберите все верные.", "uz": "Istalgan butun $b > 4$ asos uchun qaysi tasdiqlar toʻgʻri? Barcha toʻgʻri javoblarni tanlang." },
+        "options": [
+          { "ru": "$144_b$ — точный квадрат", "uz": "$144_b$ — toʻla kvadrat" },
+          { "ru": "$111_b$ — точный квадрат", "uz": "$111_b$ — toʻla kvadrat" },
+          { "ru": "$121_b$ делится на $11_b$", "uz": "$121_b$ soni $11_b$ ga boʻlinadi" },
+          { "ru": "$21_b$ — нечётное число", "uz": "$21_b$ — toq son" },
+          { "ru": "$101_b$ — нечётное число", "uz": "$101_b$ — toq son" }
+        ],
+        "answer": [0, 2, 3],
+        "hint": { "ru": "Запишите каждое число через $b$ и попробуйте разложить на множители. Для проверки подставьте несколько значений $b$.", "uz": "Har bir sonni $b$ orqali yozing va koʻpaytuvchilarga ajratib koʻring. Tekshirish uchun $b$ ning bir nechta qiymatini qoʻying." },
+        "explain": {
+          "ru": "Шаг 1. $144_b = b^2 + 4b + 4 = (b + 2)^2$ — квадрат, утверждение верно. Шаг 2. $111_b = b^2 + b + 1$. При $b > 0$ верно $b^2 < b^2 + b + 1 < (b + 1)^2$: число лежит строго между соседними квадратами и квадратом не является, утверждение неверно. Шаг 3. $121_b = (b + 1)^2$, а $11_b = b + 1$, значит, делимость есть, утверждение верно. Шаг 4. $21_b = 2b + 1$ всегда нечётно, утверждение верно. Шаг 5. $101_b = b^2 + 1$; при нечётном $b$ это чётное число, например $101_5 = 26$, утверждение неверно. Ответ: верны первое, третье и четвёртое утверждения.",
+          "uz": "1-qadam. $144_b = b^2 + 4b + 4 = (b + 2)^2$ — kvadrat, tasdiq toʻgʻri. 2-qadam. $111_b = b^2 + b + 1$. $b > 0$ da $b^2 < b^2 + b + 1 < (b + 1)^2$ boʻladi: son qoʻshni kvadratlar orasida yotadi va kvadrat emas, tasdiq notoʻgʻri. 3-qadam. $121_b = (b + 1)^2$, $11_b = b + 1$, demak, boʻlinadi, tasdiq toʻgʻri. 4-qadam. $21_b = 2b + 1$ doim toq, tasdiq toʻgʻri. 5-qadam. $101_b = b^2 + 1$; toq $b$ da bu juft son, masalan, $101_5 = 26$, tasdiq notoʻgʻri. Javob: birinchi, uchinchi va toʻrtinchi tasdiqlar toʻgʻri."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-v.3",
+        "type": "numeric",
+        "q": { "ru": "Найдите остаток от деления числа $53726_8$ на 7.", "uz": "$53726_8$ sonini 7 ga boʻlishdagi qoldiqni toping." },
+        "answer": 2,
+        "hint": { "ru": "Какой остаток при делении на 7 дают числа $8$, $8^2$, $8^3$?", "uz": "$8$, $8^2$, $8^3$ sonlarini 7 ga boʻlganda qanday qoldiq qoladi?" },
+        "explain": {
+          "ru": "Шаг 1. $8 = 7 + 1$, поэтому при делении на 7 число 8 даёт остаток 1. Тогда и $8^2$, $8^3$, $8^4$ дают остаток 1: произведение чисел с остатком 1 снова имеет остаток 1. Шаг 2. Значит, $53726_8 = 5\\cdot 8^4 + 3\\cdot 8^3 + 7\\cdot 8^2 + 2\\cdot 8 + 6$ даёт тот же остаток, что и сумма цифр $5 + 3 + 7 + 2 + 6 = 23$. Шаг 3. $23 = 3\\cdot 7 + 2$, остаток равен 2. Шаг 4. Проверка: $53726_8 = 22486 = 7\\cdot 3212 + 2$. Ответ: 2.",
+          "uz": "1-qadam. $8 = 7 + 1$, shuning uchun 8 ni 7 ga boʻlganda 1 qoldiq qoladi. $8^2$, $8^3$, $8^4$ da ham qoldiq 1 boʻladi: qoldigʻi 1 boʻlgan sonlarning koʻpaytmasi yana 1 qoldiq beradi. 2-qadam. Demak, $53726_8 = 5\\cdot 8^4 + 3\\cdot 8^3 + 7\\cdot 8^2 + 2\\cdot 8 + 6$ soni raqamlar yigʻindisi $5 + 3 + 7 + 2 + 6 = 23$ bilan bir xil qoldiq beradi. 3-qadam. $23 = 3\\cdot 7 + 2$, qoldiq 2 ga teng. 4-qadam. Tekshirish: $53726_8 = 22486 = 7\\cdot 3212 + 2$. Javob: 2."
+        }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "inf.num.systems.ol-r.1",
+        "type": "numeric",
+        "q": {
+          "ru": "В системе с основанием 5 натуральное число записывается как $\\overline{abc}$, а в системе с основанием 9 — теми же цифрами в обратном порядке, как $\\overline{cba}$. Обе записи трёхзначные. Найдите это число и запишите его в десятичной системе.",
+          "uz": "Natural son 5 asosli sistemada $\\overline{abc}$ koʻrinishida, 9 asosli sistemada esa xuddi shu raqamlar teskari tartibda, $\\overline{cba}$ koʻrinishida yoziladi. Ikkala yozuv ham uch xonali. Bu sonni toping va oʻnlik sistemada yozing."
+        },
+        "answer": 121,
+        "hint": { "ru": "Приравняйте две развёрнутые формы и упростите. Учтите, что $a$, $b$, $c$ — цифры пятеричной системы, а $a$ и $c$ не равны нулю.", "uz": "Ikkala yoyilgan shaklni tenglashtiring va soddalashtiring. $a$, $b$, $c$ beshlik sistema raqamlari ekanini, $a$ va $c$ esa nolga teng emasligini hisobga oling." },
+        "explain": {
+          "ru": "Шаг 1. Из условия: $25a + 5b + c = 81c + 9b + a$. Шаг 2. Переносим всё в одну сторону: $24a - 4b - 80c = 0$, то есть $b = 6a - 20c$. Шаг 3. Цифры пятеричной системы — от 0 до 4, причём $a \\ne 0$ и $c \\ne 0$, так как обе записи трёхзначные. Шаг 4. Если $c \\ge 2$, то $b \\le 6\\cdot 4 - 40 < 0$, что невозможно. Значит, $c = 1$ и $b = 6a - 20$. Шаг 5. Нужно $0 \\le 6a - 20 \\le 4$. Из $a \\le 4$ и $6a \\ge 20$ следует $a = 4$, тогда $b = 4$. Шаг 6. Получаем $441_5 = 100 + 20 + 1 = 121$ и $144_9 = 81 + 36 + 4 = 121$. Ответ: 121.",
+          "uz": "1-qadam. Shartga koʻra $25a + 5b + c = 81c + 9b + a$. 2-qadam. Hammasini bir tomonga oʻtkazamiz: $24a - 4b - 80c = 0$, yaʻni $b = 6a - 20c$. 3-qadam. Beshlik sistema raqamlari 0 dan 4 gacha, $a \\ne 0$ va $c \\ne 0$, chunki ikkala yozuv ham uch xonali. 4-qadam. Agar $c \\ge 2$ boʻlsa, $b \\le 6\\cdot 4 - 40 < 0$ boʻladi, bu mumkin emas. Demak, $c = 1$ va $b = 6a - 20$. 5-qadam. $0 \\le 6a - 20 \\le 4$ boʻlishi kerak. $a \\le 4$ va $6a \\ge 20$ dan $a = 4$ kelib chiqadi, u holda $b = 4$. 6-qadam. $441_5 = 100 + 20 + 1 = 121$ va $144_9 = 81 + 36 + 4 = 121$ hosil boʻladi. Javob: 121."
+        }
+      },
+      {
+        "id": "inf.num.systems.ol-r.2",
+        "type": "numeric",
+        "q": { "ru": "Сколько единиц в двоичной записи числа $2^{2026} - 2026$?", "uz": "$2^{2026} - 2026$ sonining ikkilik yozuvida nechta bir raqami bor?" },
+        "answer": 2018,
+        "hint": { "ru": "Запишите число как $(2^{2026} - 1) - 2025$. Что происходит с двоичными цифрами при вычитании из числа, состоящего из одних единиц?", "uz": "Sonni $(2^{2026} - 1) - 2025$ koʻrinishida yozing. Faqat birlardan iborat sondan ayirganda ikkilik raqamlar bilan nima sodir boʻladi?" },
+        "explain": {
+          "ru": "Шаг 1. $2^{2026} - 2026 = (2^{2026} - 1) - 2025$. Шаг 2. Число $2^{2026} - 1$ записывается 2026 единицами. Шаг 3. Дополним двоичную запись числа 2025 нулями слева до длины в 2026 цифр. В каждом разряде получается $1 - 0 = 1$ или $1 - 1 = 0$, занимать не нужно, то есть каждая цифра вычитаемого просто меняется на противоположную. Шаг 4. Значит, единиц в результате столько, сколько нулей в 2026-значной записи числа 2025, то есть 2026 минус количество единиц в числе 2025. Шаг 5. $2025 = 1024 + 512 + 256 + 128 + 64 + 32 + 8 + 1$, это 8 единиц: $2025 = 11111101001_2$. Шаг 6. Итого $2026 - 8 = 2018$ единиц. Ответ: 2018.",
+          "uz": "1-qadam. $2^{2026} - 2026 = (2^{2026} - 1) - 2025$. 2-qadam. $2^{2026} - 1$ soni 2026 ta bir bilan yoziladi. 3-qadam. 2025 ning ikkilik yozuvini chapdan nollar bilan 2026 ta raqamgacha toʻldiramiz. Har bir xonada $1 - 0 = 1$ yoki $1 - 1 = 0$ boʻladi, qarz olish kerak emas, yaʻni ayiriluvchining har bir raqami qarama-qarshisiga almashadi. 4-qadam. Demak, natijadagi birlar soni 2025 ning 2026 xonali yozuvidagi nollar soniga teng, yaʻni 2026 dan 2025 dagi birlar sonini ayirish kerak. 5-qadam. $2025 = 1024 + 512 + 256 + 128 + 64 + 32 + 8 + 1$, bu 8 ta bir: $2025 = 11111101001_2$. 6-qadam. Jami $2026 - 8 = 2018$ ta bir. Javob: 2018."
+        }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "inf.num.systems.run.1",
+      "type": "choice",
+      "q": { "ru": "Чему равно $101_2$ в десятичной системе?", "uz": "$101_2$ oʻnlik sistemada nechaga teng?" },
+      "options": ["3", "5", "6", "7"],
+      "answer": 1,
+      "hint": { "ru": "Цифры стоят на местах 4, 2 и 1.", "uz": "Raqamlar 4, 2 va 1 oʻrinlarida turibdi." },
+      "explain": { "ru": "$101_2 = 4 + 0 + 1 = 5$.", "uz": "$101_2 = 4 + 0 + 1 = 5$." }
+    },
+    {
+      "id": "inf.num.systems.run.2",
+      "type": "choice",
+      "q": { "ru": "Сколько битов в одном байте?", "uz": "Bir baytda nechta bit bor?" },
+      "options": ["2", "4", "10", "8"],
+      "answer": 3,
+      "hint": { "ru": "Один байт хранит числа от 0 до 255.", "uz": "Bir baytda 0 dan 255 gacha sonlar saqlanadi." },
+      "explain": { "ru": "Один байт равен 8 битам, поэтому он хранит $2^8 = 256$ разных значений.", "uz": "Bir bayt 8 bitga teng, shuning uchun u $2^8 = 256$ ta turli qiymatni saqlaydi." }
+    },
+    {
+      "id": "inf.num.systems.run.3",
+      "type": "choice",
+      "q": { "ru": "Чему равно $1111_2$ в десятичной системе?", "uz": "$1111_2$ oʻnlik sistemada nechaga teng?" },
+      "options": ["15", "14", "16", "11"],
+      "answer": 0,
+      "hint": { "ru": "Это на единицу меньше, чем $10000_2$.", "uz": "Bu $10000_2$ dan bittaga kam." },
+      "explain": { "ru": "$1111_2 = 8 + 4 + 2 + 1 = 15$.", "uz": "$1111_2 = 8 + 4 + 2 + 1 = 15$." }
+    },
+    {
+      "id": "inf.num.systems.run.4",
+      "type": "choice",
+      "q": { "ru": "Чему равно $11010_2$ в десятичной системе?", "uz": "$11010_2$ oʻnlik sistemada nechaga teng?" },
+      "options": ["22", "24", "25", "26"],
+      "answer": 3,
+      "hint": { "ru": "Места цифр: 16, 8, 4, 2, 1.", "uz": "Raqamlar oʻrni: 16, 8, 4, 2, 1." },
+      "explain": { "ru": "$11010_2 = 16 + 8 + 2 = 26$.", "uz": "$11010_2 = 16 + 8 + 2 = 26$." }
+    },
+    {
+      "id": "inf.num.systems.run.5",
+      "type": "choice",
+      "q": { "ru": "Чему равно $17_8$ в десятичной системе?", "uz": "$17_8$ oʻnlik sistemada nechaga teng?" },
+      "options": ["17", "15", "14", "9"],
+      "answer": 1,
+      "hint": { "ru": "Первая цифра умножается на 8.", "uz": "Birinchi raqam 8 ga koʻpaytiriladi." },
+      "explain": { "ru": "$17_8 = 1\\cdot 8 + 7 = 15$.", "uz": "$17_8 = 1\\cdot 8 + 7 = 15$." }
+    },
+    {
+      "id": "inf.num.systems.run.6",
+      "type": "choice",
+      "q": { "ru": "Чему равно $100_8$ в десятичной системе?", "uz": "$100_8$ oʻnlik sistemada nechaga teng?" },
+      "options": ["64", "100", "80", "16"],
+      "answer": 0,
+      "hint": { "ru": "Единица стоит в позиции 2, если считать с нуля.", "uz": "Noldan sanaganda, bir raqami 2-xonada turibdi." },
+      "explain": { "ru": "$100_8 = 8^2 = 64$.", "uz": "$100_8 = 8^2 = 64$." }
+    },
+    {
+      "id": "inf.num.systems.run.7",
+      "type": "choice",
+      "q": { "ru": "Найдите $x$, если $12_x = 7$.", "uz": "Agar $12_x = 7$ boʻlsa, $x$ ni toping." },
+      "options": ["7", "6", "5", "4"],
+      "answer": 2,
+      "hint": { "ru": "$12_x = x + 2$.", "uz": "$12_x = x + 2$." },
+      "explain": { "ru": "$x + 2 = 7$, значит, $x = 5$.", "uz": "$x + 2 = 7$, demak, $x = 5$." }
+    },
+    {
+      "id": "inf.num.systems.run.8",
+      "type": "choice",
+      "q": { "ru": "Чему равно $1F_{16}$ в десятичной системе?", "uz": "$1F_{16}$ oʻnlik sistemada nechaga teng?" },
+      "options": ["15", "25", "31", "32"],
+      "answer": 2,
+      "hint": { "ru": "Цифра F равна 15.", "uz": "F raqami 15 ga teng." },
+      "explain": { "ru": "$1F_{16} = 1\\cdot 16 + 15 = 31$.", "uz": "$1F_{16} = 1\\cdot 16 + 15 = 31$." }
+    },
+    {
+      "id": "inf.num.systems.run.9",
+      "type": "choice",
+      "q": { "ru": "Чему равно $A_{16}$ в десятичной системе?", "uz": "$A_{16}$ oʻnlik sistemada nechaga teng?" },
+      "options": ["9", "11", "12", "10"],
+      "answer": 3,
+      "hint": { "ru": "Цифры идут так: 9, A, B, C, D, E, F.", "uz": "Raqamlar shunday ketadi: 9, A, B, C, D, E, F." },
+      "explain": { "ru": "После цифры 9 идёт A, поэтому $A_{16} = 10$.", "uz": "9 raqamidan keyin A keladi, shuning uchun $A_{16} = 10$." }
+    },
+    {
+      "id": "inf.num.systems.run.10",
+      "type": "choice",
+      "q": { "ru": "Чему равно $FF_{16}$ в десятичной системе?", "uz": "$FF_{16}$ oʻnlik sistemada nechaga teng?" },
+      "options": ["255", "256", "240", "225"],
+      "answer": 0,
+      "hint": { "ru": "Это на единицу меньше, чем $100_{16}$.", "uz": "Bu $100_{16}$ dan bittaga kam." },
+      "explain": { "ru": "$FF_{16} = 15\\cdot 16 + 15 = 255$.", "uz": "$FF_{16} = 15\\cdot 16 + 15 = 255$." }
+    },
+    {
+      "id": "inf.num.systems.run.11",
+      "type": "choice",
+      "q": { "ru": "Запишите 7 в двоичной системе.", "uz": "7 sonini ikkilik sistemada yozing." },
+      "options": ["101", "110", "111", "1000"],
+      "answer": 2,
+      "hint": { "ru": "Разложите 7 на степени двойки.", "uz": "7 ni ikkining darajalariga yoying." },
+      "explain": { "ru": "$7 = 4 + 2 + 1$, поэтому нужны три единицы: $111_2$.", "uz": "$7 = 4 + 2 + 1$, shuning uchun uchta bir kerak: $111_2$." }
+    },
+    {
+      "id": "inf.num.systems.run.12",
+      "type": "choice",
+      "q": { "ru": "Запишите 10 в двоичной системе.", "uz": "10 sonini ikkilik sistemada yozing." },
+      "options": ["1010", "1100", "1001", "1000"],
+      "answer": 0,
+      "hint": { "ru": "Разложите 10 на степени двойки.", "uz": "10 ni ikkining darajalariga yoying." },
+      "explain": { "ru": "$10 = 8 + 2$, поэтому $10 = 1010_2$.", "uz": "$10 = 8 + 2$, shuning uchun $10 = 1010_2$." }
+    },
+    {
+      "id": "inf.num.systems.run.13",
+      "type": "choice",
+      "q": { "ru": "Запишите 16 в двоичной системе.", "uz": "16 sonini ikkilik sistemada yozing." },
+      "options": ["1000", "10000", "1111", "100000"],
+      "answer": 1,
+      "hint": { "ru": "$16 = 2^4$.", "uz": "$16 = 2^4$." },
+      "explain": { "ru": "$2^4$ — это единица и четыре нуля: $10000_2$.", "uz": "$2^4$ — bu bir va toʻrtta nol: $10000_2$." }
+    },
+    {
+      "id": "inf.num.systems.run.14",
+      "type": "choice",
+      "q": { "ru": "Запишите 20 в двоичной системе.", "uz": "20 sonini ikkilik sistemada yozing." },
+      "options": ["10010", "11000", "10101", "10100"],
+      "answer": 3,
+      "hint": { "ru": "$20 = 16 + 4$.", "uz": "$20 = 16 + 4$." },
+      "explain": { "ru": "Единицы стоят на местах 16 и 4: $10100_2$.", "uz": "Birlar 16 va 4 oʻrinlarida turadi: $10100_2$." }
+    },
+    {
+      "id": "inf.num.systems.run.15",
+      "type": "choice",
+      "q": { "ru": "Запишите 9 в восьмеричной системе.", "uz": "9 sonini sakkizlik sistemada yozing." },
+      "options": ["9", "10", "11", "12"],
+      "answer": 2,
+      "hint": { "ru": "Разделите 9 на 8 с остатком.", "uz": "9 ni 8 ga qoldiqli boʻling." },
+      "explain": { "ru": "$9 = 1\\cdot 8 + 1$, поэтому $9 = 11_8$.", "uz": "$9 = 1\\cdot 8 + 1$, shuning uchun $9 = 11_8$." }
+    },
+    {
+      "id": "inf.num.systems.run.16",
+      "type": "choice",
+      "q": { "ru": "Запишите 64 в восьмеричной системе.", "uz": "64 sonini sakkizlik sistemada yozing." },
+      "options": ["64", "1000", "80", "100"],
+      "answer": 3,
+      "hint": { "ru": "$64 = 8^2$.", "uz": "$64 = 8^2$." },
+      "explain": { "ru": "$8^2$ — это единица и два нуля: $100_8$.", "uz": "$8^2$ — bu bir va ikkita nol: $100_8$." }
+    },
+    {
+      "id": "inf.num.systems.run.17",
+      "type": "choice",
+      "q": { "ru": "Запишите 15 в шестнадцатеричной системе.", "uz": "15 sonini oʻn oltilik sistemada yozing." },
+      "options": ["E", "F", "15", "10"],
+      "answer": 1,
+      "hint": { "ru": "Это самая большая цифра этой системы.", "uz": "Bu shu sistemaning eng katta raqami." },
+      "explain": { "ru": "Цифра F обозначает 15.", "uz": "F raqami 15 ni bildiradi." }
+    },
+    {
+      "id": "inf.num.systems.run.18",
+      "type": "choice",
+      "q": { "ru": "Запишите 26 в шестнадцатеричной системе.", "uz": "26 sonini oʻn oltilik sistemada yozing." },
+      "options": ["1A", "1B", "20", "A1"],
+      "answer": 0,
+      "hint": { "ru": "Разделите 26 на 16 с остатком.", "uz": "26 ni 16 ga qoldiqli boʻling." },
+      "explain": { "ru": "$26 = 1\\cdot 16 + 10$, а 10 — это цифра A: $1A_{16}$.", "uz": "$26 = 1\\cdot 16 + 10$, 10 esa A raqami: $1A_{16}$." }
+    },
+    {
+      "id": "inf.num.systems.run.19",
+      "type": "choice",
+      "q": { "ru": "Чему равно $2^{10}$?", "uz": "$2^{10}$ nechaga teng?" },
+      "options": ["512", "1000", "1024", "2048"],
+      "answer": 2,
+      "hint": { "ru": "$2^9 = 512$.", "uz": "$2^9 = 512$." },
+      "explain": { "ru": "$2^{10} = 2\\cdot 512 = 1024$.", "uz": "$2^{10} = 2\\cdot 512 = 1024$." }
+    },
+    {
+      "id": "inf.num.systems.run.20",
+      "type": "choice",
+      "q": { "ru": "Чему равно $2^7$?", "uz": "$2^7$ nechaga teng?" },
+      "options": ["64", "128", "256", "140"],
+      "answer": 1,
+      "hint": { "ru": "$2^6 = 64$.", "uz": "$2^6 = 64$." },
+      "explain": { "ru": "$2^7 = 2\\cdot 64 = 128$.", "uz": "$2^7 = 2\\cdot 64 = 128$." }
+    },
+    {
+      "id": "inf.num.systems.run.21",
+      "type": "choice",
+      "q": { "ru": "Какая запись не может быть двоичным числом?", "uz": "Qaysi yozuv ikkilik son boʻla olmaydi?" },
+      "options": ["1010", "1111", "1021", "1001"],
+      "answer": 2,
+      "hint": { "ru": "В двоичной системе только две цифры.", "uz": "Ikkilik sistemada faqat ikkita raqam bor." },
+      "explain": { "ru": "В записи 1021 есть цифра 2, а в двоичной системе только 0 и 1.", "uz": "1021 yozuvida 2 raqami bor, ikkilik sistemada esa faqat 0 va 1 mavjud." }
+    },
+    {
+      "id": "inf.num.systems.run.22",
+      "type": "choice",
+      "q": { "ru": "Какая запись невозможна в восьмеричной системе?", "uz": "Qaysi yozuv sakkizlik sistemada boʻlishi mumkin emas?" },
+      "options": ["1234", "7070", "5555", "1078"],
+      "answer": 3,
+      "hint": { "ru": "Самая большая цифра этой системы — 7.", "uz": "Bu sistemaning eng katta raqami — 7." },
+      "explain": { "ru": "В записи 1078 есть цифра 8, которой нет в восьмеричной системе.", "uz": "1078 yozuvida sakkizlik sistemada mavjud boʻlmagan 8 raqami bor." }
+    },
+    {
+      "id": "inf.num.systems.run.23",
+      "type": "choice",
+      "q": { "ru": "Какое двоичное число чётное?", "uz": "Qaysi ikkilik son juft?" },
+      "options": ["1110", "1011", "1101", "1111"],
+      "answer": 0,
+      "hint": { "ru": "Смотрите на последнюю цифру.", "uz": "Oxirgi raqamga qarang." },
+      "explain": { "ru": "Двоичное число чётно, если оканчивается на 0. Это 1110.", "uz": "Ikkilik son 0 bilan tugasa, juft boʻladi. Bu 1110." }
+    },
+    {
+      "id": "inf.num.systems.run.24",
+      "type": "choice",
+      "q": { "ru": "Чему равно $1_2 + 1_2$ в двоичной системе?", "uz": "$1_2 + 1_2$ ikkilik sistemada nechaga teng?" },
+      "options": ["2", "10", "11", "1"],
+      "answer": 1,
+      "hint": { "ru": "В двоичной системе нет цифры 2.", "uz": "Ikkilik sistemada 2 raqami yoʻq." },
+      "explain": { "ru": "Один плюс один равно двум, а два записывается как $10_2$.", "uz": "Bir qoʻshuv bir ikkiga teng, ikki esa $10_2$ deb yoziladi." }
+    },
+    {
+      "id": "inf.num.systems.run.25",
+      "type": "choice",
+      "q": { "ru": "Сложите $101_2 + 10_2$.", "uz": "$101_2 + 10_2$ ni qoʻshing." },
+      "options": ["111", "110", "1000", "101"],
+      "answer": 0,
+      "hint": { "ru": "Складывайте по разрядам, переносов здесь нет.", "uz": "Xonalar boʻyicha qoʻshing, bu yerda oʻtkazish yoʻq." },
+      "explain": { "ru": "$5 + 2 = 7$, а $7 = 111_2$.", "uz": "$5 + 2 = 7$, $7 = 111_2$." }
+    },
+    {
+      "id": "inf.num.systems.run.26",
+      "type": "choice",
+      "q": { "ru": "Сложите $111_2 + 1_2$.", "uz": "$111_2 + 1_2$ ni qoʻshing." },
+      "options": ["1110", "1111", "1001", "1000"],
+      "answer": 3,
+      "hint": { "ru": "Следите за переносами.", "uz": "Oʻtkazishlarni kuzating." },
+      "explain": { "ru": "$7 + 1 = 8$, а $8 = 1000_2$.", "uz": "$7 + 1 = 8$, $8 = 1000_2$." }
+    },
+    {
+      "id": "inf.num.systems.run.27",
+      "type": "choice",
+      "q": { "ru": "Умножьте $101_2 \\cdot 10_2$.", "uz": "$101_2 \\cdot 10_2$ ni koʻpaytiring." },
+      "options": ["110", "1100", "1010", "111"],
+      "answer": 2,
+      "hint": { "ru": "Умножение на $10_2$ дописывает справа ноль.", "uz": "$10_2$ ga koʻpaytirish oʻng tomonga bitta nol qoʻshadi." },
+      "explain": { "ru": "Дописываем ноль: $1010_2$. Проверка: $5\\cdot 2 = 10$.", "uz": "Nol qoʻshamiz: $1010_2$. Tekshirish: $5\\cdot 2 = 10$." }
+    },
+    {
+      "id": "inf.num.systems.run.28",
+      "type": "choice",
+      "q": { "ru": "Переведите $110101_2$ в восьмеричную систему.", "uz": "$110101_2$ ni sakkizlik sistemaga oʻtkazing." },
+      "options": ["65", "53", "35", "56"],
+      "answer": 0,
+      "hint": { "ru": "Разбейте на группы по три цифры справа налево.", "uz": "Oʻngdan chapga uchtadan guruhlarga ajrating." },
+      "explain": { "ru": "Группы 110 и 101 — это цифры 6 и 5: $65_8$.", "uz": "110 va 101 guruhlari 6 va 5 raqamlari: $65_8$." }
+    },
+    {
+      "id": "inf.num.systems.run.29",
+      "type": "choice",
+      "q": { "ru": "Переведите $10101111_2$ в шестнадцатеричную систему.", "uz": "$10101111_2$ ni oʻn oltilik sistemaga oʻtkazing." },
+      "options": ["FA", "AF", "A5", "BF"],
+      "answer": 1,
+      "hint": { "ru": "Разбейте на группы по четыре цифры.", "uz": "Toʻrttadan guruhlarga ajrating." },
+      "explain": { "ru": "Группы 1010 и 1111 — это цифры A и F: $AF_{16}$.", "uz": "1010 va 1111 guruhlari A va F raqamlari: $AF_{16}$." }
+    },
+    {
+      "id": "inf.num.systems.run.30",
+      "type": "choice",
+      "q": { "ru": "Сколько разных чисел можно записать тремя битами?", "uz": "Uchta bit bilan nechta turli son yozish mumkin?" },
+      "options": ["3", "6", "7", "8"],
+      "answer": 3,
+      "hint": { "ru": "Каждый бит имеет два значения.", "uz": "Har bir bit ikkita qiymatga ega." },
+      "explain": { "ru": "$2^3 = 8$ чисел: от 000 до 111.", "uz": "$2^3 = 8$ ta son: 000 dan 111 gacha." }
+    }
+  ]
+}

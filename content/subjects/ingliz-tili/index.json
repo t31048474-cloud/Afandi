@@ -1,0 +1,65 @@
+{
+  "subject": "ingliz-tili",
+  "topics": [
+    {
+      "id": "eng.gram.present-simple",
+      "title": {
+        "ru": "Present Simple",
+        "uz": "Present Simple",
+        "en": "Present Simple",
+        "de": "Present Simple"
+      },
+      "grade": 6,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "eng.gram.past-simple",
+      "title": {
+        "ru": "Past Simple",
+        "uz": "Past Simple",
+        "en": "Past Simple",
+        "de": "Past Simple"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": false
+    },
+    {
+      "id": "eng.gram.conditionals",
+      "title": {
+        "ru": "Условные предложения",
+        "uz": "Shart gaplar",
+        "en": "Conditional Sentences",
+        "de": "Bedingungssätze"
+      },
+      "grade": 9,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "eng.gram.passive",
+      "title": {
+        "ru": "Пассивный залог",
+        "uz": "Majhul nisbat",
+        "en": "The Passive Voice",
+        "de": "Das Passiv"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    },
+    {
+      "id": "eng.read.comprehension",
+      "title": {
+        "ru": "Понимание текста",
+        "uz": "Matnni tushunish",
+        "en": "Reading Comprehension",
+        "de": "Leseverstehen"
+      },
+      "grade": 10,
+      "stage": "respublika",
+      "available": false
+    }
+  ]
+}

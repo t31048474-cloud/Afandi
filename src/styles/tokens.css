@@ -1,0 +1,87 @@
+/* Design tokens. Metaphor: a mountain road to the olympiad — clay, saffron, lapis, bone. */
+:root {
+  color-scheme: light;
+
+  /* Palette (spec 8.2) */
+  --clay: #c2573a;
+  --saffron: #f2b134;
+  --lapis: #1f4fa3;
+  --turquoise: #2ba3a0;
+  --bone: #f4efe6;
+  --ink: #1e1b18;
+  --night: #0e1420;
+
+  /* Semantic */
+  --bg: var(--bone);
+  --fg: var(--ink);
+  --surface: #ffffff;
+  --surface-2: #ebe4d6;
+  --muted: #6b625a;
+  --line: rgba(30, 27, 24, 0.14);
+  /* a step darker than --clay: AA with white and on bone */
+  --accent: #a8452a;
+  --accent-fg: #ffffff;
+  --accent-2: var(--saffron);
+  --link: var(--lapis);
+  --ok: #2f7a4a;
+  --warn: #9a5b00;
+  --bad: #b3261e;
+  --grain: rgba(30, 27, 24, 0.035);
+  --peak-face: var(--bone);
+
+  /* Type */
+  --font-display: 'Tektur', 'Segoe UI', system-ui, sans-serif;
+  --font-text: 'Onest', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  /* Shape & motion */
+  --r-1: 6px;
+  --r-2: 14px;
+  --r-3: 28px;
+  --shadow-1: 0 1px 2px rgba(30, 27, 24, 0.08), 0 6px 18px rgba(30, 27, 24, 0.08);
+  --shadow-2: 0 2px 4px rgba(30, 27, 24, 0.1), 0 16px 40px rgba(30, 27, 24, 0.14);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 240ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: var(--night);
+    --fg: #ede7da;
+    --surface: #171f2e;
+    --surface-2: #1f2a3c;
+    --muted: #a8a094;
+    --line: rgba(237, 231, 218, 0.16);
+    --accent: #d9735a;
+    --accent-fg: var(--ink);
+    --link: #7ea2e6;
+    --ok: #5fc27f;
+    --warn: #e0a64b;
+    --bad: #f0786f;
+    --grain: rgba(237, 231, 218, 0.04);
+    --peak-face: var(--surface);
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.35);
+    --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.45);
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: var(--night);
+  --fg: #ede7da;
+  --surface: #171f2e;
+  --surface-2: #1f2a3c;
+  --muted: #a8a094;
+  --line: rgba(237, 231, 218, 0.16);
+  --accent: #d9735a;
+  --accent-fg: var(--ink);
+  --link: #7ea2e6;
+  --ok: #5fc27f;
+  --warn: #e0a64b;
+  --bad: #f0786f;
+  --grain: rgba(237, 231, 218, 0.04);
+  --peak-face: var(--surface);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.45);
+}

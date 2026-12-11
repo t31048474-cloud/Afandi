@@ -1,0 +1,1833 @@
+{
+  "id": "ona.morf.soz-turkumlari",
+  "title": {
+    "ru": "Части речи",
+    "uz": "Soʻz turkumlari"
+  },
+  "grade": 6,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Что такое soʻz turkumlari",
+        "uz": "Soʻz turkumi nima"
+      },
+      {
+        "type": "p",
+        "ru": "Все слова узбекского языка делятся на группы по значению, вопросам и грамматическим признакам. Такие группы называются soʻz turkumlari, то есть части речи. Например, слова kitob, daraxt и Toshkent называют предмет или место, поэтому входят в одну часть речи. А слова yozdi, oʻqidi, uxladi обозначают действие или состояние и образуют другую часть речи.",
+        "uz": "Tilimizdagi barcha soʻzlar maʼnosi, soʻroqlari va grammatik belgilariga qarab guruhlarga boʻlinadi. Bunday guruhlar soʻz turkumlari deyiladi. Masalan, kitob, daraxt va Toshkent soʻzlari narsa yoki joyni ataydi, shuning uchun bir turkumga kiradi. Yozdi, oʻqidi, uxladi soʻzlari esa harakat yoki holatni bildiradi va boshqa turkumni tashkil qiladi."
+      },
+      {
+        "type": "p",
+        "ru": "В школьной грамматике части речи делятся на три большие группы. Mustaqil soʻzlar (самостоятельные слова) имеют точное значение, отвечают на вопрос и бывают членами предложения. Yordamchi soʻzlar (вспомогательные слова) не называют предметов и действий: они связывают слова и предложения или добавляют к ним оттенок значения. Alohida olingan soʻzlar (особые группы слов) не входят ни в одну из этих двух групп: они выражают отношение или чувство говорящего либо подражают звукам и состояниям.",
+        "uz": "Maktab grammatikasida soʻz turkumlari uch katta guruhga ajratiladi. Mustaqil soʻzlar aniq maʼnoni bildiradi, soʻroqqa javob boʻladi va gap boʻlagi vazifasida keladi. Yordamchi soʻzlar narsa yoki harakatni atamaydi: ular soʻz va gaplarni bogʻlaydi yoki ularga qoʻshimcha maʼno beradi. Alohida olingan soʻzlar bu ikki guruhning hech biriga kirmaydi: ular soʻzlovchining munosabatini yoki his-tuygʻusini bildiradi yoxud tovush va holatga taqlid qiladi."
+      },
+      {
+        "type": "svg",
+        "markup": {
+          "ru": "<svg viewBox=\"0 0 640 224\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M233 6 H407 A8 8 0 0 1 415 14 V32 A8 8 0 0 1 407 40 H233 A8 8 0 0 1 225 32 V14 A8 8 0 0 1 233 6 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"320\" y=\"29\" fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">Части речи</text><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><path d=\"M320 40 L320 60\"/><path d=\"M110 60 L530 60\"/><path d=\"M110 60 L110 74\"/><path d=\"M530 60 L530 74\"/><path d=\"M320 60 L320 74\"/></g><path d=\"M23 74 H197 A8 8 0 0 1 205 82 V208 A8 8 0 0 1 197 216 H23 A8 8 0 0 1 15 208 V82 A8 8 0 0 1 23 74 Z\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><path d=\"M233 74 H407 A8 8 0 0 1 415 82 V208 A8 8 0 0 1 407 216 H233 A8 8 0 0 1 225 208 V82 A8 8 0 0 1 233 74 Z\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><path d=\"M443 74 H617 A8 8 0 0 1 625 82 V208 A8 8 0 0 1 617 216 H443 A8 8 0 0 1 435 208 V82 A8 8 0 0 1 443 74 Z\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><g fill=\"currentColor\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"110\" y=\"98\">Самостоятельные</text><text x=\"320\" y=\"98\">Служебные</text><text x=\"530\" y=\"98\">Особые слова</text></g><g fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\"><text x=\"80\" y=\"132\">ot</text><text x=\"80\" y=\"164\">sifat</text><text x=\"80\" y=\"196\">son</text><text x=\"146\" y=\"132\">olmosh</text><text x=\"146\" y=\"164\">feʼl</text><text x=\"146\" y=\"196\">ravish</text><text x=\"320\" y=\"132\">koʻmakchi</text><text x=\"320\" y=\"164\">bogʻlovchi</text><text x=\"320\" y=\"196\">yuklama</text><text x=\"530\" y=\"132\">modal soʻzlar</text><text x=\"530\" y=\"164\">undov soʻzlar</text><text x=\"530\" y=\"196\">taqlid soʻzlar</text></g></svg>",
+          "uz": "<svg viewBox=\"0 0 640 224\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M233 6 H407 A8 8 0 0 1 415 14 V32 A8 8 0 0 1 407 40 H233 A8 8 0 0 1 225 32 V14 A8 8 0 0 1 233 6 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"320\" y=\"29\" fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">Soʻz turkumlari</text><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><path d=\"M320 40 L320 60\"/><path d=\"M110 60 L530 60\"/><path d=\"M110 60 L110 74\"/><path d=\"M530 60 L530 74\"/><path d=\"M320 60 L320 74\"/></g><path d=\"M23 74 H197 A8 8 0 0 1 205 82 V208 A8 8 0 0 1 197 216 H23 A8 8 0 0 1 15 208 V82 A8 8 0 0 1 23 74 Z\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><path d=\"M233 74 H407 A8 8 0 0 1 415 82 V208 A8 8 0 0 1 407 216 H233 A8 8 0 0 1 225 208 V82 A8 8 0 0 1 233 74 Z\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><path d=\"M443 74 H617 A8 8 0 0 1 625 82 V208 A8 8 0 0 1 617 216 H443 A8 8 0 0 1 435 208 V82 A8 8 0 0 1 443 74 Z\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><g fill=\"currentColor\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"110\" y=\"98\">Mustaqil soʻzlar</text><text x=\"320\" y=\"98\">Yordamchi soʻzlar</text><text x=\"530\" y=\"98\">Alohida olingan soʻzlar</text></g><g fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\"><text x=\"80\" y=\"132\">ot</text><text x=\"80\" y=\"164\">sifat</text><text x=\"80\" y=\"196\">son</text><text x=\"146\" y=\"132\">olmosh</text><text x=\"146\" y=\"164\">feʼl</text><text x=\"146\" y=\"196\">ravish</text><text x=\"320\" y=\"132\">koʻmakchi</text><text x=\"320\" y=\"164\">bogʻlovchi</text><text x=\"320\" y=\"196\">yuklama</text><text x=\"530\" y=\"132\">modal soʻzlar</text><text x=\"530\" y=\"164\">undov soʻzlar</text><text x=\"530\" y=\"196\">taqlid soʻzlar</text></g></svg>",
+          "en": "<svg viewBox=\"0 0 640 224\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M233 6 H407 A8 8 0 0 1 415 14 V32 A8 8 0 0 1 407 40 H233 A8 8 0 0 1 225 32 V14 A8 8 0 0 1 233 6 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"320\" y=\"29\" fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">Parts of speech</text><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><path d=\"M320 40 L320 60\"/><path d=\"M110 60 L530 60\"/><path d=\"M110 60 L110 74\"/><path d=\"M530 60 L530 74\"/><path d=\"M320 60 L320 74\"/></g><path d=\"M23 74 H197 A8 8 0 0 1 205 82 V208 A8 8 0 0 1 197 216 H23 A8 8 0 0 1 15 208 V82 A8 8 0 0 1 23 74 Z\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><path d=\"M233 74 H407 A8 8 0 0 1 415 82 V208 A8 8 0 0 1 407 216 H233 A8 8 0 0 1 225 208 V82 A8 8 0 0 1 233 74 Z\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><path d=\"M443 74 H617 A8 8 0 0 1 625 82 V208 A8 8 0 0 1 617 216 H443 A8 8 0 0 1 435 208 V82 A8 8 0 0 1 443 74 Z\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><g fill=\"currentColor\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"110\" y=\"98\">Independent words</text><text x=\"320\" y=\"98\">Auxiliary words</text><text x=\"530\" y=\"98\">Special words</text></g><g fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\"><text x=\"80\" y=\"132\">ot</text><text x=\"80\" y=\"164\">sifat</text><text x=\"80\" y=\"196\">son</text><text x=\"146\" y=\"132\">olmosh</text><text x=\"146\" y=\"164\">feʼl</text><text x=\"146\" y=\"196\">ravish</text><text x=\"320\" y=\"132\">koʻmakchi</text><text x=\"320\" y=\"164\">bogʻlovchi</text><text x=\"320\" y=\"196\">yuklama</text><text x=\"530\" y=\"132\">modal soʻzlar</text><text x=\"530\" y=\"164\">undov soʻzlar</text><text x=\"530\" y=\"196\">taqlid soʻzlar</text></g></svg>",
+          "de": "<svg viewBox=\"0 0 640 224\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M233 6 H407 A8 8 0 0 1 415 14 V32 A8 8 0 0 1 407 40 H233 A8 8 0 0 1 225 32 V14 A8 8 0 0 1 233 6 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"320\" y=\"29\" fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">Wortarten</text><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><path d=\"M320 40 L320 60\"/><path d=\"M110 60 L530 60\"/><path d=\"M110 60 L110 74\"/><path d=\"M530 60 L530 74\"/><path d=\"M320 60 L320 74\"/></g><path d=\"M23 74 H197 A8 8 0 0 1 205 82 V208 A8 8 0 0 1 197 216 H23 A8 8 0 0 1 15 208 V82 A8 8 0 0 1 23 74 Z\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><path d=\"M233 74 H407 A8 8 0 0 1 415 82 V208 A8 8 0 0 1 407 216 H233 A8 8 0 0 1 225 208 V82 A8 8 0 0 1 233 74 Z\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><path d=\"M443 74 H617 A8 8 0 0 1 625 82 V208 A8 8 0 0 1 617 216 H443 A8 8 0 0 1 435 208 V82 A8 8 0 0 1 443 74 Z\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><g fill=\"currentColor\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"110\" y=\"98\">Selbstständige Wörter</text><text x=\"320\" y=\"98\">Hilfswörter</text><text x=\"530\" y=\"98\">Besondere Wörter</text></g><g fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\"><text x=\"80\" y=\"132\">ot</text><text x=\"80\" y=\"164\">sifat</text><text x=\"80\" y=\"196\">son</text><text x=\"146\" y=\"132\">olmosh</text><text x=\"146\" y=\"164\">feʼl</text><text x=\"146\" y=\"196\">ravish</text><text x=\"320\" y=\"132\">koʻmakchi</text><text x=\"320\" y=\"164\">bogʻlovchi</text><text x=\"320\" y=\"196\">yuklama</text><text x=\"530\" y=\"132\">modal soʻzlar</text><text x=\"530\" y=\"164\">undov soʻzlar</text><text x=\"530\" y=\"196\">taqlid soʻzlar</text></g></svg>"
+        },
+        "alt": {
+          "ru": "Схема: части речи делятся на три группы. Mustaqil soʻzlar: ot, sifat, son, olmosh, feʼl, ravish. Yordamchi soʻzlar: koʻmakchi, bogʻlovchi, yuklama. Alohida olingan soʻzlar: modal, undov и taqlid soʻzlar.",
+          "uz": "Chizma: soʻz turkumlari uch guruhga boʻlinadi. Mustaqil soʻzlar: ot, sifat, son, olmosh, feʼl, ravish. Yordamchi soʻzlar: koʻmakchi, bogʻlovchi, yuklama. Alohida olingan soʻzlar: modal, undov va taqlid soʻzlar."
+        }
+      },
+      {
+        "type": "h2",
+        "ru": "Самостоятельные слова: mustaqil soʻzlar",
+        "uz": "Mustaqil soʻz turkumlari"
+      },
+      {
+        "type": "p",
+        "ru": "Ot (существительное) называет человека, предмет, место, событие или явление и отвечает на вопросы kim? (кто?), nima? (что?), qayer? (какое место?): Anvar, ukam, kitob, Samarqand, bahor. Есть нарицательные (turdosh) и собственные (atoqli) существительные. Ot принимает аффиксы множественного числа, принадлежности и падежа: kitoblarimizni.",
+        "uz": "Ot shaxs, narsa, joy, voqea-hodisa nomini bildiradi va kim?, nima?, qayer? soʻroqlariga javob boʻladi: Anvar, ukam, kitob, Samarqand, bahor. Otlar turdosh va atoqli otlarga boʻlinadi. Ot koʻplik, egalik va kelishik qoʻshimchalarini oladi: kitoblarimizni."
+      },
+      {
+        "type": "p",
+        "ru": "Sifat (прилагательное) обозначает признак предмета: цвет, вкус, форму или свойство. Отвечает на вопросы qanday?, qanaqa? (какой?), qaysi? (который?): qizil olma, shirin qovun, mehnatkash bola. Обычно стоит перед существительным. Признак можно сравнить или усилить: baland, balandroq, eng baland, qip-qizil.",
+        "uz": "Sifat predmetning belgisini, yaʼni rangi, mazasi, shakli yoki xususiyatini bildiradi va qanday?, qanaqa?, qaysi? soʻroqlariga javob boʻladi: qizil olma, shirin qovun, mehnatkash bola. Sifat odatda otdan oldin keladi. Belgini qiyoslash yoki kuchaytirish mumkin: baland, balandroq, eng baland, qip-qizil."
+      },
+      {
+        "type": "p",
+        "ru": "Son (числительное) обозначает количество или порядок предметов. Вопросы: necha?, nechta?, qancha? (сколько?), nechanchi? (который по счёту?). Sanoq son (количественное) показывает количество: besh kitob, oʻn ikki oʻquvchi. Tartib son (порядковое) образуется аффиксом -inchi, -nchi: beshinchi sinf, ikkinchi qator.",
+        "uz": "Son predmetning miqdorini yoki tartibini bildiradi va necha?, nechta?, qancha?, nechanchi? soʻroqlariga javob boʻladi. Sanoq son miqdorni bildiradi: besh kitob, oʻn ikki oʻquvchi. Tartib son -inchi, -nchi qoʻshimchasi bilan yasaladi: beshinchi sinf, ikkinchi qator."
+      },
+      {
+        "type": "p",
+        "ru": "Olmosh (местоимение) употребляется вместо существительного, прилагательного или числительного. Он не называет предмет, а только указывает на него: «Anvar keldi. U kitob olib keldi.» Здесь слово u стоит вместо Anvar. Есть семь разрядов: kishilik, личные (men, sen, u, biz, siz, ular); koʻrsatish, указательные (bu, shu, oʻsha); soʻroq, вопросительные (kim, nima, qanday, qaysi); oʻzlik, возвратное (oʻz); belgilash, определительные (hamma, barcha, har kim); boʻlishsizlik, отрицательные (hech kim, hech narsa); gumon, неопределённые (allakim, kimdir, nimadir).",
+        "uz": "Olmosh ot, sifat yoki son oʻrnida ishlatiladi. U predmetni nomlamaydi, faqat unga ishora qiladi: «Anvar keldi. U kitob olib keldi.» Bu yerda u soʻzi Anvar oʻrnida turibdi. Olmoshning yetti turi bor: kishilik (men, sen, u, biz, siz, ular), koʻrsatish (bu, shu, oʻsha), soʻroq (kim, nima, qanday, qaysi), oʻzlik (oʻz), belgilash (hamma, barcha, har kim), boʻlishsizlik (hech kim, hech narsa), gumon (allakim, kimdir, nimadir)."
+      },
+      {
+        "type": "p",
+        "ru": "Feʼl (глагол) обозначает действие или состояние. Вопросы: nima qildi? (что сделал?), nima qilyapti? (что делает?), nima boʻldi? (что случилось?): yozdi, oʻqiyapti, uxladi. Feʼl принимает аффиксы времени, лица и числа, имеет утвердительную и отрицательную формы: keldim, kelmadim.",
+        "uz": "Feʼl harakat yoki holatni bildiradi va nima qildi?, nima qilyapti?, nima boʻldi? soʻroqlariga javob boʻladi: yozdi, oʻqiyapti, uxladi. Feʼl zamon va shaxs-son qoʻshimchalarini oladi, boʻlishli va boʻlishsiz shaklda keladi: keldim, kelmadim."
+      },
+      {
+        "type": "p",
+        "ru": "Ravish (наречие) обозначает признак действия и обычно связан с глаголом. Отвечает на вопросы qanday? (как?), qachon? (когда?), qayerda? (где?), qancha? (сколько?), а его форма обычно не меняется. По значению наречия делятся на пять групп: holat, образа действия (tez, sekin, piyoda); payt, времени (hozir, kecha, doim); oʻrin, места (uzoqda, pastda); miqdor-daraja, меры и степени (ancha, sal, juda); maqsad-sabab, цели и причины (ataylab, noiloj).",
+        "uz": "Ravish harakatning belgisini bildiradi va odatda feʼlga bogʻlanadi. U qanday?, qachon?, qayerda?, qancha? soʻroqlariga javob boʻladi, shakli esa odatda oʻzgarmaydi. Maʼnosiga koʻra ravishlar besh guruhga boʻlinadi: holat (tez, sekin, piyoda), payt (hozir, kecha, doim), oʻrin (uzoqda, pastda), miqdor-daraja (ancha, sal, juda), maqsad-sabab (ataylab, noiloj)."
+      },
+      {
+        "type": "example",
+        "ru": "Разберём предложение «Kecha biz bogʻda ikki savat qizil olma terdik.» (Вчера мы собрали в саду две корзины красных яблок.) Kecha — ravish (qachon?). Biz — olmosh (личное). Bogʻda — ot: хотя слово отвечает на вопрос qayerda?, это форма местного падежа существительного bogʻ. Ikki — son (necha savat?). Savat — ot (nima?). Qizil — sifat (qanday olma?). Olma — ot (nima?). Terdik — feʼl (nima qildik?).",
+        "uz": "«Kecha biz bogʻda ikki savat qizil olma terdik.» gapini tahlil qilamiz. Kecha — ravish (qachon?). Biz — olmosh (kishilik olmoshi). Bogʻda — ot: bu soʻz qayerda? soʻrogʻiga javob boʻlsa ham, bogʻ otining oʻrin-payt kelishigidagi shaklidir. Ikki — son (necha savat?). Savat — ot (nima?). Qizil — sifat (qanday olma?). Olma — ot (nima?). Terdik — feʼl (nima qildik?)."
+      },
+      {
+        "type": "h2",
+        "ru": "Вспомогательные слова: yordamchi soʻzlar",
+        "uz": "Yordamchi soʻzlar"
+      },
+      {
+        "type": "p",
+        "ru": "Koʻmakchi (послелог) стоит после слова и связывает его с другим словом в предложении. Настоящие послелоги (sof koʻmakchilar): bilan, uchun, kabi, singari, orqali. Примеры: doʻstim bilan (с другом), Vatan uchun (для Родины), qush kabi (как птица). Есть и слова из других частей речи, которые выполняют роль послелога: koʻra, qarab, boshlab, keyin.",
+        "uz": "Koʻmakchi soʻzdan keyin kelib, uni gapdagi boshqa soʻzga bogʻlaydi. Sof koʻmakchilar: bilan, uchun, kabi, singari, orqali. Masalan: doʻstim bilan, Vatan uchun, qush kabi. Boshqa turkumdan oʻtib, koʻmakchi vazifasida keladigan soʻzlar ham bor: koʻra, qarab, boshlab, keyin."
+      },
+      {
+        "type": "p",
+        "ru": "Bogʻlovchi (союз) соединяет члены предложения или целые предложения. Teng bogʻlovchilar (сочинительные) бывают соединительные, biriktiruv (va, hamda, ham ... ham), противительные, zidlov (ammo, lekin, biroq), разделительные, ayiruv (yoki, yo, goh ... goh), и отрицательные, inkor (na ... na). Ergashtiruvchi bogʻlovchilar (подчинительные): chunki, agar, garchi, shuning uchun.",
+        "uz": "Bogʻlovchi gap boʻlaklarini yoki gaplarni oʻzaro bogʻlaydi. Teng bogʻlovchilar biriktiruv (va, hamda, ham ... ham), zidlov (ammo, lekin, biroq), ayiruv (yoki, yo, goh ... goh) va inkor (na ... na) turlariga boʻlinadi. Ergashtiruvchi bogʻlovchilar: chunki, agar, garchi, shuning uchun."
+      },
+      {
+        "type": "p",
+        "ru": "Yuklama (частица) добавляет слову или предложению оттенок значения и не бывает членом предложения. Soʻroq-taajjub, вопросительно-удивительные: -mi, -chi, -a, -ya («Kitobni oʻqidingmi?»). Kuchaytiruv-taʼkid, усилительные: -ku, -da, hatto, axir («Buni hatto ukam biladi.»). Ayiruv-chegaralov, выделительно-ограничительные: faqat, -gina, -kina, -qina («Faqat sen qolding.»).",
+        "uz": "Yuklama soʻz yoki gapga qoʻshimcha maʼno yuklaydi va gap boʻlagi boʻlmaydi. Soʻroq-taajjub yuklamalari: -mi, -chi, -a, -ya («Kitobni oʻqidingmi?»). Kuchaytiruv-taʼkid yuklamalari: -ku, -da, hatto, axir («Buni hatto ukam biladi.»). Ayiruv-chegaralov yuklamalari: faqat, -gina, -kina, -qina («Faqat sen qolding.»)."
+      },
+      {
+        "type": "h2",
+        "ru": "Особые группы: alohida olingan soʻzlar",
+        "uz": "Alohida olingan soʻzlar"
+      },
+      {
+        "type": "p",
+        "ru": "Модальные слова (modal soʻzlar) показывают отношение говорящего к сказанному: уверенность (albatta, shubhasiz, darhaqiqat), предположение (ehtimol, balki, shekilli), сожаление (afsuski). В предложении они обычно бывают вводными словами и выделяются запятой: «Albatta, men sizga yordam beraman.»",
+        "uz": "Modal soʻzlar soʻzlovchining aytilayotgan fikrga munosabatini bildiradi: ishonch (albatta, shubhasiz, darhaqiqat), gumon (ehtimol, balki, shekilli), afsus (afsuski). Ular gapda odatda kirish soʻz boʻlib keladi va vergul bilan ajratiladi: «Albatta, men sizga yordam beraman.»"
+      },
+      {
+        "type": "p",
+        "ru": "Undov soʻzlar (междометия) выражают чувство, призыв или приказ, но не называют их. His-hayajon undovlari, эмоциональные: oh, voy, eh, barakalla, ofarin. Buyruq-xitob undovlari, побудительные: hoy, kisht, pisht. Пример: «Voy, qoʻlim kuydi!»",
+        "uz": "Undov soʻzlar his-tuygʻu, chaqiriq yoki buyruqni ifodalaydi, lekin ularni nomlamaydi. His-hayajon undovlari: oh, voy, eh, barakalla, ofarin. Buyruq-xitob undovlari: hoy, kisht, pisht. Masalan: «Voy, qoʻlim kuydi!»"
+      },
+      {
+        "type": "p",
+        "ru": "Taqlid soʻzlar (подражательные слова) воспроизводят звук или зрительный образ. Tovushga taqlid, подражание звуку: taq-tuq, gʻing, vov-vov, shildir-shildir. Holatga taqlid, подражание виду и движению: lip-lip, milt-milt, jimir-jimir. Примеры: «Soy shildir-shildir oqardi.», «Uzoqda chiroq milt-milt yonardi.»",
+        "uz": "Taqlid soʻzlar tovushga yoki holatga taqlid qiladi. Tovushga taqlid soʻzlar: taq-tuq, gʻing, vov-vov, shildir-shildir. Holatga taqlid soʻzlar: lip-lip, milt-milt, jimir-jimir. Masalan: «Soy shildir-shildir oqardi.», «Uzoqda chiroq milt-milt yonardi.»"
+      },
+      {
+        "type": "h2",
+        "ru": "Часть речи определяем в предложении",
+        "uz": "Soʻz turkumini gap ichida aniqlaymiz"
+      },
+      {
+        "type": "p",
+        "ru": "Часть речи многих слов можно определить только в предложении. Shakldosh soʻzlar (омонимы) пишутся одинаково, но значения у них совсем разные. В «Yoz keldi.» слово yoz означает лето и является ot, а в «Xat yoz.» это приказ и feʼl. В «Bogʻda olma pishdi.» olma значит яблоко (ot), а в «Kitobni olma.» это запрет (feʼl).",
+        "uz": "Koʻp soʻzlarning turkumini faqat gap ichida aniqlash mumkin. Shakldosh soʻzlar (omonimlar) bir xil yoziladi, lekin maʼnosi butunlay boshqa. «Yoz keldi.» gapida yoz fasl nomi, yaʼni ot, «Xat yoz.» gapida esa buyruq, yaʼni feʼl. «Bogʻda olma pishdi.» gapida olma meva nomi (ot), «Kitobni olma.» gapida esa taqiq (feʼl)."
+      },
+      {
+        "type": "p",
+        "ru": "Иногда слово переходит из одной части речи в другую. Это явление называется soʻz turkumlarining oʻzaro oʻtishi. Otlashish: прилагательное, числительное или sifatdosh (причастие на -gan) употребляется как существительное и принимает его аффиксы: katta daraxt (sifat), но «Kattalarni hurmat qil.» (otlashgan). Sifatlashish: существительное в переносном значении выступает как признак: oltin kuz, temir intizom. Прилагательное при глаголе выполняет роль наречия: tez poyezd (sifat), но tez yugurdi (ravish); yaxshi kitob (sifat), но yaxshi oʻqiydi (ravish vazifasida). Koʻmakchilashish: форма глагола теряет значение действия и становится послелогом: «Rasmga qarab jilmaydi.» (feʼl, смотря на картину), но «Maktabga qarab yugurdi.» (koʻmakchi, в сторону школы).",
+        "uz": "Baʼzan soʻz bir turkumdan boshqasiga oʻtadi. Bu hodisa soʻz turkumlarining oʻzaro oʻtishi deyiladi. Otlashish: sifat, son yoki sifatdosh (feʼlning -gan shakli) ot oʻrnida kelib, ot qoʻshimchalarini oladi: katta daraxt (sifat), lekin «Kattalarni hurmat qil.» (otlashgan). Sifatlashish: ot koʻchma maʼnoda belgini bildirib, sifat vazifasida keladi: oltin kuz, temir intizom. Sifat feʼlga bogʻlanib, ravish vazifasini bajaradi: tez poyezd (sifat), lekin tez yugurdi (ravish); yaxshi kitob (sifat), lekin yaxshi oʻqiydi (ravish vazifasida). Koʻmakchilashish: feʼl shakli harakat maʼnosini yoʻqotib, koʻmakchiga aylanadi: «Rasmga qarab jilmaydi.» (feʼl, rasmni koʻrib), lekin «Maktabga qarab yugurdi.» (koʻmakchi, maktab tomon)."
+      },
+      {
+        "type": "note",
+        "ru": "Пары, которые часто встречаются на олимпиадах. Bilan: «Akam bilan keldim.» (koʻmakchi), но «Akam bilan opam keldi.» (bogʻlovchi, можно заменить на va). Ham: «Men ham boraman.» (yuklama), но «Ham oʻqiydi, ham ishlaydi.» (bogʻlovchi). Balki: «Balki, u kelar.» (modal soʻz), но «Kitob emas, balki daftar oldi.» (zidlov bogʻlovchisi). U: «U keldi.» (kishilik olmoshi), но «U kitobni menga ber.» (koʻrsatish olmoshi). Kecha: «Kecha keldim.» (ravish, вчера), но «Yozgi kecha salqin boʻladi.» (ot, ночь).",
+        "uz": "Olimpiadalarda tez-tez uchraydigan juftliklar. Bilan: «Akam bilan keldim.» (koʻmakchi), lekin «Akam bilan opam keldi.» (bogʻlovchi, oʻrniga va qoʻyish mumkin). Ham: «Men ham boraman.» (yuklama), lekin «Ham oʻqiydi, ham ishlaydi.» (bogʻlovchi). Balki: «Balki, u kelar.» (modal soʻz), lekin «Kitob emas, balki daftar oldi.» (zidlov bogʻlovchisi). U: «U keldi.» (kishilik olmoshi), lekin «U kitobni menga ber.» (koʻrsatish olmoshi). Kecha: «Kecha keldim.» (ravish), lekin «Yozgi kecha salqin boʻladi.» (ot)."
+      },
+      {
+        "type": "p",
+        "ru": "Определяйте часть речи по порядку: сначала выясните значение слова в предложении, затем задайте к нему вопрос, потом посмотрите на его аффиксы и только после этого делайте вывод.",
+        "uz": "Soʻz turkumini aniqlashda quyidagi tartibga amal qiling: avval soʻzning gapdagi maʼnosini aniqlang, keyin unga soʻroq bering, soʻngra qoʻshimchalariga qarang va shundan keyingina xulosa chiqaring."
+      }
+    ],
+    "check": [
+      {
+        "id": "ona.morf.soz-turkumlari.check.1",
+        "type": "choice",
+        "q": {
+          "ru": "В каком ряду перечислены только самостоятельные части речи (mustaqil soʻz turkumlari)?",
+          "uz": "Qaysi qatorda faqat mustaqil soʻz turkumlari berilgan?"
+        },
+        "options": [
+          {
+            "ru": "ot, sifat, koʻmakchi",
+            "uz": "ot, sifat, koʻmakchi"
+          },
+          {
+            "ru": "feʼl, yuklama, undov",
+            "uz": "feʼl, yuklama, undov"
+          },
+          {
+            "ru": "son, olmosh, ravish",
+            "uz": "son, olmosh, ravish"
+          },
+          {
+            "ru": "bogʻlovchi, modal, taqlid",
+            "uz": "bogʻlovchi, modal, taqlid"
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Вспомните: koʻmakchi, bogʻlovchi и yuklama — вспомогательные слова, а modal, undov и taqlid — особая группа.",
+          "uz": "Eslang: koʻmakchi, bogʻlovchi va yuklama — yordamchi soʻzlar, modal, undov va taqlid esa alohida olingan soʻzlar."
+        },
+        "explain": {
+          "ru": "Mustaqil soʻz turkumlari — это ot, sifat, son, olmosh, feʼl и ravish. Поэтому подходит ряд son, olmosh, ravish. В остальных рядах есть koʻmakchi, yuklama, undov, bogʻlovchi, modal или taqlid, а они к самостоятельным словам не относятся.",
+          "uz": "Mustaqil soʻz turkumlari — ot, sifat, son, olmosh, feʼl va ravish. Shuning uchun son, olmosh, ravish qatori toʻgʻri. Qolgan qatorlarda koʻmakchi, yuklama, undov, bogʻlovchi, modal yoki taqlid bor, ular esa mustaqil soʻzlarga kirmaydi."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.check.2",
+        "type": "choice",
+        "q": {
+          "ru": "Какое слово в предложении «Ukam kitobni tez oʻqidi.» является наречием (ravish)?",
+          "uz": "«Ukam kitobni tez oʻqidi.» gapidagi qaysi soʻz ravish?"
+        },
+        "options": [
+          {
+            "ru": "ukam",
+            "uz": "ukam"
+          },
+          {
+            "ru": "tez",
+            "uz": "tez"
+          },
+          {
+            "ru": "kitobni",
+            "uz": "kitobni"
+          },
+          {
+            "ru": "oʻqidi",
+            "uz": "oʻqidi"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "ru": "Ravish показывает, как совершается действие. Задайте к глаголу oʻqidi вопрос qanday?",
+          "uz": "Ravish harakatning qanday bajarilishini koʻrsatadi. Oʻqidi feʼliga qanday? deb soʻroq bering."
+        },
+        "explain": {
+          "ru": "Qanday oʻqidi? — tez. Это слово обозначает признак действия и связано с глаголом, значит, это ravish. Ukam и kitobni — ot, oʻqidi — feʼl.",
+          "uz": "Qanday oʻqidi? — tez. Bu soʻz harakatning belgisini bildiradi va feʼlga bogʻlanadi, demak, ravish. Ukam va kitobni — ot, oʻqidi — feʼl."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.check.3",
+        "type": "choice",
+        "q": {
+          "ru": "В каком предложении слово yoz является глаголом (feʼl)?",
+          "uz": "Qaysi gapda yoz soʻzi feʼl boʻlib kelgan?"
+        },
+        "options": [
+          {
+            "ru": "Bu yil yoz issiq keldi.",
+            "uz": "Bu yil yoz issiq keldi."
+          },
+          {
+            "ru": "Yoz faslini yaxshi koʻraman.",
+            "uz": "Yoz faslini yaxshi koʻraman."
+          },
+          {
+            "ru": "Qishlogʻimizda yoz salqin oʻtadi.",
+            "uz": "Qishlogʻimizda yoz salqin oʻtadi."
+          },
+          {
+            "ru": "Daftaringga ismingni yoz.",
+            "uz": "Daftaringga ismingni yoz."
+          }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Спросите себя: это название времени года или действие, которое нужно выполнить?",
+          "uz": "Oʻzingizdan soʻrang: bu fasl nomimi yoki bajarilishi kerak boʻlgan harakatmi?"
+        },
+        "explain": {
+          "ru": "В предложении «Daftaringga ismingni yoz.» слово yoz — приказ совершить действие (nima qil?), значит, это feʼl. В остальных предложениях yoz — название времени года, то есть ot.",
+          "uz": "«Daftaringga ismingni yoz.» gapida yoz soʻzi harakatni bajarishga buyruq (nima qil?), demak, feʼl. Qolgan gaplarda yoz fasl nomi, yaʼni ot."
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "ona.morf.soz-turkumlari.hw.1",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово в предложении «Opam menga chiroyli koʻylak sovgʻa qildi.» является прилагательным (sifat)?",
+        "uz": "«Opam menga chiroyli koʻylak sovgʻa qildi.» gapidagi qaysi soʻz sifat?"
+      },
+      "options": [
+        {
+          "ru": "chiroyli",
+          "uz": "chiroyli"
+        },
+        {
+          "ru": "opam",
+          "uz": "opam"
+        },
+        {
+          "ru": "menga",
+          "uz": "menga"
+        },
+        {
+          "ru": "koʻylak",
+          "uz": "koʻylak"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Найдите слово, которое отвечает на вопрос qanday? и стоит перед существительным.",
+        "uz": "Qanday? soʻrogʻiga javob boʻladigan va otdan oldin turgan soʻzni toping."
+      },
+      "explain": {
+        "ru": "Qanday koʻylak? — chiroyli. Слово обозначает признак предмета и стоит перед существительным, значит, это sifat. Opam и koʻylak — ot, menga — olmosh.",
+        "uz": "Qanday koʻylak? — chiroyli. Bu soʻz predmetning belgisini bildiradi va otdan oldin turibdi, demak, sifat. Opam va koʻylak — ot, menga — olmosh."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.hw.2",
+      "type": "multi",
+      "q": {
+        "ru": "Отметьте все вспомогательные слова (yordamchi soʻzlar).",
+        "uz": "Barcha yordamchi soʻzlarni belgilang."
+      },
+      "options": [
+        {
+          "ru": "albatta",
+          "uz": "albatta"
+        },
+        {
+          "ru": "bilan",
+          "uz": "bilan"
+        },
+        {
+          "ru": "oh",
+          "uz": "oh"
+        },
+        {
+          "ru": "lekin",
+          "uz": "lekin"
+        },
+        {
+          "ru": "hatto",
+          "uz": "hatto"
+        }
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "hint": {
+        "ru": "Yordamchi soʻzlar — это koʻmakchi, bogʻlovchi и yuklama.",
+        "uz": "Yordamchi soʻzlar — koʻmakchi, bogʻlovchi va yuklama."
+      },
+      "explain": {
+        "ru": "Bilan — koʻmakchi, lekin — bogʻlovchi, hatto — yuklama. Все три слова вспомогательные. Albatta — modal soʻz, oh — undov soʻz: они входят в alohida olingan soʻzlar.",
+        "uz": "Bilan — koʻmakchi, lekin — bogʻlovchi, hatto — yuklama. Bu uch soʻz yordamchi soʻzlardir. Albatta — modal soʻz, oh — undov soʻz: ular alohida olingan soʻzlarga kiradi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.hw.3",
+      "type": "short",
+      "q": {
+        "ru": "Найдите в предложении «Sinfimizda hech kim kechikmadi.» местоимение (olmosh) и запишите его.",
+        "uz": "«Sinfimizda hech kim kechikmadi.» gapidagi olmoshni toping va yozing."
+      },
+      "accept": [
+        "hech kim"
+      ],
+      "hint": {
+        "ru": "Это отрицательное местоимение (boʻlishsizlik olmoshi), оно состоит из двух слов.",
+        "uz": "Bu boʻlishsizlik olmoshi, u ikki soʻzdan iborat."
+      },
+      "explain": {
+        "ru": "Hech kim не называет человека, а указывает на отсутствие людей, поэтому это boʻlishsizlik olmoshi. Sinfimizda — ot, kechikmadi — feʼl.",
+        "uz": "Hech kim shaxsni nomlamaydi, balki kishi yoʻqligini bildiradi, shuning uchun boʻlishsizlik olmoshi. Sinfimizda — ot, kechikmadi — feʼl."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.hw.4",
+      "type": "short",
+      "q": {
+        "ru": "К какой группе относится слово milt-milt в предложении «Uzoqda chiroq milt-milt yonardi.»? Напишите её название по-узбекски.",
+        "uz": "«Uzoqda chiroq milt-milt yonardi.» gapidagi milt-milt soʻzi qaysi turkumga kiradi? Nomini yozing."
+      },
+      "accept": [
+        "taqlid soʻz",
+        "taqlid so'z",
+        "taqlid",
+        "taqlid soʻzlar",
+        "taqlid so'zlar",
+        "taqlid soʻzi",
+        "taqlid so'zi",
+        "holatga taqlid soʻz",
+        "holatga taqlid so'z",
+        "holatga taqlid soʻzlar",
+        "holatga taqlid so'zlar",
+        "holatga taqlid",
+        "подражательное слово",
+        "подражательные слова"
+      ],
+      "hint": {
+        "ru": "Слово передаёт, как мерцает свет. Оно не называет ни предмет, ни действие.",
+        "uz": "Bu soʻz chiroqning qanday koʻrinishini tasvirlaydi. U na narsani, na harakatni nomlaydi."
+      },
+      "explain": {
+        "ru": "Milt-milt подражает мерцанию света, то есть передаёт зрительный образ. Это taqlid soʻz, а точнее holatga taqlid soʻz.",
+        "uz": "Milt-milt chiroq nurining miltillashiga taqlid qiladi, yaʼni holatni tasvirlaydi. Bu taqlid soʻz, aniqrogʻi, holatga taqlid soʻz."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.hw.5",
+      "type": "order",
+      "q": {
+        "ru": "Расположите шаги определения части речи в правильном порядке.",
+        "uz": "Soʻz turkumini aniqlash bosqichlarini toʻgʻri tartibda joylashtiring."
+      },
+      "items": [
+        {
+          "ru": "Сделать вывод о части речи",
+          "uz": "Soʻz turkumi haqida xulosa chiqarish"
+        },
+        {
+          "ru": "Посмотреть на аффиксы слова",
+          "uz": "Soʻzning qoʻshimchalariga qarash"
+        },
+        {
+          "ru": "Выяснить значение слова в предложении",
+          "uz": "Soʻzning gapdagi maʼnosini aniqlash"
+        },
+        {
+          "ru": "Задать к слову вопрос",
+          "uz": "Soʻzga soʻroq berish"
+        }
+      ],
+      "answer": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "hint": {
+        "ru": "Одинаково написанные слова могут быть разными частями речи, поэтому начинать нужно со значения.",
+        "uz": "Bir xil yozilgan soʻzlar turli turkumga kirishi mumkin, shuning uchun maʼnodan boshlash kerak."
+      },
+      "explain": {
+        "ru": "Сначала выясняем значение слова в предложении, затем задаём вопрос, потом смотрим на аффиксы и только после этого делаем вывод. Например, в «Yoz keldi.» слово yoz — время года, вопрос nima?, значит, это ot.",
+        "uz": "Avval soʻzning gapdagi maʼnosini aniqlaymiz, keyin soʻroq beramiz, soʻngra qoʻshimchalariga qaraymiz va shundan keyingina xulosa chiqaramiz. Masalan, «Yoz keldi.» gapida yoz — fasl nomi, soʻrogʻi nima?, demak, ot."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.hw.6",
+      "type": "numeric",
+      "q": {
+        "ru": "Сколько существительных (ot) в предложении «Bolalar bogʻda olmalarni terib, savatga soldi.»?",
+        "uz": "«Bolalar bogʻda olmalarni terib, savatga soldi.» gapida nechta ot bor?"
+      },
+      "answer": 4,
+      "unit": {
+        "ru": "шт.",
+        "uz": "ta"
+      },
+      "hint": {
+        "ru": "Задайте к каждому слову вопрос. Падежные аффиксы не мешают слову оставаться существительным.",
+        "uz": "Har bir soʻzga soʻroq bering. Kelishik qoʻshimchalari soʻzning ot boʻlib qolishiga xalaqit bermaydi."
+      },
+      "explain": {
+        "ru": "Bolalar (kim?), bogʻda (bogʻ, форма местного падежа), olmalarni (nimani?), savatga (nimaga?) — четыре ot. Terib и soldi — feʼl.",
+        "uz": "Bolalar (kim?), bogʻda (bogʻ otining oʻrin-payt kelishigi shakli), olmalarni (nimani?), savatga (nimaga?) — toʻrtta ot. Terib va soldi — feʼl."
+      }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "ona.morf.soz-turkumlari.ol-m.1",
+        "type": "multi",
+        "q": {
+          "ru": "Отметьте все предложения, в которых слово tush является глаголом (feʼl).",
+          "uz": "Tush soʻzi feʼl boʻlib kelgan barcha gaplarni belgilang."
+        },
+        "options": [
+          {
+            "ru": "Zinadan pastga tush.",
+            "uz": "Zinadan pastga tush."
+          },
+          {
+            "ru": "Bugun qiziq tush koʻrdim.",
+            "uz": "Bugun qiziq tush koʻrdim."
+          },
+          {
+            "ru": "Tush paytida havo isib ketdi.",
+            "uz": "Tush paytida havo isib ketdi."
+          },
+          {
+            "ru": "Avtobusdan keyingi bekatda tush.",
+            "uz": "Avtobusdan keyingi bekatda tush."
+          }
+        ],
+        "answer": [
+          0,
+          3
+        ],
+        "hint": {
+          "ru": "Tush может значить сон, полдень или приказ спуститься. Определите значение в каждом предложении.",
+          "uz": "Tush soʻzi uyqudagi koʻrinish, kun oʻrtasi yoki pastga tushishga buyruq boʻlishi mumkin. Har bir gapdagi maʼnosini aniqlang."
+        },
+        "explain": {
+          "ru": "Шаг 1. «Zinadan pastga tush.» Это приказ спуститься, вопрос nima qil?, значит, feʼl. Шаг 2. «Bugun qiziq tush koʻrdim.» Здесь tush — сон, вопрос nima?, при нём стоит sifat qiziq, значит, ot. Шаг 3. «Tush paytida havo isib ketdi.» Здесь tush — полдень, значит, ot. Шаг 4. «Avtobusdan keyingi bekatda tush.» Это снова приказ (сойти с автобуса), значит, feʼl. Ответ: первое и четвёртое предложения.",
+          "uz": "1-qadam. «Zinadan pastga tush.» Bu pastga tushishga buyruq, soʻrogʻi nima qil?, demak, feʼl. 2-qadam. «Bugun qiziq tush koʻrdim.» Bu yerda tush — uyquda koʻrilgan narsa, soʻrogʻi nima?, oldida qiziq sifati turibdi, demak, ot. 3-qadam. «Tush paytida havo isib ketdi.» Bu yerda tush — kun oʻrtasi, demak, ot. 4-qadam. «Avtobusdan keyingi bekatda tush.» Bu yana buyruq, demak, feʼl. Javob: birinchi va toʻrtinchi gaplar."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.ol-m.2",
+        "type": "choice",
+        "q": {
+          "ru": "В каком предложении прилагательное употреблено как существительное (otlashgan)?",
+          "uz": "Qaysi gapda sifat otlashgan?"
+        },
+        "options": [
+          {
+            "ru": "Yaxshi bola doʻstiga yordam beradi.",
+            "uz": "Yaxshi bola doʻstiga yordam beradi."
+          },
+          {
+            "ru": "Yaxshilar bilan doʻst boʻl.",
+            "uz": "Yaxshilar bilan doʻst boʻl."
+          },
+          {
+            "ru": "Yangi kitob juda qiziq ekan.",
+            "uz": "Yangi kitob juda qiziq ekan."
+          },
+          {
+            "ru": "Bu qizil olma shirin ekan.",
+            "uz": "Bu qizil olma shirin ekan."
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "ru": "Otlashgan sifat стоит без существительного и принимает аффиксы существительного.",
+          "uz": "Otlashgan sifat otsiz keladi va ot qoʻshimchalarini oladi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Вспоминаем признаки: otlashgan sifat стоит без определяемого существительного, называет человека или предмет и принимает аффиксы ot. Шаг 2. В «Yaxshilar bilan doʻst boʻl.» слово yaxshilar означает «хорошие люди», отвечает на вопрос kimlar? и имеет аффикс множественного числа -lar. Это otlashgan sifat. Шаг 3. В остальных предложениях прилагательные определяют существительное или служат сказуемым: yaxshi bola, yangi kitob, qizil olma. Ответ: второе предложение.",
+          "uz": "1-qadam. Belgilarni eslaymiz: otlashgan sifat otsiz keladi, shaxs yoki narsani bildiradi va ot qoʻshimchalarini oladi. 2-qadam. «Yaxshilar bilan doʻst boʻl.» gapida yaxshilar soʻzi yaxshi odamlar maʼnosida keladi, kimlar? soʻrogʻiga javob boʻladi va -lar koʻplik qoʻshimchasini olgan. Bu otlashgan sifat. 3-qadam. Qolgan gaplarda sifatlar otni aniqlab yoki kesim boʻlib kelgan: yaxshi bola, yangi kitob, qizil olma. Javob: ikkinchi gap."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.ol-m.3",
+        "type": "numeric",
+        "q": {
+          "ru": "Сколько вспомогательных слов (yordamchi soʻzlar) в предложении «Doʻstim bilan kutubxonaga bordim, lekin faqat bitta kitob oldim.»?",
+          "uz": "«Doʻstim bilan kutubxonaga bordim, lekin faqat bitta kitob oldim.» gapida nechta yordamchi soʻz bor?"
+        },
+        "answer": 3,
+        "unit": {
+          "ru": "шт.",
+          "uz": "ta"
+        },
+        "hint": {
+          "ru": "Определите часть речи каждого слова. Yordamchi soʻzlar — это koʻmakchi, bogʻlovchi и yuklama.",
+          "uz": "Har bir soʻzning turkumini aniqlang. Yordamchi soʻzlar — koʻmakchi, bogʻlovchi va yuklama."
+        },
+        "explain": {
+          "ru": "Шаг 1. Разбираем слова: doʻstim — ot, bilan — koʻmakchi, kutubxonaga — ot, bordim — feʼl, lekin — bogʻlovchi, faqat — yuklama, bitta — son, kitob — ot, oldim — feʼl. Шаг 2. Вспомогательные слова здесь: bilan, lekin, faqat. Ответ: $3$.",
+          "uz": "1-qadam. Soʻzlarni tahlil qilamiz: doʻstim — ot, bilan — koʻmakchi, kutubxonaga — ot, bordim — feʼl, lekin — bogʻlovchi, faqat — yuklama, bitta — son, kitob — ot, oldim — feʼl. 2-qadam. Yordamchi soʻzlar: bilan, lekin, faqat. Javob: $3$."
+        }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "ona.morf.soz-turkumlari.ol-t.1",
+        "type": "choice",
+        "q": {
+          "ru": "В каком предложении слово bilan выполняет роль союза (bogʻlovchi)?",
+          "uz": "Qaysi gapda bilan soʻzi bogʻlovchi vazifasida kelgan?"
+        },
+        "options": [
+          {
+            "ru": "Ukam qalam bilan yozdi.",
+            "uz": "Ukam qalam bilan yozdi."
+          },
+          {
+            "ru": "Men doʻstim bilan sayrga chiqdim.",
+            "uz": "Men doʻstim bilan sayrga chiqdim."
+          },
+          {
+            "ru": "Anvar bilan Salim maktabga ketishdi.",
+            "uz": "Anvar bilan Salim maktabga ketishdi."
+          },
+          {
+            "ru": "Akam otam bilan maslahatlashdi.",
+            "uz": "Akam otam bilan maslahatlashdi."
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Попробуйте заменить bilan на союз va. Смысл должен сохраниться.",
+          "uz": "Bilan oʻrniga va bogʻlovchisini qoʻyib koʻring. Maʼno saqlanib qolishi kerak."
+        },
+        "explain": {
+          "ru": "Шаг 1. Проверяем заменой на va. Шаг 2. «Anvar va Salim maktabga ketishdi.» Смысл сохранился: bilan соединяет два равноправных слова, поэтому здесь это bogʻlovchi. Шаг 3. В остальных предложениях замена невозможна: bilan указывает на орудие (qalam bilan) или на того, с кем совершается действие (doʻstim bilan, otam bilan). Там это koʻmakchi. Ответ: третье предложение.",
+          "uz": "1-qadam. Va bogʻlovchisiga almashtirib tekshiramiz. 2-qadam. «Anvar va Salim maktabga ketishdi.» Maʼno saqlandi: bilan ikki teng soʻzni bogʻlayapti, shuning uchun bu yerda bogʻlovchi. 3-qadam. Qolgan gaplarda almashtirib boʻlmaydi: bilan vositani (qalam bilan) yoki harakat kim bilan birga bajarilishini (doʻstim bilan, otam bilan) bildiradi. U yerda koʻmakchi. Javob: uchinchi gap."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.ol-t.2",
+        "type": "choice",
+        "q": {
+          "ru": "Определите часть речи слова balki в предложениях: 1) «Balki, ertaga yomgʻir yogʻar.» 2) «U kitob emas, balki jurnal olib keldi.»",
+          "uz": "Gaplardagi balki soʻzining turkumini aniqlang: 1) «Balki, ertaga yomgʻir yogʻar.» 2) «U kitob emas, balki jurnal olib keldi.»"
+        },
+        "options": [
+          {
+            "ru": "1 — bogʻlovchi, 2 — modal soʻz",
+            "uz": "1 — bogʻlovchi, 2 — modal soʻz"
+          },
+          {
+            "ru": "1 — modal soʻz, 2 — modal soʻz",
+            "uz": "1 — modal soʻz, 2 — modal soʻz"
+          },
+          {
+            "ru": "1 — yuklama, 2 — bogʻlovchi",
+            "uz": "1 — yuklama, 2 — bogʻlovchi"
+          },
+          {
+            "ru": "1 — modal soʻz, 2 — bogʻlovchi",
+            "uz": "1 — modal soʻz, 2 — bogʻlovchi"
+          }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "В одном предложении balki значит «возможно», в другом противопоставляет два слова.",
+          "uz": "Bir gapda balki ehtimol maʼnosida keladi, ikkinchisida ikki soʻzni zidlaydi."
+        },
+        "explain": {
+          "ru": "Шаг 1. В первом предложении balki значит «возможно»: говорящий предполагает. Слово можно заменить на ehtimol, значит, это modal soʻz. Шаг 2. Во втором предложении balki стоит между kitob emas и jurnal и противопоставляет их, значит, это zidlov bogʻlovchisi. Ответ: 1 — modal soʻz, 2 — bogʻlovchi.",
+          "uz": "1-qadam. Birinchi gapda balki gumonni bildiradi. Uning oʻrniga ehtimol soʻzini qoʻyish mumkin, demak, modal soʻz. 2-qadam. Ikkinchi gapda balki kitob emas va jurnal soʻzlari orasida kelib, ularni zidlaydi, demak, zidlov bogʻlovchisi. Javob: 1 — modal soʻz, 2 — bogʻlovchi."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.ol-t.3",
+        "type": "short",
+        "q": {
+          "ru": "Найдите в предложении «Ertadan boshlab har kuni kitob oʻqiyman.» слово, которое перешло из глагола в послелог (koʻmakchi), и запишите его.",
+          "uz": "«Ertadan boshlab har kuni kitob oʻqiyman.» gapida feʼldan koʻmakchiga oʻtgan soʻzni toping va yozing."
+        },
+        "accept": [
+          "boshlab"
+        ],
+        "hint": {
+          "ru": "Слово похоже на форму глагола, но действия не обозначает: оно указывает на начало срока.",
+          "uz": "Soʻz feʼl shakliga oʻxshaydi, lekin harakatni bildirmaydi: u muddatning boshini koʻrsatadi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Настоящий глагол-сказуемое здесь — oʻqiyman. Шаг 2. Слово boshlab по форме похоже на глагол boshlamoq, но здесь никто ничего не начинает: сочетание ertadan boshlab значит «с завтрашнего дня». Шаг 3. Слово утратило значение действия, требует перед собой аффикс -dan и служит послелогом. Для сравнения: в «Darsni oʻqituvchi boshlab berdi.» слово boshlab — feʼl. Ответ: boshlab.",
+          "uz": "1-qadam. Gapning haqiqiy feʼl kesimi — oʻqiyman. 2-qadam. Boshlab soʻzi shaklan boshlamoq feʼliga oʻxshaydi, lekin bu yerda hech kim hech narsani boshlamayapti: ertadan boshlab birikmasi muddatning boshini bildiradi. 3-qadam. Soʻz harakat maʼnosini yoʻqotgan, oʻzidan oldingi soʻzning -dan qoʻshimchasini talab qiladi va koʻmakchi boʻlib kelgan. Taqqoslang: «Darsni oʻqituvchi boshlab berdi.» gapida boshlab — feʼl. Javob: boshlab."
+        }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "ona.morf.soz-turkumlari.ol-v.1",
+        "type": "multi",
+        "q": {
+          "ru": "В каких предложениях слово в кавычках употреблено как существительное (otlashgan)? Отметьте все.",
+          "uz": "Qaysi gaplarda qoʻshtirnoq ichidagi soʻz otlashgan? Barchasini belgilang."
+        },
+        "options": [
+          {
+            "ru": "«Katta» daraxt tagida dam oldik.",
+            "uz": "«Katta» daraxt tagida dam oldik."
+          },
+          {
+            "ru": "«Kattalarni» hurmat qilish kerak.",
+            "uz": "«Kattalarni» hurmat qilish kerak."
+          },
+          {
+            "ru": "Sinovdan «oʻtganlar» roʻyxatga olindi.",
+            "uz": "Sinovdan «oʻtganlar» roʻyxatga olindi."
+          },
+          {
+            "ru": "Akam «oʻtgan» yili maktabni bitirdi.",
+            "uz": "Akam «oʻtgan» yili maktabni bitirdi."
+          },
+          {
+            "ru": "«Beshinchilar» sayohatga chiqdi.",
+            "uz": "«Beshinchilar» sayohatga chiqdi."
+          }
+        ],
+        "answer": [
+          1,
+          2,
+          4
+        ],
+        "hint": {
+          "ru": "Проверьте: стоит ли за словом определяемое существительное и есть ли у слова аффиксы ot.",
+          "uz": "Tekshiring: soʻzdan keyin u aniqlayotgan ot bormi va soʻzda ot qoʻshimchalari bormi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Katta daraxt: слово определяет существительное daraxt, это обычный sifat. Шаг 2. Kattalarni: прилагательное katta значит «взрослые люди», стоит без существительного и имеет аффиксы -lar и -ni. Это otlashgan sifat. Шаг 3. Oʻtganlar: sifatdosh значит «те, кто прошёл», имеет аффикс -lar, отвечает на вопрос kimlar? Это otlashgan sifatdosh. Шаг 4. Oʻtgan yili: слово определяет существительное yil, перехода нет. Шаг 5. Beshinchilar: порядковое числительное значит «пятиклассники», имеет аффикс -lar. Это otlashgan son. Ответ: второе, третье и пятое предложения.",
+          "uz": "1-qadam. Katta daraxt: soʻz daraxt otini aniqlab kelgan, oddiy sifat. 2-qadam. Kattalarni: katta sifati katta yoshli odamlar maʼnosida keladi, otsiz turibdi, -lar va -ni qoʻshimchalarini olgan. Bu otlashgan sifat. 3-qadam. Oʻtganlar: sifatdosh sinovdan oʻtgan kishilar maʼnosida keladi, -lar qoʻshimchasini olgan, kimlar? soʻrogʻiga javob boʻladi. Bu otlashgan sifatdosh. 4-qadam. Oʻtgan yili: soʻz yil otini aniqlab kelgan, oʻtish yoʻq. 5-qadam. Beshinchilar: tartib son beshinchi sinf oʻquvchilari maʼnosida keladi, -lar qoʻshimchasini olgan. Bu otlashgan son. Javob: ikkinchi, uchinchi va beshinchi gaplar."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.ol-v.2",
+        "type": "choice",
+        "q": {
+          "ru": "Определите роль слова yaxshi в предложениях: 1) «Bu yaxshi kitob.» 2) «Ukam yaxshi oʻqiydi.» 3) «Yaxshilarga ergash.»",
+          "uz": "Gaplardagi yaxshi soʻzining vazifasini aniqlang: 1) «Bu yaxshi kitob.» 2) «Ukam yaxshi oʻqiydi.» 3) «Yaxshilarga ergash.»"
+        },
+        "options": [
+          {
+            "ru": "1 — sifat, 2 — sifat, 3 — sifat",
+            "uz": "1 — sifat, 2 — sifat, 3 — sifat"
+          },
+          {
+            "ru": "1 — sifat, 2 — ravish vazifasida, 3 — otlashgan",
+            "uz": "1 — sifat, 2 — ravish vazifasida, 3 — otlashgan"
+          },
+          {
+            "ru": "1 — ravish vazifasida, 2 — sifat, 3 — otlashgan",
+            "uz": "1 — ravish vazifasida, 2 — sifat, 3 — otlashgan"
+          },
+          {
+            "ru": "1 — sifat, 2 — otlashgan, 3 — ravish vazifasida",
+            "uz": "1 — sifat, 2 — otlashgan, 3 — ravish vazifasida"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "ru": "Посмотрите, с каким словом связано yaxshi: с существительным, с глаголом или ни с каким.",
+          "uz": "Yaxshi soʻzi qaysi soʻzga bogʻlanayotganini koʻring: otgami, feʼlgami yoki hech qaysisiga emasmi."
+        },
+        "explain": {
+          "ru": "Шаг 1. «Bu yaxshi kitob.» Вопрос qanday kitob? Слово связано с существительным, это sifat. Шаг 2. «Ukam yaxshi oʻqiydi.» Вопрос qanday oʻqiydi? Слово связано с глаголом и обозначает признак действия, значит, выполняет роль ravish. Шаг 3. «Yaxshilarga ergash.» Слово стоит без существительного, значит «хорошие люди», имеет аффиксы -lar и -ga. Это otlashgan sifat. Ответ: 1 — sifat, 2 — ravish vazifasida, 3 — otlashgan.",
+          "uz": "1-qadam. «Bu yaxshi kitob.» Qanday kitob? Soʻz otga bogʻlangan, bu sifat. 2-qadam. «Ukam yaxshi oʻqiydi.» Qanday oʻqiydi? Soʻz feʼlga bogʻlanib, harakatning belgisini bildiradi, demak, ravish vazifasida kelgan. 3-qadam. «Yaxshilarga ergash.» Soʻz otsiz keladi, yaxshi odamlar maʼnosini bildiradi, -lar va -ga qoʻshimchalarini olgan. Bu otlashgan sifat. Javob: 1 — sifat, 2 — ravish vazifasida, 3 — otlashgan."
+        }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "ona.morf.soz-turkumlari.ol-r.1",
+        "type": "multi",
+        "q": {
+          "ru": "Прочитайте предложение: «Ukam maktabga qarab yugurdi, men unga qarab turdim.» Отметьте все верные утверждения.",
+          "uz": "Gapni oʻqing: «Ukam maktabga qarab yugurdi, men unga qarab turdim.» Barcha toʻgʻri fikrlarni belgilang."
+        },
+        "options": [
+          {
+            "ru": "Первое qarab — koʻmakchi, оно значит «в сторону»",
+            "uz": "Birinchi qarab — koʻmakchi, u «tomon» maʼnosini bildiradi"
+          },
+          {
+            "ru": "Второе qarab тоже koʻmakchi",
+            "uz": "Ikkinchi qarab ham koʻmakchi"
+          },
+          {
+            "ru": "Слово unga — ot",
+            "uz": "Unga soʻzi — ot"
+          },
+          {
+            "ru": "Второе qarab — форма глагола qaramoq",
+            "uz": "Ikkinchi qarab — qaramoq feʼlining shakli"
+          },
+          {
+            "ru": "Слово maktabga — ot",
+            "uz": "Maktabga soʻzi — ot"
+          }
+        ],
+        "answer": [
+          0,
+          3,
+          4
+        ],
+        "hint": {
+          "ru": "Заменяйте первое qarab на tomon, а второе — на koʻrib. Где смысл сохраняется?",
+          "uz": "Birinchi qarab oʻrniga tomon, ikkinchisi oʻrniga koʻrib soʻzini qoʻyib koʻring. Qayerda maʼno saqlanadi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. «Maktabga qarab yugurdi.» Здесь никто ни на что не смотрит: брат бежит в сторону школы, и слово можно заменить на tomon. Это koʻmakchi. Значит, первое утверждение верно. Шаг 2. «Unga qarab turdim.» Говорящий действительно смотрит на брата, это форма глагола qaramoq. Значит, четвёртое утверждение верно, а второе неверно. Шаг 3. Unga — форма личного местоимения u, то есть olmosh, поэтому третье утверждение неверно. Шаг 4. Maktabga — форма существительного maktab, поэтому пятое утверждение верно. Ответ: первое, четвёртое и пятое утверждения.",
+          "uz": "1-qadam. «Maktabga qarab yugurdi.» Bu yerda qarash harakati yoʻq: uka maktab tomon yugurgan, soʻz oʻrniga tomon qoʻyish mumkin. Bu koʻmakchi. Demak, birinchi fikr toʻgʻri. 2-qadam. «Unga qarab turdim.» Soʻzlovchi haqiqatan ham ukasiga qarab turibdi, bu qaramoq feʼlining shakli. Demak, toʻrtinchi fikr toʻgʻri, ikkinchisi notoʻgʻri. 3-qadam. Unga — u kishilik olmoshining shakli, yaʼni olmosh, shuning uchun uchinchi fikr notoʻgʻri. 4-qadam. Maktabga — maktab otining shakli, shuning uchun beshinchi fikr toʻgʻri. Javob: birinchi, toʻrtinchi va beshinchi fikrlar."
+        }
+      },
+      {
+        "id": "ona.morf.soz-turkumlari.ol-r.2",
+        "type": "numeric",
+        "q": {
+          "ru": "В семи предложениях одно слово взято в кавычки. Сколько из этих слов являются союзами (bogʻlovchi)? 1) Akam «bilan» bozorga bordim. 2) Nodira «bilan» Madina rasm chizishdi. 3) Men «ham» kitob oʻqidim. 4) «Ham» oʻqiydi, ham ishlaydi. 5) U keldi, «lekin» hech narsa demadi. 6) Bugun emas, «balki» ertaga boramiz. 7) «Balki», ertaga boramiz.",
+          "uz": "Yetti gapda bittadan soʻz qoʻshtirnoqqa olingan. Ulardan nechtasi bogʻlovchi? 1) Akam «bilan» bozorga bordim. 2) Nodira «bilan» Madina rasm chizishdi. 3) Men «ham» kitob oʻqidim. 4) «Ham» oʻqiydi, ham ishlaydi. 5) U keldi, «lekin» hech narsa demadi. 6) Bugun emas, «balki» ertaga boramiz. 7) «Balki», ertaga boramiz."
+        },
+        "answer": 4,
+        "unit": {
+          "ru": "шт.",
+          "uz": "ta"
+        },
+        "hint": {
+          "ru": "Bilan проверяйте заменой на va. Одиночное ham и повторяющееся ham ... ham — разные слова по роли.",
+          "uz": "Bilan oʻrniga va qoʻyib tekshiring. Yakka ham va takrorlangan ham ... ham vazifasiga koʻra farq qiladi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Akam bilan: заменить на va нельзя, это koʻmakchi. Шаг 2. Nodira bilan Madina: можно сказать Nodira va Madina, это bogʻlovchi. Шаг 3. Men ham: одиночное слово усиливает значение, это yuklama. Шаг 4. Ham ... ham: повторяющийся союз, это bogʻlovchi. Шаг 5. Lekin: zidlov bogʻlovchisi. Шаг 6. Bugun emas, balki ertaga: противопоставление, это bogʻlovchi. Шаг 7. Balki, ertaga boramiz: значит «возможно», это modal soʻz. Шаг 8. Союзы в предложениях 2, 4, 5, 6. Ответ: $4$.",
+          "uz": "1-qadam. Akam bilan: oʻrniga va qoʻyib boʻlmaydi, bu koʻmakchi. 2-qadam. Nodira bilan Madina: Nodira va Madina deyish mumkin, bu bogʻlovchi. 3-qadam. Men ham: yakka kelib, maʼnoni kuchaytiradi, bu yuklama. 4-qadam. Ham ... ham: takrorlanib keluvchi bogʻlovchi. 5-qadam. Lekin: zidlov bogʻlovchisi. 6-qadam. Bugun emas, balki ertaga: zidlash bor, bu bogʻlovchi. 7-qadam. Balki, ertaga boramiz: ehtimol maʼnosida keladi, bu modal soʻz. 8-qadam. Bogʻlovchilar 2, 4, 5, 6-gaplarda. Javob: $4$."
+        }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "ona.morf.soz-turkumlari.run.1",
+      "type": "choice",
+      "q": {
+        "ru": "К какой части речи относится слово kitob?",
+        "uz": "Kitob soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "feʼl (глагол)",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Задайте вопрос nima?",
+        "uz": "Nima? deb soʻroq bering."
+      },
+      "explain": {
+        "ru": "Kitob называет предмет и отвечает на вопрос nima?, значит, это ot.",
+        "uz": "Kitob narsani ataydi va nima? soʻrogʻiga javob boʻladi, demak, ot."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.2",
+      "type": "choice",
+      "q": {
+        "ru": "К какой части речи относится слово qizil?",
+        "uz": "Qizil soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Слово обозначает цвет предмета.",
+        "uz": "Bu soʻz predmetning rangini bildiradi."
+      },
+      "explain": {
+        "ru": "Qizil обозначает признак предмета и отвечает на вопрос qanday?, значит, это sifat.",
+        "uz": "Qizil predmetning belgisini bildiradi va qanday? soʻrogʻiga javob boʻladi, demak, sifat."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.3",
+      "type": "choice",
+      "q": {
+        "ru": "К какой части речи относится слово yettinchi?",
+        "uz": "Yettinchi soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "feʼl (глагол)",
+          "uz": "feʼl"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Задайте вопрос nechanchi?",
+        "uz": "Nechanchi? deb soʻroq bering."
+      },
+      "explain": {
+        "ru": "Yettinchi отвечает на вопрос nechanchi? и имеет аффикс -nchi. Это tartib son.",
+        "uz": "Yettinchi nechanchi? soʻrogʻiga javob boʻladi va -nchi qoʻshimchasini olgan. Bu tartib son."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.4",
+      "type": "choice",
+      "q": {
+        "ru": "К какой части речи относится слово ular?",
+        "uz": "Ular soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "feʼl (глагол)",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        },
+        {
+          "ru": "olmosh (местоимение)",
+          "uz": "olmosh"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Слово стоит вместо названий людей.",
+        "uz": "Bu soʻz shaxslarning nomi oʻrnida keladi."
+      },
+      "explain": {
+        "ru": "Ular не называет людей, а указывает на них. Это kishilik olmoshi.",
+        "uz": "Ular shaxslarni nomlamaydi, faqat ularga ishora qiladi. Bu kishilik olmoshi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.5",
+      "type": "choice",
+      "q": {
+        "ru": "«Ukam uxladi.» Часть речи слова uxladi?",
+        "uz": "«Ukam uxladi.» Uxladi soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "feʼl (глагол)",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        },
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Задайте вопрос nima qildi?",
+        "uz": "Nima qildi? deb soʻroq bering."
+      },
+      "explain": {
+        "ru": "Uxladi обозначает действие и отвечает на вопрос nima qildi?, значит, это feʼl.",
+        "uz": "Uxladi harakatni bildiradi va nima qildi? soʻrogʻiga javob boʻladi, demak, feʼl."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.6",
+      "type": "choice",
+      "q": {
+        "ru": "«Ukam sekin yurdi.» Часть речи слова sekin?",
+        "uz": "«Ukam sekin yurdi.» Sekin soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "olmosh (местоимение)",
+          "uz": "olmosh"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Спросите: qanday yurdi?",
+        "uz": "Qanday yurdi? deb soʻrang."
+      },
+      "explain": {
+        "ru": "Sekin обозначает признак действия yurdi. Это holat ravishi.",
+        "uz": "Sekin yurdi feʼliga bogʻlanib, harakatning belgisini bildiradi. Bu holat ravishi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.7",
+      "type": "choice",
+      "q": {
+        "ru": "К какой части речи относится uchun в сочетании «Vatan uchun»?",
+        "uz": "«Vatan uchun» birikmasida uchun soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "yuklama (частица)",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "koʻmakchi (послелог)",
+          "uz": "koʻmakchi"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Слово стоит после существительного и связывает его с другими словами.",
+        "uz": "Bu soʻz otdan keyin kelib, uni boshqa soʻzga bogʻlaydi."
+      },
+      "explain": {
+        "ru": "Uchun стоит после слова Vatan и служит послелогом. Это sof koʻmakchi.",
+        "uz": "Uchun Vatan soʻzidan keyin kelib, koʻmakchi vazifasini bajaradi. Bu sof koʻmakchi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.8",
+      "type": "choice",
+      "q": {
+        "ru": "К какой части речи относится слово lekin?",
+        "uz": "Lekin soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "koʻmakchi (послелог)",
+          "uz": "koʻmakchi"
+        },
+        {
+          "ru": "yuklama (частица)",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "olmosh (местоимение)",
+          "uz": "olmosh"
+        },
+        {
+          "ru": "bogʻlovchi (союз)",
+          "uz": "bogʻlovchi"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Слово соединяет части предложения и противопоставляет их.",
+        "uz": "Bu soʻz gap qismlarini bogʻlab, ularni zidlaydi."
+      },
+      "explain": {
+        "ru": "Lekin соединяет и противопоставляет части предложения. Это zidlov bogʻlovchisi.",
+        "uz": "Lekin gap qismlarini bogʻlaydi va zidlaydi. Bu zidlov bogʻlovchisi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.9",
+      "type": "choice",
+      "q": {
+        "ru": "«Faqat sen qolding.» Часть речи слова faqat?",
+        "uz": "«Faqat sen qolding.» Faqat soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "bogʻlovchi (союз)",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "yuklama (частица)",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "koʻmakchi (послелог)",
+          "uz": "koʻmakchi"
+        },
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Слово выделяет и ограничивает: только ты.",
+        "uz": "Bu soʻz ajratib, chegaralab koʻrsatadi."
+      },
+      "explain": {
+        "ru": "Faqat ограничивает значение слова sen. Это ayiruv-chegaralov yuklamasi.",
+        "uz": "Faqat sen soʻzining maʼnosini chegaralaydi. Bu ayiruv-chegaralov yuklamasi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.10",
+      "type": "choice",
+      "q": {
+        "ru": "К какой группе относится слово ehtimol?",
+        "uz": "Ehtimol soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "modal soʻz (модальное слово)",
+          "uz": "modal soʻz"
+        },
+        {
+          "ru": "undov soʻz (междометие)",
+          "uz": "undov soʻz"
+        },
+        {
+          "ru": "taqlid soʻz (подражательное)",
+          "uz": "taqlid soʻz"
+        },
+        {
+          "ru": "yuklama (частица)",
+          "uz": "yuklama"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Слово показывает предположение говорящего.",
+        "uz": "Bu soʻz soʻzlovchining gumonini bildiradi."
+      },
+      "explain": {
+        "ru": "Ehtimol показывает отношение говорящего к сказанному, его предположение. Это modal soʻz.",
+        "uz": "Ehtimol soʻzlovchining fikrga munosabatini, yaʼni gumonini bildiradi. Bu modal soʻz."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.11",
+      "type": "choice",
+      "q": {
+        "ru": "«Voy, qoʻlim kuydi!» К какой группе относится слово voy?",
+        "uz": "«Voy, qoʻlim kuydi!» Voy soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "modal soʻz (модальное слово)",
+          "uz": "modal soʻz"
+        },
+        {
+          "ru": "taqlid soʻz (подражательное)",
+          "uz": "taqlid soʻz"
+        },
+        {
+          "ru": "undov soʻz (междометие)",
+          "uz": "undov soʻz"
+        },
+        {
+          "ru": "olmosh (местоимение)",
+          "uz": "olmosh"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Слово выражает чувство, но не называет его.",
+        "uz": "Bu soʻz his-tuygʻuni bildiradi, lekin uni nomlamaydi."
+      },
+      "explain": {
+        "ru": "Voy выражает боль и испуг, не называя их. Это his-hayajon undovi.",
+        "uz": "Voy ogʻriq va choʻchishni bildiradi, lekin ularni nomlamaydi. Bu his-hayajon undovi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.12",
+      "type": "choice",
+      "q": {
+        "ru": "К какой группе относится слово vov-vov?",
+        "uz": "Vov-vov soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "undov soʻz (междометие)",
+          "uz": "undov soʻz"
+        },
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "taqlid soʻz (подражательное)",
+          "uz": "taqlid soʻz"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Это лай собаки, переданный буквами.",
+        "uz": "Bu itning hurishini tovush bilan ifodalaydi."
+      },
+      "explain": {
+        "ru": "Vov-vov подражает лаю собаки. Это tovushga taqlid soʻz.",
+        "uz": "Vov-vov itning hurishiga taqlid qiladi. Bu tovushga taqlid soʻz."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.13",
+      "type": "choice",
+      "q": {
+        "ru": "«Hamma keldi.» Часть речи слова hamma?",
+        "uz": "«Hamma keldi.» Hamma soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "olmosh (местоимение)",
+          "uz": "olmosh"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Вспомните разряд belgilash.",
+        "uz": "Belgilash olmoshlarini eslang."
+      },
+      "explain": {
+        "ru": "Hamma указывает на всех людей, не называя их. Это belgilash olmoshi.",
+        "uz": "Hamma barcha kishilarga ishora qiladi, lekin ularni nomlamaydi. Bu belgilash olmoshi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.14",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является модальным (modal soʻz)?",
+        "uz": "Qaysi biri modal soʻz?"
+      },
+      "options": [
+        {
+          "ru": "ammo",
+          "uz": "ammo"
+        },
+        {
+          "ru": "hatto",
+          "uz": "hatto"
+        },
+        {
+          "ru": "bilan",
+          "uz": "bilan"
+        },
+        {
+          "ru": "albatta",
+          "uz": "albatta"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Ищите слово, которое выражает уверенность говорящего.",
+        "uz": "Soʻzlovchining ishonchini bildiradigan soʻzni toping."
+      },
+      "explain": {
+        "ru": "Albatta выражает уверенность говорящего, это modal soʻz. Ammo — bogʻlovchi, hatto — yuklama, bilan — koʻmakchi.",
+        "uz": "Albatta soʻzlovchining ishonchini bildiradi, bu modal soʻz. Ammo — bogʻlovchi, hatto — yuklama, bilan — koʻmakchi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.15",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является союзом (bogʻlovchi)?",
+        "uz": "Qaysi soʻz bogʻlovchi?"
+      },
+      "options": [
+        {
+          "ru": "chunki",
+          "uz": "chunki"
+        },
+        {
+          "ru": "kabi",
+          "uz": "kabi"
+        },
+        {
+          "ru": "ehtimol",
+          "uz": "ehtimol"
+        },
+        {
+          "ru": "hatto",
+          "uz": "hatto"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Ищите слово, которое вводит причину.",
+        "uz": "Sababni bogʻlaydigan soʻzni toping."
+      },
+      "explain": {
+        "ru": "Chunki — ergashtiruvchi bogʻlovchi. Kabi — koʻmakchi, ehtimol — modal soʻz, hatto — yuklama.",
+        "uz": "Chunki — ergashtiruvchi bogʻlovchi. Kabi — koʻmakchi, ehtimol — modal soʻz, hatto — yuklama."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.16",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является частицей (yuklama)?",
+        "uz": "Qaysi soʻz yuklama?"
+      },
+      "options": [
+        {
+          "ru": "singari",
+          "uz": "singari"
+        },
+        {
+          "ru": "hamda",
+          "uz": "hamda"
+        },
+        {
+          "ru": "hatto",
+          "uz": "hatto"
+        },
+        {
+          "ru": "shekilli",
+          "uz": "shekilli"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Ищите слово, которое усиливает значение.",
+        "uz": "Maʼnoni kuchaytiradigan soʻzni toping."
+      },
+      "explain": {
+        "ru": "Hatto — kuchaytiruv-taʼkid yuklamasi. Singari — koʻmakchi, hamda — bogʻlovchi, shekilli — modal soʻz.",
+        "uz": "Hatto — kuchaytiruv-taʼkid yuklamasi. Singari — koʻmakchi, hamda — bogʻlovchi, shekilli — modal soʻz."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.17",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является послелогом (koʻmakchi)?",
+        "uz": "Qaysi soʻz koʻmakchi?"
+      },
+      "options": [
+        {
+          "ru": "biroq",
+          "uz": "biroq"
+        },
+        {
+          "ru": "kabi",
+          "uz": "kabi"
+        },
+        {
+          "ru": "oh",
+          "uz": "oh"
+        },
+        {
+          "ru": "juda",
+          "uz": "juda"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Вспомните: qush ...",
+        "uz": "Eslang: qush ..."
+      },
+      "explain": {
+        "ru": "Kabi стоит после слова и значит «как»: qush kabi. Это sof koʻmakchi. Biroq — bogʻlovchi, oh — undov soʻz, juda — ravish.",
+        "uz": "Kabi soʻzdan keyin keladi: qush kabi. Bu sof koʻmakchi. Biroq — bogʻlovchi, oh — undov soʻz, juda — ravish."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.18",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является междометием (undov soʻz)?",
+        "uz": "Qaysi biri undov soʻz?"
+      },
+      "options": [
+        {
+          "ru": "barakalla",
+          "uz": "barakalla"
+        },
+        {
+          "ru": "afsuski",
+          "uz": "afsuski"
+        },
+        {
+          "ru": "gʻing",
+          "uz": "gʻing"
+        },
+        {
+          "ru": "juda",
+          "uz": "juda"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Ищите слово, которым хвалят.",
+        "uz": "Maqtash uchun aytiladigan soʻzni toping."
+      },
+      "explain": {
+        "ru": "Barakalla выражает одобрение, это his-hayajon undovi. Afsuski — modal soʻz, gʻing — taqlid soʻz, juda — ravish.",
+        "uz": "Barakalla maqtovni bildiradi, bu his-hayajon undovi. Afsuski — modal soʻz, gʻing — taqlid soʻz, juda — ravish."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.19",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово подражает виду, а не звуку (holatga taqlid)?",
+        "uz": "Qaysi soʻz holatga taqlid qiladi?"
+      },
+      "options": [
+        {
+          "ru": "gʻing",
+          "uz": "gʻing"
+        },
+        {
+          "ru": "taq-tuq",
+          "uz": "taq-tuq"
+        },
+        {
+          "ru": "lip-lip",
+          "uz": "lip-lip"
+        },
+        {
+          "ru": "vov-vov",
+          "uz": "vov-vov"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Ищите слово, которое нельзя услышать, а только увидеть.",
+        "uz": "Eshitib emas, koʻrib sezish mumkin boʻlgan soʻzni toping."
+      },
+      "explain": {
+        "ru": "Lip-lip передаёт вид и движение, это holatga taqlid. Gʻing, taq-tuq и vov-vov подражают звукам.",
+        "uz": "Lip-lip koʻrinish va harakatni ifodalaydi, bu holatga taqlid. Gʻing, taq-tuq va vov-vov tovushga taqlid qiladi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.20",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является порядковым числительным (tartib son)?",
+        "uz": "Qaysi soʻz tartib son?"
+      },
+      "options": [
+        {
+          "ru": "oʻn",
+          "uz": "oʻn"
+        },
+        {
+          "ru": "oʻnta",
+          "uz": "oʻnta"
+        },
+        {
+          "ru": "oʻntacha",
+          "uz": "oʻntacha"
+        },
+        {
+          "ru": "oʻninchi",
+          "uz": "oʻninchi"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Ищите аффикс -inchi.",
+        "uz": "-inchi qoʻshimchasini toping."
+      },
+      "explain": {
+        "ru": "Oʻninchi имеет аффикс -inchi и отвечает на вопрос nechanchi? Это tartib son.",
+        "uz": "Oʻninchi -inchi qoʻshimchasini olgan va nechanchi? soʻrogʻiga javob boʻladi. Bu tartib son."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.21",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является неопределённым местоимением (gumon olmoshi)?",
+        "uz": "Qaysi soʻz gumon olmoshi?"
+      },
+      "options": [
+        {
+          "ru": "kim",
+          "uz": "kim"
+        },
+        {
+          "ru": "kimdir",
+          "uz": "kimdir"
+        },
+        {
+          "ru": "hech kim",
+          "uz": "hech kim"
+        },
+        {
+          "ru": "har kim",
+          "uz": "har kim"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Говорящий не знает точно, о ком идёт речь.",
+        "uz": "Soʻzlovchi kim haqida gap ketayotganini aniq bilmaydi."
+      },
+      "explain": {
+        "ru": "Kimdir указывает на неизвестного человека, это gumon olmoshi. Kim — soʻroq olmoshi, hech kim — boʻlishsizlik olmoshi, har kim — belgilash olmoshi.",
+        "uz": "Kimdir nomaʼlum kishiga ishora qiladi, bu gumon olmoshi. Kim — soʻroq olmoshi, hech kim — boʻlishsizlik olmoshi, har kim — belgilash olmoshi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.22",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является отрицательным местоимением (boʻlishsizlik olmoshi)?",
+        "uz": "Qaysi soʻz boʻlishsizlik olmoshi?"
+      },
+      "options": [
+        {
+          "ru": "hech kim",
+          "uz": "hech kim"
+        },
+        {
+          "ru": "hamma",
+          "uz": "hamma"
+        },
+        {
+          "ru": "kimdir",
+          "uz": "kimdir"
+        },
+        {
+          "ru": "oʻz",
+          "uz": "oʻz"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Ищите слово со значением «никто».",
+        "uz": "Inkor maʼnosini bildiradigan soʻzni toping."
+      },
+      "explain": {
+        "ru": "Hech kim значит «никто», это boʻlishsizlik olmoshi. Hamma — belgilash olmoshi, kimdir — gumon olmoshi, oʻz — oʻzlik olmoshi.",
+        "uz": "Hech kim kishi yoʻqligini bildiradi, bu boʻlishsizlik olmoshi. Hamma — belgilash olmoshi, kimdir — gumon olmoshi, oʻz — oʻzlik olmoshi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.23",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является наречием времени (payt ravishi)?",
+        "uz": "Qaysi soʻz payt ravishi?"
+      },
+      "options": [
+        {
+          "ru": "sekin",
+          "uz": "sekin"
+        },
+        {
+          "ru": "ataylab",
+          "uz": "ataylab"
+        },
+        {
+          "ru": "hozir",
+          "uz": "hozir"
+        },
+        {
+          "ru": "juda",
+          "uz": "juda"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Задайте вопрос qachon?",
+        "uz": "Qachon? deb soʻroq bering."
+      },
+      "explain": {
+        "ru": "Hozir отвечает на вопрос qachon?, это payt ravishi. Sekin — holat ravishi, ataylab — maqsad-sabab ravishi, juda — miqdor-daraja ravishi.",
+        "uz": "Hozir qachon? soʻrogʻiga javob boʻladi, bu payt ravishi. Sekin — holat ravishi, ataylab — maqsad-sabab ravishi, juda — miqdor-daraja ravishi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.24",
+      "type": "choice",
+      "q": {
+        "ru": "«Yoz keldi.» Часть речи слова yoz?",
+        "uz": "«Yoz keldi.» Yoz soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "feʼl (глагол)",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Здесь это название времени года.",
+        "uz": "Bu yerda soʻz fasl nomini bildiradi."
+      },
+      "explain": {
+        "ru": "Здесь yoz — время года, вопрос nima?, значит, это ot.",
+        "uz": "Bu yerda yoz — fasl nomi, soʻrogʻi nima?, demak, ot."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.25",
+      "type": "choice",
+      "q": {
+        "ru": "«Xat yoz.» Часть речи слова yoz?",
+        "uz": "«Xat yoz.» Yoz soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "feʼl (глагол)",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        },
+        {
+          "ru": "olmosh (местоимение)",
+          "uz": "olmosh"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Здесь это приказ что-то сделать.",
+        "uz": "Bu yerda soʻz biror ishni bajarishga buyruqdir."
+      },
+      "explain": {
+        "ru": "Здесь yoz — приказ совершить действие (nima qil?), значит, это feʼl.",
+        "uz": "Bu yerda yoz harakatni bajarishga buyruq (nima qil?), demak, feʼl."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.26",
+      "type": "choice",
+      "q": {
+        "ru": "«Tez poyezd keldi.» Часть речи слова tez?",
+        "uz": "«Tez poyezd keldi.» Tez soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "feʼl (глагол)",
+          "uz": "feʼl"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "С каким словом связано tez: с существительным или с глаголом?",
+        "uz": "Tez qaysi soʻzga bogʻlangan: otgami yoki feʼlgami?"
+      },
+      "explain": {
+        "ru": "Tez связано с существительным: qanday poyezd? Значит, это sifat.",
+        "uz": "Tez otga bogʻlangan: qanday poyezd? Demak, sifat."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.27",
+      "type": "choice",
+      "q": {
+        "ru": "«U tez yugurdi.» Часть речи слова tez?",
+        "uz": "«U tez yugurdi.» Tez soʻzi qaysi turkumga kiradi?"
+      },
+      "options": [
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        },
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "С каким словом связано tez: с существительным или с глаголом?",
+        "uz": "Tez qaysi soʻzga bogʻlangan: otgami yoki feʼlgami?"
+      },
+      "explain": {
+        "ru": "Tez связано с глаголом: qanday yugurdi? Значит, это ravish.",
+        "uz": "Tez feʼlga bogʻlangan: qanday yugurdi? Demak, ravish."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.28",
+      "type": "choice",
+      "q": {
+        "ru": "«Kattalarni hurmat qil.» Какой частью речи стало слово kattalarni?",
+        "uz": "«Kattalarni hurmat qil.» Kattalarni soʻzi qaysi turkum vazifasida kelgan?"
+      },
+      "options": [
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        },
+        {
+          "ru": "son (числительное)",
+          "uz": "son"
+        },
+        {
+          "ru": "ravish (наречие)",
+          "uz": "ravish"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Есть аффиксы -lar и -ni, а существительного рядом нет.",
+        "uz": "Soʻzda -lar va -ni qoʻshimchalari bor, yonida esa ot yoʻq."
+      },
+      "explain": {
+        "ru": "Kattalarni значит «взрослых людей» и имеет аффиксы ot. Это otlashgan sifat.",
+        "uz": "Kattalarni katta yoshli odamlar maʼnosida keladi va ot qoʻshimchalarini olgan. Bu otlashgan sifat."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.29",
+      "type": "choice",
+      "q": {
+        "ru": "«Akam bilan opam keldi.» Чем здесь является bilan?",
+        "uz": "«Akam bilan opam keldi.» Bu yerda bilan nima vazifasida kelgan?"
+      },
+      "options": [
+        {
+          "ru": "koʻmakchi (послелог)",
+          "uz": "koʻmakchi"
+        },
+        {
+          "ru": "yuklama (частица)",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "bogʻlovchi (союз)",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "ot (существительное)",
+          "uz": "ot"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Попробуйте заменить bilan на va.",
+        "uz": "Bilan oʻrniga va qoʻyib koʻring."
+      },
+      "explain": {
+        "ru": "Можно сказать «Akam va opam keldi.», поэтому здесь bilan — bogʻlovchi.",
+        "uz": "«Akam va opam keldi.» deyish mumkin, shuning uchun bu yerda bilan — bogʻlovchi."
+      }
+    },
+    {
+      "id": "ona.morf.soz-turkumlari.run.30",
+      "type": "choice",
+      "q": {
+        "ru": "«Akam bilan keldim.» Чем здесь является bilan?",
+        "uz": "«Akam bilan keldim.» Bu yerda bilan nima vazifasida kelgan?"
+      },
+      "options": [
+        {
+          "ru": "koʻmakchi (послелог)",
+          "uz": "koʻmakchi"
+        },
+        {
+          "ru": "bogʻlovchi (союз)",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "yuklama (частица)",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "sifat (прилагательное)",
+          "uz": "sifat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Попробуйте заменить bilan на va. Получается ли предложение?",
+        "uz": "Bilan oʻrniga va qoʻyib koʻring. Gap toʻgʻri chiqadimi?"
+      },
+      "explain": {
+        "ru": "Заменить на va нельзя: bilan показывает, с кем совершается действие. Значит, это koʻmakchi.",
+        "uz": "Oʻrniga va qoʻyib boʻlmaydi: bilan harakat kim bilan birga bajarilishini koʻrsatadi. Demak, koʻmakchi."
+      }
+    }
+  ]
+}

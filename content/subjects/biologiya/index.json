@@ -1,0 +1,41 @@
+{
+  "subject": "biologiya",
+  "topics": [
+    {
+      "id": "bio.cell.structure",
+      "title": {
+        "ru": "Строение клетки",
+        "uz": "Hujayra tuzilishi",
+        "en": "Cell Structure",
+        "de": "Aufbau der Zelle"
+      },
+      "grade": 6,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "bio.human.systems",
+      "title": {
+        "ru": "Системы органов человека",
+        "uz": "Inson organlar tizimlari",
+        "en": "Human Organ Systems",
+        "de": "Organsysteme des Menschen"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "bio.gen.mendel",
+      "title": {
+        "ru": "Законы Менделя",
+        "uz": "Mendel qonunlari",
+        "en": "Mendel's Laws",
+        "de": "Mendelsche Regeln"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

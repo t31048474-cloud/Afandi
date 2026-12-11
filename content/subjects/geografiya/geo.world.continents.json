@@ -1,0 +1,1756 @@
+{
+  "id": "geo.world.continents",
+  "title": {
+    "ru": "Материки и океаны",
+    "uz": "Materik va okeanlar"
+  },
+  "grade": 7,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Суша и вода",
+        "uz": "Quruqlik va suv"
+      },
+      {
+        "type": "p",
+        "ru": "Площадь поверхности Земли равна примерно 510 млн км². Около 361 млн км², то есть примерно 71 %, занимает вода Мирового океана, а около 149 млн км², примерно 29 %, приходится на сушу. Мировой океан — это единая водная оболочка: все океаны соединены между собой, поэтому границы между ними условны. Суша состоит из материков и островов. Материк, или континент, — это очень большой массив суши, омываемый океанами и морями.",
+        "uz": "Yer yuzasining maydoni taxminan 510 mln km². Uning taxminan 361 mln km² ini, yaʼni qariyb 71 % ini Dunyo okeani suvlari egallaydi, taxminan 149 mln km², yaʼni qariyb 29 % i esa quruqlikka toʻgʻri keladi. Dunyo okeani — yagona suv qobigʻi: barcha okeanlar oʻzaro tutashgan, shuning uchun ular orasidagi chegaralar shartli. Quruqlik materiklar va orollardan iborat. Materik yoki qitʼa — okean va dengizlar bilan oʻralgan juda katta quruqlik massivi."
+      },
+      {
+        "type": "h2",
+        "ru": "Какое деление принято в этой теме",
+        "uz": "Bu mavzuda qaysi boʻlinish qabul qilingan"
+      },
+      {
+        "type": "note",
+        "ru": "Источники делят сушу и океан по-разному, и это не ошибка, а разные договорённости. Материки. В англоязычных странах обычно считают семь материков: Европу и Азию отдельно. В ряде других стран Северную и Южную Америку объединяют в один материк. В этой теме принято деление на шесть материков: Евразия, Африка, Северная Америка, Южная Америка, Антарктида и Австралия. Материк и часть света — разные понятия: Евразия один материк, но в неё входят две части света, Европа и Азия. Океаны. Во многих школьных атласах и учебниках океанов четыре. В этой теме их пять: Тихий, Атлантический, Индийский, Южный и Северный Ледовитый. Южный океан окружает Антарктиду, его северной границей обычно считают параллель 60° ю.ш., но выделяют его не все организации. На олимпиаде внимательно читайте условие: если в нём указано другое деление, отвечайте по условию.",
+        "uz": "Manbalar quruqlik va okeanni turlicha boʻladi, bu xato emas, balki turli kelishuvlardir. Materiklar. Ingliz tilida soʻzlashuvchi mamlakatlarda odatda yettita materik sanaladi: Yevropa va Osiyo alohida olinadi. Baʼzi boshqa mamlakatlarda Shimoliy va Janubiy Amerika bitta materik deb hisoblanadi. Bu mavzuda oltita materik qabul qilingan: Yevrosiyo, Afrika, Shimoliy Amerika, Janubiy Amerika, Antarktida va Avstraliya. Materik va dunyo qismi turli tushunchalar: Yevrosiyo bitta materik, lekin u ikkita dunyo qismidan, Yevropa va Osiyodan iborat. Okeanlar. Koʻplab maktab atlaslari va darsliklarida okeanlar toʻrtta. Bu mavzuda ular beshta: Tinch, Atlantika, Hind, Janubiy va Shimoliy Muz okeanlari. Janubiy okean Antarktidani oʻrab turadi, uning shimoliy chegarasi odatda 60° j.k. paralleli deb olinadi, lekin uni hamma tashkilotlar ham ajratmaydi. Olimpiadada shartni diqqat bilan oʻqing: agar unda boshqa boʻlinish koʻrsatilgan boʻlsa, shart boʻyicha javob bering."
+      },
+      {
+        "type": "p",
+        "ru": "Все числа в этой теме округлены. Разные источники дают немного разные значения, потому что считают с островами или без них и по-разному проводят границы. Поэтому в задачах с числами допускается небольшая погрешность.",
+        "uz": "Bu mavzudagi barcha sonlar yaxlitlangan. Turli manbalar biroz farqli qiymatlarni beradi, chunki orollar bilan yoki orollarsiz hisoblaydi va chegaralarni turlicha oʻtkazadi. Shuning uchun sonli masalalarda kichik farqqa yoʻl qoʻyiladi."
+      },
+      {
+        "type": "h2",
+        "ru": "Порядок по площади",
+        "uz": "Maydon boʻyicha tartib"
+      },
+      {
+        "type": "p",
+        "ru": "Материки по убыванию площади: Евразия — 54 млн км², Африка — 30, Северная Америка — 24, Южная Америка — 18, Антарктида — 14, Австралия — 7,7 млн км².",
+        "uz": "Materiklar maydoni kamayib borish tartibida: Yevrosiyo — 54 mln km², Afrika — 30, Shimoliy Amerika — 24, Janubiy Amerika — 18, Antarktida — 14, Avstraliya — 7,7 mln km²."
+      },
+      {
+        "type": "p",
+        "ru": "Океаны по убыванию площади: Тихий — 169 млн км², Атлантический — 85, Индийский — 71, Южный — 22, Северный Ледовитый — 16 млн км². Из-за округления сумма этих чисел немного отличается от 361.",
+        "uz": "Okeanlar maydoni kamayib borish tartibida: Tinch okeani — 169 mln km², Atlantika — 85, Hind — 71, Janubiy — 22, Shimoliy Muz okeani — 16 mln km². Yaxlitlash tufayli bu sonlar yigʻindisi 361 dan biroz farq qiladi."
+      },
+      {
+        "type": "example",
+        "ru": "Сравним Тихий океан со всей сушей. Разность: $169 - 149 = 20$ млн км², значит, Тихий океан больше всей суши Земли примерно на 20 млн км². А Евразия больше Австралии примерно в $54 : 7{,}7 \\approx 7$ раз.",
+        "uz": "Tinch okeanini butun quruqlik bilan taqqoslaymiz. Ayirma: $169 - 149 = 20$ mln km², demak, Tinch okeani Yerning butun quruqligidan taxminan 20 mln km² katta. Yevrosiyo esa Avstraliyadan taxminan $54 : 7{,}7 \\approx 7$ marta katta."
+      },
+      {
+        "type": "note",
+        "ru": "Если океанов четыре, воды Южного океана делят между тремя соседними океанами, и их площади получаются больше: Тихий — 179 млн км², Атлантический — 92, Индийский — 76, Северный Ледовитый — 15. Проверим: $(179 + 92 + 76) - (169 + 85 + 71) = 22$, это и есть площадь Южного океана. Тихий, Атлантический и Индийский в обоих случаях занимают первые три места. Небольшая разница у Северного Ледовитого (15 и 16) связана с разными границами и округлением.",
+        "uz": "Agar okeanlar toʻrtta deb olinsa, Janubiy okean suvlari uchta qoʻshni okean oʻrtasida boʻlinadi va ularning maydoni kattaroq chiqadi: Tinch okeani — 179 mln km², Atlantika — 92, Hind — 76, Shimoliy Muz okeani — 15. Tekshiramiz: $(179 + 92 + 76) - (169 + 85 + 71) = 22$, bu Janubiy okean maydonining oʻzi. Tinch, Atlantika va Hind okeanlari ikkala holda ham birinchi uchta oʻrinda turadi. Shimoliy Muz okeanidagi kichik farq (15 va 16) chegaralarning turlicha olingani va yaxlitlash bilan bogʻliq."
+      },
+      {
+        "type": "h2",
+        "ru": "Высшие точки и глубочайшие места",
+        "uz": "Eng baland nuqtalar va eng chuqur joylar"
+      },
+      {
+        "type": "p",
+        "ru": "Высшая точка каждого материка, в метрах над уровнем океана, округлённо: Евразия — Джомолунгма, или Эверест, 8849; Южная Америка — Аконкагуа, 6961; Северная Америка — Денали, или Мак-Кинли, 6190; Африка — Килиманджаро, 5895; Антарктида — массив Винсон, 4892; Австралия — гора Косцюшко, 2228. Заметьте: порядок здесь не такой, как по площади. Южная Америка меньше Африки и Северной Америки, но её вершина выше.",
+        "uz": "Har bir materikning eng baland nuqtasi, okean sathidan metr hisobida, yaxlitlangan: Yevrosiyo — Jomolungma yoki Everest, 8849; Janubiy Amerika — Akonkagua, 6961; Shimoliy Amerika — Denali yoki Mak-Kinli, 6190; Afrika — Kilimanjaro, 5895; Antarktida — Vinson massivi, 4892; Avstraliya — Kostsyushko togʻi, 2228. Eʼtibor bering: bu yerdagi tartib maydon boʻyicha tartibdan farq qiladi. Janubiy Amerika Afrika va Shimoliy Amerikadan kichik, lekin uning choʻqqisi balandroq."
+      },
+      {
+        "type": "p",
+        "ru": "Глубочайшие места океанов, округлённо: Тихий — Марианская впадина, около 10 900 м; Атлантический — жёлоб Пуэрто-Рико, около 8400 м; Южный — южная часть Южно-Сандвичева жёлоба, около 7400 м; Индийский — Зондский жёлоб, около 7200 м; Северный Ледовитый — впадина Моллой, около 5600 м. В старых книгах числа немного другие: для Марианской впадины часто пишут 11 022 м. Самое низкое место суши — берег Мёртвого моря, более чем на 430 м ниже уровня океана.",
+        "uz": "Okeanlarning eng chuqur joylari, yaxlitlangan: Tinch okeani — Mariana botigʻi, taxminan 10 900 m; Atlantika — Puerto-Riko botigʻi, taxminan 8400 m; Janubiy okean — Janubiy Sandvich botigʻining janubiy qismi, taxminan 7400 m; Hind okeani — Zond botigʻi, taxminan 7200 m; Shimoliy Muz okeani — Molloy botigʻi, taxminan 5600 m. Eski kitoblarda sonlar biroz boshqacha: Mariana botigʻi uchun koʻpincha 11 022 m yoziladi. Quruqlikning eng past joyi — Oʻlik dengiz sohili, okean sathidan 430 m dan ham pastda."
+      },
+      {
+        "type": "h2",
+        "ru": "Широта и долгота",
+        "uz": "Kenglik va uzunlik"
+      },
+      {
+        "type": "p",
+        "ru": "Чтобы указать место на Земле, используют сетку линий. Параллели — это окружности, идущие вокруг Земли с запада на восток; самая длинная из них — экватор. Меридианы — это линии от Северного полюса к Южному. Начальным принят меридиан, проходящий через Гринвич в Лондоне.",
+        "uz": "Yer yuzasida joyni koʻrsatish uchun chiziqlar toʻridan foydalaniladi. Parallellar — Yer atrofida gʻarbdan sharqqa tomon oʻtadigan aylanalar, ularning eng uzuni ekvatordir. Meridianlar — Shimoliy qutbdan Janubiy qutbgacha boradigan chiziqlar. Boshlangʻich meridian sifatida Londondagi Grinvich orqali oʻtadigan meridian qabul qilingan."
+      },
+      {
+        "type": "p",
+        "ru": "Широта показывает, насколько точка удалена от экватора к северу или к югу. Она меняется от 0° на экваторе до 90° на полюсах и бывает северной (с.ш.) или южной (ю.ш.). Долгота показывает, насколько точка удалена от начального меридиана к востоку или к западу. Она меняется от 0° до 180° и бывает восточной (в.д.) или западной (з.д.).",
+        "uz": "Kenglik nuqta ekvatordan shimolga yoki janubga qanchalik uzoqligini koʻrsatadi. U ekvatorda 0° dan qutblarda 90° gacha oʻzgaradi va shimoliy (sh.k.) yoki janubiy (j.k.) boʻladi. Uzunlik nuqta boshlangʻich meridiandan sharqqa yoki gʻarbga qanchalik uzoqligini koʻrsatadi. U 0° dan 180° gacha oʻzgaradi va sharqiy (sh.u.) yoki gʻarbiy (gʻ.u.) boʻladi."
+      },
+      {
+        "type": "p",
+        "ru": "Экватор делит Землю на Северное и Южное полушария, а начальный меридиан вместе с меридианом 180° — на Западное и Восточное. Из материков, если не считать острова, экватор пересекает Африку и Южную Америку, а начальный меридиан — Евразию, Африку и Антарктиду. Ташкент лежит примерно на 41° с.ш. и 69° в.д., то есть в Северном и Восточном полушариях.",
+        "uz": "Ekvator Yerni Shimoliy va Janubiy yarim sharlarga, boshlangʻich meridian esa 180° meridian bilan birga Gʻarbiy va Sharqiy yarim sharlarga ajratadi. Orollarni hisobga olmaganda, materiklardan ekvator Afrika va Janubiy Amerikani, boshlangʻich meridian esa Yevrosiyo, Afrika va Antarktidani kesib oʻtadi. Toshkent taxminan 41° sh.k. va 69° sh.u. da, yaʼni Shimoliy va Sharqiy yarim sharlarda joylashgan."
+      },
+      {
+        "type": "p",
+        "ru": "Координаты читают так: сначала широта, потом долгота. На рисунке стрелки показывают север и восток. Жирная горизонтальная линия — экватор, жирная вертикальная — начальный меридиан, остальные линии проведены через каждые 30°.",
+        "uz": "Koordinatalar shunday oʻqiladi: avval kenglik, keyin uzunlik. Rasmda strelkalar shimol va sharqni koʻrsatadi. Qalin gorizontal chiziq — ekvator, qalin vertikal chiziq — boshlangʻich meridian, qolgan chiziqlar har 30° dan oʻtkazilgan."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 480 300\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\" fill=\"none\"><path d=\"M60 30V270M120 30V270M180 30V270M300 30V270M360 30V270M420 30V270\"/><path d=\"M60 30H420M60 90H420M60 210H420M60 270H420\"/></g><path d=\"M60 150H424\" stroke=\"var(--clay)\" stroke-width=\"3\" fill=\"none\"/><path d=\"M424 144L436 150L424 156Z\" fill=\"var(--clay)\"/><path d=\"M240 270V26\" stroke=\"var(--lapis)\" stroke-width=\"3\" fill=\"none\"/><path d=\"M234 26L240 14L246 26Z\" fill=\"var(--lapis)\"/><g stroke=\"var(--turquoise)\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"><path d=\"M240 90H360V150\"/><path d=\"M240 210H180V150\"/></g><circle cx=\"360\" cy=\"90\" r=\"7\" fill=\"var(--saffron)\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"210\" r=\"7\" fill=\"var(--saffron)\" stroke=\"currentColor\" stroke-width=\"1.5\"/><g fill=\"currentColor\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"378\" y=\"82\">A</text><text x=\"162\" y=\"228\">B</text></g><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"end\"><text x=\"52\" y=\"35\">60°</text><text x=\"52\" y=\"95\">30°</text><text x=\"52\" y=\"155\">0°</text><text x=\"52\" y=\"215\">30°</text><text x=\"52\" y=\"275\">60°</text></g><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\"><text x=\"60\" y=\"291\">90°</text><text x=\"120\" y=\"291\">60°</text><text x=\"180\" y=\"291\">30°</text><text x=\"240\" y=\"291\">0°</text><text x=\"300\" y=\"291\">30°</text><text x=\"360\" y=\"291\">60°</text><text x=\"420\" y=\"291\">90°</text></g></svg>",
+        "alt": {
+          "ru": "Сетка параллелей и меридианов с шагом 30°. Жирная горизонтальная линия — экватор, жирная вертикальная линия — начальный меридиан, стрелки указывают на север и восток. Точка A лежит на 30° выше экватора и на 60° правее начального меридиана. Точка B лежит на 30° ниже экватора и на 30° левее начального меридиана.",
+          "uz": "Har 30° dan oʻtkazilgan parallellar va meridianlar toʻri. Qalin gorizontal chiziq — ekvator, qalin vertikal chiziq — boshlangʻich meridian, strelkalar shimol va sharqni koʻrsatadi. A nuqta ekvatordan 30° yuqorida va boshlangʻich meridiandan 60° oʻngda joylashgan. B nuqta ekvatordan 30° pastda va boshlangʻich meridiandan 30° chapda joylashgan."
+        }
+      },
+      {
+        "type": "example",
+        "ru": "Прочитаем координаты точек на рисунке. Точка A лежит на 30° севернее экватора и на 60° восточнее начального меридиана: 30° с.ш., 60° в.д. Точка B лежит на 30° южнее экватора и на 30° западнее начального меридиана: 30° ю.ш., 30° з.д.",
+        "uz": "Rasmdagi nuqtalarning koordinatalarini oʻqiymiz. A nuqta ekvatordan 30° shimolda va boshlangʻich meridiandan 60° sharqda joylashgan: 30° sh.k., 60° sh.u. B nuqta ekvatordan 30° janubda va boshlangʻich meridiandan 30° gʻarbda joylashgan: 30° j.k., 30° gʻ.u."
+      },
+      {
+        "type": "p",
+        "ru": "Разность координат находят так. Если точки лежат по одну сторону от экватора, широты вычитают, а если по разные стороны, складывают. С долготами поступают так же относительно начального меридиана. Если при сложении долгот получилось больше 180°, короче идти в другую сторону: вычтите сумму из 360°.",
+        "uz": "Koordinatalar farqi quyidagicha topiladi. Agar nuqtalar ekvatorning bir tomonida boʻlsa, kengliklar ayiriladi, turli tomonlarida boʻlsa, qoʻshiladi. Uzunliklar bilan ham boshlangʻich meridianga nisbatan xuddi shunday qilinadi. Agar uzunliklarni qoʻshganda 180° dan ortiq chiqsa, teskari tomonga borish qisqaroq: yigʻindini 360° dan ayiring."
+      },
+      {
+        "type": "p",
+        "ru": "Длина окружности Земли вдоль меридиана составляет около 40 000 км, поэтому 1° меридиана равен примерно $40\\,000 : 360 \\approx 111$ км. Расстояние вдоль меридиана считают по формуле, где $n$ — разность широт в градусах, а $L$ — расстояние в километрах:",
+        "uz": "Yerning meridian boʻylab aylanasi uzunligi taxminan 40 000 km, shuning uchun meridianning 1° i taxminan $40\\,000 : 360 \\approx 111$ km ga teng. Meridian boʻylab masofa quyidagi formula bilan hisoblanadi, bu yerda $n$ — gradus hisobidagi kengliklar farqi, $L$ esa kilometr hisobidagi masofa:"
+      },
+      {
+        "type": "math",
+        "latex": "L \\approx 111 \\cdot n"
+      },
+      {
+        "type": "p",
+        "ru": "Длина 1° параллели зависит от широты: на экваторе около 111 км, на параллели 60° примерно вдвое меньше, около 55,5 км, а на полюсе 0 км.",
+        "uz": "Parallel 1° ining uzunligi kenglikka bogʻliq: ekvatorda taxminan 111 km, 60° parallelda qariyb ikki marta kam, taxminan 55,5 km, qutbda esa 0 km."
+      },
+      {
+        "type": "example",
+        "ru": "Найдём расстояние между точками 15° с.ш. и 10° ю.ш., лежащими на одном меридиане. Они находятся по разные стороны от экватора, поэтому $n = 15 + 10 = 25$. Расстояние: $L \\approx 111 \\cdot 25 = 2775$ км.",
+        "uz": "Bitta meridianda yotgan 15° sh.k. va 10° j.k. nuqtalar orasidagi masofani topamiz. Ular ekvatorning turli tomonlarida, shuning uchun $n = 15 + 10 = 25$. Masofa: $L \\approx 111 \\cdot 25 = 2775$ km."
+      },
+      {
+        "type": "h2",
+        "ru": "Масштаб карты",
+        "uz": "Xarita masshtabi"
+      },
+      {
+        "type": "p",
+        "ru": "Масштаб показывает, во сколько раз расстояния на карте меньше, чем на местности. Числовой масштаб $1 : 1\\,000\\,000$ означает, что 1 см на карте соответствует 1 000 000 см на местности. В 1 км содержится 100 000 см, поэтому 1 000 000 см — это 10 км. Такую запись называют именованным масштабом: «в 1 см 10 км». Линейный масштаб — это шкала на краю карты, по которой расстояние измеряют линейкой или циркулем.",
+        "uz": "Masshtab xaritadagi masofalar joydagidan necha marta kichikligini koʻrsatadi. $1 : 1\\,000\\,000$ sonli masshtab xaritadagi 1 sm ga joyda 1 000 000 sm toʻgʻri kelishini bildiradi. 1 km da 100 000 sm bor, demak, 1 000 000 sm — bu 10 km. Bunday yozuv nomli masshtab deyiladi: «1 sm da 10 km». Chiziqli masshtab — xarita chetidagi shkala, u boʻyicha masofa chizgʻich yoki sirkul bilan oʻlchanadi."
+      },
+      {
+        "type": "math",
+        "latex": "D = d \\cdot M"
+      },
+      {
+        "type": "p",
+        "ru": "Здесь $d$ — расстояние на карте, $M$ — знаменатель числового масштаба, $D$ — расстояние на местности. Чтобы быстро перевести сантиметры на карте в километры, у знаменателя отбрасывают пять нулей: при масштабе $1 : 4\\,000\\,000$ в 1 см 40 км.",
+        "uz": "Bu yerda $d$ — xaritadagi masofa, $M$ — sonli masshtabning maxraji, $D$ — joydagi masofa. Xaritadagi santimetrni kilometrga tez oʻtkazish uchun maxrajdan beshta nol tashlanadi: $1 : 4\\,000\\,000$ masshtabda 1 sm da 40 km boʻladi."
+      },
+      {
+        "type": "example",
+        "ru": "На карте масштаба $1 : 4\\,000\\,000$ расстояние между городами равно 7,5 см. Шаг 1. В 1 см содержится 40 км. Шаг 2. $7{,}5 \\cdot 40 = 300$ км. Ответ: около 300 км. Теперь обратная задача: какой длины на этой карте будет отрезок в 120 км? $120 : 40 = 3$ см.",
+        "uz": "$1 : 4\\,000\\,000$ masshtabli xaritada shaharlar orasidagi masofa 7,5 sm. 1-qadam. 1 sm da 40 km bor. 2-qadam. $7{,}5 \\cdot 40 = 300$ km. Javob: taxminan 300 km. Endi teskari masala: shu xaritada 120 km li kesma qancha boʻladi? $120 : 40 = 3$ sm."
+      },
+      {
+        "type": "note",
+        "ru": "Чем меньше знаменатель, тем крупнее масштаб и подробнее карта: $1 : 50\\,000$ крупнее, чем $1 : 5\\,000\\,000$. Площади меняются иначе, чем длины: если в 1 см 10 км, то 1 см² на карте соответствует $10 \\cdot 10 = 100$ км² на местности.",
+        "uz": "Maxraj qancha kichik boʻlsa, masshtab shuncha yirik va xarita shuncha batafsil: $1 : 50\\,000$ masshtab $1 : 5\\,000\\,000$ dan yirikroq. Maydonlar uzunliklardan boshqacha oʻzgaradi: agar 1 sm da 10 km boʻlsa, xaritadagi 1 sm² ga joyda $10 \\cdot 10 = 100$ km² toʻgʻri keladi."
+      }
+    ],
+    "check": [
+      {
+        "id": "geo.world.continents.check.1",
+        "type": "choice",
+        "q": {
+          "ru": "Какое деление принято в этой теме?",
+          "uz": "Bu mavzuda qaysi boʻlinish qabul qilingan?"
+        },
+        "options": [
+          {
+            "ru": "7 материков и 4 океана",
+            "uz": "7 ta materik va 4 ta okean"
+          },
+          {
+            "ru": "6 материков и 4 океана",
+            "uz": "6 ta materik va 4 ta okean"
+          },
+          {
+            "ru": "6 материков и 5 океанов",
+            "uz": "6 ta materik va 5 ta okean"
+          },
+          {
+            "ru": "5 материков и 5 океанов",
+            "uz": "5 ta materik va 5 ta okean"
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Вспомните раздел о делении: Евразия считается одним материком, а Южный океан выделен отдельно.",
+          "uz": "Boʻlinish haqidagi boʻlimni eslang: Yevrosiyo bitta materik deb olinadi, Janubiy okean esa alohida ajratiladi."
+        },
+        "explain": {
+          "ru": "В этой теме шесть материков: Евразия, Африка, Северная Америка, Южная Америка, Антарктида, Австралия. Океанов пять: Тихий, Атлантический, Индийский, Южный, Северный Ледовитый. Другие источники могут считать иначе.",
+          "uz": "Bu mavzuda oltita materik bor: Yevrosiyo, Afrika, Shimoliy Amerika, Janubiy Amerika, Antarktida, Avstraliya. Okeanlar beshta: Tinch, Atlantika, Hind, Janubiy, Shimoliy Muz. Boshqa manbalar boshqacha sanashi mumkin."
+        }
+      },
+      {
+        "id": "geo.world.continents.check.2",
+        "type": "choice",
+        "q": {
+          "ru": "Точка лежит на 20° южнее экватора и на 30° западнее начального меридиана. Какая запись верна?",
+          "uz": "Nuqta ekvatordan 20° janubda va boshlangʻich meridiandan 30° gʻarbda joylashgan. Qaysi yozuv toʻgʻri?"
+        },
+        "options": [
+          {
+            "ru": "20° ю.ш., 30° з.д.",
+            "uz": "20° j.k., 30° gʻ.u."
+          },
+          {
+            "ru": "20° с.ш., 30° з.д.",
+            "uz": "20° sh.k., 30° gʻ.u."
+          },
+          {
+            "ru": "30° ю.ш., 20° з.д.",
+            "uz": "30° j.k., 20° gʻ.u."
+          },
+          {
+            "ru": "20° ю.ш., 30° в.д.",
+            "uz": "20° j.k., 30° sh.u."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "ru": "Сначала широта: север или юг от экватора. Затем долгота: запад или восток от начального меридиана.",
+          "uz": "Avval kenglik: ekvatordan shimoldami yoki janubdami. Keyin uzunlik: boshlangʻich meridiandan gʻarbdami yoki sharqdami."
+        },
+        "explain": {
+          "ru": "Южнее экватора широта южная: 20° ю.ш. Западнее начального меридиана долгота западная: 30° з.д. Получаем 20° ю.ш., 30° з.д.",
+          "uz": "Ekvatordan janubda janubiy kenglik boʻladi: 20° j.k. Boshlangʻich meridiandan gʻarbda gʻarbiy uzunlik boʻladi: 30° gʻ.u. Natija: 20° j.k., 30° gʻ.u."
+        }
+      },
+      {
+        "id": "geo.world.continents.check.3",
+        "type": "choice",
+        "q": {
+          "ru": "Масштаб карты $1 : 2\\,000\\,000$. Какому расстоянию на местности соответствует 1 см на карте?",
+          "uz": "Xarita masshtabi $1 : 2\\,000\\,000$. Xaritadagi 1 sm ga joyda qancha masofa toʻgʻri keladi?"
+        },
+        "options": [
+          {
+            "ru": "2 км",
+            "uz": "2 km"
+          },
+          {
+            "ru": "20 км",
+            "uz": "20 km"
+          },
+          {
+            "ru": "200 км",
+            "uz": "200 km"
+          },
+          {
+            "ru": "2000 км",
+            "uz": "2000 km"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "ru": "Отбросьте у знаменателя пять нулей.",
+          "uz": "Maxrajdan beshta nolni tashlang."
+        },
+        "explain": {
+          "ru": "В 1 км содержится 100 000 см, поэтому $2\\,000\\,000$ см $= 20$ км. Значит, 1 см на карте соответствует 20 км.",
+          "uz": "1 km da 100 000 sm bor, shuning uchun $2\\,000\\,000$ sm $= 20$ km. Demak, xaritadagi 1 sm ga joyda 20 km toʻgʻri keladi."
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "geo.world.continents.hw.1",
+      "type": "numeric",
+      "q": {
+        "ru": "На карте масштаба $1 : 2\\,500\\,000$ расстояние между двумя городами равно 6,4 см. Каково расстояние на местности? Измерение по линейке округлённое, поэтому допускается небольшая погрешность.",
+        "uz": "$1 : 2\\,500\\,000$ masshtabli xaritada ikki shahar orasidagi masofa 6,4 sm. Joydagi masofa qancha? Chizgʻich bilan oʻlchangan qiymat yaxlitlangan, shuning uchun kichik farqqa yoʻl qoʻyiladi."
+      },
+      "answer": 160,
+      "tolerance": 2,
+      "unit": {
+        "ru": "км",
+        "uz": "km"
+      },
+      "hint": {
+        "ru": "Сначала узнайте, сколько километров в 1 см этой карты.",
+        "uz": "Avval bu xaritaning 1 sm ida necha kilometr borligini aniqlang."
+      },
+      "explain": {
+        "ru": "Отбрасываем у знаменателя пять нулей: в 1 см 25 км. Умножаем: $6{,}4 \\cdot 25 = 160$ км.",
+        "uz": "Maxrajdan beshta nolni tashlaymiz: 1 sm da 25 km. Koʻpaytiramiz: $6{,}4 \\cdot 25 = 160$ km."
+      }
+    },
+    {
+      "id": "geo.world.continents.hw.2",
+      "type": "numeric",
+      "q": {
+        "ru": "Точки A (25° с.ш., 40° в.д.) и B (15° ю.ш., 40° в.д.) лежат на одном меридиане. Найдите расстояние между ними вдоль меридиана. Примите 1° меридиана равным 111 км: это округлённое значение.",
+        "uz": "A (25° sh.k., 40° sh.u.) va B (15° j.k., 40° sh.u.) nuqtalar bitta meridianda yotadi. Ular orasidagi masofani meridian boʻylab toping. Meridianning 1° ini 111 km deb oling: bu yaxlitlangan qiymat."
+      },
+      "answer": 4440,
+      "tolerance": 50,
+      "unit": {
+        "ru": "км",
+        "uz": "km"
+      },
+      "hint": {
+        "ru": "Точки лежат по разные стороны от экватора. Вычитать широты или складывать?",
+        "uz": "Nuqtalar ekvatorning turli tomonlarida. Kengliklarni ayirish kerakmi yoki qoʻshishmi?"
+      },
+      "explain": {
+        "ru": "Точки лежат по разные стороны от экватора, поэтому широты складываем: $n = 25 + 15 = 40$. Расстояние: $L \\approx 111 \\cdot 40 = 4440$ км.",
+        "uz": "Nuqtalar ekvatorning turli tomonlarida, shuning uchun kengliklarni qoʻshamiz: $n = 25 + 15 = 40$. Masofa: $L \\approx 111 \\cdot 40 = 4440$ km."
+      }
+    },
+    {
+      "id": "geo.world.continents.hw.3",
+      "type": "multi",
+      "q": {
+        "ru": "Какие материки пересекает экватор? Острова не считайте. Выберите все верные варианты.",
+        "uz": "Ekvator qaysi materiklarni kesib oʻtadi? Orollarni hisobga olmang. Barcha toʻgʻri variantlarni tanlang."
+      },
+      "options": [
+        {
+          "ru": "Африка",
+          "uz": "Afrika"
+        },
+        {
+          "ru": "Австралия",
+          "uz": "Avstraliya"
+        },
+        {
+          "ru": "Южная Америка",
+          "uz": "Janubiy Amerika"
+        },
+        {
+          "ru": "Северная Америка",
+          "uz": "Shimoliy Amerika"
+        },
+        {
+          "ru": "Антарктида",
+          "uz": "Antarktida"
+        }
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "hint": {
+        "ru": "Экватор — это параллель 0°. Материк должен лежать и севернее, и южнее неё.",
+        "uz": "Ekvator — 0° parallel. Materik undan ham shimolda, ham janubda joylashgan boʻlishi kerak."
+      },
+      "explain": {
+        "ru": "Экватор проходит через Африку и Южную Америку. Северная Америка целиком лежит севернее экватора, а Австралия и Антарктида целиком южнее.",
+        "uz": "Ekvator Afrika va Janubiy Amerikadan oʻtadi. Shimoliy Amerika butunlay ekvatordan shimolda, Avstraliya va Antarktida esa butunlay janubda joylashgan."
+      }
+    },
+    {
+      "id": "geo.world.continents.hw.4",
+      "type": "short",
+      "q": {
+        "ru": "Как называется самая высокая вершина Земли? Напишите одно название.",
+        "uz": "Yerning eng baland choʻqqisi qanday ataladi? Bitta nom yozing."
+      },
+      "accept": [
+        "Джомолунгма",
+        "Эверест",
+        "гора Джомолунгма",
+        "гора Эверест",
+        "Джомолунгма (Эверест)",
+        "Эверест (Джомолунгма)",
+        "Jomolungma",
+        "Everest",
+        "Jomolungma togʻi",
+        "Everest togʻi",
+        "Jomolungma choʻqqisi",
+        "Everest choʻqqisi",
+        "Jomolungma (Everest)",
+        "Everest (Jomolungma)",
+        "Chomolungma"
+      ],
+      "hint": {
+        "ru": "Она находится в Гималаях, на границе Непала и Китая. Её высота округлённо 8849 м.",
+        "uz": "U Himolay togʻlarida, Nepal va Xitoy chegarasida joylashgan. Uning balandligi yaxlitlanganda 8849 m."
+      },
+      "explain": {
+        "ru": "Самая высокая вершина Земли — Джомолунгма, которую также называют Эверест. Её высота округлённо 8849 м.",
+        "uz": "Yerning eng baland choʻqqisi — Jomolungma, u Everest deb ham ataladi. Uning balandligi yaxlitlanganda 8849 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.hw.5",
+      "type": "order",
+      "q": {
+        "ru": "Расположите материки по убыванию площади, начиная с самого большого.",
+        "uz": "Materiklarni eng kattasidan boshlab maydoni kamayib borish tartibida joylashtiring."
+      },
+      "items": [
+        {
+          "ru": "Антарктида",
+          "uz": "Antarktida"
+        },
+        {
+          "ru": "Евразия",
+          "uz": "Yevrosiyo"
+        },
+        {
+          "ru": "Австралия",
+          "uz": "Avstraliya"
+        },
+        {
+          "ru": "Северная Америка",
+          "uz": "Shimoliy Amerika"
+        },
+        {
+          "ru": "Африка",
+          "uz": "Afrika"
+        },
+        {
+          "ru": "Южная Америка",
+          "uz": "Janubiy Amerika"
+        }
+      ],
+      "answer": [
+        1,
+        4,
+        3,
+        5,
+        0,
+        2
+      ],
+      "hint": {
+        "ru": "Вспомните округлённые площади: 54, 30, 24, 18, 14 и 7,7 млн км².",
+        "uz": "Yaxlitlangan maydonlarni eslang: 54, 30, 24, 18, 14 va 7,7 mln km²."
+      },
+      "explain": {
+        "ru": "Евразия — 54, Африка — 30, Северная Америка — 24, Южная Америка — 18, Антарктида — 14, Австралия — 7,7 млн км².",
+        "uz": "Yevrosiyo — 54, Afrika — 30, Shimoliy Amerika — 24, Janubiy Amerika — 18, Antarktida — 14, Avstraliya — 7,7 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.hw.6",
+      "type": "choice",
+      "q": {
+        "ru": "Какой масштаб самый крупный, то есть на какой карте город будет показан подробнее всего?",
+        "uz": "Qaysi masshtab eng yirik, yaʼni qaysi xaritada shahar eng batafsil koʻrsatiladi?"
+      },
+      "options": [
+        "1 : 5 000 000",
+        "1 : 50 000",
+        "1 : 500 000",
+        "1 : 50 000 000"
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Чем меньше знаменатель, тем крупнее масштаб.",
+        "uz": "Maxraj qancha kichik boʻlsa, masshtab shuncha yirik."
+      },
+      "explain": {
+        "ru": "Самый крупный масштаб у того, где знаменатель наименьший. Это $1 : 50\\,000$: здесь в 1 см всего 500 м.",
+        "uz": "Maxraji eng kichik boʻlgan masshtab eng yirikdir. Bu $1 : 50\\,000$: unda 1 sm da atigi 500 m."
+      }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "geo.world.continents.ol-m.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Округлённые площади материков, млн км²: Евразия 54, Африка 30, Северная Америка 24, Южная Америка 18, Антарктида 14, Австралия 7,7. Площадь Тихого океана округлённо равна 169 млн км². На сколько млн км² Тихий океан больше всех шести материков вместе?",
+          "uz": "Materiklarning yaxlitlangan maydonlari, mln km²: Yevrosiyo 54, Afrika 30, Shimoliy Amerika 24, Janubiy Amerika 18, Antarktida 14, Avstraliya 7,7. Tinch okeanining maydoni yaxlitlanganda 169 mln km². Tinch okeani oltita materikning hammasidan birgalikda necha mln km² katta?"
+        },
+        "answer": 21.3,
+        "tolerance": 1,
+        "unit": {
+          "ru": "млн км²",
+          "uz": "mln km²"
+        },
+        "hint": {
+          "ru": "Сначала сложите площади всех материков.",
+          "uz": "Avval barcha materiklarning maydonlarini qoʻshing."
+        },
+        "explain": {
+          "ru": "Шаг 1. Складываем площади: $54 + 30 + 24 + 18 + 14 + 7{,}7 = 147{,}7$ млн км². Шаг 2. Вычитаем: $169 - 147{,}7 = 21{,}3$ млн км². Ответ: примерно на 21 млн км². Числа округлённые, поэтому точность ответа около 1 млн км².",
+          "uz": "1-qadam. Maydonlarni qoʻshamiz: $54 + 30 + 24 + 18 + 14 + 7{,}7 = 147{,}7$ mln km². 2-qadam. Ayiramiz: $169 - 147{,}7 = 21{,}3$ mln km². Javob: taxminan 21 mln km² katta. Sonlar yaxlitlangan, shuning uchun javob taxminan 1 mln km² aniqlikda."
+        }
+      },
+      {
+        "id": "geo.world.continents.ol-m.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Ташкент лежит примерно на 41° с.ш. Какое расстояние от Ташкента до Северного полюса вдоль меридиана? Примите 1° меридиана равным 111 км. Значения округлённые.",
+          "uz": "Toshkent taxminan 41° sh.k. da joylashgan. Meridian boʻylab Toshkentdan Shimoliy qutbgacha masofa qancha? Meridianning 1° ini 111 km deb oling. Qiymatlar yaxlitlangan."
+        },
+        "answer": 5439,
+        "tolerance": 60,
+        "unit": {
+          "ru": "км",
+          "uz": "km"
+        },
+        "hint": {
+          "ru": "Какова широта Северного полюса?",
+          "uz": "Shimoliy qutbning kengligi qancha?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Широта Северного полюса равна 90°. Шаг 2. Разность широт: $n = 90 - 41 = 49$. Шаг 3. Расстояние: $L \\approx 111 \\cdot 49 = 5439$ км. Ответ: около 5400 км.",
+          "uz": "1-qadam. Shimoliy qutbning kengligi 90°. 2-qadam. Kengliklar farqi: $n = 90 - 41 = 49$. 3-qadam. Masofa: $L \\approx 111 \\cdot 49 = 5439$ km. Javob: taxminan 5400 km."
+        }
+      },
+      {
+        "id": "geo.world.continents.ol-m.3",
+        "type": "multi",
+        "q": {
+          "ru": "Точка лежит одновременно в Южном и в Западном полушариях. На каких материках она может находиться? Острова не считайте. Выберите все верные варианты.",
+          "uz": "Nuqta bir vaqtda Janubiy va Gʻarbiy yarim sharlarda joylashgan. U qaysi materiklarda boʻlishi mumkin? Orollarni hisobga olmang. Barcha toʻgʻri variantlarni tanlang."
+        },
+        "options": [
+          {
+            "ru": "Южная Америка",
+            "uz": "Janubiy Amerika"
+          },
+          {
+            "ru": "Австралия",
+            "uz": "Avstraliya"
+          },
+          {
+            "ru": "Антарктида",
+            "uz": "Antarktida"
+          },
+          {
+            "ru": "Африка",
+            "uz": "Afrika"
+          },
+          {
+            "ru": "Евразия",
+            "uz": "Yevrosiyo"
+          }
+        ],
+        "answer": [
+          0,
+          2
+        ],
+        "hint": {
+          "ru": "Рассмотрите материки по очереди: какие лежат южнее экватора и западнее начального меридиана? Не забудьте про материк вокруг Южного полюса.",
+          "uz": "Materiklarni birma-bir koʻrib chiqing: qaysilari ekvatordan janubda va boshlangʻich meridiandan gʻarbda joylashgan? Janubiy qutb atrofidagi materikni unutmang."
+        },
+        "explain": {
+          "ru": "Шаг 1. Южное полушарие: подходят только земли южнее экватора. Евразия без островов целиком лежит севернее экватора, поэтому её исключаем. Шаг 2. Западное полушарие: подходят точки западнее начального меридиана. Австралия лежит восточнее него, поэтому её тоже исключаем. Часть Африки лежит южнее экватора, но эта часть находится восточнее начального меридиана, а западная часть Африки лежит севернее экватора. Шаг 3. Южная Америка лежит западнее начального меридиана, и большая её часть находится южнее экватора. Антарктида окружает Южный полюс, через неё проходят все меридианы, поэтому часть её лежит в Западном полушарии. Ответ: Южная Америка и Антарктида.",
+          "uz": "1-qadam. Janubiy yarim shar: faqat ekvatordan janubdagi yerlar mos keladi. Yevrosiyo orollarsiz butunlay ekvatordan shimolda, shuning uchun uni chiqarib tashlaymiz. 2-qadam. Gʻarbiy yarim shar: boshlangʻich meridiandan gʻarbdagi nuqtalar mos keladi. Avstraliya undan sharqda, shuning uchun uni ham chiqarib tashlaymiz. Afrikaning bir qismi ekvatordan janubda, lekin bu qism boshlangʻich meridiandan sharqda, Afrikaning gʻarbiy qismi esa ekvatordan shimolda. 3-qadam. Janubiy Amerika boshlangʻich meridiandan gʻarbda va uning katta qismi ekvatordan janubda. Antarktida Janubiy qutbni oʻrab turadi, undan barcha meridianlar oʻtadi, shuning uchun uning bir qismi Gʻarbiy yarim sharda. Javob: Janubiy Amerika va Antarktida."
+        }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "geo.world.continents.ol-t.1",
+        "type": "choice",
+        "q": {
+          "ru": "Судно находилось в точке 20° ю.ш., 170° в.д. и прошло вдоль параллели на восток 25° долготы. Каковы его новые координаты?",
+          "uz": "Kema 20° j.k., 170° sh.u. nuqtasida edi va parallel boʻylab sharqqa 25° uzunlikka suzdi. Uning yangi koordinatalari qanday?"
+        },
+        "options": [
+          {
+            "ru": "20° ю.ш., 195° в.д.",
+            "uz": "20° j.k., 195° sh.u."
+          },
+          {
+            "ru": "20° ю.ш., 155° з.д.",
+            "uz": "20° j.k., 155° gʻ.u."
+          },
+          {
+            "ru": "20° ю.ш., 165° з.д.",
+            "uz": "20° j.k., 165° gʻ.u."
+          },
+          {
+            "ru": "20° ю.ш., 145° в.д.",
+            "uz": "20° j.k., 145° sh.u."
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Долгота не бывает больше 180°. Что происходит после меридиана 180°?",
+          "uz": "Uzunlik 180° dan katta boʻlmaydi. 180° meridiandan keyin nima boʻladi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Судно идёт вдоль параллели, поэтому широта не меняется: 20° ю.ш. Шаг 2. До меридиана 180° остаётся $180 - 170 = 10$ градусов. Шаг 3. Ещё $25 - 10 = 15$ градусов судно проходит в Западном полушарии, где при движении на восток долгота уменьшается от 180°. Шаг 4. $180 - 15 = 165$, то есть 165° з.д. Ответ: 20° ю.ш., 165° з.д.",
+          "uz": "1-qadam. Kema parallel boʻylab suzgani uchun kenglik oʻzgarmaydi: 20° j.k. 2-qadam. 180° meridiangacha $180 - 170 = 10$ gradus qoladi. 3-qadam. Yana $25 - 10 = 15$ gradus Gʻarbiy yarim sharda oʻtiladi, u yerda sharqqa harakatlanganda uzunlik 180° dan kamayib boradi. 4-qadam. $180 - 15 = 165$, yaʼni 165° gʻ.u. Javob: 20° j.k., 165° gʻ.u."
+        }
+      },
+      {
+        "id": "geo.world.continents.ol-t.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Точки M (60° с.ш., 20° в.д.) и N (60° с.ш., 50° в.д.) лежат на одной параллели. Примите длину 1° этой параллели равной 55,5 км (округлённое значение). Какой длины будет отрезок MN на карте масштаба $1 : 5\\,000\\,000$? Считайте масштаб одинаковым вдоль всей линии.",
+          "uz": "M (60° sh.k., 20° sh.u.) va N (60° sh.k., 50° sh.u.) nuqtalar bitta parallelda yotadi. Bu parallelning 1° ini 55,5 km deb oling (yaxlitlangan qiymat). $1 : 5\\,000\\,000$ masshtabli xaritada MN kesmaning uzunligi qancha boʻladi? Masshtabni butun chiziq boʻylab bir xil deb hisoblang."
+        },
+        "answer": 33.3,
+        "tolerance": 0.7,
+        "unit": {
+          "ru": "см",
+          "uz": "sm"
+        },
+        "hint": {
+          "ru": "Сначала найдите разность долгот, затем расстояние на местности, а потом переведите его на карту.",
+          "uz": "Avval uzunliklar farqini, keyin joydagi masofani toping, soʻngra uni xaritaga oʻtkazing."
+        },
+        "explain": {
+          "ru": "Шаг 1. Точки лежат по одну сторону от начального меридиана, поэтому долготы вычитаем: $50 - 20 = 30$ градусов. Шаг 2. Расстояние вдоль параллели: $30 \\cdot 55{,}5 = 1665$ км. Шаг 3. В 1 см на карте 50 км. Шаг 4. $1665 : 50 = 33{,}3$ см. Ответ: около 33,3 см.",
+          "uz": "1-qadam. Nuqtalar boshlangʻich meridianning bir tomonida, shuning uchun uzunliklarni ayiramiz: $50 - 20 = 30$ gradus. 2-qadam. Parallel boʻylab masofa: $30 \\cdot 55{,}5 = 1665$ km. 3-qadam. Xaritadagi 1 sm da 50 km. 4-qadam. $1665 : 50 = 33{,}3$ sm. Javob: taxminan 33,3 sm."
+        }
+      },
+      {
+        "id": "geo.world.continents.ol-t.3",
+        "type": "multi",
+        "q": {
+          "ru": "Составьте два рейтинга материков: по площади и по высоте высшей точки. Округлённые площади, млн км²: Евразия 54, Африка 30, Северная Америка 24, Южная Америка 18, Антарктида 14, Австралия 7,7. Высшие точки, м: Евразия 8849, Южная Америка 6961, Северная Америка 6190, Африка 5895, Антарктида 4892, Австралия 2228. Какие из перечисленных материков занимают в обоих рейтингах одно и то же место? Выберите все верные варианты.",
+          "uz": "Materiklarning ikkita reytingini tuzing: maydon boʻyicha va eng baland nuqtasi boʻyicha. Yaxlitlangan maydonlar, mln km²: Yevrosiyo 54, Afrika 30, Shimoliy Amerika 24, Janubiy Amerika 18, Antarktida 14, Avstraliya 7,7. Eng baland nuqtalar, m: Yevrosiyo 8849, Janubiy Amerika 6961, Shimoliy Amerika 6190, Afrika 5895, Antarktida 4892, Avstraliya 2228. Roʻyxatdagi qaysi materiklar ikkala reytingda bir xil oʻrinda turadi? Barcha toʻgʻri variantlarni tanlang."
+        },
+        "options": [
+          {
+            "ru": "Евразия",
+            "uz": "Yevrosiyo"
+          },
+          {
+            "ru": "Африка",
+            "uz": "Afrika"
+          },
+          {
+            "ru": "Северная Америка",
+            "uz": "Shimoliy Amerika"
+          },
+          {
+            "ru": "Южная Америка",
+            "uz": "Janubiy Amerika"
+          },
+          {
+            "ru": "Антарктида",
+            "uz": "Antarktida"
+          }
+        ],
+        "answer": [
+          0,
+          2,
+          4
+        ],
+        "hint": {
+          "ru": "Запишите оба рейтинга рядом и сравните место каждого материка.",
+          "uz": "Ikkala reytingni yonma-yon yozing va har bir materikning oʻrnini taqqoslang."
+        },
+        "explain": {
+          "ru": "Шаг 1. Рейтинг по площади: 1) Евразия, 2) Африка, 3) Северная Америка, 4) Южная Америка, 5) Антарктида, 6) Австралия. Шаг 2. Рейтинг по высоте: 1) Евразия, 2) Южная Америка, 3) Северная Америка, 4) Африка, 5) Антарктида, 6) Австралия. Шаг 3. Сравниваем: Евразия в обоих рейтингах первая, Северная Америка третья, Антарктида пятая. Африка и Южная Америка поменялись местами: вторая и четвёртая. Ответ: Евразия, Северная Америка, Антарктида.",
+          "uz": "1-qadam. Maydon boʻyicha reyting: 1) Yevrosiyo, 2) Afrika, 3) Shimoliy Amerika, 4) Janubiy Amerika, 5) Antarktida, 6) Avstraliya. 2-qadam. Balandlik boʻyicha reyting: 1) Yevrosiyo, 2) Janubiy Amerika, 3) Shimoliy Amerika, 4) Afrika, 5) Antarktida, 6) Avstraliya. 3-qadam. Taqqoslaymiz: Yevrosiyo ikkala reytingda birinchi, Shimoliy Amerika uchinchi, Antarktida beshinchi. Afrika va Janubiy Amerika oʻrin almashgan: ikkinchi va toʻrtinchi. Javob: Yevrosiyo, Shimoliy Amerika, Antarktida."
+        }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "geo.world.continents.ol-v.1",
+        "type": "numeric",
+        "q": {
+          "ru": "На карте масштаба $1 : 2\\,000\\,000$ озеро занимает 8 см². Сколько квадратных сантиметров оно займёт на карте масштаба $1 : 500\\,000$? Площадь на карте измерена округлённо.",
+          "uz": "$1 : 2\\,000\\,000$ masshtabli xaritada koʻl 8 sm² joyni egallaydi. U $1 : 500\\,000$ masshtabli xaritada necha kvadrat santimetr joyni egallaydi? Xaritadagi maydon yaxlitlab oʻlchangan."
+        },
+        "answer": 128,
+        "tolerance": 1,
+        "unit": {
+          "ru": "см²",
+          "uz": "sm²"
+        },
+        "hint": {
+          "ru": "Найдите для каждой карты, сколько квадратных километров приходится на 1 см².",
+          "uz": "Har bir xarita uchun 1 sm² ga necha kvadrat kilometr toʻgʻri kelishini toping."
+        },
+        "explain": {
+          "ru": "Шаг 1. На первой карте в 1 см 20 км, значит, в 1 см² $20 \\cdot 20 = 400$ км². Шаг 2. Площадь озера: $8 \\cdot 400 = 3200$ км². Шаг 3. На второй карте в 1 см 5 км, значит, в 1 см² $5 \\cdot 5 = 25$ км². Шаг 4. $3200 : 25 = 128$ см². Проверка: длины выросли в 4 раза, площадь в $4 \\cdot 4 = 16$ раз, и $8 \\cdot 16 = 128$. Ответ: 128 см².",
+          "uz": "1-qadam. Birinchi xaritada 1 sm da 20 km, demak, 1 sm² da $20 \\cdot 20 = 400$ km². 2-qadam. Koʻl maydoni: $8 \\cdot 400 = 3200$ km². 3-qadam. Ikkinchi xaritada 1 sm da 5 km, demak, 1 sm² da $5 \\cdot 5 = 25$ km². 4-qadam. $3200 : 25 = 128$ sm². Tekshirish: uzunliklar 4 marta, maydon esa $4 \\cdot 4 = 16$ marta ortdi, $8 \\cdot 16 = 128$. Javob: 128 sm²."
+        }
+      },
+      {
+        "id": "geo.world.continents.ol-v.2",
+        "type": "choice",
+        "q": {
+          "ru": "Округлённые координаты Ташкента: 41° с.ш., 69° в.д. Чтобы найти антипод (точку на другом конце диаметра Земли), широту берут той же величины в другом полушарии, а долготу вычитают из 180° и меняют её сторону. В каком океане лежит антипод Ташкента?",
+          "uz": "Toshkentning yaxlitlangan koordinatalari: 41° sh.k., 69° sh.u. Antipodni (Yer diametrining ikkinchi uchidagi nuqtani) topish uchun kenglik oʻsha kattalikda boshqa yarim sharda olinadi, uzunlik esa 180° dan ayiriladi va tomoni almashtiriladi. Toshkentning antipodi qaysi okeanda joylashgan?"
+        },
+        "options": [
+          {
+            "ru": "Индийский",
+            "uz": "Hind"
+          },
+          {
+            "ru": "Атлантический",
+            "uz": "Atlantika"
+          },
+          {
+            "ru": "Южный",
+            "uz": "Janubiy"
+          },
+          {
+            "ru": "Тихий",
+            "uz": "Tinch"
+          }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Найдите координаты антипода. Затем вспомните, что лежит западнее Южной Америки и где начинается Южный океан.",
+          "uz": "Antipod koordinatalarini toping. Soʻng Janubiy Amerikadan gʻarbda nima borligini va Janubiy okean qayerdan boshlanishini eslang."
+        },
+        "explain": {
+          "ru": "Шаг 1. Широта: вместо 41° с.ш. берём 41° ю.ш. Шаг 2. Долгота: $180 - 69 = 111$, восток меняем на запад: 111° з.д. Антипод: 41° ю.ш., 111° з.д. Шаг 3. Южная Америка на этой широте лежит примерно у 70° з.д., значит, 111° з.д. находится намного западнее неё, а это Тихий океан. Шаг 4. Атлантический океан лежит восточнее Южной Америки, а Индийский — между Африкой и Австралией, в Восточном полушарии. Южный океан не подходит: в этой теме он начинается у 60° ю.ш., а 41° ю.ш. намного севернее. Ответ: Тихий океан.",
+          "uz": "1-qadam. Kenglik: 41° sh.k. oʻrniga 41° j.k. olamiz. 2-qadam. Uzunlik: $180 - 69 = 111$, sharq gʻarbga almashadi: 111° gʻ.u. Antipod: 41° j.k., 111° gʻ.u. 3-qadam. Bu kenglikda Janubiy Amerika taxminan 70° gʻ.u. atrofida joylashgan, demak, 111° gʻ.u. undan ancha gʻarbda, bu esa Tinch okeani. 4-qadam. Atlantika okeani Janubiy Amerikadan sharqda, Hind okeani esa Afrika va Avstraliya orasida, Sharqiy yarim sharda joylashgan. Janubiy okean mos kelmaydi: bu mavzuda u 60° j.k. dan boshlanadi, 41° j.k. esa ancha shimolda. Javob: Tinch okeani."
+        }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "geo.world.continents.ol-r.1",
+        "type": "numeric",
+        "q": {
+          "ru": "Точки A (60° с.ш., 30° в.д.) и B (60° с.ш., 150° з.д.) лежат на одной параллели. Первый маршрут идёт вдоль параллели 60°, второй — по меридианам через Северный полюс. На сколько километров второй маршрут короче первого? Примите 1° меридиана равным 111 км, а 1° параллели 60° равным 55,5 км. Значения округлённые.",
+          "uz": "A (60° sh.k., 30° sh.u.) va B (60° sh.k., 150° gʻ.u.) nuqtalar bitta parallelda yotadi. Birinchi yoʻnalish 60° parallel boʻylab, ikkinchisi meridianlar boʻylab Shimoliy qutb orqali oʻtadi. Ikkinchi yoʻnalish birinchisidan necha kilometr qisqa? Meridianning 1° ini 111 km, 60° parallelning 1° ini 55,5 km deb oling. Qiymatlar yaxlitlangan."
+        },
+        "answer": 3330,
+        "tolerance": 40,
+        "unit": {
+          "ru": "км",
+          "uz": "km"
+        },
+        "hint": {
+          "ru": "Найдите разность долгот. Из каких двух отрезков меридианов состоит второй маршрут?",
+          "uz": "Uzunliklar farqini toping. Ikkinchi yoʻnalish qaysi ikki meridian boʻlagidan iborat?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Точки лежат по разные стороны от начального меридиана, поэтому долготы складываем: $30 + 150 = 180$ градусов. Шаг 2. Вдоль параллели в обе стороны путь одинаков, длина первого маршрута: $180 \\cdot 55{,}5 = 9990$ км. Шаг 3. От точки A до полюса $90 - 60 = 30$ градусов меридиана, от полюса до точки B тоже 30 градусов, всего 60 градусов. Шаг 4. Длина второго маршрута: $60 \\cdot 111 = 6660$ км. Шаг 5. Разность: $9990 - 6660 = 3330$ км. Ответ: примерно на 3330 км. Вывод: между далёкими точками одной параллели путь в сторону полюса короче.",
+          "uz": "1-qadam. Nuqtalar boshlangʻich meridianning turli tomonlarida, shuning uchun uzunliklarni qoʻshamiz: $30 + 150 = 180$ gradus. 2-qadam. Parallel boʻylab ikkala tomonga ham yoʻl bir xil, birinchi yoʻnalish uzunligi: $180 \\cdot 55{,}5 = 9990$ km. 3-qadam. A nuqtadan qutbgacha $90 - 60 = 30$ gradus meridian, qutbdan B nuqtagacha ham 30 gradus, jami 60 gradus. 4-qadam. Ikkinchi yoʻnalish uzunligi: $60 \\cdot 111 = 6660$ km. 5-qadam. Farq: $9990 - 6660 = 3330$ km. Javob: taxminan 3330 km qisqa. Xulosa: bitta parallelda yotgan uzoq nuqtalar orasida qutb tomon yoʻl qisqaroq."
+        }
+      },
+      {
+        "id": "geo.world.continents.ol-r.2",
+        "type": "numeric",
+        "q": {
+          "ru": "На карте две точки лежат на одном меридиане: одна на 38° с.ш., другая на 42° с.ш. Расстояние между ними на карте равно 8,88 см. Найдите знаменатель числового масштаба этой карты. Примите 1° меридиана равным 111 км. Значения округлённые.",
+          "uz": "Xaritada ikki nuqta bitta meridianda yotadi: biri 38° sh.k. da, ikkinchisi 42° sh.k. da. Ular orasidagi masofa xaritada 8,88 sm. Bu xaritaning sonli masshtabi maxrajini toping. Meridianning 1° ini 111 km deb oling. Qiymatlar yaxlitlangan."
+        },
+        "answer": 5000000,
+        "tolerance": 100000,
+        "hint": {
+          "ru": "Найдите расстояние на местности, затем узнайте, сколько километров приходится на 1 см.",
+          "uz": "Joydagi masofani toping, keyin 1 sm ga necha kilometr toʻgʻri kelishini aniqlang."
+        },
+        "explain": {
+          "ru": "Шаг 1. Обе точки лежат в Северном полушарии, поэтому широты вычитаем: $n = 42 - 38 = 4$. Шаг 2. Расстояние на местности: $L \\approx 111 \\cdot 4 = 444$ км. Шаг 3. На 1 см карты приходится $444 : 8{,}88 = 50$ км. Шаг 4. В 1 км содержится 100 000 см, поэтому 50 км — это $5\\,000\\,000$ см. Масштаб равен $1 : 5\\,000\\,000$. Ответ: $5\\,000\\,000$.",
+          "uz": "1-qadam. Ikkala nuqta Shimoliy yarim sharda, shuning uchun kengliklarni ayiramiz: $n = 42 - 38 = 4$. 2-qadam. Joydagi masofa: $L \\approx 111 \\cdot 4 = 444$ km. 3-qadam. Xaritadagi 1 sm ga $444 : 8{,}88 = 50$ km toʻgʻri keladi. 4-qadam. 1 km da 100 000 sm bor, shuning uchun 50 km — bu $5\\,000\\,000$ sm. Masshtab $1 : 5\\,000\\,000$ ga teng. Javob: $5\\,000\\,000$."
+        }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "geo.world.continents.run.1",
+      "type": "choice",
+      "q": {
+        "ru": "Самый большой материк?",
+        "uz": "Eng katta materik qaysi?"
+      },
+      "options": [
+        {
+          "ru": "Евразия",
+          "uz": "Yevrosiyo"
+        },
+        {
+          "ru": "Африка",
+          "uz": "Afrika"
+        },
+        {
+          "ru": "Северная Америка",
+          "uz": "Shimoliy Amerika"
+        },
+        {
+          "ru": "Антарктида",
+          "uz": "Antarktida"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Он состоит из Европы и Азии.",
+        "uz": "U Yevropa va Osiyodan iborat."
+      },
+      "explain": {
+        "ru": "Евразия — самый большой материк, около 54 млн км².",
+        "uz": "Yevrosiyo — eng katta materik, taxminan 54 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.2",
+      "type": "choice",
+      "q": {
+        "ru": "Самый маленький материк?",
+        "uz": "Eng kichik materik qaysi?"
+      },
+      "options": [
+        {
+          "ru": "Антарктида",
+          "uz": "Antarktida"
+        },
+        {
+          "ru": "Южная Америка",
+          "uz": "Janubiy Amerika"
+        },
+        {
+          "ru": "Австралия",
+          "uz": "Avstraliya"
+        },
+        {
+          "ru": "Африка",
+          "uz": "Afrika"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Его площадь около 7,7 млн км².",
+        "uz": "Uning maydoni taxminan 7,7 mln km²."
+      },
+      "explain": {
+        "ru": "Австралия — самый маленький материк, около 7,7 млн км².",
+        "uz": "Avstraliya — eng kichik materik, taxminan 7,7 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.3",
+      "type": "choice",
+      "q": {
+        "ru": "Самый большой океан?",
+        "uz": "Eng katta okean qaysi?"
+      },
+      "options": [
+        {
+          "ru": "Атлантический",
+          "uz": "Atlantika"
+        },
+        {
+          "ru": "Индийский",
+          "uz": "Hind"
+        },
+        {
+          "ru": "Южный",
+          "uz": "Janubiy"
+        },
+        {
+          "ru": "Тихий",
+          "uz": "Tinch"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Он больше всей суши Земли.",
+        "uz": "U Yerning butun quruqligidan katta."
+      },
+      "explain": {
+        "ru": "Тихий океан — самый большой, около 169 млн км².",
+        "uz": "Tinch okeani — eng kattasi, taxminan 169 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.4",
+      "type": "choice",
+      "q": {
+        "ru": "Самый маленький из пяти океанов?",
+        "uz": "Beshta okeanning eng kichigi qaysi?"
+      },
+      "options": [
+        {
+          "ru": "Южный",
+          "uz": "Janubiy"
+        },
+        {
+          "ru": "Северный Ледовитый",
+          "uz": "Shimoliy Muz"
+        },
+        {
+          "ru": "Индийский",
+          "uz": "Hind"
+        },
+        {
+          "ru": "Атлантический",
+          "uz": "Atlantika"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Он лежит вокруг Северного полюса.",
+        "uz": "U Shimoliy qutb atrofida joylashgan."
+      },
+      "explain": {
+        "ru": "Северный Ледовитый океан — самый маленький, около 16 млн км².",
+        "uz": "Shimoliy Muz okeani — eng kichigi, taxminan 16 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.5",
+      "type": "choice",
+      "q": {
+        "ru": "Второй по площади материк?",
+        "uz": "Maydoni boʻyicha ikkinchi materik qaysi?"
+      },
+      "options": [
+        {
+          "ru": "Северная Америка",
+          "uz": "Shimoliy Amerika"
+        },
+        {
+          "ru": "Евразия",
+          "uz": "Yevrosiyo"
+        },
+        {
+          "ru": "Африка",
+          "uz": "Afrika"
+        },
+        {
+          "ru": "Южная Америка",
+          "uz": "Janubiy Amerika"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Его площадь около 30 млн км².",
+        "uz": "Uning maydoni taxminan 30 mln km²."
+      },
+      "explain": {
+        "ru": "На втором месте Африка, около 30 млн км².",
+        "uz": "Ikkinchi oʻrinda Afrika, taxminan 30 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.6",
+      "type": "choice",
+      "q": {
+        "ru": "Северная граница Южного океана в этой теме?",
+        "uz": "Bu mavzuda Janubiy okeanning shimoliy chegarasi?"
+      },
+      "options": [
+        {
+          "ru": "60° ю.ш.",
+          "uz": "60° j.k."
+        },
+        {
+          "ru": "30° ю.ш.",
+          "uz": "30° j.k."
+        },
+        {
+          "ru": "60° с.ш.",
+          "uz": "60° sh.k."
+        },
+        {
+          "ru": "Экватор",
+          "uz": "Ekvator"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Этот океан окружает Антарктиду.",
+        "uz": "Bu okean Antarktidani oʻrab turadi."
+      },
+      "explain": {
+        "ru": "В этой теме северной границей Южного океана считается параллель 60° ю.ш.",
+        "uz": "Bu mavzuda Janubiy okeanning shimoliy chegarasi 60° j.k. paralleli deb olinadi."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.7",
+      "type": "choice",
+      "q": {
+        "ru": "Площадь Африки, округлённо?",
+        "uz": "Afrikaning maydoni, yaxlitlanganda?"
+      },
+      "options": [
+        {
+          "ru": "24 млн км²",
+          "uz": "24 mln km²"
+        },
+        {
+          "ru": "14 млн км²",
+          "uz": "14 mln km²"
+        },
+        {
+          "ru": "54 млн км²",
+          "uz": "54 mln km²"
+        },
+        {
+          "ru": "30 млн км²",
+          "uz": "30 mln km²"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Это второй по площади материк.",
+        "uz": "Bu maydoni boʻyicha ikkinchi materik."
+      },
+      "explain": {
+        "ru": "Площадь Африки — около 30 млн км².",
+        "uz": "Afrikaning maydoni taxminan 30 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.8",
+      "type": "choice",
+      "q": {
+        "ru": "Площадь Евразии, округлённо?",
+        "uz": "Yevrosiyoning maydoni, yaxlitlanganda?"
+      },
+      "options": [
+        {
+          "ru": "30 млн км²",
+          "uz": "30 mln km²"
+        },
+        {
+          "ru": "54 млн км²",
+          "uz": "54 mln km²"
+        },
+        {
+          "ru": "24 млн км²",
+          "uz": "24 mln km²"
+        },
+        {
+          "ru": "85 млн км²",
+          "uz": "85 mln km²"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Это самый большой материк.",
+        "uz": "Bu eng katta materik."
+      },
+      "explain": {
+        "ru": "Площадь Евразии — около 54 млн км².",
+        "uz": "Yevrosiyoning maydoni taxminan 54 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.9",
+      "type": "choice",
+      "q": {
+        "ru": "Площадь Тихого океана, если океанов пять?",
+        "uz": "Okeanlar beshta boʻlsa, Tinch okeani maydoni?"
+      },
+      "options": [
+        {
+          "ru": "85 млн км²",
+          "uz": "85 mln km²"
+        },
+        {
+          "ru": "71 млн км²",
+          "uz": "71 mln km²"
+        },
+        {
+          "ru": "169 млн км²",
+          "uz": "169 mln km²"
+        },
+        {
+          "ru": "361 млн км²",
+          "uz": "361 mln km²"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Это число больше площади всей суши, но меньше площади всех океанов.",
+        "uz": "Bu son butun quruqlik maydonidan katta, lekin barcha okeanlar maydonidan kichik."
+      },
+      "explain": {
+        "ru": "При делении на пять океанов площадь Тихого океана — около 169 млн км².",
+        "uz": "Beshta okean olinganda Tinch okeanining maydoni taxminan 169 mln km²."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.10",
+      "type": "choice",
+      "q": {
+        "ru": "Площадь всей суши Земли, округлённо?",
+        "uz": "Yerning butun quruqligi maydoni, yaxlitlanganda?"
+      },
+      "options": [
+        {
+          "ru": "149 млн км²",
+          "uz": "149 mln km²"
+        },
+        {
+          "ru": "510 млн км²",
+          "uz": "510 mln km²"
+        },
+        {
+          "ru": "361 млн км²",
+          "uz": "361 mln km²"
+        },
+        {
+          "ru": "54 млн км²",
+          "uz": "54 mln km²"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Суша занимает около 29 % поверхности Земли.",
+        "uz": "Quruqlik Yer yuzasining taxminan 29 % ini egallaydi."
+      },
+      "explain": {
+        "ru": "Суша занимает около 149 млн км²: это примерно 29 % от 510 млн км².",
+        "uz": "Quruqlik taxminan 149 mln km² ni egallaydi: bu 510 mln km² ning qariyb 29 % i."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.11",
+      "type": "choice",
+      "q": {
+        "ru": "Самая высокая вершина Земли?",
+        "uz": "Yerning eng baland choʻqqisi?"
+      },
+      "options": [
+        {
+          "ru": "Аконкагуа",
+          "uz": "Akonkagua"
+        },
+        {
+          "ru": "Килиманджаро",
+          "uz": "Kilimanjaro"
+        },
+        {
+          "ru": "Денали",
+          "uz": "Denali"
+        },
+        {
+          "ru": "Джомолунгма (Эверест)",
+          "uz": "Jomolungma (Everest)"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Она находится в Гималаях.",
+        "uz": "U Himolay togʻlarida joylashgan."
+      },
+      "explain": {
+        "ru": "Джомолунгма, или Эверест, — высшая точка Земли, около 8849 м.",
+        "uz": "Jomolungma yoki Everest — Yerning eng baland nuqtasi, taxminan 8849 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.12",
+      "type": "choice",
+      "q": {
+        "ru": "Высшая точка Африки?",
+        "uz": "Afrikaning eng baland nuqtasi?"
+      },
+      "options": [
+        {
+          "ru": "Килиманджаро",
+          "uz": "Kilimanjaro"
+        },
+        {
+          "ru": "Аконкагуа",
+          "uz": "Akonkagua"
+        },
+        {
+          "ru": "Винсон",
+          "uz": "Vinson"
+        },
+        {
+          "ru": "Косцюшко",
+          "uz": "Kostsyushko"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Её высота около 5895 м.",
+        "uz": "Uning balandligi taxminan 5895 m."
+      },
+      "explain": {
+        "ru": "Высшая точка Африки — Килиманджаро, около 5895 м.",
+        "uz": "Afrikaning eng baland nuqtasi — Kilimanjaro, taxminan 5895 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.13",
+      "type": "choice",
+      "q": {
+        "ru": "Высшая точка Южной Америки?",
+        "uz": "Janubiy Amerikaning eng baland nuqtasi?"
+      },
+      "options": [
+        {
+          "ru": "Денали",
+          "uz": "Denali"
+        },
+        {
+          "ru": "Аконкагуа",
+          "uz": "Akonkagua"
+        },
+        {
+          "ru": "Килиманджаро",
+          "uz": "Kilimanjaro"
+        },
+        {
+          "ru": "Эверест",
+          "uz": "Everest"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Её высота около 6961 м.",
+        "uz": "Uning balandligi taxminan 6961 m."
+      },
+      "explain": {
+        "ru": "Высшая точка Южной Америки — Аконкагуа, около 6961 м.",
+        "uz": "Janubiy Amerikaning eng baland nuqtasi — Akonkagua, taxminan 6961 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.14",
+      "type": "choice",
+      "q": {
+        "ru": "Высшая точка Северной Америки?",
+        "uz": "Shimoliy Amerikaning eng baland nuqtasi?"
+      },
+      "options": [
+        {
+          "ru": "Винсон",
+          "uz": "Vinson"
+        },
+        {
+          "ru": "Косцюшко",
+          "uz": "Kostsyushko"
+        },
+        {
+          "ru": "Денали (Мак-Кинли)",
+          "uz": "Denali (Mak-Kinli)"
+        },
+        {
+          "ru": "Аконкагуа",
+          "uz": "Akonkagua"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Её высота около 6190 м.",
+        "uz": "Uning balandligi taxminan 6190 m."
+      },
+      "explain": {
+        "ru": "Высшая точка Северной Америки — Денали, или Мак-Кинли, около 6190 м.",
+        "uz": "Shimoliy Amerikaning eng baland nuqtasi — Denali yoki Mak-Kinli, taxminan 6190 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.15",
+      "type": "choice",
+      "q": {
+        "ru": "Высшая точка Австралии?",
+        "uz": "Avstraliyaning eng baland nuqtasi?"
+      },
+      "options": [
+        {
+          "ru": "Винсон",
+          "uz": "Vinson"
+        },
+        {
+          "ru": "Килиманджаро",
+          "uz": "Kilimanjaro"
+        },
+        {
+          "ru": "Денали",
+          "uz": "Denali"
+        },
+        {
+          "ru": "Косцюшко",
+          "uz": "Kostsyushko"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Это самая низкая из высших точек материков, около 2228 м.",
+        "uz": "Bu materiklarning eng baland nuqtalari ichida eng pasti, taxminan 2228 m."
+      },
+      "explain": {
+        "ru": "Высшая точка Австралии — гора Косцюшко, около 2228 м.",
+        "uz": "Avstraliyaning eng baland nuqtasi — Kostsyushko togʻi, taxminan 2228 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.16",
+      "type": "choice",
+      "q": {
+        "ru": "Высота Джомолунгмы, округлённо?",
+        "uz": "Jomolungmaning balandligi, yaxlitlanganda?"
+      },
+      "options": [
+        {
+          "ru": "8849 м",
+          "uz": "8849 m"
+        },
+        {
+          "ru": "6961 м",
+          "uz": "6961 m"
+        },
+        {
+          "ru": "10 900 м",
+          "uz": "10 900 m"
+        },
+        {
+          "ru": "5895 м",
+          "uz": "5895 m"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Это больше 8 км, но меньше 9 км.",
+        "uz": "Bu 8 km dan koʻp, lekin 9 km dan kam."
+      },
+      "explain": {
+        "ru": "Высота Джомолунгмы — около 8849 м.",
+        "uz": "Jomolungmaning balandligi taxminan 8849 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.17",
+      "type": "choice",
+      "q": {
+        "ru": "Глубочайшее место Мирового океана?",
+        "uz": "Dunyo okeanining eng chuqur joyi?"
+      },
+      "options": [
+        {
+          "ru": "Зондский жёлоб",
+          "uz": "Zond botigʻi"
+        },
+        {
+          "ru": "Марианская впадина",
+          "uz": "Mariana botigʻi"
+        },
+        {
+          "ru": "Впадина Моллой",
+          "uz": "Molloy botigʻi"
+        },
+        {
+          "ru": "Жёлоб Пуэрто-Рико",
+          "uz": "Puerto-Riko botigʻi"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Она находится в Тихом океане.",
+        "uz": "U Tinch okeanida joylashgan."
+      },
+      "explain": {
+        "ru": "Глубочайшее место — Марианская впадина в Тихом океане.",
+        "uz": "Eng chuqur joy — Tinch okeanidagi Mariana botigʻi."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.18",
+      "type": "choice",
+      "q": {
+        "ru": "Глубина Марианской впадины, округлённо?",
+        "uz": "Mariana botigʻining chuqurligi, yaxlitlanganda?"
+      },
+      "options": [
+        {
+          "ru": "8400 м",
+          "uz": "8400 m"
+        },
+        {
+          "ru": "5600 м",
+          "uz": "5600 m"
+        },
+        {
+          "ru": "10 900 м",
+          "uz": "10 900 m"
+        },
+        {
+          "ru": "7200 м",
+          "uz": "7200 m"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Глубина больше высоты Джомолунгмы.",
+        "uz": "Chuqurligi Jomolungmaning balandligidan katta."
+      },
+      "explain": {
+        "ru": "Глубина Марианской впадины — около 10 900 м.",
+        "uz": "Mariana botigʻining chuqurligi taxminan 10 900 m."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.19",
+      "type": "choice",
+      "q": {
+        "ru": "Широта экватора?",
+        "uz": "Ekvatorning kengligi?"
+      },
+      "options": [
+        "90°",
+        "0°",
+        "180°",
+        "45°"
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "От экватора начинают отсчёт широты.",
+        "uz": "Kenglik ekvatordan boshlab hisoblanadi."
+      },
+      "explain": {
+        "ru": "Широту отсчитывают от экватора, поэтому его широта равна 0°.",
+        "uz": "Kenglik ekvatordan hisoblanadi, shuning uchun uning kengligi 0°."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.20",
+      "type": "choice",
+      "q": {
+        "ru": "Наибольшая возможная долгота?",
+        "uz": "Eng katta uzunlik qancha boʻlishi mumkin?"
+      },
+      "options": [
+        "90°",
+        "360°",
+        "60°",
+        "180°"
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Долготу отсчитывают на восток и на запад отдельно.",
+        "uz": "Uzunlik sharq va gʻarb tomonga alohida hisoblanadi."
+      },
+      "explain": {
+        "ru": "Долгота меняется от 0° до 180° к востоку и к западу.",
+        "uz": "Uzunlik sharqqa va gʻarbga 0° dan 180° gacha oʻzgaradi."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.21",
+      "type": "choice",
+      "q": {
+        "ru": "Какая линия имеет долготу 0°?",
+        "uz": "Qaysi chiziqning uzunligi 0°?"
+      },
+      "options": [
+        {
+          "ru": "Экватор",
+          "uz": "Ekvator"
+        },
+        {
+          "ru": "Параллель 60°",
+          "uz": "60° parallel"
+        },
+        {
+          "ru": "Начальный меридиан",
+          "uz": "Boshlangʻich meridian"
+        },
+        {
+          "ru": "Меридиан 180°",
+          "uz": "180° meridian"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "От этой линии отсчитывают долготу.",
+        "uz": "Uzunlik shu chiziqdan boshlab hisoblanadi."
+      },
+      "explain": {
+        "ru": "Долготу 0° имеет начальный меридиан, он проходит через Гринвич.",
+        "uz": "Uzunligi 0° boʻlgan chiziq — Grinvichdan oʻtadigan boshlangʻich meridian."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.22",
+      "type": "choice",
+      "q": {
+        "ru": "В каких полушариях лежит Ташкент?",
+        "uz": "Toshkent qaysi yarim sharlarda joylashgan?"
+      },
+      "options": [
+        {
+          "ru": "Северном и Восточном",
+          "uz": "Shimoliy va Sharqiy"
+        },
+        {
+          "ru": "Северном и Западном",
+          "uz": "Shimoliy va Gʻarbiy"
+        },
+        {
+          "ru": "Южном и Восточном",
+          "uz": "Janubiy va Sharqiy"
+        },
+        {
+          "ru": "Южном и Западном",
+          "uz": "Janubiy va Gʻarbiy"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Координаты Ташкента примерно 41° с.ш., 69° в.д.",
+        "uz": "Toshkentning koordinatalari taxminan 41° sh.k., 69° sh.u."
+      },
+      "explain": {
+        "ru": "41° с.ш. — Северное полушарие, 69° в.д. — Восточное.",
+        "uz": "41° sh.k. — Shimoliy yarim shar, 69° sh.u. — Sharqiy yarim shar."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.23",
+      "type": "choice",
+      "q": {
+        "ru": "Какая точка лежит в Южном и Западном полушариях?",
+        "uz": "Qaysi nuqta Janubiy va Gʻarbiy yarim sharlarda joylashgan?"
+      },
+      "options": [
+        {
+          "ru": "20° с.ш., 40° в.д.",
+          "uz": "20° sh.k., 40° sh.u."
+        },
+        {
+          "ru": "20° ю.ш., 40° в.д.",
+          "uz": "20° j.k., 40° sh.u."
+        },
+        {
+          "ru": "20° с.ш., 40° з.д.",
+          "uz": "20° sh.k., 40° gʻ.u."
+        },
+        {
+          "ru": "20° ю.ш., 40° з.д.",
+          "uz": "20° j.k., 40° gʻ.u."
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Нужны южная широта и западная долгота.",
+        "uz": "Janubiy kenglik va gʻarbiy uzunlik kerak."
+      },
+      "explain": {
+        "ru": "Южное полушарие — ю.ш., Западное — з.д.: 20° ю.ш., 40° з.д.",
+        "uz": "Janubiy yarim shar — j.k., Gʻarbiy yarim shar — gʻ.u.: 20° j.k., 40° gʻ.u."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.24",
+      "type": "choice",
+      "q": {
+        "ru": "Длина 1° меридиана, округлённо?",
+        "uz": "Meridian 1° ining uzunligi, yaxlitlanganda?"
+      },
+      "options": [
+        {
+          "ru": "40 км",
+          "uz": "40 km"
+        },
+        {
+          "ru": "111 км",
+          "uz": "111 km"
+        },
+        {
+          "ru": "360 км",
+          "uz": "360 km"
+        },
+        {
+          "ru": "15 км",
+          "uz": "15 km"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Разделите 40 000 км на 360.",
+        "uz": "40 000 km ni 360 ga boʻling."
+      },
+      "explain": {
+        "ru": "$40\\,000 : 360 \\approx 111$ км.",
+        "uz": "$40\\,000 : 360 \\approx 111$ km."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.25",
+      "type": "choice",
+      "q": {
+        "ru": "Разность широт 10° с.ш. и 20° ю.ш.?",
+        "uz": "10° sh.k. va 20° j.k. kengliklari farqi?"
+      },
+      "options": [
+        "10°",
+        "20°",
+        "30°",
+        "40°"
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Точки лежат по разные стороны от экватора.",
+        "uz": "Nuqtalar ekvatorning turli tomonlarida."
+      },
+      "explain": {
+        "ru": "Широты складываем: $10 + 20 = 30$ градусов.",
+        "uz": "Kengliklarni qoʻshamiz: $10 + 20 = 30$ gradus."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.26",
+      "type": "choice",
+      "q": {
+        "ru": "Разность долгот 30° в.д. и 40° з.д.?",
+        "uz": "30° sh.u. va 40° gʻ.u. uzunliklari farqi?"
+      },
+      "options": [
+        "70°",
+        "10°",
+        "40°",
+        "30°"
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Точки лежат по разные стороны от начального меридиана.",
+        "uz": "Nuqtalar boshlangʻich meridianning turli tomonlarida."
+      },
+      "explain": {
+        "ru": "Долготы складываем: $30 + 40 = 70$ градусов.",
+        "uz": "Uzunliklarni qoʻshamiz: $30 + 40 = 70$ gradus."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.27",
+      "type": "choice",
+      "q": {
+        "ru": "Масштаб $1 : 1\\,000\\,000$. Сколько км в 1 см?",
+        "uz": "Masshtab $1 : 1\\,000\\,000$. 1 sm da necha km?"
+      },
+      "options": [
+        {
+          "ru": "1 км",
+          "uz": "1 km"
+        },
+        {
+          "ru": "100 км",
+          "uz": "100 km"
+        },
+        {
+          "ru": "1000 км",
+          "uz": "1000 km"
+        },
+        {
+          "ru": "10 км",
+          "uz": "10 km"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Отбросьте у знаменателя пять нулей.",
+        "uz": "Maxrajdan beshta nolni tashlang."
+      },
+      "explain": {
+        "ru": "1 000 000 см — это 10 км, поэтому в 1 см 10 км.",
+        "uz": "1 000 000 sm — bu 10 km, shuning uchun 1 sm da 10 km."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.28",
+      "type": "choice",
+      "q": {
+        "ru": "Масштаб $1 : 500\\,000$. Сколько км в 4 см?",
+        "uz": "Masshtab $1 : 500\\,000$. 4 sm da necha km?"
+      },
+      "options": [
+        {
+          "ru": "2 км",
+          "uz": "2 km"
+        },
+        {
+          "ru": "20 км",
+          "uz": "20 km"
+        },
+        {
+          "ru": "200 км",
+          "uz": "200 km"
+        },
+        {
+          "ru": "5 км",
+          "uz": "5 km"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Сначала найдите, сколько км в 1 см.",
+        "uz": "Avval 1 sm da necha km borligini toping."
+      },
+      "explain": {
+        "ru": "В 1 см 5 км, поэтому $4 \\cdot 5 = 20$ км.",
+        "uz": "1 sm da 5 km, shuning uchun $4 \\cdot 5 = 20$ km."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.29",
+      "type": "choice",
+      "q": {
+        "ru": "Масштаб $1 : 5\\,000\\,000$. Сколько см займут 150 км?",
+        "uz": "Masshtab $1 : 5\\,000\\,000$. 150 km necha sm boʻladi?"
+      },
+      "options": [
+        {
+          "ru": "3 см",
+          "uz": "3 sm"
+        },
+        {
+          "ru": "30 см",
+          "uz": "30 sm"
+        },
+        {
+          "ru": "15 см",
+          "uz": "15 sm"
+        },
+        {
+          "ru": "5 см",
+          "uz": "5 sm"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "В 1 см этой карты 50 км.",
+        "uz": "Bu xaritaning 1 sm ida 50 km."
+      },
+      "explain": {
+        "ru": "В 1 см 50 км, поэтому $150 : 50 = 3$ см.",
+        "uz": "1 sm da 50 km, shuning uchun $150 : 50 = 3$ sm."
+      }
+    },
+    {
+      "id": "geo.world.continents.run.30",
+      "type": "choice",
+      "q": {
+        "ru": "Какой масштаб самый крупный?",
+        "uz": "Qaysi masshtab eng yirik?"
+      },
+      "options": [
+        "1 : 1 000 000",
+        "1 : 100 000",
+        "1 : 10 000",
+        "1 : 50 000 000"
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Чем меньше знаменатель, тем крупнее масштаб.",
+        "uz": "Maxraj qancha kichik boʻlsa, masshtab shuncha yirik."
+      },
+      "explain": {
+        "ru": "Наименьший знаменатель у масштаба $1 : 10\\,000$, он самый крупный.",
+        "uz": "Eng kichik maxraj $1 : 10\\,000$ masshtabda, u eng yirik."
+      }
+    }
+  ]
+}

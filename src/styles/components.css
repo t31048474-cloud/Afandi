@@ -1,0 +1,391 @@
+/* Components, in reading order: shell, corner, hud, compass, then learning screens. */
+
+/* ---------- shell ---------- */
+.outlet {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 72px clamp(16px, 4vw, 48px) 160px;
+}
+
+.view {
+  animation: view-in 0.45s var(--ease) both;
+}
+
+@keyframes view-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.eyebrow {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin: 0 0 10px;
+}
+
+.lead {
+  font-size: 1.15rem;
+  max-width: 56ch;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  /* room for a second line when a long label wraps */
+  padding: 6px 24px;
+  border-radius: 999px;
+  border: 2px solid var(--fg);
+  text-align: center;
+  /* a button sizes itself to its text, so only `anywhere` lets a long word shrink it */
+  overflow-wrap: anywhere;
+  background: var(--surface);
+  color: var(--fg);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-1);
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+.btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* A slim bar while a slow page and its data load; the router shows it after 150 ms. */
+.route-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 80;
+  height: 3px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.route-progress::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, var(--saffron) 30%, var(--accent) 70%, transparent);
+  animation: route-progress 1.1s var(--ease) infinite;
+}
+
+.route-progress[hidden] {
+  display: none;
+}
+
+@keyframes route-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-progress::before {
+    width: 100%;
+    background: var(--saffron);
+  }
+}
+
+/* Long words wrap instead of pushing a card or button past a 320 px screen. German
+   compounds also hyphenate, by the <html lang> that applyLang sets. */
+h1,
+h2,
+h3,
+.lead,
+.toast,
+.lang-item {
+  overflow-wrap: break-word;
+}
+
+:lang(de) :is(h1, h2, h3, .eyebrow, .lead, .btn, .toast, .lang-item) {
+  hyphens: auto;
+}
+
+/* ---------- settings corner (top-left) ---------- */
+.settings-corner {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
+  z-index: 40;
+  display: flex;
+  gap: 8px;
+}
+
+.corner-btn {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--fg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: var(--shadow-1);
+  transition: transform var(--dur) var(--ease);
+}
+
+.corner-btn:hover {
+  transform: translateY(-1px);
+}
+
+.corner-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ---------- xurjun hud (top-right) ---------- */
+.xurjun {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  z-index: 40;
+  display: flex;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bone);
+  box-shadow: var(--shadow-1);
+  font-family: var(--font-display);
+}
+
+.hud-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px 5px 8px;
+  border-radius: 999px;
+}
+
+.hud-tanga {
+  background: rgba(242, 177, 52, 0.18);
+}
+
+.hud-bilim {
+  background: rgba(43, 163, 160, 0.18);
+}
+
+.hud-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.hud-value {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+}
+
+.hud-label {
+  font-family: var(--font-text);
+  font-size: 0.72rem;
+  opacity: 0.75;
+}
+
+.xurjun.is-bump {
+  animation: hud-bump 0.6s var(--ease);
+}
+
+@keyframes hud-bump {
+  30% {
+    transform: scale(1.07);
+  }
+}
+
+@media (max-width: 480px) {
+  .hud-label {
+    display: none;
+  }
+}
+
+/* ---------- compass nav (bottom-right) ---------- */
+.compass {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 50;
+}
+
+.compass-trigger {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 3px solid var(--ink);
+  background: var(--saffron);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-2);
+  transition: transform 0.5s var(--ease);
+}
+
+.compass.is-open .compass-trigger {
+  transform: rotate(135deg);
+}
+
+.compass-trigger svg {
+  width: 30px;
+  height: 30px;
+}
+
+.compass-list {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  width: 52px;
+  height: 52px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compass-list[hidden] {
+  display: block;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.compass-list li {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.compass-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 18px 0 12px;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  color: var(--fg);
+  white-space: nowrap;
+  box-shadow: var(--shadow-1);
+  opacity: 0;
+  transform: translate(0, 0) scale(0.4);
+  transition:
+    transform 0.45s var(--ease),
+    opacity 0.3s var(--ease),
+    visibility 0s linear 0.45s;
+  transition-delay: calc(var(--i) * 35ms);
+}
+
+.compass.is-open .compass-item {
+  opacity: 1;
+  transform: translate(var(--x), var(--y)) scale(1);
+  transition-delay: calc(var(--i) * 35ms);
+}
+
+.compass-item:hover,
+.compass-item:focus-visible {
+  background: var(--saffron);
+  color: var(--ink);
+}
+
+.compass-item[aria-current='page'] {
+  background: var(--ink);
+  color: var(--bone);
+}
+
+.compass-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.compass-label {
+  font: 600 0.95rem/1.2 var(--font-display);
+}
+
+/* ---------- language menu ---------- */
+.lang-wrap {
+  position: relative;
+}
+
+.corner-lang {
+  font-family: var(--font-display);
+  letter-spacing: 0.06em;
+}
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 60;
+  display: grid;
+  min-width: 170px;
+  padding: 6px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-2);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+}
+
+.lang-menu[hidden] {
+  display: none;
+}
+
+.lang-item {
+  padding: 10px 12px;
+  border: 0;
+  border-radius: var(--r-1);
+  background: none;
+  color: var(--fg);
+  text-align: left;
+  font-weight: 600;
+}
+
+.lang-item:hover,
+.lang-item:focus-visible {
+  background: var(--surface-2);
+}
+
+.lang-item[aria-checked='true'] {
+  background: var(--saffron);
+  color: var(--ink);
+}
+
+.lang-row {
+  flex-wrap: wrap;
+}
+
+/* Short screens: the compass packs its items closer. */
+.compass.is-tight .compass-item {
+  height: 40px;
+}

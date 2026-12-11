@@ -1,0 +1,1831 @@
+{
+  "id": "rus.morf.parts",
+  "title": {
+    "ru": "Части речи",
+    "uz": "Nutq qismlari"
+  },
+  "grade": 6,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Что такое части речи",
+        "uz": "Nutq qismlari nima"
+      },
+      {
+        "type": "p",
+        "ru": "Части речи — это большие группы слов. Слова попадают в одну группу по трём приметам: что они обозначают, как изменяются и какую роль играют в предложении. Смотреть только на смысл нельзя. Слова «бег» и «бежать» говорят об одном и том же действии, но «бег» отвечает на вопрос «что?», имеет род и падеж и поэтому является существительным, а «бежать» отвечает на вопрос «что делать?» и является глаголом.",
+        "uz": "Nutq qismlari — bu soʻzlarning katta guruhlari. Soʻzlar bir guruhga uchta belgi boʻyicha kiradi: nimani bildirishi, qanday oʻzgarishi va gapda qanday vazifa bajarishi. Faqat maʼnoga qarash yetarli emas. «бег» va «бежать» soʻzlari bir xil harakat haqida gapiradi, ammo «бег» «что?» (nima?) soʻrogʻiga javob beradi, rod va kelishikka ega, shuning uchun u ot (существительное) hisoblanadi, «бежать» esa «что делать?» (nima qilmoq?) soʻrogʻiga javob beradi va feʼl (глагол) hisoblanadi."
+      },
+      {
+        "type": "p",
+        "ru": "В школьной грамматике части речи делят на три группы. Самостоятельные части речи называют предметы, признаки, количество и действия, отвечают на вопросы и бывают членами предложения. Служебные части речи ничего не называют: они связывают слова или добавляют оттенок смысла, на вопросы не отвечают и членами предложения не бывают. Междометие стоит отдельно: оно выражает чувство или побуждение, но не называет его.",
+        "uz": "Maktab grammatikasida nutq qismlari uch guruhga boʻlinadi. Mustaqil nutq qismlari (самостоятельные) predmet, belgi, miqdor va harakatni ataydi, soʻroqqa javob beradi va gap boʻlagi boʻla oladi. Yordamchi nutq qismlari (служебные) hech narsani atamaydi: ular soʻzlarni bogʻlaydi yoki qoʻshimcha maʼno beradi, soʻroqqa javob bermaydi va gap boʻlagi boʻlmaydi. Undov soʻz (междометие) alohida turadi: u his-tuygʻu yoki undashni ifodalaydi, lekin uni atamaydi."
+      },
+      {
+        "type": "svg",
+        "markup": {
+          "ru": "<svg viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"428\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><text x=\"220\" y=\"28\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Части речи</text><line x1=\"16\" y1=\"40\" x2=\"16\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"111\" x2=\"30\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"211\" x2=\"30\" y2=\"211\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"273\" x2=\"30\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30\" y=\"52\" width=\"404\" height=\"118\" rx=\"8\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><text x=\"232\" y=\"73\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Самостоятельные</text><text x=\"131\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">существительное</text><text x=\"333\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">местоимение</text><text x=\"131\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">прилагательное</text><text x=\"333\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">глагол</text><text x=\"131\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">числительное</text><text x=\"333\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">наречие</text><rect x=\"30\" y=\"180\" width=\"404\" height=\"62\" rx=\"8\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><text x=\"232\" y=\"201\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Служебные</text><text x=\"97\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">предлог</text><text x=\"232\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">союз</text><text x=\"367\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">частица</text><rect x=\"30\" y=\"252\" width=\"404\" height=\"42\" rx=\"8\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"2\"/><text x=\"232\" y=\"278\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Междометие</text></svg>",
+          "uz": "<svg viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"428\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><text x=\"220\" y=\"28\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Nutq qismlari</text><line x1=\"16\" y1=\"40\" x2=\"16\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"111\" x2=\"30\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"211\" x2=\"30\" y2=\"211\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"273\" x2=\"30\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30\" y=\"52\" width=\"404\" height=\"118\" rx=\"8\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><text x=\"232\" y=\"73\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Mustaqil</text><text x=\"131\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">ot · существительное</text><text x=\"333\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">olmosh · местоимение</text><text x=\"131\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sifat · прилагательное</text><text x=\"333\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">feʼl · глагол</text><text x=\"131\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">son · числительное</text><text x=\"333\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">ravish · наречие</text><rect x=\"30\" y=\"180\" width=\"404\" height=\"62\" rx=\"8\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><text x=\"232\" y=\"201\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Yordamchi</text><text x=\"97\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">predlog · предлог</text><text x=\"232\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">bogʻlovchi · союз</text><text x=\"367\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">yuklama · частица</text><rect x=\"30\" y=\"252\" width=\"404\" height=\"42\" rx=\"8\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"2\"/><text x=\"232\" y=\"278\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Undov soʻz · междометие</text></svg>",
+          "en": "<svg viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"428\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><text x=\"220\" y=\"28\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Parts of speech</text><line x1=\"16\" y1=\"40\" x2=\"16\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"111\" x2=\"30\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"211\" x2=\"30\" y2=\"211\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"273\" x2=\"30\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30\" y=\"52\" width=\"404\" height=\"118\" rx=\"8\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><text x=\"232\" y=\"73\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Independent</text><text x=\"131\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">noun · существительное</text><text x=\"333\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">pronoun · местоимение</text><text x=\"131\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">adjective · прилагательное</text><text x=\"333\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">verb · глагол</text><text x=\"131\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">numeral · числительное</text><text x=\"333\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">adverb · наречие</text><rect x=\"30\" y=\"180\" width=\"404\" height=\"62\" rx=\"8\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><text x=\"232\" y=\"201\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Auxiliary</text><text x=\"97\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">preposition · предлог</text><text x=\"232\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">conjunction · союз</text><text x=\"367\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">particle · частица</text><rect x=\"30\" y=\"252\" width=\"404\" height=\"42\" rx=\"8\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"2\"/><text x=\"232\" y=\"278\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Interjection · междометие</text></svg>",
+          "de": "<svg viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"428\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><text x=\"220\" y=\"28\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Wortarten</text><line x1=\"16\" y1=\"40\" x2=\"16\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"111\" x2=\"30\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"211\" x2=\"30\" y2=\"211\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"273\" x2=\"30\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30\" y=\"52\" width=\"404\" height=\"118\" rx=\"8\" fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"2\"/><text x=\"232\" y=\"73\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Selbstständige</text><text x=\"131\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Substantiv · существительное</text><text x=\"333\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Pronomen · местоимение</text><text x=\"131\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Adjektiv · прилагательное</text><text x=\"333\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Verb · глагол</text><text x=\"131\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Numerale · числительное</text><text x=\"333\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Adverb · наречие</text><rect x=\"30\" y=\"180\" width=\"404\" height=\"62\" rx=\"8\" fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"/><text x=\"232\" y=\"201\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Hilfswörter</text><text x=\"97\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Präposition · предлог</text><text x=\"232\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Konjunktion · союз</text><text x=\"367\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Partikel · частица</text><rect x=\"30\" y=\"252\" width=\"404\" height=\"42\" rx=\"8\" fill=\"none\" stroke=\"var(--saffron)\" stroke-width=\"2\"/><text x=\"232\" y=\"278\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">Interjektion · междометие</text></svg>"
+        },
+        "alt": {
+          "ru": "Схема частей речи. Самостоятельные: существительное, прилагательное, числительное, местоимение, глагол, наречие. Служебные: предлог, союз, частица. Отдельно стоит междометие.",
+          "uz": "Nutq qismlari sxemasi. Mustaqil: ot, sifat, son, olmosh, feʼl, ravish. Yordamchi: predlog, bogʻlovchi, yuklama. Undov soʻz alohida turadi."
+        }
+      },
+      {
+        "type": "h2",
+        "ru": "Самостоятельные части речи",
+        "uz": "Mustaqil nutq qismlari"
+      },
+      {
+        "type": "p",
+        "ru": "Существительное обозначает предмет и отвечает на вопросы «кто?» и «что?»: ученик, река, смелость, бег. Его постоянные признаки: собственное или нарицательное, одушевлённое или неодушевлённое, род, склонение. Изменяется оно по падежам и числам. В предложении это чаще всего подлежащее или дополнение.",
+        "uz": "Ot (существительное) predmetni bildiradi va «кто?» (kim?), «что?» (nima?) soʻroqlariga javob beradi: ученик, река, смелость, бег. Uning doimiy belgilari: atoqli yoki turdosh, jonli yoki jonsiz, rod, turlanish (склонение). U kelishik va son (birlik yoki koʻplik) boʻyicha oʻzgaradi. Gapda koʻpincha ega yoki toʻldiruvchi boʻladi."
+      },
+      {
+        "type": "p",
+        "ru": "Прилагательное обозначает признак предмета и отвечает на вопросы «какой?» и «чей?»: высокий, деревянный, лисий. Постоянный признак — разряд: качественное, относительное или притяжательное. Прилагательное изменяется по родам, числам и падежам и согласуется с существительным. Качественные прилагательные имеют краткую форму и степени сравнения: умный — умён — умнее.",
+        "uz": "Sifat (прилагательное) predmetning belgisini bildiradi va «какой?» (qanday?), «чей?» (kimning?) soʻroqlariga javob beradi: высокий, деревянный, лисий. Doimiy belgisi — guruhi (разряд): asliy (качественное), nisbiy (относительное) yoki egalik (притяжательное). Sifat rod, son va kelishik boʻyicha oʻzgaradi va ot bilan moslashadi. Asliy sifatlarning qisqa shakli va qiyosiy darajalari bor: умный — умён — умнее."
+      },
+      {
+        "type": "p",
+        "ru": "Числительное обозначает количество или порядок при счёте и отвечает на вопросы «сколько?» и «который?»: пять, пятеро, пятый. Оно бывает количественным, собирательным и порядковым и изменяется по падежам. Слова «сотня», «десяток» и «пятёрка» тоже говорят о количестве, но это существительные, а «вдвое» и «дважды» — наречия.",
+        "uz": "Son (числительное) miqdorni yoki sanashdagi tartibni bildiradi va «сколько?» (qancha?), «который?» (nechanchi?) soʻroqlariga javob beradi: пять, пятеро, пятый. U sanoq (количественное), jamlovchi (собирательное) va tartib (порядковое) son boʻladi va kelishik boʻyicha oʻzgaradi. «сотня», «десяток» va «пятёрка» soʻzlari ham miqdor haqida gapiradi, lekin ular ot, «вдвое» va «дважды» esa ravishdir."
+      },
+      {
+        "type": "p",
+        "ru": "Местоимение указывает на предмет, признак или количество, но не называет их: я, он, мой, этот, сколько, кто-то, никто. Оно стоит вместо существительного, прилагательного или числительного. Разряды местоимений: личные, возвратное, притяжательные, указательные, определительные, вопросительные, относительные, неопределённые, отрицательные.",
+        "uz": "Olmosh (местоимение) predmet, belgi yoki miqdorga ishora qiladi, lekin ularni atamaydi: я, он, мой, этот, сколько, кто-то, никто. U ot, sifat yoki son oʻrnida keladi. Olmosh guruhlari: kishilik (личные), oʻzlik (возвратное), egalik (притяжательные), koʻrsatish (указательные), belgilash (определительные), soʻroq (вопросительные), nisbiy (относительные), gumon (неопределённые), boʻlishsizlik (отрицательные)."
+      },
+      {
+        "type": "p",
+        "ru": "Глагол обозначает действие или состояние и отвечает на вопросы «что делать?» и «что сделать?»: читать, прочитать, спать. Постоянные признаки: вид, спряжение, переходность. Непостоянные: наклонение, время, лицо, число, а в прошедшем времени ещё и род. В предложении глагол чаще всего бывает сказуемым. Причастие и деепричастие в этой теме считаем особыми формами глагола.",
+        "uz": "Feʼl (глагол) harakat yoki holatni bildiradi va «что делать?» (nima qilmoq?), «что сделать?» (nima qilib qoʻymoq?) soʻroqlariga javob beradi: читать, прочитать, спать. Doimiy belgilari: tur (вид), tuslanish (спряжение), oʻtimlilik (переходность). Oʻzgaruvchan belgilari: mayl (наклонение), zamon (время), shaxs (лицо), son (число), oʻtgan zamonda esa rod ham. Gapda feʼl koʻpincha kesim boʻladi. Bu mavzuda sifatdosh (причастие) va ravishdosh (деепричастие) feʼlning alohida shakllari deb qaraladi."
+      },
+      {
+        "type": "p",
+        "ru": "Наречие обозначает признак действия или другого признака и отвечает на вопросы «как?», «где?», «когда?», «куда?», «почему?»: быстро, вдаль, вчера, очень. Его главная примета: наречие не изменяется. Степени сравнения бывают только у наречий на -о и -е: быстро — быстрее. В предложении это обычно обстоятельство.",
+        "uz": "Ravish (наречие) harakatning yoki boshqa bir belgining belgisini bildiradi va «как?» (qanday?), «где?» (qayerda?), «когда?» (qachon?), «куда?» (qayerga?), «почему?» (nega?) soʻroqlariga javob beradi: быстро, вдаль, вчера, очень. Uning asosiy belgisi: ravish oʻzgarmaydi. Qiyosiy daraja faqat -о va -е bilan tugaydigan ravishlarda boʻladi: быстро — быстрее. Gapda odatda hol boʻladi."
+      },
+      {
+        "type": "h2",
+        "ru": "Служебные части речи и междометие",
+        "uz": "Yordamchi nutq qismlari va undov soʻz"
+      },
+      {
+        "type": "p",
+        "ru": "Предлог связывает существительное или местоимение с другими словами и требует определённого падежа: в школе, около дома, к нему. Непроизводные предлоги короткие: в, на, с, к, из, от. Производные образовались из других частей речи: вокруг, благодаря, в течение.",
+        "uz": "Predlog (предлог) ot yoki olmoshni boshqa soʻzlar bilan bogʻlaydi va maʼlum bir kelishikni talab qiladi: в школе, около дома, к нему. U oʻzbek tilidagi koʻmakchiga oʻxshaydi, lekin soʻzdan oldin keladi. Tub predloglar qisqa: в, на, с, к, из, от. Yasama predloglar boshqa nutq qismlaridan hosil boʻlgan: вокруг, благодаря, в течение."
+      },
+      {
+        "type": "p",
+        "ru": "Союз соединяет однородные члены и части сложного предложения: и, а, но, или, что, чтобы, потому что. Сочинительные союзы соединяют равноправные части, а подчинительные подчиняют одну часть другой. Частица придаёт слову или предложению оттенок смысла или помогает образовать форму: не, ни, же, даже, только, бы. Например, «бы» образует условное наклонение: «я бы прочитал».",
+        "uz": "Bogʻlovchi (союз) uyushiq boʻlaklarni va qoʻshma gap qismlarini bogʻlaydi: и, а, но, или, что, чтобы, потому что. Teng bogʻlovchilar (сочинительные) teng huquqli qismlarni bogʻlaydi, ergashtiruvchi bogʻlovchilar (подчинительные) esa bir qismni ikkinchisiga tobe qiladi. Yuklama (частица) soʻzga yoki gapga qoʻshimcha maʼno beradi yoki shakl yasashga yordam beradi: не, ни, же, даже, только, бы. Masalan, «бы» shart maylini hosil qiladi: «я бы прочитал»."
+      },
+      {
+        "type": "p",
+        "ru": "Предлоги, союзы и частицы не изменяются и не бывают членами предложения. Междометие тоже не изменяется и не является членом предложения, но оно не служебное: оно сразу передаёт чувство или призыв: ах, ой, ура, увы, эй, тсс.",
+        "uz": "Predloglar, bogʻlovchilar va yuklamalar oʻzgarmaydi va gap boʻlagi boʻlmaydi. Undov soʻz ham oʻzgarmaydi va gap boʻlagi hisoblanmaydi, ammo u yordamchi soʻz emas: u his-tuygʻu yoki chaqiriqni darhol ifodalaydi: ах, ой, ура, увы, эй, тсс."
+      },
+      {
+        "type": "h2",
+        "ru": "Морфологические признаки",
+        "uz": "Morfologik belgilar"
+      },
+      {
+        "type": "p",
+        "ru": "Морфологические признаки — это грамматические свойства слова. Постоянные признаки есть у слова во всех его формах, а непостоянные меняются вместе с формой. У слова «книга» женский род сохраняется всегда, а число и падеж меняются: книга, книги, книгами. Морфологический разбор идёт по порядку: часть речи, начальная форма, постоянные признаки, непостоянные признаки, роль в предложении.",
+        "uz": "Morfologik belgilar — bu soʻzning grammatik xususiyatlari. Doimiy belgilar soʻzning barcha shakllarida saqlanadi, oʻzgaruvchan belgilar esa shakl bilan birga oʻzgaradi. «книга» soʻzida ayol rodi (женский род) doim saqlanadi, son va kelishik esa oʻzgaradi: книга, книги, книгами. Morfologik tahlil tartib bilan boradi: nutq qismi, boshlangʻich shakl, doimiy belgilar, oʻzgaruvchan belgilar, gapdagi vazifasi."
+      },
+      {
+        "type": "example",
+        "ru": "Разберём слово «лодку» в предложении «Рыбак увидел лодку». Шаг 1. Часть речи: существительное, начальная форма — лодка. Шаг 2. Постоянные признаки: нарицательное, неодушевлённое, женский род, 1-е склонение. Шаг 3. Непостоянные признаки: винительный падеж, единственное число. Шаг 4. Роль в предложении: дополнение.",
+        "uz": "«Рыбак увидел лодку» gapidagi «лодку» soʻzini tahlil qilamiz. 1-qadam. Nutq qismi: ot, boshlangʻich shakli — лодка. 2-qadam. Doimiy belgilari: turdosh, jonsiz, ayol rodi, 1-turlanish. 3-qadam. Oʻzgaruvchan belgilari: tushum kelishigi (винительный падеж), birlik. 4-qadam. Gapdagi vazifasi: toʻldiruvchi."
+      },
+      {
+        "type": "h2",
+        "ru": "Как определить часть речи в контексте",
+        "uz": "Gapda nutq qismini qanday aniqlash mumkin"
+      },
+      {
+        "type": "p",
+        "ru": "Часть речи зависит не от внешнего вида слова, а от его работы в предложении. Поэтому действуйте по порядку: найдите слово, с которым связано нужное слово, и задайте от него вопрос; посмотрите, что слово обозначает; проверьте, изменяется ли оно; определите, каким членом предложения оно является.",
+        "uz": "Nutq qismi soʻzning tashqi koʻrinishiga emas, balki gapdagi vazifasiga bogʻliq. Shuning uchun tartib bilan ish tuting: kerakli soʻz qaysi soʻzga bogʻlanganini toping va undan soʻroq bering; soʻz nimani bildirishiga qarang; oʻzgarish-oʻzgarmasligini tekshiring; qaysi gap boʻlagi ekanini aniqlang."
+      },
+      {
+        "type": "p",
+        "ru": "Омонимичные формы — это разные слова, которые совпали по написанию. Определяйте часть речи каждого из них отдельно.",
+        "uz": "Omonimik shakllar — bu yozilishi bir xil boʻlib qolgan turli soʻzlar. Ularning har birining nutq qismini alohida aniqlang."
+      },
+      {
+        "type": "example",
+        "ru": "«В доме топилась печь»: что? — существительное. «Бабушка любит печь пироги»: что делать? — глагол. «Мой брат»: чей? — местоимение. «Мой руки»: что делай? — глагол мыть в повелительном наклонении. «Три ученика»: сколько? — числительное. «Три морковь на тёрке»: что делай? — глагол тереть.",
+        "uz": "«В доме топилась печь»: что? (nima?) — ot. «Бабушка любит печь пироги»: что делать? (nima qilmoq?) — feʼl. «Мой брат»: чей? (kimning?) — olmosh. «Мой руки»: что делай? (nima qil?) — мыть feʼlining buyruq maylidagi shakli. «Три ученика»: сколько? (nechta?) — son. «Три морковь на тёрке»: что делай? (nima qil?) — тереть feʼli."
+      },
+      {
+        "type": "p",
+        "ru": "Слово может и переходить из одной части речи в другую. Прилагательное становится существительным: в сочетании «рабочий день» слово отвечает на вопрос «какой?», а в предложении «Рабочий чинит станок» само называет человека. Существительное становится наречием: в сочетании «ясным утром» есть зависимое прилагательное, значит, «утром» — существительное, а в предложении «Мы вышли утром» слово отвечает на вопрос «когда?» и является наречием. Наречие становится предлогом: «Вокруг было тихо» и «Вокруг дома рос сад». Деепричастие тоже становится предлогом: «Благодаря друга, мальчик улыбнулся» и «Благодаря другу мы успели».",
+        "uz": "Soʻz bir nutq qismidan boshqasiga oʻtishi ham mumkin. Sifat otga aylanadi: «рабочий день» birikmasida soʻz «какой?» (qanday?) soʻrogʻiga javob beradi, «Рабочий чинит станок» gapida esa oʻzi kishini ataydi. Ot ravishga aylanadi: «ясным утром» birikmasida bogʻlangan sifat bor, demak, «утром» — ot, «Мы вышли утром» gapida esa soʻz «когда?» (qachon?) soʻrogʻiga javob beradi va ravish hisoblanadi. Ravish predlogga aylanadi: «Вокруг было тихо» va «Вокруг дома рос сад». Ravishdosh ham predlogga aylanadi: «Благодаря друга, мальчик улыбнулся» va «Благодаря другу мы успели»."
+      },
+      {
+        "type": "note",
+        "ru": "Простая проверка. У предлога всегда есть зависимое слово в косвенном падеже: если его нет, перед вами наречие. У существительного может быть зависимое прилагательное, а у наречия его не бывает.",
+        "uz": "Oddiy tekshiruv. Predlogga doim bosh kelishikdan boshqa kelishikdagi soʻz bogʻlanadi: agar bunday soʻz boʻlmasa, bu ravishdir. Otga sifat bogʻlanishi mumkin, ravishga esa bogʻlanmaydi."
+      },
+      {
+        "type": "note",
+        "ru": "Не перепутайте наречие с прилагательным. «Платье красиво»: это краткое прилагательное, оно относится к существительному и меняется по родам (красив, красива). «Она поёт красиво»: это наречие, оно относится к глаголу и не изменяется. То же со сравнительной степенью: «Эта книга лучше той» (прилагательное), «Он читает лучше всех» (наречие).",
+        "uz": "Ravishni sifat bilan adashtirmang. «Платье красиво»: bu qisqa sifat, u otga bogʻlanadi va rod boʻyicha oʻzgaradi (красив, красива). «Она поёт красиво»: bu ravish, u feʼlga bogʻlanadi va oʻzgarmaydi. Qiyosiy daraja ham shunday: «Эта книга лучше той» (sifat), «Он читает лучше всех» (ravish)."
+      },
+      {
+        "type": "note",
+        "ru": "Написание тоже подсказывает часть речи. «Вначале» и «вовремя» — наречия, «в начале года» — существительное с предлогом, «во время урока» — производный предлог. «Чтобы» — союз, а «что бы» — местоимение с частицей.",
+        "uz": "Yozilishi ham nutq qismini koʻrsatib beradi. «вначале» va «вовремя» — ravish, «в начале года» — predlogli ot, «во время урока» — yasama predlog. «чтобы» — bogʻlovchi, «что бы» esa yuklamali olmosh."
+      },
+      {
+        "type": "p",
+        "ru": "Слова вроде «холодно» в предложении «На улице холодно» и «жаль» стоят особняком: одни учебники считают их наречиями, другие выделяют в особую группу — слова категории состояния.",
+        "uz": "«На улице холодно» gapidagi «холодно» va «жаль» kabi soʻzlar alohida oʻrin tutadi: baʼzi darsliklar ularni ravish deb hisoblaydi, boshqalari esa alohida guruhga — holat soʻzlariga (слова категории состояния) ajratadi."
+      }
+    ],
+    "check": [
+      {
+        "id": "rus.morf.parts.check.1",
+        "type": "choice",
+        "q": {
+          "ru": "Чем самостоятельные части речи отличаются от служебных?",
+          "uz": "Mustaqil nutq qismlari yordamchi nutq qismlaridan nimasi bilan farq qiladi?"
+        },
+        "options": [
+          {
+            "ru": "Они что-то называют и бывают членами предложения",
+            "uz": "Ular biror narsani ataydi va gap boʻlagi boʻla oladi"
+          },
+          {
+            "ru": "Они всегда длиннее служебных слов",
+            "uz": "Ular doim yordamchi soʻzlardan uzunroq boʻladi"
+          },
+          {
+            "ru": "Они никогда не изменяются",
+            "uz": "Ular hech qachon oʻzgarmaydi"
+          },
+          {
+            "ru": "Они только выражают чувства",
+            "uz": "Ular faqat his-tuygʻuni ifodalaydi"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "ru": "Подумайте, может ли слово «на» быть подлежащим или дополнением, как слово «дом».",
+          "uz": "«на» soʻzi «дом» soʻzi kabi ega yoki toʻldiruvchi boʻla oladimi, oʻylab koʻring."
+        },
+        "explain": {
+          "ru": "Самостоятельные части речи называют предметы, признаки, количество и действия, отвечают на вопросы и бывают членами предложения. Служебные слова этого не делают. Длина ни при чём: предлог «благодаря» длиннее существительного «дом». Многие самостоятельные слова изменяются, а чувства выражает междометие.",
+          "uz": "Mustaqil nutq qismlari predmet, belgi, miqdor va harakatni ataydi, soʻroqqa javob beradi va gap boʻlagi boʻla oladi. Yordamchi soʻzlar buni qilmaydi. Soʻzning uzunligi ahamiyatsiz: «благодаря» predlogi «дом» otidan uzunroq. Koʻp mustaqil soʻzlar oʻzgaradi, his-tuygʻuni esa undov soʻz ifodalaydi."
+        }
+      },
+      {
+        "id": "rus.morf.parts.check.2",
+        "type": "choice",
+        "q": {
+          "ru": "Какой частью речи является слово «печь» в предложении «Бабушка решила печь пирог»?",
+          "uz": "«Бабушка решила печь пирог» gapida «печь» soʻzi qaysi nutq qismi?"
+        },
+        "options": [
+          {
+            "ru": "существительное",
+            "uz": "ot"
+          },
+          {
+            "ru": "прилагательное",
+            "uz": "sifat"
+          },
+          {
+            "ru": "наречие",
+            "uz": "ravish"
+          },
+          {
+            "ru": "глагол",
+            "uz": "feʼl"
+          }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Задайте вопрос от слова «решила».",
+          "uz": "«решила» soʻzidan soʻroq bering."
+        },
+        "explain": {
+          "ru": "Решила что сделать? — печь. Слово называет действие, это глагол в начальной форме. В предложении «В доме топилась печь» оно было бы существительным.",
+          "uz": "решила что сделать? (nima qilishga qaror qildi?) — печь. Soʻz harakatni bildiradi, bu boshlangʻich shakldagi feʼl. «В доме топилась печь» gapida esa u ot boʻlardi."
+        }
+      },
+      {
+        "id": "rus.morf.parts.check.3",
+        "type": "choice",
+        "q": {
+          "ru": "Какой признак существительного является непостоянным?",
+          "uz": "Otning qaysi belgisi oʻzgaruvchan?"
+        },
+        "options": [
+          {
+            "ru": "род",
+            "uz": "rod"
+          },
+          {
+            "ru": "склонение",
+            "uz": "turlanish"
+          },
+          {
+            "ru": "падеж",
+            "uz": "kelishik"
+          },
+          {
+            "ru": "одушевлённость",
+            "uz": "jonlilik"
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Измените форму слова «книга»: что при этом меняется?",
+          "uz": "«книга» soʻzining shaklini oʻzgartiring: bunda nima oʻzgaradi?"
+        },
+        "explain": {
+          "ru": "В формах книга, книге, книгу меняется падеж. Род, склонение и одушевлённость остаются одними и теми же.",
+          "uz": "книга, книге, книгу shakllarida kelishik oʻzgaradi. Rod, turlanish va jonlilik esa hamma shakllarda bir xil qoladi."
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "rus.morf.parts.hw.1",
+      "type": "choice",
+      "q": {
+        "ru": "Какой частью речи является слово «вчера» в предложении «Вчера шёл сильный дождь»?",
+        "uz": "«Вчера шёл сильный дождь» gapida «вчера» soʻzi qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Задайте вопрос от глагола и проверьте, изменяется ли слово.",
+        "uz": "Feʼldan soʻroq bering va soʻz oʻzgarish-oʻzgarmasligini tekshiring."
+      },
+      "explain": {
+        "ru": "Шёл когда? — вчера. Слово обозначает время действия, относится к глаголу и не изменяется, значит, это наречие.",
+        "uz": "шёл когда? (qachon?) — вчера. Soʻz harakat vaqtini bildiradi, feʼlga bogʻlanadi va oʻzgarmaydi, demak, bu ravish."
+      }
+    },
+    {
+      "id": "rus.morf.parts.hw.2",
+      "type": "multi",
+      "q": {
+        "ru": "Отметьте все служебные части речи.",
+        "uz": "Barcha yordamchi nutq qismlarini belgilang."
+      },
+      "options": [
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "междометие",
+          "uz": "undov soʻz"
+        }
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "hint": {
+        "ru": "Служебные слова не бывают членами предложения: они связывают слова или добавляют оттенок смысла.",
+        "uz": "Yordamchi soʻzlar gap boʻlagi boʻlmaydi: ular soʻzlarni bogʻlaydi yoki qoʻshimcha maʼno beradi."
+      },
+      "explain": {
+        "ru": "Служебные части речи — предлог, союз и частица. Наречие — самостоятельная часть речи: оно отвечает на вопрос и бывает обстоятельством. Междометие стоит отдельно: оно выражает чувства и не относится ни к самостоятельным, ни к служебным частям речи.",
+        "uz": "Yordamchi nutq qismlari — predlog, bogʻlovchi va yuklama. Ravish mustaqil nutq qismi: u soʻroqqa javob beradi va hol boʻladi. Undov soʻz alohida turadi: u his-tuygʻuni ifodalaydi va mustaqil ham, yordamchi ham emas."
+      }
+    },
+    {
+      "id": "rus.morf.parts.hw.3",
+      "type": "short",
+      "q": {
+        "ru": "Определите часть речи слова «вокруг» в предложении «Вокруг дома растут яблони». Напишите название части речи.",
+        "uz": "«Вокруг дома растут яблони» gapida «вокруг» soʻzi qaysi nutq qismi? Nutq qismining nomini yozing."
+      },
+      "accept": [
+        "предлог",
+        "predlog"
+      ],
+      "hint": {
+        "ru": "Посмотрите, есть ли у этого слова зависимое существительное.",
+        "uz": "Bu soʻzga bogʻlangan ot bor-yoʻqligiga qarang."
+      },
+      "explain": {
+        "ru": "После слова «вокруг» стоит существительное «дома» в родительном падеже, и «вокруг» связывает его с глаголом. Само оно на вопрос не отвечает, значит, это предлог. В предложении «Вокруг было тихо» зависимого слова нет, и там это наречие.",
+        "uz": "«вокруг» soʻzidan keyin qaratqich kelishigidagi (родительный падеж) «дома» oti keladi va «вокруг» uni feʼl bilan bogʻlaydi. Uning oʻzi soʻroqqa javob bermaydi, demak, bu predlog. «Вокруг было тихо» gapida unga bogʻlangan soʻz yoʻq, u yerda bu ravish."
+      }
+    },
+    {
+      "id": "rus.morf.parts.hw.4",
+      "type": "numeric",
+      "q": {
+        "ru": "Сколько существительных в предложении «Старый рыбак вышел на берег и закинул сеть в море»?",
+        "uz": "«Старый рыбак вышел на берег и закинул сеть в море» gapida nechta ot bor?"
+      },
+      "answer": 4,
+      "hint": {
+        "ru": "К каждому слову задайте вопрос «кто?» или «что?».",
+        "uz": "Har bir soʻzga «кто?» (kim?) yoki «что?» (nima?) soʻrogʻini bering."
+      },
+      "explain": {
+        "ru": "Существительные: рыбак, берег, сеть, море — всего 4. Остальные слова: старый — прилагательное, вышел и закинул — глаголы, на и в — предлоги, и — союз.",
+        "uz": "Otlar: рыбак, берег, сеть, море — jami 4 ta. Qolgan soʻzlar: старый — sifat, вышел va закинул — feʼl, на va в — predlog, и — bogʻlovchi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.hw.5",
+      "type": "order",
+      "q": {
+        "ru": "Расположите шаги морфологического разбора слова в правильном порядке.",
+        "uz": "Soʻzni morfologik tahlil qilish qadamlarini toʻgʻri tartibda joylashtiring."
+      },
+      "items": [
+        {
+          "ru": "Указать постоянные признаки",
+          "uz": "Doimiy belgilarini koʻrsatish"
+        },
+        {
+          "ru": "Определить роль слова в предложении",
+          "uz": "Soʻzning gapdagi vazifasini aniqlash"
+        },
+        {
+          "ru": "Определить часть речи",
+          "uz": "Nutq qismini aniqlash"
+        },
+        {
+          "ru": "Указать непостоянные признаки",
+          "uz": "Oʻzgaruvchan belgilarini koʻrsatish"
+        },
+        {
+          "ru": "Назвать начальную форму",
+          "uz": "Boshlangʻich shaklini aytish"
+        }
+      ],
+      "answer": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "hint": {
+        "ru": "Признаки можно назвать только тогда, когда известна часть речи.",
+        "uz": "Belgilarni faqat nutq qismi maʼlum boʻlgandagina aytish mumkin."
+      },
+      "explain": {
+        "ru": "Сначала определяем часть речи, потому что от неё зависит список признаков. Затем называем начальную форму. После этого указываем постоянные признаки, потом непостоянные, а в конце определяем роль слова в предложении.",
+        "uz": "Avval nutq qismini aniqlaymiz, chunki belgilar roʻyxati shunga bogʻliq. Soʻng boshlangʻich shaklni aytamiz. Keyin doimiy, undan keyin oʻzgaruvchan belgilarni koʻrsatamiz va oxirida soʻzning gapdagi vazifasini aniqlaymiz."
+      }
+    },
+    {
+      "id": "rus.morf.parts.hw.6",
+      "type": "choice",
+      "q": {
+        "ru": "Какой морфологический признак есть у формы «читал», но отсутствует у формы «читаю»?",
+        "uz": "«читал» shaklida bor, ammo «читаю» shaklida yoʻq boʻlgan morfologik belgi qaysi?"
+      },
+      "options": [
+        {
+          "ru": "вид",
+          "uz": "tur"
+        },
+        {
+          "ru": "род",
+          "uz": "rod"
+        },
+        {
+          "ru": "число",
+          "uz": "son (birlik, koʻplik)"
+        },
+        {
+          "ru": "наклонение",
+          "uz": "mayl"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Вспомните, как изменяются глаголы в прошедшем времени: он читал, она читала.",
+        "uz": "Feʼllar oʻtgan zamonda qanday oʻzgarishini eslang: он читал, она читала."
+      },
+      "explain": {
+        "ru": "В прошедшем времени глагол изменяется по родам: он читал, она читала, оно читало. Форма «читал» стоит в мужском роде. У формы «читаю» рода нет, зато есть лицо. Вид, число и наклонение есть у обеих форм.",
+        "uz": "Oʻtgan zamonda feʼl rod boʻyicha oʻzgaradi: он читал, она читала, оно читало. «читал» shakli erkak rodida turibdi. «читаю» shaklida rod yoʻq, uning oʻrniga shaxs bor. Tur, son va mayl ikkala shaklda ham bor."
+      }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "rus.morf.parts.ol-m.1",
+        "type": "choice",
+        "q": {
+          "ru": "В каком предложении слово «стекло» является глаголом?",
+          "uz": "Qaysi gapda «стекло» soʻzi feʼl hisoblanadi?"
+        },
+        "options": [
+          {
+            "ru": "В окне треснуло стекло.",
+            "uz": "В окне треснуло стекло."
+          },
+          {
+            "ru": "Мальчик протёр стекло тряпкой.",
+            "uz": "Мальчик протёр стекло тряпкой."
+          },
+          {
+            "ru": "Молоко стекло со стола на пол.",
+            "uz": "Молоко стекло со стола на пол."
+          },
+          {
+            "ru": "Это стекло очень прочное.",
+            "uz": "Это стекло очень прочное."
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Задайте вопрос к слову и найдите, кто или что выполняет действие.",
+          "uz": "Soʻzga soʻroq bering va harakatni kim yoki nima bajarayotganini toping."
+        },
+        "explain": {
+          "ru": "Шаг 1. Проверяем каждое предложение вопросом. Шаг 2. «В окне треснуло (что?) стекло», «протёр (что?) стекло», «это стекло»: слово называет предмет, это существительное. Шаг 3. «Молоко (что сделало?) стекло»: слово называет действие молока, это глагол стечь в прошедшем времени, в среднем роде. Шаг 4. Проверка: заменим подлежащее на «вода» и получим «вода стекла». Форма изменилась по родам, значит, это глагол. Ответ: «Молоко стекло со стола на пол».",
+          "uz": "1-qadam. Har bir gapni soʻroq bilan tekshiramiz. 2-qadam. «В окне треснуло (что?) стекло», «протёр (что?) стекло», «это стекло»: soʻz predmetni ataydi, bu ot. 3-qadam. «Молоко (что сделало?) стекло»: soʻz sutning harakatini bildiradi, bu стечь feʼlining oʻtgan zamon, oʻrta roddagi shakli. 4-qadam. Tekshirish: egani «вода» soʻziga almashtiramiz va «вода стекла» hosil boʻladi. Shakl rod boʻyicha oʻzgardi, demak, bu feʼl. Javob: «Молоко стекло со стола на пол»."
+        }
+      },
+      {
+        "id": "rus.morf.parts.ol-m.2",
+        "type": "short",
+        "q": {
+          "ru": "Определите часть речи слова «три» в предложении «Три морковь на тёрке». Напишите название части речи.",
+          "uz": "«Три морковь на тёрке» gapida «три» soʻzi qaysi nutq qismi? Nutq qismining nomini yozing."
+        },
+        "accept": [
+          "глагол",
+          "feʼl",
+          "fe'l",
+          "feʻl",
+          "fel"
+        ],
+        "hint": {
+          "ru": "Посмотрите внимательно: морковь здесь считают или с ней что-то делают?",
+          "uz": "Diqqat bilan qarang: bu yerda sabzi sanalyaptimi yoki u bilan biror ish qilinyaptimi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Задаём вопрос: что делай? — три. Шаг 2. Слово называет действие, к которому призывают: начальная форма тереть, повелительное наклонение, единственное число. Шаг 3. Проверка: форму можно поставить во множественное число: «Трите морковь на тёрке». Числительному «три» нужна была бы другая форма существительного: «три моркови». Ответ: глагол.",
+          "uz": "1-qadam. Soʻroq beramiz: что делай? (nima qil?) — три. 2-qadam. Soʻz buyruqni bildiradi: boshlangʻich shakli тереть, buyruq mayli, birlik. 3-qadam. Tekshirish: bu shaklni koʻplikda aytish mumkin: «Трите морковь на тёрке». Son boʻlganda, otning boshqa shakli kerak boʻlardi: «три моркови». Javob: feʼl."
+        }
+      },
+      {
+        "id": "rus.morf.parts.ol-m.3",
+        "type": "numeric",
+        "q": {
+          "ru": "Сколько служебных слов в предложении «Даже брат не пришёл в школу, и мы ждали его у входа»?",
+          "uz": "«Даже брат не пришёл в школу, и мы ждали его у входа» gapida nechta yordamchi soʻz bor?"
+        },
+        "answer": 5,
+        "hint": {
+          "ru": "Ищите предлоги, союзы и частицы. Местоимения служебными не являются.",
+          "uz": "Predlog, bogʻlovchi va yuklamalarni qidiring. Olmoshlar yordamchi soʻz emas."
+        },
+        "explain": {
+          "ru": "Шаг 1. Предлоги: в, у — 2 слова. Шаг 2. Союзы: и — 1 слово. Шаг 3. Частицы: даже, не — 2 слова. Шаг 4. Остальные слова самостоятельные: брат, школу, входа — существительные, пришёл, ждали — глаголы, мы, его — местоимения. Шаг 5. Считаем: $2 + 1 + 2 = 5$. Ответ: $5$.",
+          "uz": "1-qadam. Predloglar: в, у — 2 ta soʻz. 2-qadam. Bogʻlovchilar: и — 1 ta soʻz. 3-qadam. Yuklamalar: даже, не — 2 ta soʻz. 4-qadam. Qolgan soʻzlar mustaqil: брат, школу, входа — ot, пришёл, ждали — feʼl, мы, его — olmosh. 5-qadam. Sanaymiz: $2 + 1 + 2 = 5$. Javob: $5$."
+        }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "rus.morf.parts.ol-t.1",
+        "type": "multi",
+        "q": {
+          "ru": "Отметьте предложения, в которых слово в кавычках является предлогом.",
+          "uz": "Qoʻshtirnoq ichidagi soʻz predlog boʻlgan gaplarni belgilang."
+        },
+        "options": [
+          {
+            "ru": "«Вдоль» дороги росли тополя.",
+            "uz": "«Вдоль» дороги росли тополя."
+          },
+          {
+            "ru": "Доску распилили «вдоль».",
+            "uz": "Доску распилили «вдоль»."
+          },
+          {
+            "ru": "«Благодаря» брату мы успели на поезд.",
+            "uz": "«Благодаря» брату мы успели на поезд."
+          },
+          {
+            "ru": "«Вокруг» стояла тишина.",
+            "uz": "«Вокруг» стояла тишина."
+          },
+          {
+            "ru": "Он, «благодаря» учителя, пожал ему руку.",
+            "uz": "Он, «благодаря» учителя, пожал ему руку."
+          }
+        ],
+        "answer": [
+          0,
+          2
+        ],
+        "hint": {
+          "ru": "У предлога всегда есть зависимое слово. Проверьте также, не называет ли слово действие.",
+          "uz": "Predlogga doim boshqa soʻz bogʻlanadi. Soʻz harakatni bildirmayotganini ham tekshiring."
+        },
+        "explain": {
+          "ru": "Шаг 1. Ищем зависимое слово: без него предлога не бывает. Шаг 2. «Вдоль дороги»: есть существительное в родительном падеже, это предлог. Шаг 3. «Благодаря брату»: есть существительное в дательном падеже, смысл «с помощью брата», это предлог. Шаг 4. «Распилили вдоль» и «вокруг стояла тишина»: зависимого слова нет, слова отвечают на вопросы «как?» и «где?», это наречия. Шаг 5. «Благодаря учителя»: после слова стоит винительный падеж, как у глагола благодарить, и слово называет добавочное действие. Это деепричастие, особая форма глагола. Ответ: «Вдоль дороги росли тополя» и «Благодаря брату мы успели на поезд».",
+          "uz": "1-qadam. Bogʻlangan soʻzni qidiramiz: usiz predlog boʻlmaydi. 2-qadam. «Вдоль дороги»: qaratqich kelishigidagi (родительный падеж) ot bor, bu predlog. 3-qadam. «Благодаря брату»: joʻnalish kelishigidagi (дательный падеж) ot bor, maʼnosi «с помощью брата», bu predlog. 4-qadam. «Распилили вдоль» va «вокруг стояла тишина»: bogʻlangan soʻz yoʻq, soʻzlar «как?» (qanday?) va «где?» (qayerda?) soʻroqlariga javob beradi, bu ravishlar. 5-qadam. «Благодаря учителя»: soʻzdan keyin tushum kelishigi (винительный падеж) keladi, xuddi благодарить feʼlidagi kabi, va soʻz qoʻshimcha harakatni bildiradi. Bu ravishdosh, feʼlning alohida shakli. Javob: «Вдоль дороги росли тополя» va «Благодаря брату мы успели на поезд»."
+        }
+      },
+      {
+        "id": "rus.morf.parts.ol-t.2",
+        "type": "choice",
+        "q": {
+          "ru": "В каком ряду все слова являются числительными?",
+          "uz": "Qaysi qatorda barcha soʻzlar son (числительное) hisoblanadi?"
+        },
+        "options": [
+          {
+            "ru": "пять, пятёрка, пятый",
+            "uz": "пять, пятёрка, пятый"
+          },
+          {
+            "ru": "сто, сотня, сотый",
+            "uz": "сто, сотня, сотый"
+          },
+          {
+            "ru": "трое, втрое, три",
+            "uz": "трое, втрое, три"
+          },
+          {
+            "ru": "двое, второй, двенадцать",
+            "uz": "двое, второй, двенадцать"
+          }
+        ],
+        "answer": 3,
+        "hint": {
+          "ru": "Проверьте каждое слово: у существительного есть род и множественное число, а наречие не изменяется.",
+          "uz": "Har bir soʻzni tekshiring: otning rodi va koʻplik shakli bor, ravish esa oʻzgarmaydi."
+        },
+        "explain": {
+          "ru": "Шаг 1. «Пятёрка» и «сотня» — существительные: у них есть род и множественное число (пятёрки, сотни). Шаг 2. «Втрое» — наречие: отвечает на вопрос «во сколько раз?» и не изменяется. Шаг 3. «Двое» — собирательное числительное, «второй» — порядковое, «двенадцать» — количественное. Все три слова — числительные. Ответ: двое, второй, двенадцать.",
+          "uz": "1-qadam. «пятёрка» va «сотня» — ot: ularning rodi va koʻplik shakli bor (пятёрки, сотни). 2-qadam. «втрое» — ravish: «во сколько раз?» (necha marta?) soʻrogʻiga javob beradi va oʻzgarmaydi. 3-qadam. «двое» — jamlovchi son, «второй» — tartib son, «двенадцать» — sanoq son. Uchala soʻz ham son. Javob: двое, второй, двенадцать."
+        }
+      },
+      {
+        "id": "rus.morf.parts.ol-t.3",
+        "type": "short",
+        "q": {
+          "ru": "Выпишите из предложения единственное наречие: «Ранним утром мы вышли из дома и вдали увидели огонёк».",
+          "uz": "Gapdagi yagona ravishni yozib oling: «Ранним утром мы вышли из дома и вдали увидели огонёк»."
+        },
+        "accept": [
+          "вдали"
+        ],
+        "hint": {
+          "ru": "Обратите внимание: к слову «утром» здесь относится прилагательное. Что это значит?",
+          "uz": "Diqqat qiling: bu yerda «утром» soʻziga sifat bogʻlangan. Bu nimani anglatadi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Проверяем ловушку: «утром» похоже на наречие, но к нему относится прилагательное «ранним», значит, это существительное в творительном падеже. Шаг 2. Остальные слова: ранним — прилагательное, мы — местоимение, вышли и увидели — глаголы, из — предлог, дома и огонёк — существительные, и — союз. Шаг 3. «Вдали»: увидели где? Слово относится к глаголу, не изменяется и не имеет зависимых слов. Это наречие. Ответ: вдали.",
+          "uz": "1-qadam. Tuzoqni tekshiramiz: «утром» ravishga oʻxshaydi, ammo unga «ранним» sifati bogʻlangan, demak, bu vosita kelishigidagi (творительный падеж) ot. 2-qadam. Qolgan soʻzlar: ранним — sifat, мы — olmosh, вышли va увидели — feʼl, из — predlog, дома va огонёк — ot, и — bogʻlovchi. 3-qadam. «вдали»: увидели где? (qayerda koʻrdilar?) Soʻz feʼlga bogʻlanadi, oʻzgarmaydi va unga boshqa soʻz bogʻlanmagan. Bu ravish. Javob: вдали."
+        }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "rus.morf.parts.ol-v.1",
+        "type": "choice",
+        "q": {
+          "ru": "В каком предложении слово «что» является союзом?",
+          "uz": "Qaysi gapda «что» soʻzi bogʻlovchi hisoblanadi?"
+        },
+        "options": [
+          {
+            "ru": "Что ты читаешь?",
+            "uz": "Что ты читаешь?"
+          },
+          {
+            "ru": "Я не знаю, что он читает.",
+            "uz": "Я не знаю, что он читает."
+          },
+          {
+            "ru": "Я знаю, что он читает эту книгу.",
+            "uz": "Я знаю, что он читает эту книгу."
+          },
+          {
+            "ru": "Книга, что лежит на столе, моя.",
+            "uz": "Книга, что лежит на столе, моя."
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "ru": "Проверьте, является ли «что» членом предложения в своей части.",
+          "uz": "«что» soʻzi oʻz gap qismida gap boʻlagi boʻlyaptimi, tekshiring."
+        },
+        "explain": {
+          "ru": "Шаг 1. Союз только связывает части и членом предложения не бывает, а местоимение «что» заменяет предмет и является членом предложения. Шаг 2. «Что ты читаешь?»: вопросительное местоимение, оно дополнение. Шаг 3. «Я не знаю, что он читает»: он читает что? — само слово «что» является дополнением, это относительное местоимение. Шаг 4. «Книга, что лежит на столе»: «что» можно заменить словом «которая», оно подлежащее, это тоже местоимение. Шаг 5. «Я знаю, что он читает эту книгу»: дополнение при слове «читает» уже есть, это «книгу». «Что» лишь связывает две части, это союз. Ответ: «Я знаю, что он читает эту книгу».",
+          "uz": "1-qadam. Bogʻlovchi faqat qismlarni bogʻlaydi va gap boʻlagi boʻlmaydi, «что» olmoshi esa predmet oʻrnida keladi va gap boʻlagi boʻladi. 2-qadam. «Что ты читаешь?»: soʻroq olmoshi, u toʻldiruvchi. 3-qadam. «Я не знаю, что он читает»: он читает что? (nimani oʻqiyapti?) — «что» soʻzining oʻzi toʻldiruvchi, bu nisbiy olmosh. 4-qadam. «Книга, что лежит на столе»: «что» soʻzini «которая» soʻzi bilan almashtirish mumkin, u ega, bu ham olmosh. 5-qadam. «Я знаю, что он читает эту книгу»: «читает» soʻzining toʻldiruvchisi bor, bu «книгу». «что» faqat ikki qismni bogʻlaydi, bu bogʻlovchi. Javob: «Я знаю, что он читает эту книгу»."
+        }
+      },
+      {
+        "id": "rus.morf.parts.ol-v.2",
+        "type": "multi",
+        "q": {
+          "ru": "Отметьте предложения, в которых слово в кавычках является наречием.",
+          "uz": "Qoʻshtirnoq ichidagi soʻz ravish boʻlgan gaplarni belgilang."
+        },
+        "options": [
+          {
+            "ru": "Она поёт «красиво».",
+            "uz": "Она поёт «красиво»."
+          },
+          {
+            "ru": "Это платье «красиво».",
+            "uz": "Это платье «красиво»."
+          },
+          {
+            "ru": "Мальчик читает «лучше» всех.",
+            "uz": "Мальчик читает «лучше» всех."
+          },
+          {
+            "ru": "Эта книга «лучше» той.",
+            "uz": "Эта книга «лучше» той."
+          },
+          {
+            "ru": "Задача решена «верно».",
+            "uz": "Задача решена «верно»."
+          }
+        ],
+        "answer": [
+          0,
+          2,
+          4
+        ],
+        "hint": {
+          "ru": "Найдите слово, к которому относится слово в кавычках: это глагол или существительное?",
+          "uz": "Qoʻshtirnoqdagi soʻz qaysi soʻzga bogʻlanganini toping: feʼlgami yoki otgami?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Наречие относится к глаголу и отвечает на вопрос «как?». Краткое прилагательное и сравнительная степень прилагательного говорят о предмете и относятся к существительному. Шаг 2. «Поёт как? красиво» и «читает как? лучше всех»: слова относятся к глаголам, это наречия. Шаг 3. «Решена как? верно»: слово относится к краткому причастию «решена», особой форме глагола, это тоже наречие. Шаг 4. «Платье красиво»: слово говорит о платье и меняется по родам (шляпа красива), это краткое прилагательное. Шаг 5. «Книга лучше той»: сравниваются две книги, это сравнительная степень прилагательного. Ответ: «Она поёт красиво», «Мальчик читает лучше всех», «Задача решена верно».",
+          "uz": "1-qadam. Ravish feʼlga bogʻlanadi va «как?» (qanday?) soʻrogʻiga javob beradi. Qisqa sifat va sifatning qiyosiy darajasi predmet haqida gapiradi va otga bogʻlanadi. 2-qadam. «поёт как? красиво» va «читает как? лучше всех»: soʻzlar feʼlga bogʻlanadi, bu ravishlar. 3-qadam. «решена как? верно»: soʻz «решена» qisqa sifatdoshiga, yaʼni feʼlning alohida shakliga bogʻlanadi, bu ham ravish. 4-qadam. «Платье красиво»: soʻz koʻylak haqida gapiradi va rod boʻyicha oʻzgaradi (шляпа красива), bu qisqa sifat. 5-qadam. «Книга лучше той»: ikkita kitob solishtiriladi, bu sifatning qiyosiy darajasi. Javob: «Она поёт красиво», «Мальчик читает лучше всех», «Задача решена верно»."
+        }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "rus.morf.parts.ol-r.1",
+        "type": "multi",
+        "q": {
+          "ru": "Отметьте предложения, в которых слово в кавычках является числительным.",
+          "uz": "Qoʻshtirnoq ichidagi soʻz son (числительное) boʻlgan gaplarni belgilang."
+        },
+        "options": [
+          {
+            "ru": "Он очень любит свою «семью».",
+            "uz": "Он очень любит свою «семью»."
+          },
+          {
+            "ru": "«Семью» семь — сорок девять.",
+            "uz": "«Семью» семь — сорок девять."
+          },
+          {
+            "ru": "На дереве сидела стая «сорок».",
+            "uz": "На дереве сидела стая «сорок»."
+          },
+          {
+            "ru": "В зале собралось «сорок» учеников.",
+            "uz": "В зале собралось «сорок» учеников."
+          },
+          {
+            "ru": "Мама купила «десяток» яиц.",
+            "uz": "Мама купила «десяток» яиц."
+          }
+        ],
+        "answer": [
+          1,
+          3
+        ],
+        "hint": {
+          "ru": "Поставьте каждое слово в начальную форму. Какой она будет?",
+          "uz": "Har bir soʻzni boshlangʻich shaklga keltiring. U qanday boʻladi?"
+        },
+        "explain": {
+          "ru": "Шаг 1. Находим начальную форму каждого слова. Шаг 2. «Любит семью»: начальная форма семья, это существительное в винительном падеже. Шаг 3. «Семью семь»: это творительный падеж числительного семь, запись значит «семь умножить на семь». Шаг 4. «Стая сорок»: начальная форма сорока (птица), это существительное в родительном падеже множественного числа. Шаг 5. «Сорок учеников»: сколько учеников? Это числительное. Шаг 6. «Десяток яиц»: слово говорит о количестве, но это существительное, у него есть род и множественное число (десятки). Ответ: «Семью семь — сорок девять» и «В зале собралось сорок учеников».",
+          "uz": "1-qadam. Har bir soʻzning boshlangʻich shaklini topamiz. 2-qadam. «любит семью»: boshlangʻich shakli семья, bu tushum kelishigidagi (винительный падеж) ot. 3-qadam. «Семью семь»: bu семь sonining vosita kelishigi (творительный падеж), yozuv «yettini yettiga koʻpaytirish» degan maʼnoni bildiradi. 4-qadam. «стая сорок»: boshlangʻich shakli сорока (qush), bu koʻplikdagi qaratqich kelishigidagi (родительный падеж) ot. 5-qadam. «сорок учеников»: сколько учеников? (nechta oʻquvchi?) Bu son. 6-qadam. «десяток яиц»: soʻz miqdor haqida gapiradi, lekin bu ot, uning rodi va koʻplik shakli bor (десятки). Javob: «Семью семь — сорок девять» va «В зале собралось сорок учеников»."
+        }
+      },
+      {
+        "id": "rus.morf.parts.ol-r.2",
+        "type": "numeric",
+        "q": {
+          "ru": "Сколько прилагательных перешли в существительные в предложении «Дежурный проводил больного рабочего в столовую, где ему дали мороженое и столовую ложку»? Каждое употребление слова считайте отдельно.",
+          "uz": "«Дежурный проводил больного рабочего в столовую, где ему дали мороженое и столовую ложку» gapida nechta sifat otga aylangan? Soʻzning har bir ishlatilishini alohida sanang."
+        },
+        "answer": 4,
+        "hint": {
+          "ru": "Настоящее прилагательное относится к существительному рядом с ним. Перешедшее слово само называет человека или предмет.",
+          "uz": "Haqiqiy sifat yonidagi otga bogʻlanadi. Otga aylangan soʻzning oʻzi kishi yoki narsani ataydi."
+        },
+        "explain": {
+          "ru": "Шаг 1. Выделяем слова с окончаниями прилагательных: дежурный, больного, рабочего, столовую (дважды), мороженое. Шаг 2. «Дежурный» — подлежащее, слово само называет человека, это существительное. Шаг 3. «Больного рабочего»: рабочего какого? — больного. Значит, «больного» — прилагательное, а «рабочего» — существительное. Шаг 4. «Проводил в столовую»: слово называет помещение, это существительное. Шаг 5. «Дали мороженое»: слово называет еду, это существительное. Шаг 6. «Столовую ложку»: ложку какую? — столовую. Здесь это прилагательное. Шаг 7. Считаем перешедшие слова: дежурный, рабочего, столовую (первое употребление), мороженое. Ответ: $4$.",
+          "uz": "1-qadam. Sifat qoʻshimchalari bor soʻzlarni ajratamiz: дежурный, больного, рабочего, столовую (ikki marta), мороженое. 2-qadam. «Дежурный» — ega, soʻzning oʻzi kishini ataydi, bu ot. 3-qadam. «больного рабочего»: рабочего какого? (qanday ishchini?) — больного. Demak, «больного» — sifat, «рабочего» esa ot. 4-qadam. «проводил в столовую»: soʻz xonani ataydi, bu ot. 5-qadam. «дали мороженое»: soʻz taomni ataydi, bu ot. 6-qadam. «столовую ложку»: ложку какую? (qanday qoshiqni?) — столовую. Bu yerda u sifat. 7-qadam. Otga aylangan soʻzlarni sanaymiz: дежурный, рабочего, столовую (birinchi ishlatilishi), мороженое. Javob: $4$."
+        }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "rus.morf.parts.run.1",
+      "type": "choice",
+      "q": {
+        "ru": "Часть речи слова «бег»?",
+        "uz": "«бег» soʻzi qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Задайте вопрос «что?».",
+        "uz": "«что?» (nima?) soʻrogʻini bering."
+      },
+      "explain": {
+        "ru": "Бег — что? Слово отвечает на этот вопрос и имеет род, значит, это существительное, хотя оно и называет действие.",
+        "uz": "бег — что? (nima?) Soʻz shu soʻroqqa javob beradi va rodga ega, demak, u harakatni atasa ham ot hisoblanadi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.2",
+      "type": "choice",
+      "q": {
+        "ru": "Часть речи слова «ура»?",
+        "uz": "«ура» soʻzi qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "междометие",
+          "uz": "undov soʻz"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Это слово выражает радость, но не называет её.",
+        "uz": "Bu soʻz quvonchni ifodalaydi, lekin uni atamaydi."
+      },
+      "explain": {
+        "ru": "«Ура» выражает чувство и ничего не называет. Это междометие.",
+        "uz": "«ура» his-tuygʻuni ifodalaydi va hech narsani atamaydi. Bu undov soʻz."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.3",
+      "type": "choice",
+      "q": {
+        "ru": "«Он бежит быстро». Часть речи слова «быстро»?",
+        "uz": "«Он бежит быстро». «быстро» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Бежит как?",
+        "uz": "бежит как? (qanday yuguradi?)"
+      },
+      "explain": {
+        "ru": "Бежит как? — быстро. Слово относится к глаголу и не изменяется, это наречие.",
+        "uz": "бежит как? (qanday?) — быстро. Soʻz feʼlga bogʻlanadi va oʻzgarmaydi, bu ravish."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.4",
+      "type": "choice",
+      "q": {
+        "ru": "Часть речи слова «пятый»?",
+        "uz": "«пятый» soʻzi qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "местоимение",
+          "uz": "olmosh"
+        },
+        {
+          "ru": "числительное",
+          "uz": "son"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Слово показывает порядок при счёте.",
+        "uz": "Soʻz sanashdagi tartibni bildiradi."
+      },
+      "explain": {
+        "ru": "«Пятый» обозначает порядок при счёте, это порядковое числительное.",
+        "uz": "«пятый» sanashdagi tartibni bildiradi, bu tartib son."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.5",
+      "type": "choice",
+      "q": {
+        "ru": "«Брат и сестра». Часть речи слова «и»?",
+        "uz": "«Брат и сестра». «и» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "междометие",
+          "uz": "undov soʻz"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Слово соединяет два однородных члена.",
+        "uz": "Soʻz ikkita uyushiq boʻlakni bogʻlaydi."
+      },
+      "explain": {
+        "ru": "«И» соединяет однородные члены, значит, это союз.",
+        "uz": "«и» uyushiq boʻlaklarni bogʻlaydi, demak, bu bogʻlovchi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.6",
+      "type": "choice",
+      "q": {
+        "ru": "«Я не знаю». Часть речи слова «не»?",
+        "uz": "«Я не знаю». «не» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Слово добавляет значение отрицания.",
+        "uz": "Soʻz inkor maʼnosini qoʻshadi."
+      },
+      "explain": {
+        "ru": "«Не» добавляет отрицание и не бывает членом предложения. Это частица.",
+        "uz": "«не» inkor maʼnosini qoʻshadi va gap boʻlagi boʻlmaydi. Bu yuklama."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.7",
+      "type": "choice",
+      "q": {
+        "ru": "«Мы вышли из дома». Часть речи слова «из»?",
+        "uz": "«Мы вышли из дома». «из» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Слово стоит перед существительным и связывает его с глаголом.",
+        "uz": "Soʻz ot oldida turib, uni feʼl bilan bogʻlaydi."
+      },
+      "explain": {
+        "ru": "«Из» связывает глагол с существительным и требует родительного падежа. Это предлог.",
+        "uz": "«из» feʼlni ot bilan bogʻlaydi va qaratqich kelishigini (родительный падеж) talab qiladi. Bu predlog."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.8",
+      "type": "choice",
+      "q": {
+        "ru": "Часть речи слова «мы»?",
+        "uz": "«мы» soʻzi qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "числительное",
+          "uz": "son"
+        },
+        {
+          "ru": "местоимение",
+          "uz": "olmosh"
+        },
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Слово указывает на людей, но не называет их.",
+        "uz": "Soʻz odamlarga ishora qiladi, lekin ularni atamaydi."
+      },
+      "explain": {
+        "ru": "«Мы» указывает на говорящих, не называя их. Это личное местоимение.",
+        "uz": "«мы» gapiruvchilarga ularni atamasdan ishora qiladi. Bu kishilik olmoshi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.9",
+      "type": "choice",
+      "q": {
+        "ru": "Какая часть речи служебная?",
+        "uz": "Qaysi nutq qismi yordamchi?"
+      },
+      "options": [
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "междометие",
+          "uz": "undov soʻz"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Служебные слова не бывают членами предложения и связывают слова.",
+        "uz": "Yordamchi soʻzlar gap boʻlagi boʻlmaydi va soʻzlarni bogʻlaydi."
+      },
+      "explain": {
+        "ru": "Из перечисленных служебная часть речи только союз. Междометие к служебным не относится.",
+        "uz": "Sanab oʻtilganlardan faqat bogʻlovchi yordamchi nutq qismi. Undov soʻz yordamchi soʻz emas."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.10",
+      "type": "choice",
+      "q": {
+        "ru": "На какой вопрос отвечает наречие?",
+        "uz": "Ravish qaysi soʻroqqa javob beradi?"
+      },
+      "options": [
+        {
+          "ru": "кто?",
+          "uz": "кто?"
+        },
+        {
+          "ru": "какой?",
+          "uz": "какой?"
+        },
+        {
+          "ru": "чей?",
+          "uz": "чей?"
+        },
+        {
+          "ru": "где?",
+          "uz": "где?"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Наречие чаще всего относится к глаголу.",
+        "uz": "Ravish koʻpincha feʼlga bogʻlanadi."
+      },
+      "explain": {
+        "ru": "Наречие отвечает на вопросы «как?», «где?», «когда?». «Кто?» — вопрос существительного, «какой?» и «чей?» — прилагательного.",
+        "uz": "Ravish «как?», «где?», «когда?» soʻroqlariga javob beradi. «кто?» — otning, «какой?» va «чей?» — sifatning soʻrogʻi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.11",
+      "type": "choice",
+      "q": {
+        "ru": "Непостоянный признак существительного?",
+        "uz": "Otning oʻzgaruvchan belgisi qaysi?"
+      },
+      "options": [
+        {
+          "ru": "род",
+          "uz": "rod"
+        },
+        {
+          "ru": "склонение",
+          "uz": "turlanish"
+        },
+        {
+          "ru": "число",
+          "uz": "son (birlik, koʻplik)"
+        },
+        {
+          "ru": "одушевлённость",
+          "uz": "jonlilik"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Сравните формы «книга» и «книги».",
+        "uz": "«книга» va «книги» shakllarini solishtiring."
+      },
+      "explain": {
+        "ru": "«Книга» и «книги»: меняется число. Род, склонение и одушевлённость у слова постоянны.",
+        "uz": "«книга» va «книги»: son oʻzgaradi. Rod, turlanish va jonlilik soʻzda oʻzgarmaydi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.12",
+      "type": "choice",
+      "q": {
+        "ru": "Постоянный признак глагола?",
+        "uz": "Feʼlning doimiy belgisi qaysi?"
+      },
+      "options": [
+        {
+          "ru": "вид",
+          "uz": "tur"
+        },
+        {
+          "ru": "время",
+          "uz": "zamon"
+        },
+        {
+          "ru": "лицо",
+          "uz": "shaxs"
+        },
+        {
+          "ru": "число",
+          "uz": "son (birlik, koʻplik)"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Что сохраняется во всех формах: читаю, читал, читали, читайте?",
+        "uz": "читаю, читал, читали, читайте shakllarining hammasida nima saqlanadi?"
+      },
+      "explain": {
+        "ru": "Вид — постоянный признак: глагол читать остаётся несовершенным видом во всех формах. Время, лицо и число меняются.",
+        "uz": "Tur (вид) doimiy belgi: читать feʼli hamma shakllarda tugallanmagan tur boʻlib qoladi. Zamon, shaxs va son oʻzgaradi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.13",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является предлогом?",
+        "uz": "Qaysi soʻz predlog?"
+      },
+      "options": [
+        {
+          "ru": "быстро",
+          "uz": "быстро"
+        },
+        {
+          "ru": "около",
+          "uz": "около"
+        },
+        {
+          "ru": "ой",
+          "uz": "ой"
+        },
+        {
+          "ru": "читать",
+          "uz": "читать"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Предлог стоит перед существительным в косвенном падеже.",
+        "uz": "Predlog bosh kelishikda boʻlmagan ot oldida turadi."
+      },
+      "explain": {
+        "ru": "«Около дома»: слово связывает существительное с другими словами. «Быстро» — наречие, «ой» — междометие, «читать» — глагол.",
+        "uz": "«около дома»: soʻz otni boshqa soʻzlar bilan bogʻlaydi. «быстро» — ravish, «ой» — undov soʻz, «читать» — feʼl."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.14",
+      "type": "choice",
+      "q": {
+        "ru": "«Мой руки!» Часть речи слова «мой»?",
+        "uz": "«Мой руки!» «мой» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "местоимение",
+          "uz": "olmosh"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Задайте вопрос «что делай?».",
+        "uz": "«что делай?» (nima qil?) soʻrogʻini bering."
+      },
+      "explain": {
+        "ru": "Что делай? — мой. Это глагол мыть в повелительном наклонении.",
+        "uz": "что делай? (nima qil?) — мой. Bu мыть feʼlining buyruq maylidagi shakli."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.15",
+      "type": "choice",
+      "q": {
+        "ru": "«Мой брат». Часть речи слова «мой»?",
+        "uz": "«Мой брат». «мой» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "местоимение",
+          "uz": "olmosh"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Брат чей?",
+        "uz": "брат чей? (kimning?)"
+      },
+      "explain": {
+        "ru": "Брат чей? — мой. Это притяжательное местоимение.",
+        "uz": "брат чей? (kimning?) — мой. Bu egalik olmoshi."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.16",
+      "type": "choice",
+      "q": {
+        "ru": "«Три ученика». Часть речи слова «три»?",
+        "uz": "«Три ученика». «три» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "числительное",
+          "uz": "son"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "местоимение",
+          "uz": "olmosh"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Учеников сколько?",
+        "uz": "учеников сколько? (nechta?)"
+      },
+      "explain": {
+        "ru": "Сколько учеников? — три. Это количественное числительное.",
+        "uz": "сколько учеников? (nechta oʻquvchi?) — три. Bu sanoq son."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.17",
+      "type": "choice",
+      "q": {
+        "ru": "«Вокруг дома». Часть речи слова «вокруг»?",
+        "uz": "«Вокруг дома». «вокруг» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Есть ли у слова зависимое существительное?",
+        "uz": "Bu soʻzga ot bogʻlanganmi?"
+      },
+      "explain": {
+        "ru": "Есть зависимое существительное «дома» в родительном падеже, значит, это предлог.",
+        "uz": "Unga qaratqich kelishigidagi (родительный падеж) «дома» oti bogʻlangan, demak, bu predlog."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.18",
+      "type": "choice",
+      "q": {
+        "ru": "«Вокруг тихо». Часть речи слова «вокруг»?",
+        "uz": "«Вокруг тихо». «вокруг» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Есть ли у слова зависимое существительное?",
+        "uz": "Bu soʻzga ot bogʻlanganmi?"
+      },
+      "explain": {
+        "ru": "Зависимого слова нет, слово отвечает на вопрос «где?», это наречие.",
+        "uz": "Unga bogʻlangan soʻz yoʻq, soʻz «где?» (qayerda?) soʻrogʻiga javob beradi, bu ravish."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.19",
+      "type": "choice",
+      "q": {
+        "ru": "«Течь в лодке». Часть речи слова «течь»?",
+        "uz": "«Течь в лодке». «течь» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Можно ли сказать «большая течь»?",
+        "uz": "«большая течь» deyish mumkinmi?"
+      },
+      "explain": {
+        "ru": "Можно сказать «большая течь»: слово называет предмет и имеет род, это существительное.",
+        "uz": "«большая течь» deyish mumkin: soʻz predmetni ataydi va rodga ega, bu ot."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.20",
+      "type": "choice",
+      "q": {
+        "ru": "«Рабочий день». Часть речи слова «рабочий»?",
+        "uz": "«Рабочий день». «рабочий» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "местоимение",
+          "uz": "olmosh"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "День какой?",
+        "uz": "день какой? (qanday?)"
+      },
+      "explain": {
+        "ru": "День какой? — рабочий. Слово обозначает признак, это прилагательное.",
+        "uz": "день какой? (qanday?) — рабочий. Soʻz belgini bildiradi, bu sifat."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.21",
+      "type": "choice",
+      "q": {
+        "ru": "«Рабочий устал». Часть речи слова «рабочий»?",
+        "uz": "«Рабочий устал». «рабочий» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Кто устал?",
+        "uz": "кто устал? (kim charchadi?)"
+      },
+      "explain": {
+        "ru": "Кто устал? — рабочий. Слово называет человека и является подлежащим: прилагательное перешло в существительное.",
+        "uz": "кто устал? (kim charchadi?) — рабочий. Soʻz kishini ataydi va ega boʻlib keladi: sifat otga aylangan."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.22",
+      "type": "choice",
+      "q": {
+        "ru": "«Ясным утром». Часть речи слова «утром»?",
+        "uz": "«Ясным утром». «утром» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Есть ли зависимое прилагательное?",
+        "uz": "Bu soʻzga sifat bogʻlanganmi?"
+      },
+      "explain": {
+        "ru": "К слову относится прилагательное «ясным», значит, это существительное в творительном падеже.",
+        "uz": "Soʻzga «ясным» sifati bogʻlangan, demak, bu vosita kelishigidagi (творительный падеж) ot."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.23",
+      "type": "choice",
+      "q": {
+        "ru": "«Вышли утром». Часть речи слова «утром»?",
+        "uz": "«Вышли утром». «утром» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        },
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Вышли когда?",
+        "uz": "вышли когда? (qachon?)"
+      },
+      "explain": {
+        "ru": "Вышли когда? — утром. Зависимого прилагательного нет, слово относится к глаголу, это наречие.",
+        "uz": "вышли когда? (qachon?) — утром. Bogʻlangan sifat yoʻq, soʻz feʼlga bogʻlanadi, bu ravish."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.24",
+      "type": "choice",
+      "q": {
+        "ru": "Часть речи слова «сотня»?",
+        "uz": "«сотня» soʻzi qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "числительное",
+          "uz": "son"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "прилагательное",
+          "uz": "sifat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "ru": "Есть ли у слова род и множественное число?",
+        "uz": "Bu soʻzning rodi va koʻplik shakli bormi?"
+      },
+      "explain": {
+        "ru": "У слова «сотня» есть род и множественное число (сотни), поэтому это существительное, а не числительное.",
+        "uz": "«сотня» soʻzining rodi va koʻplik shakli bor (сотни), shuning uchun bu son emas, balki ot."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.25",
+      "type": "choice",
+      "q": {
+        "ru": "Часть речи слова «дважды»?",
+        "uz": "«дважды» soʻzi qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "числительное",
+          "uz": "son"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "существительное",
+          "uz": "ot"
+        },
+        {
+          "ru": "глагол",
+          "uz": "feʼl"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "Слово не изменяется и относится к глаголу.",
+        "uz": "Soʻz oʻzgarmaydi va feʼlga bogʻlanadi."
+      },
+      "explain": {
+        "ru": "«Дважды» отвечает на вопрос «сколько раз?» и не изменяется, это наречие.",
+        "uz": "«дважды» «сколько раз?» (necha marta?) soʻrogʻiga javob beradi va oʻzgarmaydi, bu ravish."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.26",
+      "type": "choice",
+      "q": {
+        "ru": "«Пришёл, чтобы помочь». Часть речи слова «чтобы»?",
+        "uz": "«Пришёл, чтобы помочь». «чтобы» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "местоимение",
+          "uz": "olmosh"
+        },
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        },
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Слово связывает две части предложения.",
+        "uz": "Soʻz gapning ikki qismini bogʻlaydi."
+      },
+      "explain": {
+        "ru": "«Чтобы» связывает части предложения и указывает цель, это союз. Раздельное «что бы» — местоимение с частицей.",
+        "uz": "«чтобы» gap qismlarini bogʻlaydi va maqsadni bildiradi, bu bogʻlovchi. Ajratib yoziladigan «что бы» — yuklamali olmosh."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.27",
+      "type": "choice",
+      "q": {
+        "ru": "«Я бы пошёл». Часть речи слова «бы»?",
+        "uz": "«Я бы пошёл». «бы» qaysi nutq qismi?"
+      },
+      "options": [
+        {
+          "ru": "союз",
+          "uz": "bogʻlovchi"
+        },
+        {
+          "ru": "предлог",
+          "uz": "predlog"
+        },
+        {
+          "ru": "наречие",
+          "uz": "ravish"
+        },
+        {
+          "ru": "частица",
+          "uz": "yuklama"
+        }
+      ],
+      "answer": 3,
+      "hint": {
+        "ru": "Слово помогает образовать условное наклонение.",
+        "uz": "Soʻz shart maylini hosil qilishga yordam beradi."
+      },
+      "explain": {
+        "ru": "«Бы» образует условное наклонение глагола, это частица.",
+        "uz": "«бы» feʼlning shart maylini hosil qiladi, bu yuklama."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.28",
+      "type": "choice",
+      "q": {
+        "ru": "Какое слово является междометием?",
+        "uz": "Qaysi soʻz undov soʻz?"
+      },
+      "options": [
+        {
+          "ru": "вдаль",
+          "uz": "вдаль"
+        },
+        {
+          "ru": "зато",
+          "uz": "зато"
+        },
+        {
+          "ru": "увы",
+          "uz": "увы"
+        },
+        {
+          "ru": "сами",
+          "uz": "сами"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "Ищите слово, которое выражает сожаление.",
+        "uz": "Afsusni ifodalaydigan soʻzni qidiring."
+      },
+      "explain": {
+        "ru": "«Увы» выражает сожаление, не называя его, это междометие. «Вдаль» — наречие, «зато» — союз, «сами» — местоимение.",
+        "uz": "«увы» afsusni uni atamasdan ifodalaydi, bu undov soʻz. «вдаль» — ravish, «зато» — bogʻlovchi, «сами» — olmosh."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.29",
+      "type": "choice",
+      "q": {
+        "ru": "Что есть у «читаю», но нет у «читала»?",
+        "uz": "«читаю» shaklida bor, «читала» shaklida yoʻq belgi?"
+      },
+      "options": [
+        {
+          "ru": "вид",
+          "uz": "tur"
+        },
+        {
+          "ru": "лицо",
+          "uz": "shaxs"
+        },
+        {
+          "ru": "число",
+          "uz": "son (birlik, koʻplik)"
+        },
+        {
+          "ru": "род",
+          "uz": "rod"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "ru": "В прошедшем времени глагол изменяется по родам, а не по лицам.",
+        "uz": "Oʻtgan zamonda feʼl shaxs boʻyicha emas, rod boʻyicha oʻzgaradi."
+      },
+      "explain": {
+        "ru": "«Читаю» — форма 1-го лица. В прошедшем времени лица нет, зато есть род: она читала. Вид и число есть у обеих форм.",
+        "uz": "«читаю» — 1-shaxs shakli. Oʻtgan zamonda shaxs yoʻq, uning oʻrniga rod bor: она читала. Tur va son ikkala shaklda ham bor."
+      }
+    },
+    {
+      "id": "rus.morf.parts.run.30",
+      "type": "choice",
+      "q": {
+        "ru": "«Никто» — какое это местоимение?",
+        "uz": "«никто» qanday olmosh?"
+      },
+      "options": [
+        {
+          "ru": "личное",
+          "uz": "kishilik"
+        },
+        {
+          "ru": "притяжательное",
+          "uz": "egalik"
+        },
+        {
+          "ru": "отрицательное",
+          "uz": "boʻlishsizlik"
+        },
+        {
+          "ru": "вопросительное",
+          "uz": "soʻroq"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "ru": "В слове есть приставка ни-.",
+        "uz": "Soʻzda ни- oldqoʻshimchasi bor."
+      },
+      "explain": {
+        "ru": "«Никто» с приставкой ни- показывает, что человека нет. Это отрицательное местоимение.",
+        "uz": "«никто» ни- oldqoʻshimchasi bilan kishi yoʻqligini bildiradi. Bu boʻlishsizlik olmoshi."
+      }
+    }
+  ]
+}

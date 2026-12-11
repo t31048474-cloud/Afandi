@@ -1,0 +1,65 @@
+{
+  "subject": "matematika",
+  "topics": [
+    {
+      "id": "mat.alg.lin-eq",
+      "title": {
+        "ru": "Линейные уравнения",
+        "uz": "Chiziqli tenglamalar",
+        "en": "Linear Equations",
+        "de": "Lineare Gleichungen"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "mat.geo.triangles",
+      "title": {
+        "ru": "Признаки равенства треугольников",
+        "uz": "Uchburchaklar tengligi alomatlari",
+        "en": "Triangle Congruence Criteria",
+        "de": "Kongruenzsätze für Dreiecke"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": false
+    },
+    {
+      "id": "mat.alg.fsu",
+      "title": {
+        "ru": "Формулы сокращённого умножения",
+        "uz": "Qisqa koʻpaytirish formulalari",
+        "en": "Special Product Formulas",
+        "de": "Binomische Formeln"
+      },
+      "grade": 7,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "mat.alg.quadratic",
+      "title": {
+        "ru": "Квадратные уравнения",
+        "uz": "Kvadrat tenglamalar",
+        "en": "Quadratic Equations",
+        "de": "Quadratische Gleichungen"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "mat.num.divisibility",
+      "title": {
+        "ru": "Делимость и остатки",
+        "uz": "Boʻlinish va qoldiqlar",
+        "en": "Divisibility and Remainders",
+        "de": "Teilbarkeit und Reste"
+      },
+      "grade": 8,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

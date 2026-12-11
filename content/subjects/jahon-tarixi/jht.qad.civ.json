@@ -1,0 +1,844 @@
+{
+  "id": "jht.qad.civ",
+  "title": { "ru": "Древние цивилизации", "uz": "Qadimgi sivilizatsiyalar" },
+  "grade": 6,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Что такое цивилизация и как считать время",
+        "uz": "Sivilizatsiya nima va vaqt qanday hisoblanadi"
+      },
+      {
+        "type": "p",
+        "ru": "Цивилизация — это общество, где есть города, государство, ремёсла, письменность и большие постройки. Первые цивилизации возникли в долинах больших рек: вода и плодородный ил давали богатые урожаи, а рытьё каналов требовало совместной работы и управления.",
+        "uz": "Sivilizatsiya — bu shaharlar, davlat, hunarmandchilik, yozuv va yirik inshootlar mavjud boʻlgan jamiyat. Ilk sivilizatsiyalar katta daryolar vodiylarida vujudga kelgan: suv va unumdor loyqa moʻl hosil bergan, kanal qazish esa birgalikdagi mehnat va boshqaruvni talab qilgan."
+      },
+      {
+        "type": "p",
+        "ru": "Годы до нашей эры (до н. э.) считаются назад: чем больше число, тем раньше событие, поэтому 776 год был раньше 509-го. Века считаются так же: VIII век до н. э. — это годы с 800 по 701 до н. э. Нулевого года нет: за 1 годом до н. э. сразу идёт 1 год н. э.",
+        "uz": "Miloddan avvalgi (mil. av.) yillar teskari tartibda sanaladi: son qancha katta boʻlsa, voqea shuncha erta sodir boʻlgan, shuning uchun 776-yil 509-yildan oldin kelgan. Asrlar ham shunday sanaladi: mil. av. VIII asr — bu mil. av. 800-yildan 701-yilgacha boʻlgan davr. Nolinchi yil yoʻq: mil. av. 1-yildan keyin darhol milodiy 1-yil keladi."
+      },
+      {
+        "type": "example",
+        "ru": "Сколько лет прошло от 27 года до н. э. до 476 года н. э.? Даты лежат по разные стороны от рубежа эр, поэтому числа складываем и вычитаем 1, ведь нулевого года нет: $27 + 476 - 1 = 502$. Если обе даты до н. э., из большего числа вычитаем меньшее: $509 - 27 = 482$.",
+        "uz": "Mil. av. 27-yildan milodiy 476-yilgacha necha yil oʻtgan? Sanalar eralar chegarasining ikki tomonida turibdi, shuning uchun sonlarni qoʻshib, 1 ni ayiramiz, chunki nolinchi yil yoʻq: $27 + 476 - 1 = 502$. Agar ikkala sana ham miloddan avvalgi boʻlsa, katta sondan kichigini ayiramiz: $509 - 27 = 482$."
+      },
+      {
+        "type": "note",
+        "ru": "Даты древности приблизительны: учёные восстанавливают их по записям и раскопкам, и в разных книгах числа могут немного расходиться. Запоминайте порядок событий и век, а точный год только для самых известных дат.",
+        "uz": "Qadimgi davr sanalari taxminiydir: olimlar ularni yozuvlar va qazishmalar asosida tiklaydi, turli kitoblarda sonlar biroz farq qilishi mumkin. Voqealar tartibi va asrini eslab qoling, aniq yilni esa faqat eng mashhur sanalar uchun yodlang."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 460 232\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M90 12V200M190 12V200M290 12V200M390 12V200M440 12V200\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-width=\"1\" fill=\"none\"/><g stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"><rect x=\"70\" y=\"20\" width=\"266\" height=\"12\" rx=\"3\" fill=\"var(--clay)\"/><rect x=\"80\" y=\"50\" width=\"307\" height=\"12\" rx=\"3\" fill=\"var(--saffron)\"/><rect x=\"130\" y=\"80\" width=\"70\" height=\"12\" rx=\"3\" fill=\"var(--turquoise)\"/><rect x=\"240\" y=\"80\" width=\"132\" height=\"12\" rx=\"3\" fill=\"var(--turquoise)\"/><rect x=\"230\" y=\"110\" width=\"182\" height=\"12\" rx=\"3\" fill=\"var(--lapis)\"/><rect x=\"310\" y=\"140\" width=\"65\" height=\"12\" rx=\"3\" fill=\"var(--clay)\"/><rect x=\"315\" y=\"170\" width=\"24\" height=\"12\" fill=\"var(--turquoise)\"/><rect x=\"339\" y=\"170\" width=\"48\" height=\"12\" fill=\"var(--saffron)\"/><rect x=\"387\" y=\"170\" width=\"51\" height=\"12\" fill=\"var(--lapis)\"/></g><g fill=\"currentColor\"><circle cx=\"213\" cy=\"26\" r=\"7\"/><circle cx=\"134\" cy=\"56\" r=\"7\"/><circle cx=\"368\" cy=\"116\" r=\"7\"/></g><path d=\"M40 200H448\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M446 194L458 200L446 206Z\" fill=\"currentColor\"/><path d=\"M90 194V206M190 194V206M290 194V206M390 194V206M440 194V206\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\"><text x=\"90\" y=\"224\">−3000</text><text x=\"190\" y=\"224\">−2000</text><text x=\"290\" y=\"224\">−1000</text><text x=\"390\" y=\"224\">0</text><text x=\"440\" y=\"224\">500</text></g><g fill=\"currentColor\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"20\" y=\"31\">1</text><text x=\"20\" y=\"61\">2</text><text x=\"20\" y=\"91\">3</text><text x=\"20\" y=\"121\">4</text><text x=\"20\" y=\"151\">5</text><text x=\"20\" y=\"181\">6</text></g></svg>",
+        "alt": {
+          "ru": "Лента времени от −3000 до 500 года. Начало полос: 1 Месопотамия −3200, 2 Египет −3100, 3 долина Инда −2600, 4 Китай −1600, 5 Греция −800, 6 Рим −753. Рим заканчивается последним, в 476 году.",
+          "uz": "−3000 dan 500-yilgacha boʻlgan vaqt tasmasi. Chiziqlar boshi: 1 Mesopotamiya −3200, 2 Misr −3100, 3 Hind vodiysi −2600, 4 Xitoy −1600, 5 Yunoniston −800, 6 Rim −753. Eng oxirida Rim tugaydi, 476-yilda."
+        }
+      },
+      {
+        "type": "p",
+        "ru": "Полосы на ленте: 1 — Месопотамия, 2 — Египет, 3 — долина Инда, затем Индия, 4 — Китай, 5 — Греция, 6 — Рим (цари, республика, империя). Минус означает годы до н. э., границы полос приблизительны. Точки: Хаммурапи (1), пирамида Хеопса (2), объединение Китая (4).",
+        "uz": "Tasmadagi chiziqlar: 1 — Mesopotamiya, 2 — Misr, 3 — Hind vodiysi, keyin Hindiston, 4 — Xitoy, 5 — Yunoniston, 6 — Rim (podsholar, respublika, imperiya). Minus miloddan avvalgi yillarni bildiradi, chiziqlar chegarasi taxminiy. Nuqtalar: Xammurapi (1), Xeops piramidasi (2), Xitoyning birlashishi (4)."
+      },
+      {
+        "type": "h2",
+        "ru": "Месопотамия и законы Хаммурапи",
+        "uz": "Mesopotamiya va Xammurapi qonunlari"
+      },
+      {
+        "type": "p",
+        "ru": "Месопотамия, или Междуречье, лежит между Тигром и Евфратом, в основном на территории нынешнего Ирака. Шумеры создали здесь города-государства Урук, Ур и Лагаш. Они считали шестидесятками: отсюда 60 минут в часе.",
+        "uz": "Mesopotamiya, yaʼni Ikki daryo oraligʻi, Dajla va Furot orasida, asosan hozirgi Iroq hududida joylashgan. Shumerlar bu yerda Uruk, Ur va Lagash kabi shahar-davlatlarni barpo etgan. Ular oltmishlik sanoqdan foydalangan: bir soatda 60 daqiqa boʻlishi shundan kelib chiqqan."
+      },
+      {
+        "type": "p",
+        "ru": "Царь Вавилона Хаммурапи правил примерно в 1792–1750 годах до н. э. Его законы, около 280 статей, выбиты клинописью на высокой каменной стеле. Вверху царь стоит перед Шамашем, богом солнца и справедливости. Законы регулировали торговлю, землю, семью и оплату труда. Наказание зависело от положения пострадавшего: принцип «око за око» действовал между равными, а за вред зависимому человеку или рабу платили серебром.",
+        "uz": "Bobil podshosi Xammurapi taxminan mil. av. 1792–1750-yillarda hukmronlik qilgan. Uning 280 ga yaqin moddadan iborat qonunlari baland tosh stelaga mixxat yozuvida oʻyib yozilgan. Stelaning yuqori qismida podsho quyosh va adolat xudosi Shamash oldida turgan holda tasvirlangan. Qonunlar savdo, yer, oila va mehnat haqini tartibga solgan. Jazo jabrlanuvchining mavqeiga bogʻliq boʻlgan: «koʻzga koʻz» tamoyili tenglar orasida amal qilgan, qaram odam yoki qulga yetkazilgan zarar uchun esa kumush toʻlangan."
+      },
+      {
+        "type": "note",
+        "ru": "Законы Хаммурапи не самые древние: в городе Ур законы записывали ещё около 2100 года до н. э. В 539 году до н. э. Вавилон взял персидский царь Кир II.",
+        "uz": "Xammurapi qonunlari eng qadimgisi emas: Ur shahrida qonunlar bundan oldinroq, taxminan mil. av. 2100-yilda yozib qoʻyilgan. Mil. av. 539-yilda Bobilni fors podshosi Kir II egallagan."
+      },
+      {
+        "type": "h2",
+        "ru": "Древний Египет",
+        "uz": "Qadimgi Misr"
+      },
+      {
+        "type": "p",
+        "ru": "Египет вытянулся вдоль Нила, который каждый год разливался и оставлял плодородный ил, поэтому Геродот назвал страну даром Нила. Около 3100 года до н. э. Верхний и Нижний Египет объединились. Правитель, фараон, почитался как бог. Историю страны делят на Древнее, Среднее и Новое царства.",
+        "uz": "Misr Nil daryosi boʻylab choʻzilgan. Daryo har yili toshib, unumdor loyqa qoldirgan, shuning uchun Gerodot bu mamlakatni Nil inʼomi deb atagan. Taxminan mil. av. 3100-yilda Yuqori va Quyi Misr birlashgan. Hukmdor — firʼavn — xudo sifatida ulugʻlangan. Mamlakat tarixi Qadimgi, Oʻrta va Yangi podsholiklarga boʻlinadi."
+      },
+      {
+        "type": "p",
+        "ru": "Примерно в XXVI веке до н. э., в Древнем царстве, в Гизе возвели пирамиду Хеопса. В Новом царстве Египет стал великой державой: Рамсес II воевал с хеттами и заключил с ними один из древнейших мирных договоров. Египтяне писали на папирусе, бальзамировали умерших и пользовались календарём в 365 дней. После Александра Македонского страной правили греки, а в 30 году до н. э. она стала римской провинцией.",
+        "uz": "Taxminan mil. av. XXVI asrda, Qadimgi podsholik davrida, Gizada Xeops piramidasi qurilgan. Yangi podsholik davrida Misr buyuk davlatga aylangan: Ramzes II xettlar bilan urushgan va ular bilan eng qadimgi tinchlik shartnomalaridan birini tuzgan. Misrliklar papirusga yozgan, oʻlganlarni mumiyalagan va 365 kunlik taqvimdan foydalangan. Aleksandr Makedonskiydan keyin mamlakatni yunonlar boshqargan, mil. av. 30-yilda esa u Rim viloyatiga aylangan."
+      },
+      {
+        "type": "h2",
+        "ru": "Долина Инда и Древняя Индия",
+        "uz": "Hind vodiysi va Qadimgi Hindiston"
+      },
+      {
+        "type": "p",
+        "ru": "Примерно в 2600–1900 годах до н. э. на территории нынешних Пакистана и северо-запада Индии процветала Индская, или Хараппская, цивилизация. Хараппа и Мохенджо-Даро строились по плану: прямые улицы, дома из обожжённого кирпича, водостоки. Знаки на её печатях до сих пор не расшифрованы, поэтому о ней судят в основном по раскопкам.",
+        "uz": "Taxminan mil. av. 2600–1900-yillarda hozirgi Pokiston va Hindistonning shimoli-gʻarbiy hududida Hind, yaʼni Xarappa sivilizatsiyasi gullab-yashnagan. Xarappa va Moxenjo-Daro shaharlari reja asosida qurilgan: toʻgʻri koʻchalar, pishiq gʻishtdan qurilgan uylar, oqova ariqlar boʻlgan. Bu sivilizatsiya muhrlaridagi belgilar hozirgacha oʻqilmagan, shuning uchun u haqda asosan arxeologik qazishmalar orqali xulosa chiqariladi."
+      },
+      {
+        "type": "p",
+        "ru": "Примерно с середины II тысячелетия до н. э. в Индию пришли индоарийские племена. Их священные тексты — Веды. Общество делилось на варны: брахманы (жрецы), кшатрии (воины), вайшьи (земледельцы и торговцы) и шудры (слуги). Примерно в VI–V веках до н. э. проповедовал Будда, основатель буддизма. В III веке до н. э. царь Ашока из династии Маурьев после кровавой войны с Калингой поддержал буддизм и велел высекать указы на скалах и колоннах.",
+        "uz": "Taxminan mil. av. II ming yillik oʻrtalaridan Hindistonga hind-oriy qabilalari kirib kelgan. Ularning muqaddas matnlari — Vedalar. Jamiyat varnalarga boʻlingan: braxmanlar (kohinlar), kshatriylar (jangchilar), vaishyalar (dehqonlar va savdogarlar) va shudralar (xizmatkorlar). Taxminan mil. av. VI–V asrlarda buddaviylik asoschisi Budda oʻz taʼlimotini targʻib qilgan. Mil. av. III asrda Maurya sulolasidan boʻlgan podsho Ashoka Kalinga bilan qonli urushdan soʻng buddaviylikni qoʻllab-quvvatlagan va farmonlarini qoyalar hamda ustunlarga oʻyib yozdirgan."
+      },
+      {
+        "type": "h2",
+        "ru": "Древний Китай",
+        "uz": "Qadimgi Xitoy"
+      },
+      {
+        "type": "p",
+        "ru": "Китайская цивилизация сложилась в долине Хуанхэ. При династии Шан (Инь), примерно в XVI–XI веках до н. э., гадатели писали на костях и панцирях черепах. При династии Чжоу власть царя ослабла, и страна распалась на соперничавшие царства. Тогда жил Конфуций (примерно 551–479 годы до н. э.), учивший почитать старших и править справедливо.",
+        "uz": "Xitoy sivilizatsiyasi Xuanxe vodiysida shakllangan. Shan (In) sulolasi davrida, taxminan mil. av. XVI–XI asrlarda, folbinlar suyak va toshbaqa kosalariga yozgan. Chjou sulolasi davrida podsho hokimiyati zaiflashgan va mamlakat oʻzaro raqobatlashuvchi podsholiklarga boʻlinib ketgan. Oʻsha davrda kattalarni hurmat qilishga va adolat bilan boshqarishga oʻrgatgan Konfutsiy (taxminan mil. av. 551–479-yillar) yashagan."
+      },
+      {
+        "type": "p",
+        "ru": "В 221 году до н. э. правитель царства Цинь объединил Китай и принял титул Цинь Шихуанди. Он ввёл единое письмо, меры, веса и монету и соединил северные стены: так началась Великая Китайская стена. У его гробницы найдена терракотовая армия. При династии Хань (206 год до н. э. — 220 год н. э.) изобрели бумагу, а посол Чжан Цянь дошёл до Ферганы и Бактрии, что подготовило Великий шёлковый путь через Среднюю Азию.",
+        "uz": "Mil. av. 221-yilda Sin podsholigi hukmdori Xitoyni birlashtirib, Sin Shixuandi unvonini olgan. U yagona yozuv, oʻlchov, ogʻirlik birliklari va tangani joriy etgan, shimoldagi devorlarni tutashtirgan: Buyuk Xitoy devori shunday boshlangan. Uning maqbarasi yonidan terrakota qoʻshini topilgan. Xan sulolasi davrida (mil. av. 206-yil — milodiy 220-yil) qogʻoz ixtiro qilingan, elchi Chjan Szyan esa Fargʻona va Baqtriyagacha yetib borgan; bu Oʻrta Osiyo orqali oʻtgan Buyuk Ipak yoʻlining yuzaga kelishiga zamin yaratgan."
+      },
+      {
+        "type": "h2",
+        "ru": "Древняя Греция и её полисы",
+        "uz": "Qadimgi Yunoniston va uning polislari"
+      },
+      {
+        "type": "p",
+        "ru": "Горы и море разделяли Грецию, поэтому здесь возникло не одно царство, а сотни полисов — городов-государств со своими законами, войском и землями. Общими были язык, боги и праздники: по традиции, Олимпийские игры начались в 776 году до н. э.",
+        "uz": "Togʻlar va dengiz Yunonistonni boʻlib turgan, shuning uchun bu yerda yagona podsholik emas, balki yuzlab polislar — oʻz qonunlari, qoʻshini va yerlariga ega shahar-davlatlar vujudga kelgan. Til, xudolar va bayramlar umumiy boʻlgan: anʼanaga koʻra, Olimpiya oʻyinlari mil. av. 776-yilda boshlangan."
+      },
+      {
+        "type": "p",
+        "ru": "В Афинах после реформ Солона и Клисфена сложилась демократия: главные вопросы решало народное собрание. Но гражданами были только свободные взрослые мужчины из афинских семей; женщины, рабы и приезжие власти не имели. Спарта оставалась военным полисом: два царя, совет старейшин, суровое воинское воспитание, а землю обрабатывали зависимые илоты.",
+        "uz": "Afinada Solon va Klisfen islohotlaridan keyin demokratiya shakllangan: asosiy masalalarni xalq yigʻini hal qilgan. Ammo fuqarolar faqat afinalik oilalardan boʻlgan erkin katta yoshli erkaklar edi; ayollar, qullar va kelgindilar hokimiyatda ishtirok etmagan. Sparta harbiy polis boʻlib qolgan: unda ikki podsho, oqsoqollar kengashi va qattiq harbiy tarbiya boʻlgan, yerni esa qaram ilotlar ishlagan."
+      },
+      {
+        "type": "p",
+        "ru": "Греки отразили персов при Марафоне в 490 году и при Саламине в 480 году до н. э. При Перикле, в V веке до н. э., Афины пережили расцвет. Но в Пелопоннесской войне (431–404 годы до н. э.) Спарта победила Афины, а позже полисы подчинил Филипп II Македонский. Его сын Александр разгромил Персию, в 329 году до н. э. занял Мараканду (нынешний Самарканд), столкнулся с сопротивлением Спитамена, дошёл до Инда и умер в 323 году до н. э.",
+        "uz": "Yunonlar forslarni mil. av. 490-yilda Marafonda va mil. av. 480-yilda Salaminda qaytargan. Perikl davrida, mil. av. V asrda, Afina gullab-yashnagan. Ammo Peloponnes urushida (mil. av. 431–404-yillar) Sparta Afinani yenggan, keyinroq esa polislarni Makedoniya podshosi Filipp II boʻysundirgan. Uning oʻgʻli Aleksandr Forsni tor-mor keltirgan, mil. av. 329-yilda Marakandani (hozirgi Samarqand) egallagan, Spitamen qarshiligiga duch kelgan, Hind daryosigacha yetib borgan va mil. av. 323-yilda vafot etgan."
+      },
+      {
+        "type": "h2",
+        "ru": "Рим: от республики к империи",
+        "uz": "Rim: respublikadan imperiyaga"
+      },
+      {
+        "type": "p",
+        "ru": "По преданию, Рим основан в 753 году до н. э., а около 509 года до н. э. римляне изгнали царя и создали республику. Власть делили сенат, народные собрания и два консула, избираемые на год. Плебеи добивались прав у патрициев; около 450 года до н. э. появились Законы двенадцати таблиц. В Пунических войнах (264–146 годы до н. э.) Рим, несмотря на победы Ганнибала, сокрушил Карфаген и стал главной силой Средиземноморья.",
+        "uz": "Rivoyatga koʻra, Rimga mil. av. 753-yilda asos solingan, taxminan mil. av. 509-yilda esa rimliklar podshoni quvib, respublika tuzgan. Hokimiyat senat, xalq yigʻinlari va bir yilga saylanadigan ikki konsul oʻrtasida taqsimlangan. Plebeylar patritsiylardan huquq talab qilgan; taxminan mil. av. 450-yilda Oʻn ikki jadval qonunlari paydo boʻlgan. Puni urushlarida (mil. av. 264–146-yillar) Rim, Gannibal gʻalabalariga qaramay, Karfagenni tor-mor etib, Oʻrta yer dengizidagi asosiy kuchga aylangan."
+      },
+      {
+        "type": "p",
+        "ru": "Завоевания усилили полководцев, и республику охватили гражданские войны. В 44 году до н. э. заговорщики убили Юлия Цезаря. Его наследник Октавиан победил Антония и Клеопатру, а в 27 году до н. э. получил имя Август. Республиканские учреждения сохранились, но власть сосредоточилась у одного человека: началась империя. В 395 году она разделилась на Западную и Восточную. Западная пала в 476 году, Восточная (Византия) существовала до 1453 года.",
+        "uz": "Bosqinchilik urushlari sarkardalarni kuchaytirgan va respublikani fuqarolar urushlari qamrab olgan. Mil. av. 44-yilda fitnachilar Yuliy Sezarni oʻldirgan. Uning merosxoʻri Oktavian Antoniy va Kleopatrani yenggan, mil. av. 27-yilda esa Avgust nomini olgan. Respublika muassasalari saqlanib qolgan, ammo hokimiyat bir kishi qoʻlida toʻplangan: imperiya boshlangan. Milodiy 395-yilda u Gʻarbiy va Sharqiy qismlarga boʻlingan. Gʻarbiy imperiya 476-yilda qulagan, Sharqiy imperiya (Vizantiya) esa 1453-yilgacha mavjud boʻlgan."
+      },
+      {
+        "type": "h2",
+        "ru": "Изобретение письма",
+        "uz": "Yozuvning ixtiro qilinishi"
+      },
+      {
+        "type": "p",
+        "ru": "Письмо выросло из учёта: около 3200 года до н. э. шумеры начали отмечать на глиняных табличках зерно и скот. Рисунки упростились в клинопись, которую выдавливали тростниковой палочкой. Почти тогда же появились египетские иероглифы, а самые ранние китайские надписи относятся примерно к XIII веку до н. э.",
+        "uz": "Yozuv hisob-kitobdan kelib chiqqan: taxminan mil. av. 3200-yilda shumerlar loy taxtachalarga don va chorvani belgilab borishni boshlagan. Rasmlar soddalashib, qamish tayoqcha bilan bosib yoziladigan mixxatga aylangan. Deyarli oʻsha vaqtda Misr iyerogliflari paydo boʻlgan, eng qadimgi xitoy yozuvlari esa taxminan mil. av. XIII asrga oid."
+      },
+      {
+        "type": "p",
+        "ru": "Писцы годами учили сотни знаков, а финикийцы примерно в XI веке до н. э. обходились алфавитом из 22 знаков, обозначавших только согласные. Греки переняли его и добавили гласные. От греческого алфавита произошли латиница и кириллица. Иероглифы в 1822 году прочитал Жан-Франсуа Шампольон с помощью Розеттского камня, где один текст записан двумя видами египетского письма и по-гречески.",
+        "uz": "Kotiblar yuzlab belgilarni yillar davomida oʻrgangan, finikiyaliklar esa taxminan mil. av. XI asrda faqat undosh tovushlarni bildiruvchi 22 belgili alifbodan foydalangan. Yunonlar uni oʻzlashtirib, unli tovushlarni qoʻshgan. Yunon alifbosidan lotin va kirill yozuvlari kelib chiqqan. Iyerogliflarni 1822-yilda Jan-Fransua Shampolyon Rozetta toshi yordamida oʻqigan: unda bitta matn misr yozuvining ikki turida va yunon tilida berilgan."
+      },
+      {
+        "type": "example",
+        "ru": "Как работать с описанием источника. Находка: глиняная табличка с клиновидными знаками, на ней перечень выданного ячменя. Шаг 1. Материал и письмо указывают на Месопотамию. Шаг 2. Содержание показывает назначение: это хозяйственная запись, а не закон. Цивилизации сравнивайте так же, по признакам: природа, власть, общество, вера, письмо.",
+        "uz": "Manba tavsifi bilan qanday ishlash kerak. Topilma: mixsimon belgilar bitilgan loy taxtacha, unda berilgan arpa roʻyxati keltirilgan. 1-qadam. Material va yozuv Mesopotamiyani koʻrsatadi. 2-qadam. Mazmuni vazifasini ochib beradi: bu qonun emas, balki xoʻjalik yozuvi. Sivilizatsiyalarni ham shunday, belgilar boʻyicha solishtiring: tabiat, hokimiyat, jamiyat, eʼtiqod, yozuv."
+      }
+    ],
+    "check": [
+      {
+        "id": "jht.qad.civ.check.1",
+        "type": "choice",
+        "q": { "ru": "Какая из этих дат самая ранняя?", "uz": "Quyidagi sanalardan qaysi biri eng erta?" },
+        "options": [
+          { "ru": "509 год до н. э.", "uz": "mil. av. 509-yil" },
+          { "ru": "776 год до н. э.", "uz": "mil. av. 776-yil" },
+          { "ru": "27 год до н. э.", "uz": "mil. av. 27-yil" },
+          { "ru": "476 год н. э.", "uz": "milodiy 476-yil" }
+        ],
+        "answer": 1,
+        "hint": { "ru": "До нашей эры чем больше число, тем раньше событие.", "uz": "Miloddan avvalgi yillarda son qancha katta boʻlsa, voqea shuncha erta sodir boʻlgan." },
+        "explain": { "ru": "Годы до н. э. считаются назад, поэтому самая ранняя из них та, где число больше: 776. Дата 476 год н. э. стоит уже после рубежа эр, поэтому она самая поздняя.", "uz": "Miloddan avvalgi yillar teskari sanaladi, shuning uchun ulardan eng ertasi soni eng katta boʻlganidir: 776. Milodiy 476-yil eralar chegarasidan keyin keladi, shuning uchun u eng kech sana." }
+      },
+      {
+        "id": "jht.qad.civ.check.2",
+        "type": "choice",
+        "q": { "ru": "Что такое полис в Древней Греции?", "uz": "Qadimgi Yunonistonda polis nima?" },
+        "options": [
+          { "ru": "Храм главного бога города", "uz": "Shahar bosh xudosining ibodatxonasi" },
+          { "ru": "Отряд тяжёлых воинов", "uz": "Ogʻir qurollangan jangchilar otryadi" },
+          { "ru": "Рынок в центре города", "uz": "Shahar markazidagi bozor" },
+          { "ru": "Город-государство со своими законами и землями", "uz": "Oʻz qonunlari va yerlariga ega shahar-davlat" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Вспомните, почему в Греции не возникло одного большого царства.", "uz": "Nima uchun Yunonistonda yagona katta podsholik vujudga kelmaganini eslang." },
+        "explain": { "ru": "Полис — это город-государство: город с окрестными землями, своими законами и войском. Горы и море разделяли Грецию, поэтому таких полисов было много.", "uz": "Polis — bu shahar-davlat: atrofidagi yerlari, oʻz qonunlari va qoʻshini bor shahar. Togʻlar va dengiz Yunonistonni boʻlib turgani uchun bunday polislar koʻp boʻlgan." }
+      },
+      {
+        "id": "jht.qad.civ.check.3",
+        "type": "choice",
+        "q": { "ru": "Чем письмо Индской цивилизации отличается от клинописи и египетских иероглифов?", "uz": "Hind sivilizatsiyasi yozuvi mixxat va Misr iyerogliflaridan nimasi bilan farq qiladi?" },
+        "options": [
+          { "ru": "Оно до сих пор не расшифровано", "uz": "U hozirgacha oʻqilmagan" },
+          { "ru": "Его прочитал Шампольон", "uz": "Uni Shampolyon oʻqigan" },
+          { "ru": "Оно появилось позже латиницы", "uz": "U lotin yozuvidan keyin paydo boʻlgan" },
+          { "ru": "Его писали только на папирусе", "uz": "U faqat papirusga yozilgan" }
+        ],
+        "answer": 0,
+        "hint": { "ru": "Подумайте, почему об этой цивилизации судят в основном по раскопкам.", "uz": "Nima uchun bu sivilizatsiya haqida asosan qazishmalar orqali xulosa chiqarilishini oʻylang." },
+        "explain": { "ru": "Знаки на индских печатях до сих пор не прочитаны. Клинопись и египетские иероглифы расшифрованы, а Шампольон работал именно с иероглифами. Индское письмо намного старше латиницы, и известно оно прежде всего по печатям, а не по папирусу.", "uz": "Hind muhrlaridagi belgilar hozirgacha oʻqilmagan. Mixxat va Misr iyerogliflari esa oʻqilgan, Shampolyon aynan iyerogliflar ustida ishlagan. Hind yozuvi lotin yozuvidan ancha qadimiy va u papirusdan emas, avvalo muhrlardan maʼlum." }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "jht.qad.civ.hw.1",
+      "type": "order",
+      "q": { "ru": "Расположите события от самого раннего к самому позднему.", "uz": "Voqealarni eng ertasidan eng kechiga qarab joylashtiring." },
+      "items": [
+        { "ru": "Битва при Марафоне", "uz": "Marafon jangi" },
+        { "ru": "Объединение Верхнего и Нижнего Египта", "uz": "Yuqori va Quyi Misrning birlashishi" },
+        { "ru": "Объединение Китая правителем Цинь", "uz": "Xitoyning Sin hukmdori tomonidan birlashtirilishi" },
+        { "ru": "Правление Хаммурапи", "uz": "Xammurapining hukmronligi" }
+      ],
+      "answer": [1, 3, 0, 2],
+      "hint": { "ru": "Самое древнее из этих событий произошло ещё в IV тысячелетии до н. э.", "uz": "Bu voqealarning eng qadimgisi hali mil. av. IV ming yillikda sodir boʻlgan." },
+      "explain": { "ru": "Объединение Египта — около 3100 года до н. э. Хаммурапи — примерно 1792–1750 годы до н. э. Марафон — 490 год до н. э. Объединение Китая — 221 год до н. э. Чем больше число до н. э., тем раньше событие.", "uz": "Misrning birlashishi — taxminan mil. av. 3100-yil. Xammurapi — taxminan mil. av. 1792–1750-yillar. Marafon — mil. av. 490-yil. Xitoyning birlashishi — mil. av. 221-yil. Miloddan avvalgi son qancha katta boʻlsa, voqea shuncha erta boʻlgan." }
+    },
+    {
+      "id": "jht.qad.civ.hw.2",
+      "type": "multi",
+      "q": { "ru": "Какие из этих цивилизаций сложились в долинах больших рек? Выберите все верные варианты.", "uz": "Quyidagi sivilizatsiyalardan qaysilari katta daryolar vodiylarida shakllangan? Barcha toʻgʻri variantlarni tanlang." },
+      "options": [
+        { "ru": "Афинский полис", "uz": "Afina polisi" },
+        { "ru": "Египет", "uz": "Misr" },
+        { "ru": "Шумер", "uz": "Shumer" },
+        { "ru": "Спарта", "uz": "Sparta" },
+        { "ru": "Китай времён династии Шан", "uz": "Shan sulolasi davridagi Xitoy" }
+      ],
+      "answer": [1, 2, 4],
+      "hint": { "ru": "Вспомните Нил, Евфрат и Хуанхэ.", "uz": "Nil, Furot va Xuanxeni eslang." },
+      "explain": { "ru": "Египет вытянулся вдоль Нила, Шумер лежал между Тигром и Евфратом, Китай династии Шан сложился в долине Хуанхэ. Афины и Спарта — греческие полисы: их развитие определяли горы и море, а не большая река.", "uz": "Misr Nil boʻylab choʻzilgan, Shumer Dajla va Furot orasida joylashgan, Shan sulolasi davridagi Xitoy esa Xuanxe vodiysida shakllangan. Afina va Sparta yunon polislaridir: ularning rivojini katta daryo emas, togʻlar va dengiz belgilagan." }
+    },
+    {
+      "id": "jht.qad.civ.hw.3",
+      "type": "numeric",
+      "q": { "ru": "Юлий Цезарь убит в 44 году до н. э., а Октавиан Август умер в 14 году н. э. Сколько лет прошло между этими событиями?", "uz": "Yuliy Sezar mil. av. 44-yilda oʻldirilgan, Oktavian Avgust esa milodiy 14-yilda vafot etgan. Bu voqealar orasida necha yil oʻtgan?" },
+      "answer": 57,
+      "unit": { "ru": "лет", "uz": "yil" },
+      "hint": { "ru": "Даты лежат по разные стороны от рубежа эр, а нулевого года нет.", "uz": "Sanalar eralar chegarasining ikki tomonida turibdi, nolinchi yil esa yoʻq." },
+      "explain": { "ru": "Складываем числа: $44 + 14 = 58$. Вычитаем 1, потому что нулевого года нет: $58 - 1 = 57$. Ответ: 57 лет.", "uz": "Sonlarni qoʻshamiz: $44 + 14 = 58$. Nolinchi yil yoʻqligi uchun 1 ni ayiramiz: $58 - 1 = 57$. Javob: 57 yil." }
+    },
+    {
+      "id": "jht.qad.civ.hw.4",
+      "type": "short",
+      "q": { "ru": "Как называется письмо, знаки которого выдавливали палочкой на сырой глине? Напишите одно слово.", "uz": "Belgilari hoʻl loyga tayoqcha bilan bosib yozilgan yozuv qanday ataladi? Bitta soʻz yozing." },
+      "accept": ["клинопись", "клинописью", "клинописное письмо", "mixxat", "mixxat yozuvi", "миххат"],
+      "hint": { "ru": "Название связано с формой знаков: они похожи на клинья.", "uz": "Nomi belgilar shakli bilan bogʻliq: ular mixlarga oʻxshaydi." },
+      "explain": { "ru": "Шумеры выдавливали знаки тростниковой палочкой на сырой глине, и черты получались в форме клиньев. Поэтому письмо называют клинописью.", "uz": "Shumerlar belgilarni qamish tayoqcha bilan hoʻl loyga bosib yozgan va chiziqlar mix shaklida chiqqan. Shuning uchun bu yozuv mixxat deb ataladi." }
+    },
+    {
+      "id": "jht.qad.civ.hw.5",
+      "type": "choice",
+      "q": { "ru": "Кто мог голосовать в народном собрании Афин в V веке до н. э.?", "uz": "Mil. av. V asrda Afina xalq yigʻinida kimlar ovoz bera olgan?" },
+      "options": [
+        { "ru": "Все жители города, включая рабов", "uz": "Shaharning barcha aholisi, jumladan qullar" },
+        { "ru": "Только два царя и совет старейшин", "uz": "Faqat ikki podsho va oqsoqollar kengashi" },
+        { "ru": "Свободные взрослые мужчины-граждане", "uz": "Erkin katta yoshli erkak fuqarolar" },
+        { "ru": "Все мужчины и женщины из Афин", "uz": "Afinalik barcha erkaklar va ayollar" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Афинская демократия была властью граждан, но гражданами считались не все.", "uz": "Afina demokratiyasi fuqarolar hokimiyati edi, ammo hamma ham fuqaro hisoblanmagan." },
+      "explain": { "ru": "Правом голоса обладали только свободные взрослые мужчины из афинских семей. Женщины, рабы и приезжие не голосовали. Два царя и совет старейшин относятся к Спарте.", "uz": "Ovoz berish huquqiga faqat afinalik oilalardan boʻlgan erkin katta yoshli erkaklar ega edi. Ayollar, qullar va kelgindilar ovoz bermagan. Ikki podsho va oqsoqollar kengashi esa Spartaga tegishli." }
+    },
+    {
+      "id": "jht.qad.civ.hw.6",
+      "type": "numeric",
+      "q": { "ru": "В каком веке до н. э. произошла битва при Марафоне? Запишите номер века арабскими цифрами.", "uz": "Marafon jangi miloddan avvalgi nechanchi asrda boʻlgan? Asr raqamini arab raqamlari bilan yozing." },
+      "answer": 5,
+      "hint": { "ru": "Вспомните год битвы и определите, с какого по какой год идёт нужный век.", "uz": "Jang yilini eslang va kerakli asr qaysi yildan qaysi yilgacha davom etishini aniqlang." },
+      "explain": { "ru": "Битва произошла в 490 году до н. э. V век до н. э. — это годы с 500 по 401 до н. э., и 490 год входит в этот промежуток. Ответ: 5.", "uz": "Jang mil. av. 490-yilda boʻlgan. Mil. av. V asr — bu mil. av. 500-yildan 401-yilgacha boʻlgan davr, 490-yil shu oraliqqa kiradi. Javob: 5." }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "jht.qad.civ.ol-m.1",
+        "type": "order",
+        "q": { "ru": "Расположите события в хронологическом порядке, от самого раннего к самому позднему.", "uz": "Voqealarni xronologik tartibda, eng ertasidan eng kechiga qarab joylashtiring." },
+        "items": [
+          { "ru": "Падение Западной Римской империи", "uz": "Gʻarbiy Rim imperiyasining qulashi" },
+          { "ru": "Строительство пирамиды Хеопса", "uz": "Xeops piramidasining qurilishi" },
+          { "ru": "Правление Хаммурапи в Вавилоне", "uz": "Xammurapining Bobildagi hukmronligi" },
+          { "ru": "Объединение Китая правителем Цинь", "uz": "Xitoyning Sin hukmdori tomonidan birlashtirilishi" },
+          { "ru": "Объединение Верхнего и Нижнего Египта", "uz": "Yuqori va Quyi Misrning birlashishi" }
+        ],
+        "answer": [4, 1, 2, 3, 0],
+        "hint": { "ru": "Начните с Египта: одно из его событий самое раннее. Дату нашей эры поставьте последней.", "uz": "Misrdan boshlang: uning voqealaridan biri eng erta sodir boʻlgan. Milodiy sanani oxiriga qoʻying." },
+        "explain": { "ru": "Шаг 1. Выпишем примерные даты: объединение Египта — около 3100 года до н. э.; пирамида Хеопса — примерно XXVI век до н. э.; Хаммурапи — примерно 1792–1750 годы до н. э.; объединение Китая — 221 год до н. э.; падение Западной Римской империи — 476 год н. э. Шаг 2. Среди дат до н. э. раньше та, где число больше, поэтому порядок такой: Египет, пирамида, Хаммурапи, Китай. Шаг 3. Дата нашей эры идёт после всех дат до н. э. Ответ: объединение Египта, пирамида Хеопса, Хаммурапи, объединение Китая, падение Западной Римской империи.", "uz": "1-qadam. Taxminiy sanalarni yozib olamiz: Misrning birlashishi — taxminan mil. av. 3100-yil; Xeops piramidasi — taxminan mil. av. XXVI asr; Xammurapi — taxminan mil. av. 1792–1750-yillar; Xitoyning birlashishi — mil. av. 221-yil; Gʻarbiy Rim imperiyasining qulashi — milodiy 476-yil. 2-qadam. Miloddan avvalgi sanalardan soni kattasi ertaroq, shuning uchun tartib quyidagicha: Misr, piramida, Xammurapi, Xitoy. 3-qadam. Milodiy sana barcha miloddan avvalgi sanalardan keyin keladi. Javob: Misrning birlashishi, Xeops piramidasi, Xammurapi, Xitoyning birlashishi, Gʻarbiy Rim imperiyasining qulashi." }
+      },
+      {
+        "id": "jht.qad.civ.ol-m.2",
+        "type": "choice",
+        "q": { "ru": "Описание источника: свиток папируса с заклинаниями и изображением суда над умершим. Его клали в гробницу, чтобы помочь человеку в загробной жизни. Какой цивилизации принадлежит этот источник?", "uz": "Manba tavsifi: afsunlar va marhum ustidan boʻladigan sud tasviri tushirilgan papirus oʻrami. U insonga oʻlimdan keyingi hayotda yordam berishi uchun qabrga qoʻyilgan. Bu manba qaysi sivilizatsiyaga tegishli?" },
+        "options": [
+          { "ru": "Древний Китай", "uz": "Qadimgi Xitoy" },
+          { "ru": "Шумер", "uz": "Shumer" },
+          { "ru": "Римская республика", "uz": "Rim respublikasi" },
+          { "ru": "Древний Египет", "uz": "Qadimgi Misr" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Обратите внимание на материал и на заботу о жизни после смерти.", "uz": "Materialga va oʻlimdan keyingi hayot haqidagi gʻamxoʻrlikka eʼtibor bering." },
+        "explain": { "ru": "Шаг 1. Материал: папирус был главным материалом письма в Египте. В Шумере писали на глине, а ранние китайские надписи сделаны на костях и панцирях. Шаг 2. Содержание: забота о загробной жизни, гробница и суд над умершим — черты египетской религии, с которой связаны и мумии. Шаг 3. Этот вид источника известен: его называют Книгой мёртвых. Ответ: Древний Египет.", "uz": "1-qadam. Material: papirus Misrda asosiy yozuv materiali boʻlgan. Shumerda loyga yozilgan, ilk xitoy yozuvlari esa suyak va toshbaqa kosalariga bitilgan. 2-qadam. Mazmun: oʻlimdan keyingi hayot haqidagi gʻamxoʻrlik, qabr va marhum ustidan sud Misr dinining belgilaridir, mumiyalar ham shu din bilan bogʻliq. 3-qadam. Bunday manba maʼlum: u Oʻliklar kitobi deb ataladi. Javob: Qadimgi Misr." }
+      },
+      {
+        "id": "jht.qad.civ.ol-m.3",
+        "type": "multi",
+        "q": { "ru": "Что было общим для Месопотамии и Древнего Египта? Выберите все верные утверждения.", "uz": "Mesopotamiya va Qadimgi Misr uchun nima umumiy boʻlgan? Barcha toʻgʻri fikrlarni tanlang." },
+        "options": [
+          { "ru": "Земледелие опиралось на речную воду и каналы", "uz": "Dehqonchilik daryo suvi va kanallarga tayangan" },
+          { "ru": "Основным материалом для письма был папирус", "uz": "Asosiy yozuv materiali papirus boʻlgan" },
+          { "ru": "Записи вели обученные писцы", "uz": "Yozuvlarni oʻqitilgan kotiblar yuritgan" },
+          { "ru": "Главные вопросы решало народное собрание граждан", "uz": "Asosiy masalalarni fuqarolarning xalq yigʻini hal qilgan" },
+          { "ru": "Письмо до сих пор не расшифровано", "uz": "Yozuv hozirgacha oʻqilmagan" }
+        ],
+        "answer": [0, 2],
+        "hint": { "ru": "Проверяйте каждое утверждение отдельно для обеих цивилизаций.", "uz": "Har bir fikrni ikkala sivilizatsiya uchun alohida tekshiring." },
+        "explain": { "ru": "Шаг 1. Речная вода и каналы важны в обеих странах: Тигр и Евфрат в Месопотамии, Нил в Египте. Утверждение верно. Шаг 2. Писцы были и там, и там, это верно. Шаг 3. Папирус подходит только Египту: в Месопотамии писали на глине. Шаг 4. Народное собрание, решавшее главные вопросы, — черта Афин, а не этих царств. Шаг 5. Клинопись и иероглифы расшифрованы, поэтому утверждение о нерасшифрованном письме неверно. Ответ: речная вода и каналы, обученные писцы.", "uz": "1-qadam. Daryo suvi va kanallar ikkala mamlakatda ham muhim: Mesopotamiyada Dajla va Furot, Misrda Nil. Fikr toʻgʻri. 2-qadam. Kotiblar ikkala joyda ham boʻlgan, bu toʻgʻri. 3-qadam. Papirus faqat Misrga mos: Mesopotamiyada loyga yozilgan. 4-qadam. Asosiy masalalarni hal qilgan xalq yigʻini bu podsholiklarga emas, Afinaga xos. 5-qadam. Mixxat va iyerogliflar oʻqilgan, shuning uchun yozuv oʻqilmagani haqidagi fikr notoʻgʻri. Javob: daryo suvi va kanallar, oʻqitilgan kotiblar." }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "jht.qad.civ.ol-t.1",
+        "type": "numeric",
+        "q": { "ru": "Династия Хань правила Китаем с 206 года до н. э. по 220 год н. э. Сколько лет прошло между этими датами? Учтите, что нулевого года не было.", "uz": "Xan sulolasi Xitoyni mil. av. 206-yildan milodiy 220-yilgacha boshqargan. Bu sanalar orasida necha yil oʻtgan? Nolinchi yil boʻlmaganini hisobga oling." },
+        "answer": 425,
+        "unit": { "ru": "лет", "uz": "yil" },
+        "hint": { "ru": "Разбейте промежуток на три части: до 1 года до н. э., переход через рубеж эр и годы нашей эры.", "uz": "Oraliqni uch qismga boʻling: mil. av. 1-yilgacha, eralar chegarasidan oʻtish va milodiy yillar." },
+        "explain": { "ru": "Шаг 1. От 206 до 1 года до н. э. прошло $206 - 1 = 205$ лет. Шаг 2. От 1 года до н. э. до 1 года н. э. прошёл 1 год, потому что нулевого года нет. Шаг 3. От 1 до 220 года н. э. прошло $220 - 1 = 219$ лет. Шаг 4. Складываем: $205 + 1 + 219 = 425$. Проверка по правилу: $206 + 220 - 1 = 425$. Ответ: 425 лет.", "uz": "1-qadam. Mil. av. 206-yildan mil. av. 1-yilgacha $206 - 1 = 205$ yil oʻtgan. 2-qadam. Mil. av. 1-yildan milodiy 1-yilgacha 1 yil oʻtgan, chunki nolinchi yil yoʻq. 3-qadam. Milodiy 1-yildan 220-yilgacha $220 - 1 = 219$ yil oʻtgan. 4-qadam. Qoʻshamiz: $205 + 1 + 219 = 425$. Qoida boʻyicha tekshirish: $206 + 220 - 1 = 425$. Javob: 425 yil." }
+      },
+      {
+        "id": "jht.qad.civ.ol-t.2",
+        "type": "choice",
+        "q": { "ru": "Сравните, как историки изучают Индскую цивилизацию и Древний Египет. Какое утверждение верно?", "uz": "Tarixchilar Hind sivilizatsiyasi va Qadimgi Misrni qanday oʻrganishini solishtiring. Qaysi fikr toʻgʻri?" },
+        "options": [
+          { "ru": "Обе письменности прочитал Шампольон по Розеттскому камню", "uz": "Ikkala yozuvni ham Shampolyon Rozetta toshi orqali oʻqigan" },
+          { "ru": "У Индской цивилизации не было никаких письменных знаков", "uz": "Hind sivilizatsiyasida hech qanday yozuv belgilari boʻlmagan" },
+          { "ru": "Египетские тексты прочитаны, а индские знаки нет, поэтому об Инде судят в основном по раскопкам", "uz": "Misr matnlari oʻqilgan, hind belgilari esa yoʻq, shuning uchun Hind haqida asosan qazishmalar orqali xulosa chiqariladi" },
+          { "ru": "Об обеих цивилизациях известно только из рассказов греков", "uz": "Ikkala sivilizatsiya haqida faqat yunonlar hikoyalaridan maʼlum" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Вспомните, какое из этих двух письмен до сих пор не прочитано.", "uz": "Bu ikki yozuvdan qaysi biri hozirgacha oʻqilmaganini eslang." },
+        "explain": { "ru": "Шаг 1. Египетские иероглифы прочитаны в 1822 году, поэтому историки изучают Египет и по его собственным текстам, и по раскопкам. Шаг 2. Индские знаки на печатях существуют, но не расшифрованы, значит, вариант о полном отсутствии знаков неверен. Шаг 3. Розеттский камень относится только к Египту. Шаг 4. Индская цивилизация исчезла задолго до греческих авторов, а о Египте есть и свои источники, поэтому вариант о рассказах греков неверен. Ответ: египетские тексты прочитаны, а индские знаки нет, поэтому об Инде судят в основном по раскопкам.", "uz": "1-qadam. Misr iyerogliflari 1822-yilda oʻqilgan, shuning uchun tarixchilar Misrni uning oʻz matnlari va qazishmalar orqali oʻrganadi. 2-qadam. Muhrlardagi hind belgilari mavjud, lekin oʻqilmagan, demak, belgilar umuman boʻlmagani haqidagi variant notoʻgʻri. 3-qadam. Rozetta toshi faqat Misrga tegishli. 4-qadam. Hind sivilizatsiyasi yunon mualliflaridan ancha oldin yoʻqolgan, Misr haqida esa oʻz manbalari bor, shuning uchun yunonlar hikoyalari haqidagi variant notoʻgʻri. Javob: Misr matnlari oʻqilgan, hind belgilari esa yoʻq, shuning uchun Hind haqida asosan qazishmalar orqali xulosa chiqariladi." }
+      },
+      {
+        "id": "jht.qad.civ.ol-t.3",
+        "type": "short",
+        "q": { "ru": "Описание источника: указы царя, высеченные на скалах и каменных колоннах в Индии. Царь сожалеет о жертвах завоевательной войны и призывает подданных к милосердию и терпимости. Назовите этого царя.", "uz": "Manba tavsifi: Hindistonda qoyalar va tosh ustunlarga oʻyib yozilgan podsho farmonlari. Podsho bosqinchilik urushi qurbonlariga achinadi va fuqarolarini rahm-shafqat hamda bagʻrikenglikka chaqiradi. Bu podshoning nomini yozing." },
+        "accept": ["Ашока", "царь Ашока", "Ashoka", "Asoka", "podsho Ashoka", "Ashoka podsho"],
+        "hint": { "ru": "Это царь из династии Маурьев, поддержавший буддизм.", "uz": "Bu Maurya sulolasidan boʻlgan, buddaviylikni qoʻllab-quvvatlagan podsho." },
+        "explain": { "ru": "Шаг 1. Место и способ записи: указы на скалах и колоннах в Индии относятся к династии Маурьев, III век до н. э. Шаг 2. Содержание: сожаление о войне указывает на войну с Калингой, после которой царь поддержал буддизм. Шаг 3. Такой правитель известен один. Ответ: Ашока.", "uz": "1-qadam. Joy va yozish usuli: Hindistondagi qoya va ustunlardagi farmonlar Maurya sulolasiga, mil. av. III asrga oid. 2-qadam. Mazmun: urushga achinish Kalinga urushini koʻrsatadi, undan soʻng podsho buddaviylikni qoʻllab-quvvatlagan. 3-qadam. Bunday hukmdor bitta. Javob: Ashoka." }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "jht.qad.civ.ol-v.1",
+        "type": "multi",
+        "q": { "ru": "Сравните устройство власти в Афинах V века до н. э., в Спарте и в Римской республике. Выберите все верные утверждения.", "uz": "Mil. av. V asrdagi Afina, Sparta va Rim respublikasidagi hokimiyat tuzilishini solishtiring. Barcha toʻgʻri fikrlarni tanlang." },
+        "options": [
+          { "ru": "В Спарте одновременно правили два царя", "uz": "Spartada bir vaqtning oʻzida ikki podsho hukmronlik qilgan" },
+          { "ru": "В Риме сенат упразднили сразу после изгнания царя", "uz": "Rimda senat podsho quvilgandan keyin darhol tugatilgan" },
+          { "ru": "В Римской республике высшую власть на год получали два консула", "uz": "Rim respublikasida oliy hokimiyat bir yilga ikki konsulga berilgan" },
+          { "ru": "В Афинах женщины голосовали в народном собрании", "uz": "Afinada ayollar xalq yigʻinida ovoz bergan" },
+          { "ru": "И в Афинах, и в Риме граждане участвовали в народных собраниях", "uz": "Afinada ham, Rimda ham fuqarolar xalq yigʻinlarida qatnashgan" }
+        ],
+        "answer": [0, 2, 4],
+        "hint": { "ru": "Вспомните для каждого государства, кто правил и кто голосовал.", "uz": "Har bir davlat uchun kim boshqarganini va kim ovoz berganini eslang." },
+        "explain": { "ru": "Шаг 1. Спарта: два царя и совет старейшин, поэтому утверждение о двух царях верно. Шаг 2. Рим: после изгнания царя сенат не исчез, а стал одной из главных частей власти, поэтому утверждение о его упразднении неверно. Шаг 3. Два консула избирались на год, это утверждение верно. Шаг 4. В Афинах голосовали только свободные взрослые мужчины-граждане, поэтому утверждение о женщинах неверно. Шаг 5. Народные собрания были и в Афинах, и в Риме, это утверждение верно. Ответ: два царя в Спарте, два консула в Риме, народные собрания в Афинах и в Риме.", "uz": "1-qadam. Sparta: ikki podsho va oqsoqollar kengashi, shuning uchun ikki podsho haqidagi fikr toʻgʻri. 2-qadam. Rim: podsho quvilgandan keyin senat yoʻqolmagan, balki hokimiyatning asosiy qismlaridan biriga aylangan, shuning uchun u tugatilgani haqidagi fikr notoʻgʻri. 3-qadam. Ikki konsul bir yilga saylangan, bu fikr toʻgʻri. 4-qadam. Afinada faqat erkin katta yoshli erkak fuqarolar ovoz bergan, shuning uchun ayollar haqidagi fikr notoʻgʻri. 5-qadam. Xalq yigʻinlari Afinada ham, Rimda ham boʻlgan, bu fikr toʻgʻri. Javob: Spartadagi ikki podsho, Rimdagi ikki konsul, Afina va Rimdagi xalq yigʻinlari." }
+      },
+      {
+        "id": "jht.qad.civ.ol-v.2",
+        "type": "choice",
+        "q": { "ru": "Описание источника: каменная плита, найденная в Египте в 1799 году. На ней один и тот же указ записан иероглифами, демотическим письмом и на греческом языке. Почему эта находка помогла прочитать иероглифы?", "uz": "Manba tavsifi: 1799-yilda Misrda topilgan tosh lavha. Unda bitta farmon iyerogliflar, demotik yozuv va yunon tilida yozilgan. Nima uchun bu topilma iyerogliflarni oʻqishga yordam bergan?" },
+        "options": [
+          { "ru": "На плите был полный словарь египетского языка", "uz": "Lavhada Misr tilining toʻliq lugʻati bor edi" },
+          { "ru": "Плиту создал Шампольон как учебное пособие", "uz": "Lavhani Shampolyon oʻquv qoʻllanmasi sifatida yaratgan" },
+          { "ru": "Все три текста записаны одним алфавитом", "uz": "Uchala matn ham bitta alifboda yozilgan" },
+          { "ru": "Греческий текст умели читать и могли сравнить с египетским", "uz": "Yunoncha matnni oʻqiy olishgan va uni misrcha matn bilan solishtirish mumkin edi" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Какая из трёх записей была понятна учёным ещё до расшифровки?", "uz": "Uchta yozuvdan qaysi biri olimlarga oʻqilishidan oldin ham tushunarli edi?" },
+        "explain": { "ru": "Шаг 1. На плите один и тот же текст записан трижды. Шаг 2. Греческий язык учёные знали, поэтому содержание указа было понятно. Шаг 3. Значит, можно сравнивать греческий текст с египетским: например, искать в иероглифах имена правителей, таких как Птолемей. Шаг 4. Так Шампольон пришёл к расшифровке в 1822 году. Словаря на плите нет, сделана она в древности, а её письмена различаются. Ответ: греческий текст умели читать и могли сравнить с египетским.", "uz": "1-qadam. Lavhada bitta matn uch marta yozilgan. 2-qadam. Olimlar yunon tilini bilgan, shuning uchun farmon mazmuni tushunarli boʻlgan. 3-qadam. Demak, yunoncha matnni misrcha matn bilan solishtirish mumkin: masalan, iyerogliflar orasidan Ptolemey kabi hukmdorlar ismlarini izlash mumkin. 4-qadam. Shu yoʻl bilan Shampolyon 1822-yilda yozuvni oʻqigan. Lavhada lugʻat yoʻq, u qadimda yasalgan, yozuvlari esa turlicha. Javob: yunoncha matnni oʻqiy olishgan va uni misrcha matn bilan solishtirish mumkin edi." }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "jht.qad.civ.ol-r.1",
+        "type": "multi",
+        "q": { "ru": "Римская республика существовала примерно с 509 по 27 год до н. э. Какие события произошли за эти годы? Выберите все верные варианты.", "uz": "Rim respublikasi taxminan mil. av. 509-yildan 27-yilgacha mavjud boʻlgan. Bu yillar ichida qaysi voqealar sodir boʻlgan? Barcha toʻgʻri variantlarni tanlang." },
+        "options": [
+          { "ru": "Взятие Вавилона Киром II", "uz": "Kir II ning Bobilni egallashi" },
+          { "ru": "Битва при Саламине", "uz": "Salamin jangi" },
+          { "ru": "Смерть Александра Македонского", "uz": "Aleksandr Makedonskiyning vafoti" },
+          { "ru": "Объединение Китая правителем Цинь", "uz": "Xitoyning Sin hukmdori tomonidan birlashtirilishi" },
+          { "ru": "Разделение Римской империи на Западную и Восточную", "uz": "Rim imperiyasining Gʻarbiy va Sharqiy qismlarga boʻlinishi" }
+        ],
+        "answer": [1, 2, 3],
+        "hint": { "ru": "Вспомните дату каждого события и проверьте, лежит ли она между 509 и 27 годами до н. э.", "uz": "Har bir voqeaning sanasini eslang va u mil. av. 509-yil bilan 27-yil orasida ekanini tekshiring." },
+        "explain": { "ru": "Шаг 1. Чтобы событие подошло, его число до н. э. должно быть меньше 509 и больше 27. Шаг 2. Взятие Вавилона: 539 год до н. э., это раньше 509 года, не подходит. Шаг 3. Саламин: 480 год до н. э., подходит. Шаг 4. Смерть Александра: 323 год до н. э., подходит. Шаг 5. Объединение Китая: 221 год до н. э., подходит. Шаг 6. Разделение империи: 395 год н. э., это уже наша эра, не подходит. Ответ: битва при Саламине, смерть Александра Македонского, объединение Китая.", "uz": "1-qadam. Voqea mos kelishi uchun uning miloddan avvalgi soni 509 dan kichik va 27 dan katta boʻlishi kerak. 2-qadam. Bobilning egallanishi: mil. av. 539-yil, bu 509-yildan oldin, mos emas. 3-qadam. Salamin: mil. av. 480-yil, mos keladi. 4-qadam. Aleksandrning vafoti: mil. av. 323-yil, mos keladi. 5-qadam. Xitoyning birlashishi: mil. av. 221-yil, mos keladi. 6-qadam. Imperiyaning boʻlinishi: milodiy 395-yil, bu allaqachon milodiy davr, mos emas. Javob: Salamin jangi, Aleksandr Makedonskiyning vafoti, Xitoyning birlashishi." }
+      },
+      {
+        "id": "jht.qad.civ.ol-r.2",
+        "type": "order",
+        "q": { "ru": "Перед вами описания пяти источников. Определите каждый и расположите их по времени создания, от самого раннего к самому позднему.", "uz": "Quyida beshta manba tavsifi berilgan. Har birini aniqlang va ularni yaratilish vaqti boʻyicha, eng ertasidan eng kechiga qarab joylashtiring." },
+        "items": [
+          { "ru": "Царские указы о милосердии, высеченные на скалах Индии", "uz": "Hindiston qoyalariga oʻyib yozilgan rahm-shafqat haqidagi podsho farmonlari" },
+          { "ru": "Каменная стела с законами царя и изображением бога Шамаша", "uz": "Podsho qonunlari va Shamash xudosi tasviri tushirilgan tosh stela" },
+          { "ru": "Каменная плита с указом на иероглифах, демотике и греческом", "uz": "Iyerogliflar, demotik yozuv va yunon tilidagi farmon bitilgan tosh lavha" },
+          { "ru": "Кости и панцири черепах с гадательными надписями из Китая", "uz": "Xitoydan topilgan fol yozuvlari bitilgan suyak va toshbaqa kosalari" },
+          { "ru": "Книга грека о войнах с персами, автора которой зовут отцом истории", "uz": "Muallifi tarix otasi deb ataladigan, forslar bilan urushlar haqidagi yunon kitobi" }
+        ],
+        "answer": [1, 3, 4, 0, 2],
+        "hint": { "ru": "Сначала узнайте каждый источник, затем определите век. Плита с тремя письменами создана уже при греческих правителях Египта.", "uz": "Avval har bir manbani aniqlang, soʻng asrini belgilang. Uch yozuvli lavha Misrning yunon hukmdorlari davrida yaratilgan." },
+        "explain": { "ru": "Шаг 1. Стела с Шамашем — законы Хаммурапи, примерно XVIII век до н. э. Шаг 2. Гадательные надписи — Китай династии Шан, примерно XIII–XI века до н. э. Шаг 3. Книга отца истории — труд Геродота, V век до н. э. Шаг 4. Указы на скалах — царь Ашока, III век до н. э. Шаг 5. Плита с тремя письменами — Розеттский камень, указ 196 года до н. э., II век до н. э. Шаг 6. Чем больше номер века до н. э., тем раньше источник. Ответ: стела, гадательные надписи, книга Геродота, указы Ашоки, Розеттский камень.", "uz": "1-qadam. Shamash tasvirli stela — Xammurapi qonunlari, taxminan mil. av. XVIII asr. 2-qadam. Fol yozuvlari — Shan sulolasi davridagi Xitoy, taxminan mil. av. XIII–XI asrlar. 3-qadam. Tarix otasining kitobi — Gerodot asari, mil. av. V asr. 4-qadam. Qoyalardagi farmonlar — podsho Ashoka, mil. av. III asr. 5-qadam. Uch yozuvli lavha — Rozetta toshi, mil. av. 196-yilgi farmon, mil. av. II asr. 6-qadam. Miloddan avvalgi asr raqami qancha katta boʻlsa, manba shuncha erta yaratilgan. Javob: stela, fol yozuvlari, Gerodot kitobi, Ashoka farmonlari, Rozetta toshi." }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "jht.qad.civ.run.1",
+      "type": "choice",
+      "q": { "ru": "Между какими реками лежит Месопотамия?", "uz": "Mesopotamiya qaysi daryolar orasida joylashgan?" },
+      "options": [
+        { "ru": "Инд и Ганг", "uz": "Hind va Gang" },
+        { "ru": "Тигр и Евфрат", "uz": "Dajla va Furot" },
+        { "ru": "Хуанхэ и Янцзы", "uz": "Xuanxe va Yanszi" },
+        { "ru": "Нил и Тибр", "uz": "Nil va Tibr" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Это нынешний Ирак.", "uz": "Bu hozirgi Iroq hududi." },
+      "explain": { "ru": "Месопотамия, или Междуречье, лежит между Тигром и Евфратом.", "uz": "Mesopotamiya, yaʼni Ikki daryo oraligʻi, Dajla va Furot orasida joylashgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.2",
+      "type": "choice",
+      "q": { "ru": "Какой город был столицей Хаммурапи?", "uz": "Xammurapining poytaxti qaysi shahar edi?" },
+      "options": [
+        { "ru": "Ниневия", "uz": "Nineviya" },
+        { "ru": "Мемфис", "uz": "Memfis" },
+        { "ru": "Афины", "uz": "Afina" },
+        { "ru": "Вавилон", "uz": "Bobil" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Город стоял на Евфрате.", "uz": "Bu shahar Furot boʻyida joylashgan." },
+      "explain": { "ru": "Хаммурапи был царём Вавилона.", "uz": "Xammurapi Bobil podshosi boʻlgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.3",
+      "type": "choice",
+      "q": { "ru": "Как называется письмо шумеров?", "uz": "Shumerlar yozuvi qanday ataladi?" },
+      "options": [
+        { "ru": "Клинопись", "uz": "Mixxat" },
+        { "ru": "Иероглифы", "uz": "Iyerogliflar" },
+        { "ru": "Латиница", "uz": "Lotin yozuvi" },
+        { "ru": "Кириллица", "uz": "Kirill yozuvi" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Знаки похожи на клинья.", "uz": "Belgilar mixlarga oʻxshaydi." },
+      "explain": { "ru": "Шумеры выдавливали на глине клинопись.", "uz": "Shumerlar loyga mixxat bilan yozgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.4",
+      "type": "choice",
+      "q": { "ru": "На чём записаны законы Хаммурапи?", "uz": "Xammurapi qonunlari nimaga yozilgan?" },
+      "options": [
+        { "ru": "На папирусе", "uz": "Papirusga" },
+        { "ru": "На бамбуке", "uz": "Bambukka" },
+        { "ru": "На каменной стеле", "uz": "Tosh stelaga" },
+        { "ru": "На шёлке", "uz": "Ipakka" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Законы должны были стоять на виду долго.", "uz": "Qonunlar uzoq vaqt koʻzga koʻrinib turishi kerak edi." },
+      "explain": { "ru": "Законы выбиты клинописью на высокой каменной стеле.", "uz": "Qonunlar baland tosh stelaga mixxat bilan oʻyib yozilgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.5",
+      "type": "choice",
+      "q": { "ru": "Перед каким богом стоит Хаммурапи на стеле?", "uz": "Stelada Xammurapi qaysi xudo oldida turibdi?" },
+      "options": [
+        { "ru": "Шамаш", "uz": "Shamash" },
+        { "ru": "Зевс", "uz": "Zevs" },
+        { "ru": "Юпитер", "uz": "Yupiter" },
+        { "ru": "Амон", "uz": "Amon" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Это бог солнца и справедливости в Месопотамии.", "uz": "Bu Mesopotamiyadagi quyosh va adolat xudosi." },
+      "explain": { "ru": "На стеле царь изображён перед Шамашем.", "uz": "Stelada podsho Shamash oldida tasvirlangan." }
+    },
+    {
+      "id": "jht.qad.civ.run.6",
+      "type": "choice",
+      "q": { "ru": "Какая река кормила Древний Египет?", "uz": "Qadimgi Misrni qaysi daryo boqqan?" },
+      "options": [
+        { "ru": "Евфрат", "uz": "Furot" },
+        { "ru": "Нил", "uz": "Nil" },
+        { "ru": "Инд", "uz": "Hind" },
+        { "ru": "Тибр", "uz": "Tibr" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Геродот назвал Египет её даром.", "uz": "Gerodot Misrni uning inʼomi deb atagan." },
+      "explain": { "ru": "Разливы Нила оставляли плодородный ил.", "uz": "Nil toshqinlari unumdor loyqa qoldirgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.7",
+      "type": "choice",
+      "q": { "ru": "Как назывался правитель Египта?", "uz": "Misr hukmdori qanday atalgan?" },
+      "options": [
+        { "ru": "Консул", "uz": "Konsul" },
+        { "ru": "Кшатрий", "uz": "Kshatriy" },
+        { "ru": "Сенатор", "uz": "Senator" },
+        { "ru": "Фараон", "uz": "Firʼavn" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Его почитали как бога.", "uz": "U xudo sifatida ulugʻlangan." },
+      "explain": { "ru": "Правителя Египта называли фараоном.", "uz": "Misr hukmdori firʼavn deb atalgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.8",
+      "type": "choice",
+      "q": { "ru": "На чём чаще всего писали в Египте?", "uz": "Misrda koʻpincha nimaga yozilgan?" },
+      "options": [
+        { "ru": "На глине", "uz": "Loyga" },
+        { "ru": "На папирусе", "uz": "Papirusga" },
+        { "ru": "На костях", "uz": "Suyakka" },
+        { "ru": "На бумаге", "uz": "Qogʻozga" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Этот материал делали из нильского тростника.", "uz": "Bu material Nil qamishidan tayyorlangan." },
+      "explain": { "ru": "Египтяне писали на папирусе.", "uz": "Misrliklar papirusga yozgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.9",
+      "type": "choice",
+      "q": { "ru": "Когда примерно объединился Египет?", "uz": "Misr taxminan qachon birlashgan?" },
+      "options": [
+        { "ru": "около 776 г. до н. э.", "uz": "taxminan mil. av. 776-yil" },
+        { "ru": "около 1750 г. до н. э.", "uz": "taxminan mil. av. 1750-yil" },
+        { "ru": "около 3100 г. до н. э.", "uz": "taxminan mil. av. 3100-yil" },
+        { "ru": "около 332 г. до н. э.", "uz": "taxminan mil. av. 332-yil" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это одно из самых ранних событий темы.", "uz": "Bu mavzudagi eng erta voqealardan biri." },
+      "explain": { "ru": "Верхний и Нижний Египет объединились около 3100 года до н. э.", "uz": "Yuqori va Quyi Misr taxminan mil. av. 3100-yilda birlashgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.10",
+      "type": "choice",
+      "q": { "ru": "Чьё имя носит самая большая пирамида в Гизе?", "uz": "Gizadagi eng katta piramida kimning nomi bilan ataladi?" },
+      "options": [
+        { "ru": "Рамсес II", "uz": "Ramzes II" },
+        { "ru": "Клеопатра", "uz": "Kleopatra" },
+        { "ru": "Хеопс", "uz": "Xeops" },
+        { "ru": "Тутанхамон", "uz": "Tutanxamon" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это фараон Древнего царства.", "uz": "Bu Qadimgi podsholik firʼavni." },
+      "explain": { "ru": "Самая большая пирамида в Гизе построена для фараона Хеопса.", "uz": "Gizadagi eng katta piramida firʼavn Xeops uchun qurilgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.11",
+      "type": "choice",
+      "q": { "ru": "Кто прочитал иероглифы в 1822 году?", "uz": "1822-yilda iyerogliflarni kim oʻqigan?" },
+      "options": [
+        { "ru": "Геродот", "uz": "Gerodot" },
+        { "ru": "Шампольон", "uz": "Shampolyon" },
+        { "ru": "Гомер", "uz": "Gomer" },
+        { "ru": "Конфуций", "uz": "Konfutsiy" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Это французский учёный нового времени.", "uz": "Bu yangi davrning fransuz olimi." },
+      "explain": { "ru": "Иероглифы прочитал Шампольон с помощью Розеттского камня.", "uz": "Iyerogliflarni Shampolyon Rozetta toshi yordamida oʻqigan." }
+    },
+    {
+      "id": "jht.qad.civ.run.12",
+      "type": "choice",
+      "q": { "ru": "Какой город относится к Индской цивилизации?", "uz": "Qaysi shahar Hind sivilizatsiyasiga tegishli?" },
+      "options": [
+        { "ru": "Мохенджо-Даро", "uz": "Moxenjo-Daro" },
+        { "ru": "Урук", "uz": "Uruk" },
+        { "ru": "Мемфис", "uz": "Memfis" },
+        { "ru": "Спарта", "uz": "Sparta" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Его руины лежат в нынешнем Пакистане.", "uz": "Uning xarobalari hozirgi Pokistonda joylashgan." },
+      "explain": { "ru": "Хараппа и Мохенджо-Даро — города Индской цивилизации.", "uz": "Xarappa va Moxenjo-Daro — Hind sivilizatsiyasi shaharlari." }
+    },
+    {
+      "id": "jht.qad.civ.run.13",
+      "type": "choice",
+      "q": { "ru": "Чьё письмо ещё не расшифровано?", "uz": "Qaysi xalqning yozuvi hali oʻqilmagan?" },
+      "options": [
+        { "ru": "Шумеров", "uz": "Shumerlar" },
+        { "ru": "Египтян", "uz": "Misrliklar" },
+        { "ru": "Греков", "uz": "Yunonlar" },
+        { "ru": "Жителей долины Инда", "uz": "Hind vodiysi aholisi" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Его знаки сохранились на печатях.", "uz": "Uning belgilari muhrlarda saqlangan." },
+      "explain": { "ru": "Знаки на индских печатях пока не прочитаны.", "uz": "Hind muhrlaridagi belgilar hali oʻqilmagan." }
+    },
+    {
+      "id": "jht.qad.civ.run.14",
+      "type": "choice",
+      "q": { "ru": "Как называются священные тексты индоариев?", "uz": "Hind-oriylarning muqaddas matnlari qanday ataladi?" },
+      "options": [
+        { "ru": "Илиада", "uz": "Iliada" },
+        { "ru": "Веды", "uz": "Vedalar" },
+        { "ru": "Эпос о Гильгамеше", "uz": "Gilgamish dostoni" },
+        { "ru": "Двенадцать таблиц", "uz": "Oʻn ikki jadval" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Слово значит «знание».", "uz": "Bu soʻz «bilim» degan maʼnoni bildiradi." },
+      "explain": { "ru": "Священные тексты индоариев называются Веды.", "uz": "Hind-oriylarning muqaddas matnlari Vedalar deb ataladi." }
+    },
+    {
+      "id": "jht.qad.civ.run.15",
+      "type": "choice",
+      "q": { "ru": "Какая варна объединяла воинов?", "uz": "Qaysi varna jangchilarni birlashtirgan?" },
+      "options": [
+        { "ru": "Брахманы", "uz": "Braxmanlar" },
+        { "ru": "Вайшьи", "uz": "Vaishyalar" },
+        { "ru": "Шудры", "uz": "Shudralar" },
+        { "ru": "Кшатрии", "uz": "Kshatriylar" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Брахманы были жрецами, а шудры слугами.", "uz": "Braxmanlar kohin, shudralar esa xizmatkor boʻlgan." },
+      "explain": { "ru": "Воинами были кшатрии.", "uz": "Jangchilar kshatriylar boʻlgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.16",
+      "type": "choice",
+      "q": { "ru": "Какой царь высекал указы на скалах Индии?", "uz": "Qaysi podsho farmonlarini Hindiston qoyalariga oʻydirgan?" },
+      "options": [
+        { "ru": "Ашока", "uz": "Ashoka" },
+        { "ru": "Кир II", "uz": "Kir II" },
+        { "ru": "Хеопс", "uz": "Xeops" },
+        { "ru": "Перикл", "uz": "Perikl" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Он из династии Маурьев.", "uz": "U Maurya sulolasidan." },
+      "explain": { "ru": "Царь Ашока поддержал буддизм и высекал указы на скалах и колоннах.", "uz": "Podsho Ashoka buddaviylikni qoʻllab-quvvatlagan va farmonlarini qoyalar hamda ustunlarga oʻydirgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.17",
+      "type": "choice",
+      "q": { "ru": "У какой реки сложилась китайская цивилизация?", "uz": "Xitoy sivilizatsiyasi qaysi daryo boʻyida shakllangan?" },
+      "options": [
+        { "ru": "Инд", "uz": "Hind" },
+        { "ru": "Нил", "uz": "Nil" },
+        { "ru": "Хуанхэ", "uz": "Xuanxe" },
+        { "ru": "Тибр", "uz": "Tibr" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Её называют Жёлтой рекой.", "uz": "U Sariq daryo deb ham ataladi." },
+      "explain": { "ru": "Китайская цивилизация сложилась в долине Хуанхэ.", "uz": "Xitoy sivilizatsiyasi Xuanxe vodiysida shakllangan." }
+    },
+    {
+      "id": "jht.qad.civ.run.18",
+      "type": "choice",
+      "q": { "ru": "Кто из мыслителей жил в Древнем Китае?", "uz": "Qaysi mutafakkir Qadimgi Xitoyda yashagan?" },
+      "options": [
+        { "ru": "Сократ", "uz": "Sokrat" },
+        { "ru": "Будда", "uz": "Budda" },
+        { "ru": "Конфуций", "uz": "Konfutsiy" },
+        { "ru": "Аристотель", "uz": "Aristotel" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Он учил почитать старших.", "uz": "U kattalarni hurmat qilishga oʻrgatgan." },
+      "explain": { "ru": "Конфуций жил в Китае при династии Чжоу.", "uz": "Konfutsiy Xitoyda Chjou sulolasi davrida yashagan." }
+    },
+    {
+      "id": "jht.qad.civ.run.19",
+      "type": "choice",
+      "q": { "ru": "Кто объединил Китай в 221 году до н. э.?", "uz": "Mil. av. 221-yilda Xitoyni kim birlashtirgan?" },
+      "options": [
+        { "ru": "Чжан Цянь", "uz": "Chjan Szyan" },
+        { "ru": "Цинь Шихуанди", "uz": "Sin Shixuandi" },
+        { "ru": "Конфуций", "uz": "Konfutsiy" },
+        { "ru": "Ашока", "uz": "Ashoka" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Рядом с его гробницей нашли терракотовую армию.", "uz": "Uning maqbarasi yonidan terrakota qoʻshini topilgan." },
+      "explain": { "ru": "Правитель Цинь объединил Китай и принял титул Цинь Шихуанди.", "uz": "Sin hukmdori Xitoyni birlashtirib, Sin Shixuandi unvonini olgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.20",
+      "type": "choice",
+      "q": { "ru": "Что изобрели в Китае при династии Хань?", "uz": "Xan sulolasi davrida Xitoyda nima ixtiro qilingan?" },
+      "options": [
+        { "ru": "Бумагу", "uz": "Qogʻoz" },
+        { "ru": "Алфавит", "uz": "Alifbo" },
+        { "ru": "Клинопись", "uz": "Mixxat" },
+        { "ru": "Папирус", "uz": "Papirus" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Из неё сделаны страницы вашей тетради.", "uz": "Daftaringiz varaqlari undan yasalgan." },
+      "explain": { "ru": "Бумага появилась в Китае при династии Хань.", "uz": "Qogʻoz Xitoyda Xan sulolasi davrida paydo boʻlgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.21",
+      "type": "choice",
+      "q": { "ru": "Кто победил в Пелопоннесской войне?", "uz": "Peloponnes urushida kim gʻalaba qozongan?" },
+      "options": [
+        { "ru": "Афины", "uz": "Afina" },
+        { "ru": "Спарта", "uz": "Sparta" },
+        { "ru": "Персия", "uz": "Forslar" },
+        { "ru": "Рим", "uz": "Rim" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Война шла между двумя главными полисами.", "uz": "Urush ikki asosiy polis oʻrtasida boʻlgan." },
+      "explain": { "ru": "В 404 году до н. э. Спарта победила Афины.", "uz": "Mil. av. 404-yilda Sparta Afinani yenggan." }
+    },
+    {
+      "id": "jht.qad.civ.run.22",
+      "type": "choice",
+      "q": { "ru": "Когда, по традиции, начались Олимпийские игры?", "uz": "Anʼanaga koʻra, Olimpiya oʻyinlari qachon boshlangan?" },
+      "options": [
+        { "ru": "509 г. до н. э.", "uz": "mil. av. 509-yil" },
+        { "ru": "490 г. до н. э.", "uz": "mil. av. 490-yil" },
+        { "ru": "776 г. до н. э.", "uz": "mil. av. 776-yil" },
+        { "ru": "221 г. до н. э.", "uz": "mil. av. 221-yil" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это VIII век до н. э.", "uz": "Bu mil. av. VIII asr." },
+      "explain": { "ru": "Традиционная дата первых игр — 776 год до н. э.", "uz": "Birinchi oʻyinlarning anʼanaviy sanasi — mil. av. 776-yil." }
+    },
+    {
+      "id": "jht.qad.civ.run.23",
+      "type": "choice",
+      "q": { "ru": "Когда произошла битва при Марафоне?", "uz": "Marafon jangi qachon boʻlgan?" },
+      "options": [
+        { "ru": "490 г. до н. э.", "uz": "mil. av. 490-yil" },
+        { "ru": "776 г. до н. э.", "uz": "mil. av. 776-yil" },
+        { "ru": "27 г. до н. э.", "uz": "mil. av. 27-yil" },
+        { "ru": "146 г. до н. э.", "uz": "mil. av. 146-yil" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Это начало войн греков с персами, V век до н. э.", "uz": "Bu yunon-fors urushlarining boshi, mil. av. V asr." },
+      "explain": { "ru": "Греки разбили персов при Марафоне в 490 году до н. э.", "uz": "Yunonlar mil. av. 490-yilda Marafonda forslarni yenggan." }
+    },
+    {
+      "id": "jht.qad.civ.run.24",
+      "type": "choice",
+      "q": { "ru": "Чьим сыном был Александр Македонский?", "uz": "Aleksandr Makedonskiy kimning oʻgʻli boʻlgan?" },
+      "options": [
+        { "ru": "Перикла", "uz": "Perikl" },
+        { "ru": "Кира II", "uz": "Kir II" },
+        { "ru": "Филиппа II", "uz": "Filipp II" },
+        { "ru": "Солона", "uz": "Solon" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Его отец подчинил греческие полисы.", "uz": "Uning otasi yunon polislarini boʻysundirgan." },
+      "explain": { "ru": "Отцом Александра был македонский царь Филипп II.", "uz": "Aleksandrning otasi Makedoniya podshosi Filipp II boʻlgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.25",
+      "type": "choice",
+      "q": { "ru": "Какой город Средней Азии занял Александр?", "uz": "Aleksandr Oʻrta Osiyoning qaysi shahrini egallagan?" },
+      "options": [
+        { "ru": "Мемфис", "uz": "Memfis" },
+        { "ru": "Карфаген", "uz": "Karfagen" },
+        { "ru": "Афины", "uz": "Afina" },
+        { "ru": "Мараканду", "uz": "Marakanda" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Сегодня этот город называется Самарканд.", "uz": "Bugun bu shahar Samarqand deb ataladi." },
+      "explain": { "ru": "В 329 году до н. э. Александр занял Мараканду.", "uz": "Mil. av. 329-yilda Aleksandr Marakandani egallagan." }
+    },
+    {
+      "id": "jht.qad.civ.run.26",
+      "type": "choice",
+      "q": { "ru": "Кто возглавлял Римскую республику?", "uz": "Rim respublikasini kimlar boshqargan?" },
+      "options": [
+        { "ru": "Фараон", "uz": "Firʼavn" },
+        { "ru": "Два консула", "uz": "Ikki konsul" },
+        { "ru": "Два царя", "uz": "Ikki podsho" },
+        { "ru": "Император", "uz": "Imperator" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Их избирали на один год.", "uz": "Ular bir yilga saylangan." },
+      "explain": { "ru": "Каждый год римляне избирали двух консулов.", "uz": "Rimliklar har yili ikki konsul saylagan." }
+    },
+    {
+      "id": "jht.qad.civ.run.27",
+      "type": "choice",
+      "q": { "ru": "С кем Рим воевал в Пунических войнах?", "uz": "Puni urushlarida Rim kim bilan urushgan?" },
+      "options": [
+        { "ru": "С Карфагеном", "uz": "Karfagen bilan" },
+        { "ru": "Со Спартой", "uz": "Sparta bilan" },
+        { "ru": "С Персией", "uz": "Forslar bilan" },
+        { "ru": "С Египтом", "uz": "Misr bilan" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Вспомните Ганнибала.", "uz": "Gannibalni eslang." },
+      "explain": { "ru": "В Пунических войнах Рим сокрушил Карфаген.", "uz": "Puni urushlarida Rim Karfagenni tor-mor etgan." }
+    },
+    {
+      "id": "jht.qad.civ.run.28",
+      "type": "choice",
+      "q": { "ru": "Кто в 27 году до н. э. получил имя Август?", "uz": "Mil. av. 27-yilda kim Avgust nomini olgan?" },
+      "options": [
+        { "ru": "Цезарь", "uz": "Sezar" },
+        { "ru": "Антоний", "uz": "Antoniy" },
+        { "ru": "Октавиан", "uz": "Oktavian" },
+        { "ru": "Ганнибал", "uz": "Gannibal" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это наследник Юлия Цезаря.", "uz": "Bu Yuliy Sezarning merosxoʻri." },
+      "explain": { "ru": "Октавиан получил имя Август, и началась империя.", "uz": "Oktavian Avgust nomini olgan va imperiya boshlangan." }
+    },
+    {
+      "id": "jht.qad.civ.run.29",
+      "type": "choice",
+      "q": { "ru": "В каком году н. э. пала Западная Римская империя?", "uz": "Gʻarbiy Rim imperiyasi milodiy nechanchi yilda qulagan?" },
+      "options": ["395", "476", "1453", "313"],
+      "answer": 1,
+      "hint": { "ru": "Это конец V века.", "uz": "Bu V asrning oxiri." },
+      "explain": { "ru": "Западная Римская империя пала в 476 году.", "uz": "Gʻarbiy Rim imperiyasi 476-yilda qulagan." }
+    },
+    {
+      "id": "jht.qad.civ.run.30",
+      "type": "choice",
+      "q": { "ru": "У кого был алфавит из 22 согласных знаков?", "uz": "22 ta undosh belgili alifbo kimlarda boʻlgan?" },
+      "options": [
+        { "ru": "Шумеры", "uz": "Shumerlar" },
+        { "ru": "Римляне", "uz": "Rimliklar" },
+        { "ru": "Египтяне", "uz": "Misrliklar" },
+        { "ru": "Финикийцы", "uz": "Finikiyaliklar" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Это народ морских торговцев.", "uz": "Bu dengiz savdogarlari xalqi." },
+      "explain": { "ru": "Таким алфавитом пользовались финикийцы, а греки добавили гласные.", "uz": "Bunday alifbodan finikiyaliklar foydalangan, yunonlar esa unli tovushlarni qoʻshgan." }
+    }
+  ]
+}

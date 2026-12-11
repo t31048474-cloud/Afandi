@@ -1,0 +1,41 @@
+{
+  "subject": "adabiyot",
+  "topics": [
+    {
+      "id": "adb.klassik.navoiy",
+      "title": {
+        "ru": "Алишер Навои",
+        "uz": "Alisher Navoiy",
+        "en": "Alisher Navoi",
+        "de": "Alisher Navoi"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "adb.klassik.bobur",
+      "title": {
+        "ru": "Захириддин Бабур",
+        "uz": "Zahiriddin Muhammad Bobur",
+        "en": "Zahiriddin Babur",
+        "de": "Zahiriddin Babur"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "adb.zamon.qodiriy",
+      "title": {
+        "ru": "Абдулла Кадыри",
+        "uz": "Abdulla Qodiriy",
+        "en": "Abdulla Qodiriy",
+        "de": "Abdulla Qodiriy"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

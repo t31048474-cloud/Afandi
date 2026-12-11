@@ -1,0 +1,769 @@
+{
+  "id": "bio.cell.structure",
+  "title": { "ru": "Строение клетки", "uz": "Hujayra tuzilishi" },
+  "grade": 6,
+  "stage": "maktab",
+  "reviewed": false,
+  "theory": {
+    "blocks": [
+      {
+        "type": "h2",
+        "ru": "Клетка и клеточная теория",
+        "uz": "Hujayra va hujayra nazariyasi"
+      },
+      {
+        "type": "p",
+        "ru": "Все живые организмы состоят из клеток. Бактерия или амёба — это всего одна клетка, а тело дерева или человека построено из огромного числа клеток. Клетка — наименьшая единица живого: она получает вещества из внешней среды, использует их, растёт и делится. Большинство клеток так малы, что без микроскопа их не увидеть.",
+        "uz": "Barcha tirik organizmlar hujayralardan tashkil topgan. Bakteriya yoki amyoba bor-yoʻgʻi bitta hujayradan iborat, daraxt yoki odam tanasi esa juda koʻp hujayralardan tuzilgan. Hujayra — tiriklikning eng kichik birligi: u tashqi muhitdan moddalar oladi, ulardan foydalanadi, oʻsadi va boʻlinadi. Koʻpchilik hujayralar shu qadar kichikki, ularni mikroskopsiz koʻrib boʻlmaydi."
+      },
+      {
+        "type": "p",
+        "ru": "В 1665 году англичанин Роберт Гук рассмотрел под микроскопом тонкий срез пробки и увидел маленькие ячейки, которые назвал клетками. На самом деле это были стенки уже мёртвых клеток. В 1670-х годах голландец Антони ван Левенгук первым описал живые одноклеточные организмы. В 1838–1839 годах немецкие учёные Маттиас Шлейден, изучавший растения, и Теодор Шванн, изучавший животных, создали клеточную теорию. В 1850-х годах Рудольф Вирхов дополнил её важным выводом: клетка возникает только из клетки.",
+        "uz": "1665-yilda ingliz olimi Robert Guk mikroskop ostida poʻkakning yupqa kesimini koʻzdan kechirdi va mayda kataklarni koʻrib, ularni hujayralar deb atadi. Aslida bu allaqachon nobud boʻlgan hujayralarning devorlari edi. 1670-yillarda gollandiyalik Antoni van Levenguk tirik bir hujayrali organizmlarni birinchi boʻlib tasvirlab berdi. 1838–1839-yillarda oʻsimliklarni oʻrgangan Mattias Shleyden va hayvonlarni oʻrgangan Teodor Shvann degan nemis olimlari hujayra nazariyasini yaratdilar. 1850-yillarda Rudolf Virxov unga muhim xulosa qoʻshdi: hujayra faqat hujayradan paydo boʻladi."
+      },
+      {
+        "type": "p",
+        "ru": "Основные положения теории таковы. Все живые организмы состоят из клеток. Клетка — основная единица строения и жизнедеятельности организма. Клетки всех организмов сходны по строению и химическому составу. Новые клетки появляются только при делении уже существующих клеток.",
+        "uz": "Nazariyaning asosiy qoidalari quyidagicha. Barcha tirik organizmlar hujayralardan tashkil topgan. Hujayra organizm tuzilishi va hayot faoliyatining asosiy birligidir. Barcha organizmlarning hujayralari tuzilishi va kimyoviy tarkibi jihatidan oʻxshash. Yangi hujayralar faqat mavjud hujayralarning boʻlinishidan hosil boʻladi."
+      },
+      {
+        "type": "note",
+        "ru": "Вирусы не имеют клеточного строения и размножаются только внутри чужих клеток, поэтому клеточная теория к ним не относится.",
+        "uz": "Viruslar hujayraviy tuzilishga ega emas va faqat boshqa hujayralar ichida koʻpayadi, shuning uchun hujayra nazariyasi ularga taalluqli emas."
+      },
+      {
+        "type": "h2",
+        "ru": "Микроскоп и увеличение",
+        "uz": "Mikroskop va kattalashtirish"
+      },
+      {
+        "type": "p",
+        "ru": "В школьном световом микроскопе свет проходит через тонкий препарат, а изображение увеличивают две системы линз: объектив, расположенный над препаратом, и окуляр, в который смотрят глазом. На каждой из них написано, во сколько раз она увеличивает. Общее увеличение равно произведению этих чисел:",
+        "uz": "Maktab yorugʻlik mikroskopida yorugʻlik yupqa preparatdan oʻtadi, tasvirni esa ikkita linza tizimi kattalashtiradi: preparat ustida joylashgan obyektiv va koʻz bilan qaraladigan okulyar. Har birida necha marta kattalashtirishi yozilgan. Umumiy kattalashtirish shu sonlarning koʻpaytmasiga teng:"
+      },
+      {
+        "type": "math",
+        "latex": "M = M_1 \\cdot M_2"
+      },
+      {
+        "type": "p",
+        "ru": "Здесь $M_1$ — увеличение окуляра, $M_2$ — увеличение объектива. Увеличение также показывает, во сколько раз изображение больше настоящего объекта. Если $a$ — размер изображения, а $b$ — настоящий размер объекта, то:",
+        "uz": "Bu yerda $M_1$ — okulyarning kattalashtirishi, $M_2$ — obyektivning kattalashtirishi. Kattalashtirish tasvir haqiqiy obyektdan necha marta kattaligini ham koʻrsatadi. Agar $a$ — tasvir oʻlchami, $b$ — obyektning haqiqiy oʻlchami boʻlsa, u holda:"
+      },
+      {
+        "type": "math",
+        "latex": "M = \\frac{a}{b}, \\qquad b = \\frac{a}{M}"
+      },
+      {
+        "type": "p",
+        "ru": "Размеры $a$ и $b$ должны быть в одних единицах. Клетки измеряют в микрометрах (мкм), а самые мелкие детали в нанометрах (нм): $1$ мм $= 1000$ мкм, $1$ мкм $= 1000$ нм. Клетки животных обычно имеют размер 10–20 мкм, клетки растений 10–100 мкм, бактерии 1–5 мкм.",
+        "uz": "$a$ va $b$ oʻlchamlari bir xil birlikda boʻlishi kerak. Hujayralar mikrometrlarda (mkm), eng mayda qismlar esa nanometrlarda (nm) oʻlchanadi: $1$ mm $= 1000$ mkm, $1$ mkm $= 1000$ nm. Hayvon hujayralarining oʻlchami odatda 10–20 mkm, oʻsimlik hujayralariniki 10–100 mkm, bakteriyalarniki 1–5 mkm boʻladi."
+      },
+      {
+        "type": "example",
+        "ru": "Окуляр увеличивает в 10 раз, объектив в 40 раз. Изображение клетки имеет длину 8 мм. Найдём настоящую длину клетки. Шаг 1. Общее увеличение: $M = 10 \\cdot 40 = 400$. Шаг 2. По формуле $b = a : M$ получаем $8 : 400 = 0{,}02$ мм. Шаг 3. Переводим в микрометры: $0{,}02 \\cdot 1000 = 20$ мкм. Ответ: 20 мкм.",
+        "uz": "Okulyar 10 marta, obyektiv 40 marta kattalashtiradi. Hujayra tasvirining uzunligi 8 mm. Hujayraning haqiqiy uzunligini topamiz. 1-qadam. Umumiy kattalashtirish: $M = 10 \\cdot 40 = 400$. 2-qadam. $b = a : M$ formula boʻyicha $8 : 400 = 0{,}02$ mm hosil boʻladi. 3-qadam. Mikrometrga oʻtkazamiz: $0{,}02 \\cdot 1000 = 20$ mkm. Javob: 20 mkm."
+      },
+      {
+        "type": "p",
+        "ru": "Чем больше увеличение, тем меньший участок препарата виден. Если увеличение выросло в 4 раза, диаметр поля зрения (видимого круга) уменьшается в 4 раза, а его площадь в 16 раз. Световой микроскоп различает детали размером примерно от 0,2 мкм, поэтому в нём видны ядро и хлоропласты, но не видны рибосомы размером 20–30 нм. Их изучают с помощью электронного микроскопа.",
+        "uz": "Kattalashtirish qancha katta boʻlsa, preparatning shuncha kichik qismi koʻrinadi. Agar kattalashtirish 4 marta ortsa, koʻrish maydonining (koʻrinadigan doiraning) diametri 4 marta, yuzi esa 16 marta kichrayadi. Yorugʻlik mikroskopi taxminan 0,2 mkm va undan katta qismlarni ajrata oladi, shuning uchun unda yadro va xloroplastlar koʻrinadi, oʻlchami 20–30 nm boʻlgan ribosomalar esa koʻrinmaydi. Ular elektron mikroskop yordamida oʻrganiladi."
+      },
+      {
+        "type": "h2",
+        "ru": "Части клетки и их работа",
+        "uz": "Hujayra qismlari va ularning vazifalari"
+      },
+      {
+        "type": "p",
+        "ru": "Снаружи клетку покрывает мембрана, внутри находится цитоплазма, а в ней лежат ядро и органоиды — постоянные части клетки, каждая со своей работой. На рисунке показана клетка растения: в ней есть все части, о которых пойдёт речь.",
+        "uz": "Hujayrani tashqi tomondan membrana qoplab turadi, ichida sitoplazma, sitoplazmada esa yadro va organoidlar joylashgan. Organoidlar — hujayraning doimiy qismlari boʻlib, har biri oʻz vazifasini bajaradi. Rasmda oʻsimlik hujayrasi koʻrsatilgan: unda quyida soʻz boradigan barcha qismlar bor."
+      },
+      {
+        "type": "svg",
+        "markup": "<svg viewBox=\"0 0 480 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"68\" y=\"24\" width=\"344\" height=\"272\" rx=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\"/><rect x=\"77\" y=\"33\" width=\"326\" height=\"254\" rx=\"32\" fill=\"var(--saffron)\" fill-opacity=\"0.16\" stroke=\"var(--clay)\" stroke-width=\"2\"/><path d=\"M190 120C205 78 290 72 335 92C372 110 374 204 338 230C300 256 215 250 192 214C176 188 178 150 190 120Z\" fill=\"var(--lapis)\" fill-opacity=\"0.3\" stroke=\"var(--lapis)\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"104\" r=\"37\" fill=\"var(--clay)\" fill-opacity=\"0.22\" stroke=\"var(--clay)\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"116\" r=\"11\" fill=\"var(--clay)\"/><g fill=\"var(--turquoise)\" fill-opacity=\"0.45\" stroke=\"var(--turquoise)\" stroke-width=\"2\"><ellipse cx=\"118\" cy=\"222\" rx=\"27\" ry=\"13\" transform=\"rotate(-25 118 222)\"/><ellipse cx=\"245\" cy=\"56\" rx=\"27\" ry=\"13\" transform=\"rotate(6 245 56)\"/><ellipse cx=\"290\" cy=\"264\" rx=\"27\" ry=\"13\" transform=\"rotate(-5 290 264)\"/></g><g fill=\"none\" stroke=\"var(--turquoise)\" stroke-width=\"2\"><path d=\"M-13-7V7M-4-9V9M5-9V9M14-7V7\" transform=\"translate(118 222) rotate(-25)\"/><path d=\"M-13-7V7M-4-9V9M5-9V9M14-7V7\" transform=\"translate(245 56) rotate(6)\"/><path d=\"M-13-7V7M-4-9V9M5-9V9M14-7V7\" transform=\"translate(290 264) rotate(-5)\"/></g><g fill=\"var(--saffron)\" fill-opacity=\"0.65\" stroke=\"var(--clay)\" stroke-width=\"2\"><rect x=\"321\" y=\"45\" width=\"48\" height=\"22\" rx=\"11\"/><rect x=\"141\" y=\"250\" width=\"48\" height=\"22\" rx=\"11\" transform=\"rotate(-8 165 261)\"/><rect x=\"360\" y=\"154\" width=\"48\" height=\"22\" rx=\"11\" transform=\"rotate(90 384 165)\"/></g><g fill=\"none\" stroke=\"var(--clay)\" stroke-width=\"1.6\"><path d=\"M-16 5L-10-5-4 5 2-5 8 5 14-5\" transform=\"translate(345 56)\"/><path d=\"M-16 5L-10-5-4 5 2-5 8 5 14-5\" transform=\"translate(165 261) rotate(-8)\"/><path d=\"M-16 5L-10-5-4 5 2-5 8 5 14-5\" transform=\"translate(384 165) rotate(90)\"/></g><g fill=\"currentColor\"><circle cx=\"186\" cy=\"52\" r=\"2.6\"/><circle cx=\"197\" cy=\"68\" r=\"2.6\"/><circle cx=\"176\" cy=\"80\" r=\"2.6\"/><circle cx=\"168\" cy=\"160\" r=\"2.6\"/><circle cx=\"154\" cy=\"178\" r=\"2.6\"/><circle cx=\"170\" cy=\"200\" r=\"2.6\"/><circle cx=\"218\" cy=\"268\" r=\"2.6\"/><circle cx=\"236\" cy=\"256\" r=\"2.6\"/><circle cx=\"346\" cy=\"262\" r=\"2.6\"/><circle cx=\"362\" cy=\"246\" r=\"2.6\"/><circle cx=\"378\" cy=\"94\" r=\"2.6\"/><circle cx=\"388\" cy=\"108\" r=\"2.6\"/><circle cx=\"386\" cy=\"204\" r=\"2.6\"/><circle cx=\"376\" cy=\"216\" r=\"2.6\"/><circle cx=\"391\" cy=\"222\" r=\"2.6\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M39 70H68\"/><path d=\"M39 118L99 106\"/><path d=\"M39 166L132 121\"/><path d=\"M39 214L100 178\"/><path d=\"M39 262L104 229\"/><path d=\"M441 60H364\"/><path d=\"M441 128H345\"/><path d=\"M441 200L388 204\"/><path d=\"M441 258H403\"/></g><g fill=\"currentColor\"><circle cx=\"99\" cy=\"106\" r=\"2.6\"/><circle cx=\"100\" cy=\"178\" r=\"2.6\"/><circle cx=\"104\" cy=\"229\" r=\"2.6\"/><circle cx=\"364\" cy=\"60\" r=\"2.6\"/><circle cx=\"345\" cy=\"128\" r=\"2.6\"/><circle cx=\"403\" cy=\"258\" r=\"2.6\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"26\" cy=\"70\" r=\"13\"/><circle cx=\"26\" cy=\"118\" r=\"13\"/><circle cx=\"26\" cy=\"166\" r=\"13\"/><circle cx=\"26\" cy=\"214\" r=\"13\"/><circle cx=\"26\" cy=\"262\" r=\"13\"/><circle cx=\"454\" cy=\"60\" r=\"13\"/><circle cx=\"454\" cy=\"128\" r=\"13\"/><circle cx=\"454\" cy=\"200\" r=\"13\"/><circle cx=\"454\" cy=\"258\" r=\"13\"/></g><g fill=\"currentColor\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"26\" y=\"76\">1</text><text x=\"26\" y=\"124\">2</text><text x=\"26\" y=\"172\">3</text><text x=\"26\" y=\"220\">4</text><text x=\"26\" y=\"268\">5</text><text x=\"454\" y=\"66\">6</text><text x=\"454\" y=\"134\">7</text><text x=\"454\" y=\"206\">8</text><text x=\"454\" y=\"264\">9</text></g></svg>",
+        "alt": {
+          "ru": "Схема клетки растения с номерами. Снаружи толстая клеточная стенка (1), под ней тонкая мембрана (9). Внутри цитоплазма (4), в ней ядро (2) с ядрышком (3), хлоропласты (5), митохондрии (6), крупная вакуоль в центре (7) и мелкие точки — рибосомы (8).",
+          "uz": "Raqamlar bilan belgilangan oʻsimlik hujayrasi sxemasi. Tashqarida qalin hujayra devori (1), uning ostida yupqa membrana (9). Ichida sitoplazma (4), unda yadrochali (3) yadro (2), xloroplastlar (5), mitoxondriyalar (6), markazda yirik vakuola (7) va mayda nuqtalar — ribosomalar (8)."
+        }
+      },
+      {
+        "type": "p",
+        "ru": "Обозначения на рисунке: 1 — клеточная стенка, 2 — ядро, 3 — ядрышко, 4 — цитоплазма, 5 — хлоропласт, 6 — митохондрия, 7 — вакуоль, 8 — рибосомы, 9 — мембрана.",
+        "uz": "Rasmdagi belgilar: 1 — hujayra devori, 2 — yadro, 3 — yadrocha, 4 — sitoplazma, 5 — xloroplast, 6 — mitoxondriya, 7 — vakuola, 8 — ribosomalar, 9 — membrana."
+      },
+      {
+        "type": "p",
+        "ru": "Мембрана — тончайшая плёнка из липидов и белков. Она отделяет клетку от внешней среды и пропускает вещества избирательно: одни проходят легко, другие задерживаются. Цитоплазма — полужидкая среда между мембраной и ядром. В ней расположены органоиды и идут многие химические реакции.",
+        "uz": "Membrana — lipidlar va oqsillardan tashkil topgan juda yupqa parda. U hujayrani tashqi muhitdan ajratib turadi va moddalarni tanlab oʻtkazadi: baʼzilari oson oʻtadi, boshqalari ushlab qolinadi. Sitoplazma — membrana bilan yadro orasidagi yarim suyuq muhit. Unda organoidlar joylashgan va koʻplab kimyoviy reaksiyalar boradi."
+      },
+      {
+        "type": "p",
+        "ru": "Ядро хранит наследственную информацию в молекулах ДНК, которые входят в состав хромосом, и управляет работой клетки. Оно окружено двумя мембранами с порами. Внутри ядра находится ядрышко, где образуются части рибосом.",
+        "uz": "Yadro irsiy axborotni xromosomalar tarkibiga kiruvchi DNK molekulalarida saqlaydi va hujayra ishini boshqaradi. U teshikchalari bor ikkita membrana bilan oʻralgan. Yadro ichida yadrocha joylashgan boʻlib, unda ribosomalarning qismlari hosil boʻladi."
+      },
+      {
+        "type": "p",
+        "ru": "Митохондрии — «энергетические станции» клетки. У них две мембраны, причём внутренняя образует складки — кристы. Здесь при дыхании органические вещества расщепляются с участием кислорода, а освобождённая энергия запасается в молекулах АТФ. Чем больше клетка работает, тем больше в ней митохондрий. Особенно много их в клетках сердечной мышцы.",
+        "uz": "Mitoxondriyalar — hujayraning «energiya stansiyalari». Ularning ikkita membranasi bor, ichki membrana esa burmalar — kristalar hosil qiladi. Bu yerda nafas olish jarayonida organik moddalar kislorod ishtirokida parchalanadi, ajralgan energiya esa ATF molekulalarida toʻplanadi. Hujayra qancha koʻp ishlasa, unda mitoxondriyalar shuncha koʻp boʻladi. Ayniqsa, yurak mushagi hujayralarida ular juda koʻp."
+      },
+      {
+        "type": "p",
+        "ru": "Хлоропласты есть в клетках растений и водорослей. У них тоже две мембраны, а внутри находится зелёный пигмент хлорофилл. На свету здесь идёт фотосинтез: из углекислого газа и воды образуются органические вещества и выделяется кислород.",
+        "uz": "Xloroplastlar oʻsimlik va suvoʻtlar hujayralarida boʻladi. Ularning ham ikkita membranasi bor, ichida esa yashil pigment — xlorofill joylashgan. Yorugʻlikda bu yerda fotosintez boradi: karbonat angidrid gazi va suvdan organik moddalar hosil boʻladi hamda kislorod ajraladi."
+      },
+      {
+        "type": "p",
+        "ru": "Вакуоль — полость, окружённая мембраной и заполненная клеточным соком, то есть водой с растворёнными солями, сахарами и пигментами. В зрелой клетке растения центральная вакуоль может занимать до 90% объёма. Она давит на клеточную стенку, и клетка становится упругой; это состояние называют тургором. У пресноводных одноклеточных, например у амёбы, сократительная вакуоль выводит лишнюю воду.",
+        "uz": "Vakuola — membrana bilan oʻralgan va hujayra shirasi, yaʼni tuzlar, qandlar va pigmentlar erigan suv bilan toʻlgan boʻshliq. Yetilgan oʻsimlik hujayrasida markaziy vakuola hajmning 90% gachasini egallashi mumkin. U hujayra devoriga bosim beradi va hujayra tarang boʻladi; bu holat turgor deyiladi. Amyoba kabi chuchuk suvda yashovchi bir hujayralilarda qisqaruvchi vakuola ortiqcha suvni chiqarib yuboradi."
+      },
+      {
+        "type": "p",
+        "ru": "Рибосомы — мельчайшие органоиды без мембраны. На них из аминокислот собираются белки. Рибосомы есть в клетках всех организмов.",
+        "uz": "Ribosomalar — membranasiz eng mayda organoidlar. Ularda aminokislotalardan oqsillar yigʻiladi. Ribosomalar barcha organizmlarning hujayralarida bor."
+      },
+      {
+        "type": "h2",
+        "ru": "Клетка растения и клетка животного",
+        "uz": "Oʻsimlik hujayrasi va hayvon hujayrasi"
+      },
+      {
+        "type": "p",
+        "ru": "У обеих клеток есть мембрана, цитоплазма, ядро, митохондрии и рибосомы. Прочная клеточная стенка из целлюлозы, хлоропласты и крупная центральная вакуоль есть только у клетки растения. Из-за стенки форма растительной клетки постоянна, а клетка животного может менять форму. Клетки растений запасают крахмал, а клетки животных гликоген. В клетках животных есть центриоли, участвующие в делении; у цветковых растений их нет.",
+        "uz": "Ikkala hujayrada ham membrana, sitoplazma, yadro, mitoxondriyalar va ribosomalar bor. Sellulozadan tashkil topgan mustahkam hujayra devori (qobigʻi), xloroplastlar va yirik markaziy vakuola faqat oʻsimlik hujayrasida boʻladi. Devor tufayli oʻsimlik hujayrasining shakli doimiy, hayvon hujayrasi esa shaklini oʻzgartira oladi. Oʻsimlik hujayralari kraxmal, hayvon hujayralari esa glikogen toʻplaydi. Hayvon hujayralarida boʻlinishda ishtirok etadigan sentriolalar bor, gulli oʻsimliklarda ular yoʻq."
+      },
+      {
+        "type": "note",
+        "ru": "Две частые ошибки. Первая: «растениям не нужны митохондрии, ведь у них есть хлоропласты». Это неверно: растения дышат днём и ночью, и митохондрии есть в их клетках. Вторая: «хлоропласты есть во всех клетках растения». Это тоже неверно: в клетках корня и кожицы чешуи лука их обычно нет, потому что туда не попадает свет.",
+        "uz": "Ikki keng tarqalgan xato. Birinchisi: «oʻsimliklarga mitoxondriya kerak emas, chunki ularda xloroplast bor». Bu notoʻgʻri: oʻsimliklar kechayu kunduz nafas oladi va ularning hujayralarida mitoxondriyalar bor. Ikkinchisi: «xloroplastlar oʻsimlikning barcha hujayralarida boʻladi». Bu ham notoʻgʻri: ildiz va piyoz poʻsti hujayralarida ular odatda boʻlmaydi, chunki u yerga yorugʻlik tushmaydi."
+      },
+      {
+        "type": "h2",
+        "ru": "Прокариоты и эукариоты",
+        "uz": "Prokariotlar va eukariotlar"
+      },
+      {
+        "type": "p",
+        "ru": "По строению все клетки делят на два типа. У эукариот (растения, животные, грибы, одноклеточные вроде амёбы) есть ядро, а ДНК находится в нём в составе хромосом. Есть у них и митохондрии, и другие органоиды с мембраной. У прокариот (бактерии и археи) ядра нет: ДНК, обычно одна кольцевая молекула, лежит прямо в цитоплазме, в зоне под названием нуклеоид. Нет у них также митохондрий и хлоропластов. Зато есть мембрана, цитоплазма и мелкие рибосомы, а у бактерий ещё и клеточная стенка из муреина. Стенка грибов, в свою очередь, состоит из хитина.",
+        "uz": "Tuzilishiga koʻra barcha hujayralar ikki turga boʻlinadi. Eukariotlarda (oʻsimliklar, hayvonlar, zamburugʻlar, amyoba kabi bir hujayralilar) yadro bor, DNK esa unda xromosomalar tarkibida joylashgan. Ularda mitoxondriyalar va membranali boshqa organoidlar ham bor. Prokariotlarda (bakteriyalar va arxeyalar) yadro yoʻq: DNK, odatda bitta halqasimon molekula, bevosita sitoplazmada, nukleoid deb ataladigan sohada joylashgan. Ularda mitoxondriyalar va xloroplastlar ham yoʻq. Lekin membrana, sitoplazma va mayda ribosomalar bor, bakteriyalarda esa mureindan tuzilgan hujayra devori ham bor. Zamburugʻlarning hujayra devori esa xitindan tashkil topgan."
+      },
+      {
+        "type": "note",
+        "ru": "Названия происходят от греческого слова «карион» — ядро: прокариоты — «доядерные», эукариоты — «имеющие настоящее ядро». Цианобактерии — тоже прокариоты: фотосинтез у них идёт без хлоропластов, на внутренних мембранах. А в митохондриях и хлоропластах эукариот есть своя ДНК и мелкие рибосомы, как у бактерий, и делятся они сами. Поэтому учёные считают, что их предками были бактерии, поселившиеся внутри древней клетки.",
+        "uz": "Bu nomlar yunoncha «karion» — yadro soʻzidan kelib chiqqan: prokariotlar — «yadrodan oldingilar», eukariotlar — «haqiqiy yadroga egalar». Sianobakteriyalar ham prokariotlardir: ularda fotosintez xloroplastlarsiz, ichki membranalarda boradi. Eukariotlarning mitoxondriya va xloroplastlarida esa oʻz DNKsi va bakteriyalarnikidek mayda ribosomalari bor, ular oʻzlari boʻlinadi ham. Shuning uchun olimlar ularning ajdodlari qadimgi hujayra ichiga joylashib olgan bakteriyalar boʻlgan deb hisoblaydi."
+      }
+    ],
+    "check": [
+      {
+        "id": "bio.cell.structure.check.1",
+        "type": "choice",
+        "q": { "ru": "Какое утверждение входит в клеточную теорию?", "uz": "Qaysi fikr hujayra nazariyasiga kiradi?" },
+        "options": [
+          { "ru": "Клетки есть только у животных", "uz": "Hujayralar faqat hayvonlarda boʻladi" },
+          { "ru": "Новые клетки возникают только при делении клеток", "uz": "Yangi hujayralar faqat hujayralarning boʻlinishidan hosil boʻladi" },
+          { "ru": "Клетка может возникнуть из неживого вещества", "uz": "Hujayra jonsiz moddadan paydo boʻlishi mumkin" },
+          { "ru": "У разных организмов клетки устроены совершенно по-разному", "uz": "Turli organizmlarda hujayralar butunlay boshqacha tuzilgan" }
+        ],
+        "answer": 1,
+        "hint": { "ru": "Вспомните, какой вывод добавил Рудольф Вирхов.", "uz": "Rudolf Virxov qanday xulosa qoʻshganini eslang." },
+        "explain": { "ru": "Верно утверждение о том, что новые клетки возникают только при делении клеток: это вывод Вирхова, вошедший в теорию. Клетки есть у всех организмов, устроены они сходно и из неживого вещества не возникают, поэтому остальные варианты неверны.", "uz": "Yangi hujayralar faqat hujayralarning boʻlinishidan hosil boʻlishi haqidagi fikr toʻgʻri: bu Virxovning nazariyaga kirgan xulosasi. Hujayralar barcha organizmlarda bor, tuzilishi oʻxshash va jonsiz moddadan paydo boʻlmaydi, shuning uchun qolgan variantlar notoʻgʻri." }
+      },
+      {
+        "id": "bio.cell.structure.check.2",
+        "type": "choice",
+        "q": { "ru": "Окуляр увеличивает в 10 раз, объектив в 20 раз. Чему равно общее увеличение?", "uz": "Okulyar 10 marta, obyektiv 20 marta kattalashtiradi. Umumiy kattalashtirish nimaga teng?" },
+        "options": ["30", "2", "100", "200"],
+        "answer": 3,
+        "hint": { "ru": "Числа на окуляре и объективе не складывают.", "uz": "Okulyar va obyektivdagi sonlar qoʻshilmaydi." },
+        "explain": { "ru": "Общее увеличение равно произведению: $M = 10 \\cdot 20 = 200$.", "uz": "Umumiy kattalashtirish koʻpaytmaga teng: $M = 10 \\cdot 20 = 200$." }
+      },
+      {
+        "id": "bio.cell.structure.check.3",
+        "type": "choice",
+        "q": { "ru": "В каком органоиде при дыхании образуется АТФ?", "uz": "Qaysi organoidda nafas olish jarayonida ATF hosil boʻladi?" },
+        "options": [
+          { "ru": "Митохондрия", "uz": "Mitoxondriya" },
+          { "ru": "Рибосома", "uz": "Ribosoma" },
+          { "ru": "Вакуоль", "uz": "Vakuola" },
+          { "ru": "Ядрышко", "uz": "Yadrocha" }
+        ],
+        "answer": 0,
+        "hint": { "ru": "Этот органоид называют «энергетической станцией» клетки.", "uz": "Bu organoid hujayraning «energiya stansiyasi» deb ataladi." },
+        "explain": { "ru": "При дыхании в митохондриях органические вещества расщепляются с участием кислорода, а энергия запасается в АТФ. Рибосомы собирают белки, вакуоль хранит клеточный сок, а в ядрышке образуются части рибосом.", "uz": "Nafas olishda mitoxondriyalarda organik moddalar kislorod ishtirokida parchalanadi, energiya esa ATFda toʻplanadi. Ribosomalar oqsillarni yigʻadi, vakuola hujayra shirasini saqlaydi, yadrochada esa ribosomalarning qismlari hosil boʻladi." }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "bio.cell.structure.hw.1",
+      "type": "numeric",
+      "q": { "ru": "Ученик работает с окуляром $\\times 15$ и объективом $\\times 40$. Какое общее увеличение он получил?", "uz": "Oʻquvchi $\\times 15$ okulyar va $\\times 40$ obyektiv bilan ishlamoqda. Umumiy kattalashtirish qancha?" },
+      "answer": 600,
+      "unit": { "ru": "раз", "uz": "marta" },
+      "hint": { "ru": "Перемножьте числа на окуляре и объективе.", "uz": "Okulyar va obyektivdagi sonlarni koʻpaytiring." },
+      "explain": { "ru": "Общее увеличение равно произведению увеличений окуляра и объектива: $M = 15 \\cdot 40 = 600$.", "uz": "Umumiy kattalashtirish okulyar va obyektiv kattalashtirishlarining koʻpaytmasiga teng: $M = 15 \\cdot 40 = 600$." }
+    },
+    {
+      "id": "bio.cell.structure.hw.2",
+      "type": "numeric",
+      "q": { "ru": "Изображение клетки при увеличении в 1500 раз имеет длину 30 мм. Какова настоящая длина клетки? Ответ дайте в микрометрах.", "uz": "1500 marta kattalashtirilganda hujayra tasvirining uzunligi 30 mm boʻladi. Hujayraning haqiqiy uzunligi qancha? Javobni mikrometrlarda bering." },
+      "answer": 20,
+      "unit": { "ru": "мкм", "uz": "mkm" },
+      "hint": { "ru": "Сначала переведите 30 мм в микрометры, затем разделите на увеличение.", "uz": "Avval 30 mm ni mikrometrga oʻtkazing, soʻngra kattalashtirishga boʻling." },
+      "explain": { "ru": "Переводим длину изображения в микрометры: $30 \\cdot 1000 = 30\\,000$ мкм. Делим на увеличение: $b = 30\\,000 : 1500 = 20$ мкм.", "uz": "Tasvir uzunligini mikrometrga oʻtkazamiz: $30 \\cdot 1000 = 30\\,000$ mkm. Kattalashtirishga boʻlamiz: $b = 30\\,000 : 1500 = 20$ mkm." }
+    },
+    {
+      "id": "bio.cell.structure.hw.3",
+      "type": "multi",
+      "q": { "ru": "Что есть и в живой клетке листа, и в живой клетке кожи человека? Выберите все верные ответы.", "uz": "Bargning tirik hujayrasida ham, odam terisining tirik hujayrasida ham nima bor? Barcha toʻgʻri javoblarni tanlang." },
+      "options": [
+        { "ru": "Хлоропласты", "uz": "Xloroplastlar" },
+        { "ru": "Митохондрии", "uz": "Mitoxondriyalar" },
+        { "ru": "Стенка из целлюлозы", "uz": "Sellulozali hujayra devori" },
+        { "ru": "Рибосомы", "uz": "Ribosomalar" },
+        { "ru": "Ядро", "uz": "Yadro" }
+      ],
+      "answer": [1, 3, 4],
+      "hint": { "ru": "Исключите то, что характерно только для растений.", "uz": "Faqat oʻsimliklarga xos narsalarni chiqarib tashlang." },
+      "explain": { "ru": "Ядро, митохондрии и рибосомы есть в клетках и растений, и животных. Хлоропласты и стенка из целлюлозы есть только у клетки растения.", "uz": "Yadro, mitoxondriyalar va ribosomalar oʻsimlik hujayralarida ham, hayvon hujayralarida ham bor. Xloroplastlar va sellulozali devor esa faqat oʻsimlik hujayrasida boʻladi." }
+    },
+    {
+      "id": "bio.cell.structure.hw.4",
+      "type": "short",
+      "q": { "ru": "Как называется органоид, в котором на свету идёт фотосинтез? Напишите название.", "uz": "Yorugʻlikda fotosintez boradigan organoid qanday ataladi? Nomini yozing." },
+      "accept": ["хлоропласт", "хлоропласты", "xloroplast", "xloroplastlar"],
+      "hint": { "ru": "В нём находится зелёный пигмент хлорофилл.", "uz": "Unda yashil pigment — xlorofill joylashgan." },
+      "explain": { "ru": "Фотосинтез идёт в хлоропластах: в них находится зелёный пигмент хлорофилл, который улавливает свет.", "uz": "Fotosintez xloroplastlarda boradi: ularda yorugʻlikni tutib oluvchi yashil pigment — xlorofill joylashgan." }
+    },
+    {
+      "id": "bio.cell.structure.hw.5",
+      "type": "order",
+      "q": { "ru": "Расположите по возрастанию размера, от самого маленького к самому большому.", "uz": "Oʻlchami ortib borishi tartibida, eng kichigidan eng kattasigacha joylashtiring." },
+      "items": [
+        { "ru": "Ядро", "uz": "Yadro" },
+        { "ru": "Клетка животного", "uz": "Hayvon hujayrasi" },
+        { "ru": "Рибосома", "uz": "Ribosoma" },
+        { "ru": "Митохондрия", "uz": "Mitoxondriya" }
+      ],
+      "answer": [2, 3, 0, 1],
+      "hint": { "ru": "Рибосомы не видны в световой микроскоп, а ядро находится внутри клетки.", "uz": "Ribosomalar yorugʻlik mikroskopida koʻrinmaydi, yadro esa hujayra ichida joylashgan." },
+      "explain": { "ru": "Типичные размеры: рибосома 20–30 нм, митохондрия около 1–2 мкм, ядро около 5–10 мкм, клетка животного 10–20 мкм. Поэтому порядок такой: рибосома, митохондрия, ядро, клетка животного.", "uz": "Odatdagi oʻlchamlar: ribosoma 20–30 nm, mitoxondriya taxminan 1–2 mkm, yadro taxminan 5–10 mkm, hayvon hujayrasi 10–20 mkm. Shuning uchun tartib quyidagicha: ribosoma, mitoxondriya, yadro, hayvon hujayrasi." }
+    },
+    {
+      "id": "bio.cell.structure.hw.6",
+      "type": "choice",
+      "q": { "ru": "Какой из этих организмов относится к прокариотам?", "uz": "Quyidagi organizmlardan qaysi biri prokariotlarga kiradi?" },
+      "options": [
+        { "ru": "Амёба", "uz": "Amyoba" },
+        { "ru": "Дрожжи", "uz": "Xamirturush" },
+        { "ru": "Кишечная палочка", "uz": "Ichak tayoqchasi" },
+        { "ru": "Водоросль хлорелла", "uz": "Xlorella suvoʻti" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "У прокариот нет ядра. Найдите бактерию.", "uz": "Prokariotlarda yadro yoʻq. Bakteriyani toping." },
+      "explain": { "ru": "Кишечная палочка — бактерия, ядра у неё нет, значит, это прокариот. Амёба, дрожжи (это грибы) и хлорелла имеют ядро, поэтому относятся к эукариотам.", "uz": "Ichak tayoqchasi — bakteriya, unda yadro yoʻq, demak, u prokariot. Amyoba, xamirturush (bu zamburugʻ) va xlorellada yadro bor, shuning uchun ular eukariotlarga kiradi." }
+    }
+  ],
+  "olympiad": {
+    "maktab": [
+      {
+        "id": "bio.cell.structure.ol-m.1",
+        "type": "short",
+        "q": { "ru": "Клетки сердечной мышцы сокращаются всю жизнь и почти не отдыхают. Какого органоида в них особенно много? Напишите название.", "uz": "Yurak mushagi hujayralari butun umr qisqaradi va deyarli dam olmaydi. Ularda qaysi organoid ayniqsa koʻp? Nomini yozing." },
+        "accept": ["митохондрии", "митохондрия", "митохондрий", "mitoxondriya", "mitoxondriyalar"],
+        "hint": { "ru": "Сокращение мышцы требует много энергии. Где клетка её получает?", "uz": "Mushakning qisqarishi uchun koʻp energiya kerak. Hujayra uni qayerda oladi?" },
+        "explain": { "ru": "Шаг 1. Сокращение мышцы требует постоянного расхода энергии. Шаг 2. Клетка тратит энергию, запасённую в АТФ. Шаг 3. При дыхании большую часть АТФ образуют митохондрии. Шаг 4. Значит, чем больше работает клетка, тем больше в ней митохондрий. Ответ: митохондрии.", "uz": "1-qadam. Mushakning qisqarishi uchun doimo energiya sarflanadi. 2-qadam. Hujayra ATFda toʻplangan energiyani sarflaydi. 3-qadam. Nafas olishda ATFning asosiy qismini mitoxondriyalar hosil qiladi. 4-qadam. Demak, hujayra qancha koʻp ishlasa, unda mitoxondriyalar shuncha koʻp boʻladi. Javob: mitoxondriyalar." }
+      },
+      {
+        "id": "bio.cell.structure.ol-m.2",
+        "type": "choice",
+        "q": { "ru": "Под микроскопом видна клетка: есть стенка из целлюлозы, ядро и крупная вакуоль, но хлоропластов нет. Какой вывод верен?", "uz": "Mikroskop ostida hujayra koʻrinmoqda: unda sellulozali devor, yadro va yirik vakuola bor, lekin xloroplastlar yoʻq. Qaysi xulosa toʻgʻri?" },
+        "options": [
+          { "ru": "Это клетка животного, потому что нет хлоропластов", "uz": "Bu hayvon hujayrasi, chunki xloroplastlar yoʻq" },
+          { "ru": "Это клетка бактерии, потому что нет хлоропластов", "uz": "Bu bakteriya hujayrasi, chunki xloroplastlar yoʻq" },
+          { "ru": "Это клетка растения: хлоропласты есть не во всех его клетках", "uz": "Bu oʻsimlik hujayrasi: xloroplastlar uning hamma hujayralarida boʻlmaydi" },
+          { "ru": "Это клетка гриба, потому что есть клеточная стенка", "uz": "Bu zamburugʻ hujayrasi, chunki hujayra devori bor" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Обратите внимание на то, из чего сделана стенка. Этот признак важнее, чем отсутствие хлоропластов.", "uz": "Devor nimadan tuzilganiga eʼtibor bering. Bu belgi xloroplastlar yoʻqligidan muhimroq." },
+        "explain": { "ru": "Шаг 1. Стенка из целлюлозы характерна для растений: у грибов она из хитина, у бактерий из муреина, а у животных стенки нет. Шаг 2. Наличие ядра тоже исключает бактерию. Шаг 3. Крупная вакуоль подтверждает, что это клетка растения. Шаг 4. Хлоропласты есть не во всех клетках растения: их обычно нет, например, в корне, в чешуе лука и в большинстве клеток кожицы листа. Ответ: это клетка растения, хлоропласты есть не во всех его клетках.", "uz": "1-qadam. Sellulozali devor oʻsimliklarga xos: zamburugʻlarda u xitindan, bakteriyalarda mureindan tuzilgan, hayvonlarda esa devor yoʻq. 2-qadam. Yadroning borligi ham bakteriya ekanini inkor etadi. 3-qadam. Yirik vakuola bu oʻsimlik hujayrasi ekanini tasdiqlaydi. 4-qadam. Xloroplastlar oʻsimlikning hamma hujayralarida boʻlmaydi: ular odatda, masalan, ildizda, piyoz poʻstida va barg epidermisining koʻp hujayralarida boʻlmaydi. Javob: bu oʻsimlik hujayrasi, xloroplastlar uning hamma hujayralarida boʻlmaydi." }
+      },
+      {
+        "id": "bio.cell.structure.ol-m.3",
+        "type": "numeric",
+        "q": { "ru": "При увеличении в 100 раз вдоль диаметра поля зрения укладывается ровно 16 одинаковых клеток, лежащих в один ряд. Сколько таких клеток уложится вдоль диаметра при увеличении в 400 раз?", "uz": "100 marta kattalashtirilganda koʻrish maydonining diametri boʻylab bir qatorda yotgan 16 ta bir xil hujayra aynan sigʻadi. 400 marta kattalashtirilganda diametr boʻylab shunday hujayralardan nechtasi sigʻadi?" },
+        "answer": 4,
+        "unit": { "ru": "клетки", "uz": "ta hujayra" },
+        "hint": { "ru": "Во сколько раз выросло увеличение? Как изменилась видимая длина каждой клетки?", "uz": "Kattalashtirish necha marta ortdi? Har bir hujayraning koʻrinadigan uzunligi qanday oʻzgardi?" },
+        "explain": { "ru": "Шаг 1. Увеличение выросло в $400 : 100 = 4$ раза. Шаг 2. Каждая клетка теперь кажется в 4 раза длиннее, а видимый круг остался прежним. Шаг 3. Значит, вдоль диаметра уложится в 4 раза меньше клеток: $16 : 4 = 4$. Ответ: 4 клетки.", "uz": "1-qadam. Kattalashtirish $400 : 100 = 4$ marta ortdi. 2-qadam. Endi har bir hujayra 4 marta uzunroq koʻrinadi, koʻrinadigan doira esa oʻzgarmadi. 3-qadam. Demak, diametr boʻylab 4 marta kam hujayra sigʻadi: $16 : 4 = 4$. Javob: 4 ta hujayra." }
+      }
+    ],
+    "tuman": [
+      {
+        "id": "bio.cell.structure.ol-t.1",
+        "type": "choice",
+        "q": { "ru": "Некоторые антибиотики прикрепляются к мелким рибосомам бактерий и мешают им работать, но почти не влияют на более крупные рибосомы в цитоплазме клеток человека. Почему такой антибиотик останавливает рост бактерий?", "uz": "Baʼzi antibiotiklar bakteriyalarning mayda ribosomalariga birikib, ularning ishlashiga xalaqit beradi, lekin odam hujayralari sitoplazmasidagi yirikroq ribosomalarga deyarli taʼsir qilmaydi. Nima uchun bunday antibiotik bakteriyalarning oʻsishini toʻxtatadi?" },
+        "options": [
+          { "ru": "У бактерии разрушается ядро", "uz": "Bakteriyaning yadrosi yemiriladi" },
+          { "ru": "Бактерия перестаёт получать энергию от митохондрий", "uz": "Bakteriya mitoxondriyalardan energiya olishni toʻxtatadi" },
+          { "ru": "Бактерия не может собирать новые белки", "uz": "Bakteriya yangi oqsillarni yigʻa olmaydi" },
+          { "ru": "В бактерии останавливается работа хлоропластов", "uz": "Bakteriyada xloroplastlarning ishi toʻxtaydi" }
+        ],
+        "answer": 2,
+        "hint": { "ru": "Какую работу выполняют рибосомы? И каких частей у бактерии вообще нет?", "uz": "Ribosomalar qanday ish bajaradi? Bakteriyada qaysi qismlar umuman yoʻq?" },
+        "explain": { "ru": "Шаг 1. Рибосомы собирают белки, значит, антибиотик мешает именно этому процессу. Шаг 2. Без новых белков бактерия не может расти и делиться. Шаг 3. Ядра, митохондрий и хлоропластов у бактерий нет, поэтому остальные варианты невозможны. Шаг 4. Рибосомы в цитоплазме клеток человека крупнее и устроены иначе, поэтому они продолжают работать. Ответ: бактерия не может собирать новые белки.", "uz": "1-qadam. Ribosomalar oqsillarni yigʻadi, demak, antibiotik aynan shu jarayonga xalaqit beradi. 2-qadam. Yangi oqsillarsiz bakteriya oʻsa olmaydi va boʻlina olmaydi. 3-qadam. Bakteriyalarda yadro, mitoxondriya va xloroplast yoʻq, shuning uchun qolgan variantlar boʻlishi mumkin emas. 4-qadam. Odam hujayralari sitoplazmasidagi ribosomalar yirikroq va boshqacha tuzilgan, shuning uchun ular ishlashda davom etadi. Javob: bakteriya yangi oqsillarni yigʻa olmaydi." }
+      },
+      {
+        "id": "bio.cell.structure.ol-t.2",
+        "type": "numeric",
+        "q": { "ru": "При увеличении в 100 раз в поле зрения видно 80 клеток, равномерно заполняющих весь круг. Сколько клеток будет видно при увеличении в 400 раз?", "uz": "100 marta kattalashtirilganda koʻrish maydonida butun doirani tekis toʻldirgan 80 ta hujayra koʻrinadi. 400 marta kattalashtirilganda nechta hujayra koʻrinadi?" },
+        "answer": 5,
+        "unit": { "ru": "клеток", "uz": "ta hujayra" },
+        "hint": { "ru": "Клетки заполняют круг, а не один ряд. Важна площадь круга, и она зависит от квадрата диаметра.", "uz": "Hujayralar bitta qatorni emas, doirani toʻldirgan. Bunda doiraning yuzi muhim, u esa diametrning kvadratiga bogʻliq." },
+        "explain": { "ru": "Шаг 1. Увеличение выросло в $400 : 100 = 4$ раза, значит, диаметр поля зрения уменьшился в 4 раза. Шаг 2. Площадь круга пропорциональна квадрату диаметра, поэтому она уменьшилась в $4^2 = 16$ раз. Шаг 3. Клетки расположены равномерно, значит, их число тоже уменьшилось в 16 раз: $80 : 16 = 5$. Ответ: 5 клеток.", "uz": "1-qadam. Kattalashtirish $400 : 100 = 4$ marta ortdi, demak, koʻrish maydonining diametri 4 marta kichraydi. 2-qadam. Doiraning yuzi diametrning kvadratiga proporsional, shuning uchun u $4^2 = 16$ marta kichraydi. 3-qadam. Hujayralar tekis joylashgan, demak, ularning soni ham 16 marta kamaydi: $80 : 16 = 5$. Javob: 5 ta hujayra." }
+      },
+      {
+        "id": "bio.cell.structure.ol-t.3",
+        "type": "order",
+        "q": { "ru": "Расположите открытия в хронологическом порядке, от самого раннего к самому позднему.", "uz": "Kashfiyotlarni xronologik tartibda, eng dastlabkisidan eng keyingisigacha joylashtiring." },
+        "items": [
+          { "ru": "Вирхов: клетка возникает только из клетки", "uz": "Virxov: hujayra faqat hujayradan paydo boʻladi" },
+          { "ru": "Шлейден и Шванн создают клеточную теорию", "uz": "Shleyden va Shvann hujayra nazariyasini yaratadi" },
+          { "ru": "Гук изучает срез пробки и называет ячейки клетками", "uz": "Guk poʻkak kesimini oʻrganadi va kataklarni hujayralar deb ataydi" },
+          { "ru": "Левенгук описывает живые одноклеточные организмы", "uz": "Levenguk tirik bir hujayrali organizmlarni tasvirlaydi" }
+        ],
+        "answer": [2, 3, 1, 0],
+        "hint": { "ru": "Сначала учёные должны были увидеть клетки, потом обобщить наблюдения, а уже затем уточнять теорию.", "uz": "Avval olimlar hujayralarni koʻrishi, keyin kuzatishlarni umumlashtirishi, shundan soʻng nazariyani aniqlashtirishi kerak edi." },
+        "explain": { "ru": "Шаг 1. Самое раннее событие: Гук в 1665 году изучил срез пробки. Шаг 2. В 1670-х годах Левенгук описал живые одноклеточные организмы. Шаг 3. В 1838–1839 годах Шлейден и Шванн создали клеточную теорию. Шаг 4. В 1850-х годах Вирхов дополнил её выводом, что клетка возникает только из клетки. Ответ: Гук, Левенгук, Шлейден и Шванн, Вирхов.", "uz": "1-qadam. Eng dastlabki voqea: Guk 1665-yilda poʻkak kesimini oʻrgandi. 2-qadam. 1670-yillarda Levenguk tirik bir hujayrali organizmlarni tasvirlab berdi. 3-qadam. 1838–1839-yillarda Shleyden va Shvann hujayra nazariyasini yaratdi. 4-qadam. 1850-yillarda Virxov uni hujayra faqat hujayradan paydo boʻladi degan xulosa bilan toʻldirdi. Javob: Guk, Levenguk, Shleyden va Shvann, Virxov." }
+      }
+    ],
+    "viloyat": [
+      {
+        "id": "bio.cell.structure.ol-v.1",
+        "type": "numeric",
+        "q": { "ru": "Молекула углекислого газа образовалась внутри митохондрии в клетке листа и попала внутрь хлоропласта соседней клетки. Сколько мембран она пересекла? Считайте, что молекула вышла из первой клетки и вошла во вторую через их наружные мембраны.", "uz": "Karbonat angidrid molekulasi barg hujayrasidagi mitoxondriya ichida hosil boʻldi va qoʻshni hujayradagi xloroplast ichiga oʻtdi. U nechta membranani kesib oʻtdi? Molekula birinchi hujayradan chiqib, ikkinchisiga ularning tashqi membranalari orqali kirgan deb hisoblang." },
+        "answer": 6,
+        "unit": { "ru": "мембран", "uz": "ta membrana" },
+        "hint": { "ru": "Сосчитайте мембраны на каждом участке пути. Вспомните, сколько мембран у митохондрии и хлоропласта и является ли клеточная стенка мембраной.", "uz": "Yoʻlning har bir qismidagi membranalarni sanang. Mitoxondriya va xloroplastda nechtadan membrana borligini eslang. Hujayra devori membrana hisoblanadimi?" },
+        "explain": { "ru": "Шаг 1. Выход из митохондрии: 2 мембраны. Шаг 2. Выход из первой клетки: 1 мембрана. Шаг 3. Клеточные стенки мембранами не являются, поэтому их не считаем. Шаг 4. Вход во вторую клетку: 1 мембрана. Шаг 5. Вход в хлоропласт: 2 мембраны. Шаг 6. Всего: $2 + 1 + 1 + 2 = 6$. Ответ: 6 мембран.", "uz": "1-qadam. Mitoxondriyadan chiqish: 2 ta membrana. 2-qadam. Birinchi hujayradan chiqish: 1 ta membrana. 3-qadam. Hujayra devorlari membrana emas, shuning uchun ularni sanamaymiz. 4-qadam. Ikkinchi hujayraga kirish: 1 ta membrana. 5-qadam. Xloroplastga kirish: 2 ta membrana. 6-qadam. Jami: $2 + 1 + 1 + 2 = 6$. Javob: 6 ta membrana." }
+      },
+      {
+        "id": "bio.cell.structure.ol-v.2",
+        "type": "choice",
+        "q": { "ru": "Изучили три клетки. Клетка 1: ядра нет, есть хлорофилл, стенка из муреина. Клетка 2: есть ядро и стенка из хитина, хлоропластов нет. Клетка 3: есть ядро и митохондрии, клеточной стенки и хлоропластов нет. Кому принадлежат эти клетки?", "uz": "Uchta hujayra oʻrganildi. 1-hujayra: yadro yoʻq, xlorofill bor, devori mureindan. 2-hujayra: yadro va xitinli devor bor, xloroplastlar yoʻq. 3-hujayra: yadro va mitoxondriyalar bor, hujayra devori va xloroplastlar yoʻq. Bu hujayralar kimga tegishli?" },
+        "options": [
+          { "ru": "1 — растение, 2 — бактерия, 3 — гриб", "uz": "1 — oʻsimlik, 2 — bakteriya, 3 — zamburugʻ" },
+          { "ru": "1 — цианобактерия, 2 — растение, 3 — животное", "uz": "1 — sianobakteriya, 2 — oʻsimlik, 3 — hayvon" },
+          { "ru": "1 — растение, 2 — гриб, 3 — бактерия", "uz": "1 — oʻsimlik, 2 — zamburugʻ, 3 — bakteriya" },
+          { "ru": "1 — цианобактерия, 2 — гриб, 3 — животное", "uz": "1 — sianobakteriya, 2 — zamburugʻ, 3 — hayvon" }
+        ],
+        "answer": 3,
+        "hint": { "ru": "Сначала решите, есть ли у клетки ядро. Затем посмотрите, из чего сделана стенка.", "uz": "Avval hujayrada yadro bor-yoʻqligini aniqlang. Soʻngra devor nimadan tuzilganiga qarang." },
+        "explain": { "ru": "Шаг 1. У клетки 1 нет ядра, значит, это прокариот. Муреин указывает на бактерию, а хлорофилл на фотосинтез: это цианобактерия. Шаг 2. У клетки 2 есть ядро, значит, это эукариот. Стенка из хитина характерна для грибов. Шаг 3. Клетка 3 — эукариот без клеточной стенки и хлоропластов: это клетка животного. Ответ: 1 — цианобактерия, 2 — гриб, 3 — животное.", "uz": "1-qadam. 1-hujayrada yadro yoʻq, demak, u prokariot. Murein bakteriya ekanini, xlorofill esa fotosintezni bildiradi: bu sianobakteriya. 2-qadam. 2-hujayrada yadro bor, demak, u eukariot. Xitinli devor zamburugʻlarga xos. 3-qadam. 3-hujayra — hujayra devori va xloroplastlari yoʻq eukariot: bu hayvon hujayrasi. Javob: 1 — sianobakteriya, 2 — zamburugʻ, 3 — hayvon." }
+      }
+    ],
+    "respublika": [
+      {
+        "id": "bio.cell.structure.ol-r.1",
+        "type": "multi",
+        "q": { "ru": "Какие верные факты говорят о том, что предками митохондрий были бактерии? Выберите все подходящие ответы.", "uz": "Qaysi toʻgʻri dalillar mitoxondriyalarning ajdodlari bakteriyalar boʻlganini koʻrsatadi? Barcha mos javoblarni tanlang." },
+        "options": [
+          { "ru": "В митохондриях есть ядрышко", "uz": "Mitoxondriyalarda yadrocha bor" },
+          { "ru": "У митохондрий есть собственная ДНК", "uz": "Mitoxondriyalarning oʻz DNKsi bor" },
+          { "ru": "Рибосомы митохондрий похожи на рибосомы бактерий", "uz": "Mitoxondriya ribosomalari bakteriya ribosomalariga oʻxshaydi" },
+          { "ru": "Митохондрии есть в клетках всех бактерий", "uz": "Mitoxondriyalar barcha bakteriyalar hujayralarida bor" },
+          { "ru": "Новые митохондрии появляются при делении уже существующих", "uz": "Yangi mitoxondriyalar mavjudlarining boʻlinishidan paydo boʻladi" }
+        ],
+        "answer": [1, 2, 4],
+        "hint": { "ru": "Какие черты самостоятельной клетки могли сохраниться у потомка бактерии? Проверьте и то, верен ли сам факт.", "uz": "Bakteriya avlodida mustaqil hujayraning qaysi belgilari saqlanib qolishi mumkin? Dalilning oʻzi toʻgʻriligini ham tekshiring." },
+        "explain": { "ru": "Шаг 1. Если предок митохондрии был бактерией, у неё должны сохраниться черты самостоятельной клетки: своя ДНК, свои рибосомы, деление. Шаг 2. Собственная ДНК у митохондрий есть, это подходит. Шаг 3. Их рибосомы похожи на бактериальные, это подходит. Шаг 4. Новые митохондрии появляются делением уже существующих, как и бактерии, это подходит. Шаг 5. Ядрышко находится в ядре, а не в митохондрии, поэтому этот факт неверен. Шаг 6. У бактерий митохондрий нет, поэтому и этот факт неверен. Ответ: ДНК, рибосомы и деление.", "uz": "1-qadam. Agar mitoxondriyaning ajdodi bakteriya boʻlgan boʻlsa, unda mustaqil hujayra belgilari saqlanib qolishi kerak: oʻz DNKsi, oʻz ribosomalari, boʻlinish. 2-qadam. Mitoxondriyalarning oʻz DNKsi bor, bu mos keladi. 3-qadam. Ularning ribosomalari bakteriyalarnikiga oʻxshaydi, bu mos keladi. 4-qadam. Yangi mitoxondriyalar bakteriyalar kabi mavjudlarining boʻlinishidan paydo boʻladi, bu mos keladi. 5-qadam. Yadrocha mitoxondriyada emas, yadroda joylashgan, shuning uchun bu dalil notoʻgʻri. 6-qadam. Bakteriyalarda mitoxondriyalar yoʻq, shuning uchun bu dalil ham notoʻgʻri. Javob: DNK, ribosomalar va boʻlinish." }
+      },
+      {
+        "id": "bio.cell.structure.ol-r.2",
+        "type": "numeric",
+        "q": { "ru": "Представим две клетки в форме куба: бактерию с ребром 2 мкм и клетку животного с ребром 20 мкм. Во сколько раз отношение площади поверхности к объёму у бактерии больше, чем у клетки животного?", "uz": "Kub shaklidagi ikkita hujayrani tasavvur qiling: qirrasi 2 mkm boʻlgan bakteriya va qirrasi 20 mkm boʻlgan hayvon hujayrasi. Bakteriyada sirt yuzining hajmga nisbati hayvon hujayrasidagidan necha marta katta?" },
+        "answer": 10,
+        "unit": { "ru": "раз", "uz": "marta" },
+        "hint": { "ru": "У куба с ребром $a$ площадь поверхности равна $6a^2$, а объём равен $a^3$.", "uz": "Qirrasi $a$ boʻlgan kubning sirt yuzi $6a^2$ ga, hajmi esa $a^3$ ga teng." },
+        "explain": { "ru": "Шаг 1. Бактерия: поверхность $6 \\cdot 2^2 = 24$ мкм², объём $2^3 = 8$ мкм³, отношение $24 : 8 = 3$. Шаг 2. Клетка животного: поверхность $6 \\cdot 20^2 = 2400$ мкм², объём $20^3 = 8000$ мкм³, отношение $2400 : 8000 = 0{,}3$. Шаг 3. Сравниваем: $3 : 0{,}3 = 10$. Вывод: у мелкой клетки на единицу объёма приходится больше поверхности, поэтому вещества через мембрану быстро обеспечивают весь её объём. Ответ: в 10 раз.", "uz": "1-qadam. Bakteriya: sirt yuzi $6 \\cdot 2^2 = 24$ mkm², hajmi $2^3 = 8$ mkm³, nisbat $24 : 8 = 3$. 2-qadam. Hayvon hujayrasi: sirt yuzi $6 \\cdot 20^2 = 2400$ mkm², hajmi $20^3 = 8000$ mkm³, nisbat $2400 : 8000 = 0{,}3$. 3-qadam. Taqqoslaymiz: $3 : 0{,}3 = 10$. Xulosa: kichik hujayrada hajm birligiga koʻproq sirt toʻgʻri keladi, shuning uchun membrana orqali kirgan moddalar butun hajmni tez taʼminlaydi. Javob: 10 marta." }
+      }
+    ]
+  },
+  "runner": [
+    {
+      "id": "bio.cell.structure.run.1",
+      "type": "choice",
+      "q": { "ru": "Окуляр $\\times 10$, объектив $\\times 40$. Общее увеличение?", "uz": "Okulyar $\\times 10$, obyektiv $\\times 40$. Umumiy kattalashtirish qancha?" },
+      "options": ["50", "30", "4000", "400"],
+      "answer": 3,
+      "hint": { "ru": "Увеличения перемножают.", "uz": "Kattalashtirishlar koʻpaytiriladi." },
+      "explain": { "ru": "$10 \\cdot 40 = 400$.", "uz": "$10 \\cdot 40 = 400$." }
+    },
+    {
+      "id": "bio.cell.structure.run.2",
+      "type": "choice",
+      "q": { "ru": "Окуляр $\\times 5$, объектив $\\times 20$. Общее увеличение?", "uz": "Okulyar $\\times 5$, obyektiv $\\times 20$. Umumiy kattalashtirish qancha?" },
+      "options": ["25", "100", "15", "4"],
+      "answer": 1,
+      "hint": { "ru": "Увеличения перемножают.", "uz": "Kattalashtirishlar koʻpaytiriladi." },
+      "explain": { "ru": "$5 \\cdot 20 = 100$.", "uz": "$5 \\cdot 20 = 100$." }
+    },
+    {
+      "id": "bio.cell.structure.run.3",
+      "type": "choice",
+      "q": { "ru": "Окуляр $\\times 15$, объектив $\\times 10$. Общее увеличение?", "uz": "Okulyar $\\times 15$, obyektiv $\\times 10$. Umumiy kattalashtirish qancha?" },
+      "options": ["150", "25", "5", "1500"],
+      "answer": 0,
+      "hint": { "ru": "Увеличения перемножают.", "uz": "Kattalashtirishlar koʻpaytiriladi." },
+      "explain": { "ru": "$15 \\cdot 10 = 150$.", "uz": "$15 \\cdot 10 = 150$." }
+    },
+    {
+      "id": "bio.cell.structure.run.4",
+      "type": "choice",
+      "q": { "ru": "Общее увеличение 400, окуляр $\\times 10$. Какое увеличение у объектива?", "uz": "Umumiy kattalashtirish 400, okulyar $\\times 10$. Obyektivning kattalashtirishi qancha?" },
+      "options": ["4", "390", "40", "410"],
+      "answer": 2,
+      "hint": { "ru": "Разделите общее увеличение на увеличение окуляра.", "uz": "Umumiy kattalashtirishni okulyarning kattalashtirishiga boʻling." },
+      "explain": { "ru": "$400 : 10 = 40$.", "uz": "$400 : 10 = 40$." }
+    },
+    {
+      "id": "bio.cell.structure.run.5",
+      "type": "choice",
+      "q": { "ru": "Общее увеличение 600, объектив $\\times 40$. Какое увеличение у окуляра?", "uz": "Umumiy kattalashtirish 600, obyektiv $\\times 40$. Okulyarning kattalashtirishi qancha?" },
+      "options": ["20", "560", "6", "15"],
+      "answer": 3,
+      "hint": { "ru": "Разделите общее увеличение на увеличение объектива.", "uz": "Umumiy kattalashtirishni obyektivning kattalashtirishiga boʻling." },
+      "explain": { "ru": "$600 : 40 = 15$.", "uz": "$600 : 40 = 15$." }
+    },
+    {
+      "id": "bio.cell.structure.run.6",
+      "type": "choice",
+      "q": { "ru": "Сколько микрометров в 1 мм?", "uz": "1 mm da necha mikrometr bor?" },
+      "options": ["100", "10", "1000", "1000000"],
+      "answer": 2,
+      "hint": { "ru": "Приставка «микро» означает одну миллионную долю, «милли» — одну тысячную.", "uz": "«Mikro» qoʻshimchasi milliondan bir, «milli» esa mingdan bir ulushni bildiradi." },
+      "explain": { "ru": "$1$ мм $= 1000$ мкм.", "uz": "$1$ mm $= 1000$ mkm." }
+    },
+    {
+      "id": "bio.cell.structure.run.7",
+      "type": "choice",
+      "q": { "ru": "Сколько нанометров в 1 мкм?", "uz": "1 mkm da necha nanometr bor?" },
+      "options": ["1000", "100", "10", "1000000"],
+      "answer": 0,
+      "hint": { "ru": "Каждая следующая единица меньше в тысячу раз.", "uz": "Har bir keyingi birlik ming marta kichik." },
+      "explain": { "ru": "$1$ мкм $= 1000$ нм.", "uz": "$1$ mkm $= 1000$ nm." }
+    },
+    {
+      "id": "bio.cell.structure.run.8",
+      "type": "choice",
+      "q": { "ru": "0,02 мм — сколько это микрометров?", "uz": "0,02 mm necha mikrometr boʻladi?" },
+      "options": ["2", "0,2", "200", "20"],
+      "answer": 3,
+      "hint": { "ru": "Умножьте на 1000.", "uz": "1000 ga koʻpaytiring." },
+      "explain": { "ru": "$0{,}02 \\cdot 1000 = 20$ мкм.", "uz": "$0{,}02 \\cdot 1000 = 20$ mkm." }
+    },
+    {
+      "id": "bio.cell.structure.run.9",
+      "type": "choice",
+      "q": { "ru": "Изображение 10 мм при увеличении в 1000 раз. Настоящий размер объекта?", "uz": "Tasvir 10 mm, kattalashtirish 1000 marta. Obyektning haqiqiy oʻlchami qancha?" },
+      "options": [
+        { "ru": "1 мкм", "uz": "1 mkm" },
+        { "ru": "10 мкм", "uz": "10 mkm" },
+        { "ru": "100 мкм", "uz": "100 mkm" },
+        { "ru": "1 мм", "uz": "1 mm" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Разделите размер изображения на увеличение.", "uz": "Tasvir oʻlchamini kattalashtirishga boʻling." },
+      "explain": { "ru": "$10 : 1000 = 0{,}01$ мм, то есть 10 мкм.", "uz": "$10 : 1000 = 0{,}01$ mm, yaʼni 10 mkm." }
+    },
+    {
+      "id": "bio.cell.structure.run.10",
+      "type": "choice",
+      "q": { "ru": "Клетка 20 мкм, увеличение в 500 раз. Какой размер изображения?", "uz": "Hujayra 20 mkm, kattalashtirish 500 marta. Tasvir oʻlchami qancha?" },
+      "options": [
+        { "ru": "1 мм", "uz": "1 mm" },
+        { "ru": "100 мм", "uz": "100 mm" },
+        { "ru": "10 мм", "uz": "10 mm" },
+        { "ru": "25 мм", "uz": "25 mm" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Умножьте настоящий размер на увеличение.", "uz": "Haqiqiy oʻlchamni kattalashtirishga koʻpaytiring." },
+      "explain": { "ru": "$20 \\cdot 500 = 10\\,000$ мкм, то есть 10 мм.", "uz": "$20 \\cdot 500 = 10\\,000$ mkm, yaʼni 10 mm." }
+    },
+    {
+      "id": "bio.cell.structure.run.11",
+      "type": "choice",
+      "q": { "ru": "Кто назвал ячейки пробки клетками?", "uz": "Poʻkak kataklarini kim hujayralar deb atagan?" },
+      "options": [
+        { "ru": "Роберт Гук", "uz": "Robert Guk" },
+        { "ru": "Теодор Шванн", "uz": "Teodor Shvann" },
+        { "ru": "Рудольф Вирхов", "uz": "Rudolf Virxov" },
+        { "ru": "Антони ван Левенгук", "uz": "Antoni van Levenguk" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Это было в 1665 году.", "uz": "Bu 1665-yilda boʻlgan." },
+      "explain": { "ru": "В 1665 году Роберт Гук рассмотрел срез пробки и назвал её ячейки клетками.", "uz": "1665-yilda Robert Guk poʻkak kesimini koʻzdan kechirib, uning kataklarini hujayralar deb atagan." }
+    },
+    {
+      "id": "bio.cell.structure.run.12",
+      "type": "choice",
+      "q": { "ru": "Кто сделал вывод, что клетка возникает только из клетки?", "uz": "Hujayra faqat hujayradan paydo boʻladi degan xulosani kim chiqargan?" },
+      "options": [
+        { "ru": "Роберт Гук", "uz": "Robert Guk" },
+        { "ru": "Маттиас Шлейден", "uz": "Mattias Shleyden" },
+        { "ru": "Рудольф Вирхов", "uz": "Rudolf Virxov" },
+        { "ru": "Антони ван Левенгук", "uz": "Antoni van Levenguk" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Этот учёный дополнил теорию в 1850-х годах.", "uz": "Bu olim nazariyani 1850-yillarda toʻldirgan." },
+      "explain": { "ru": "В 1850-х годах этот вывод добавил к клеточной теории Рудольф Вирхов.", "uz": "1850-yillarda bu xulosani hujayra nazariyasiga Rudolf Virxov qoʻshgan." }
+    },
+    {
+      "id": "bio.cell.structure.run.13",
+      "type": "choice",
+      "q": { "ru": "В каком органоиде находится хлорофилл?", "uz": "Xlorofill qaysi organoidda joylashgan?" },
+      "options": [
+        { "ru": "Вакуоль", "uz": "Vakuola" },
+        { "ru": "Хлоропласт", "uz": "Xloroplast" },
+        { "ru": "Рибосома", "uz": "Ribosoma" },
+        { "ru": "Ядрышко", "uz": "Yadrocha" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Здесь на свету идёт фотосинтез.", "uz": "Bu yerda yorugʻlikda fotosintez boradi." },
+      "explain": { "ru": "Зелёный пигмент хлорофилл находится в хлоропластах.", "uz": "Yashil pigment — xlorofill xloroplastlarda joylashgan." }
+    },
+    {
+      "id": "bio.cell.structure.run.14",
+      "type": "choice",
+      "q": { "ru": "Какой органоид собирает белки?", "uz": "Qaysi organoid oqsillarni yigʻadi?" },
+      "options": [
+        { "ru": "Вакуоль", "uz": "Vakuola" },
+        { "ru": "Хлоропласт", "uz": "Xloroplast" },
+        { "ru": "Ядрышко", "uz": "Yadrocha" },
+        { "ru": "Рибосома", "uz": "Ribosoma" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Этот органоид очень мелкий и не имеет мембраны.", "uz": "Bu organoid juda mayda va membranasiz." },
+      "explain": { "ru": "На рибосомах из аминокислот собираются белки.", "uz": "Ribosomalarda aminokislotalardan oqsillar yigʻiladi." }
+    },
+    {
+      "id": "bio.cell.structure.run.15",
+      "type": "choice",
+      "q": { "ru": "Где находится основная часть ДНК клетки животного?", "uz": "Hayvon hujayrasi DNKsining asosiy qismi qayerda joylashgan?" },
+      "options": [
+        { "ru": "Ядро", "uz": "Yadro" },
+        { "ru": "Вакуоль", "uz": "Vakuola" },
+        { "ru": "Рибосома", "uz": "Ribosoma" },
+        { "ru": "Мембрана", "uz": "Membrana" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Здесь находятся хромосомы.", "uz": "Bu yerda xromosomalar joylashgan." },
+      "explain": { "ru": "У эукариот основная часть ДНК находится в ядре, в составе хромосом.", "uz": "Eukariotlarda DNKning asosiy qismi yadroda, xromosomalar tarkibida joylashgan." }
+    },
+    {
+      "id": "bio.cell.structure.run.16",
+      "type": "choice",
+      "q": { "ru": "Где образуются части рибосом?", "uz": "Ribosomalarning qismlari qayerda hosil boʻladi?" },
+      "options": [
+        { "ru": "Вакуоль", "uz": "Vakuola" },
+        { "ru": "Ядрышко", "uz": "Yadrocha" },
+        { "ru": "Мембрана", "uz": "Membrana" },
+        { "ru": "Хлоропласт", "uz": "Xloroplast" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Эта часть находится внутри ядра.", "uz": "Bu qism yadro ichida joylashgan." },
+      "explain": { "ru": "Части рибосом образуются в ядрышке внутри ядра.", "uz": "Ribosomalarning qismlari yadro ichidagi yadrochada hosil boʻladi." }
+    },
+    {
+      "id": "bio.cell.structure.run.17",
+      "type": "choice",
+      "q": { "ru": "В каком органоиде есть кристы?", "uz": "Qaysi organoidda kristalar bor?" },
+      "options": [
+        { "ru": "Рибосома", "uz": "Ribosoma" },
+        { "ru": "Вакуоль", "uz": "Vakuola" },
+        { "ru": "Митохондрия", "uz": "Mitoxondriya" },
+        { "ru": "Ядрышко", "uz": "Yadrocha" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Кристы — складки внутренней мембраны.", "uz": "Kristalar — ichki membrana burmalari." },
+      "explain": { "ru": "Кристы образует внутренняя мембрана митохондрии.", "uz": "Kristalarni mitoxondriyaning ichki membranasi hosil qiladi." }
+    },
+    {
+      "id": "bio.cell.structure.run.18",
+      "type": "choice",
+      "q": { "ru": "Что создаёт тургор в клетке растения?", "uz": "Oʻsimlik hujayrasida turgorni nima hosil qiladi?" },
+      "options": [
+        { "ru": "Рибосомы", "uz": "Ribosomalar" },
+        { "ru": "Ядрышко", "uz": "Yadrocha" },
+        { "ru": "Митохондрии", "uz": "Mitoxondriyalar" },
+        { "ru": "Центральная вакуоль", "uz": "Markaziy vakuola" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Эта часть заполнена клеточным соком.", "uz": "Bu qism hujayra shirasi bilan toʻlgan." },
+      "explain": { "ru": "Вакуоль с клеточным соком давит на стенку, и клетка становится упругой.", "uz": "Hujayra shirasi bilan toʻlgan vakuola devorga bosim beradi va hujayra tarang boʻladi." }
+    },
+    {
+      "id": "bio.cell.structure.run.19",
+      "type": "choice",
+      "q": { "ru": "Из чего состоит клеточная стенка растений?", "uz": "Oʻsimliklarning hujayra devori nimadan tuzilgan?" },
+      "options": [
+        { "ru": "Целлюлоза", "uz": "Selluloza" },
+        { "ru": "Хитин", "uz": "Xitin" },
+        { "ru": "Муреин", "uz": "Murein" },
+        { "ru": "Крахмал", "uz": "Kraxmal" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Из этого вещества делают бумагу.", "uz": "Bu moddadan qogʻoz tayyorlanadi." },
+      "explain": { "ru": "Стенка растительной клетки состоит из целлюлозы.", "uz": "Oʻsimlik hujayrasining devori sellulozadan tuzilgan." }
+    },
+    {
+      "id": "bio.cell.structure.run.20",
+      "type": "choice",
+      "q": { "ru": "Из чего состоит клеточная стенка грибов?", "uz": "Zamburugʻlarning hujayra devori nimadan tuzilgan?" },
+      "options": [
+        { "ru": "Целлюлоза", "uz": "Selluloza" },
+        { "ru": "Муреин", "uz": "Murein" },
+        { "ru": "Хитин", "uz": "Xitin" },
+        { "ru": "Гликоген", "uz": "Glikogen" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Это вещество есть и в покровах насекомых.", "uz": "Bu modda hasharotlarning qoplamida ham bor." },
+      "explain": { "ru": "Стенка клеток грибов состоит из хитина.", "uz": "Zamburugʻ hujayralarining devori xitindan tuzilgan." }
+    },
+    {
+      "id": "bio.cell.structure.run.21",
+      "type": "choice",
+      "q": { "ru": "Какой углевод запасают клетки растений?", "uz": "Oʻsimlik hujayralari qaysi uglevodni toʻplaydi?" },
+      "options": [
+        { "ru": "Гликоген", "uz": "Glikogen" },
+        { "ru": "Крахмал", "uz": "Kraxmal" },
+        { "ru": "Хитин", "uz": "Xitin" },
+        { "ru": "Муреин", "uz": "Murein" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Его много в картофеле.", "uz": "U kartoshkada koʻp." },
+      "explain": { "ru": "Клетки растений запасают крахмал, например в клубнях картофеля.", "uz": "Oʻsimlik hujayralari kraxmal toʻplaydi, masalan, kartoshka tuganaklarida." }
+    },
+    {
+      "id": "bio.cell.structure.run.22",
+      "type": "choice",
+      "q": { "ru": "Какой углевод запасают клетки животных?", "uz": "Hayvon hujayralari qaysi uglevodni toʻplaydi?" },
+      "options": [
+        { "ru": "Крахмал", "uz": "Kraxmal" },
+        { "ru": "Целлюлоза", "uz": "Selluloza" },
+        { "ru": "Хитин", "uz": "Xitin" },
+        { "ru": "Гликоген", "uz": "Glikogen" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "У человека его много в печени.", "uz": "Odamda u jigarda koʻp." },
+      "explain": { "ru": "Клетки животных запасают гликоген, например в печени и мышцах.", "uz": "Hayvon hujayralari glikogen toʻplaydi, masalan, jigar va mushaklarda." }
+    },
+    {
+      "id": "bio.cell.structure.run.23",
+      "type": "choice",
+      "q": { "ru": "Что есть в клетке листа, но нет в клетке печени?", "uz": "Barg hujayrasida bor, lekin jigar hujayrasida yoʻq narsa qaysi?" },
+      "options": [
+        { "ru": "Ядро", "uz": "Yadro" },
+        { "ru": "Митохондрии", "uz": "Mitoxondriyalar" },
+        { "ru": "Хлоропласты", "uz": "Xloroplastlar" },
+        { "ru": "Рибосомы", "uz": "Ribosomalar" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Вспомните, что есть только у растений.", "uz": "Faqat oʻsimliklarda nima borligini eslang." },
+      "explain": { "ru": "Хлоропласты есть только в клетках растений и водорослей, а остальные части есть и у животных.", "uz": "Xloroplastlar faqat oʻsimlik va suvoʻtlar hujayralarida boʻladi, qolgan qismlar hayvonlarda ham bor." }
+    },
+    {
+      "id": "bio.cell.structure.run.24",
+      "type": "choice",
+      "q": { "ru": "Кто из этих организмов относится к прокариотам?", "uz": "Bu organizmlardan qaysi biri prokariotlarga kiradi?" },
+      "options": [
+        { "ru": "Бактерия", "uz": "Bakteriya" },
+        { "ru": "Амёба", "uz": "Amyoba" },
+        { "ru": "Дрожжи", "uz": "Xamirturush" },
+        { "ru": "Дуб", "uz": "Eman" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "У прокариот нет ядра.", "uz": "Prokariotlarda yadro yoʻq." },
+      "explain": { "ru": "Бактерии — прокариоты, остальные организмы имеют ядро и относятся к эукариотам.", "uz": "Bakteriyalar — prokariotlar, qolgan organizmlarda yadro bor va ular eukariotlarga kiradi." }
+    },
+    {
+      "id": "bio.cell.structure.run.25",
+      "type": "choice",
+      "q": { "ru": "Какой части нет в клетке бактерии?", "uz": "Bakteriya hujayrasida qaysi qism yoʻq?" },
+      "options": [
+        { "ru": "Рибосомы", "uz": "Ribosomalar" },
+        { "ru": "Ядро", "uz": "Yadro" },
+        { "ru": "Мембрана", "uz": "Membrana" },
+        { "ru": "Цитоплазма", "uz": "Sitoplazma" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Вспомните, что значит слово «прокариот».", "uz": "«Prokariot» soʻzi nimani bildirishini eslang." },
+      "explain": { "ru": "У бактерий нет ядра: их ДНК лежит прямо в цитоплазме.", "uz": "Bakteriyalarda yadro yoʻq: ularning DNKsi bevosita sitoplazmada joylashgan." }
+    },
+    {
+      "id": "bio.cell.structure.run.26",
+      "type": "choice",
+      "q": { "ru": "Как называют зону с ДНК в клетке бактерии?", "uz": "Bakteriya hujayrasida DNK joylashgan soha qanday ataladi?" },
+      "options": [
+        { "ru": "Ядрышко", "uz": "Yadrocha" },
+        { "ru": "Вакуоль", "uz": "Vakuola" },
+        { "ru": "Криста", "uz": "Krista" },
+        { "ru": "Нуклеоид", "uz": "Nukleoid" }
+      ],
+      "answer": 3,
+      "hint": { "ru": "Название похоже на латинское слово «ядро» (nucleus).", "uz": "Bu nom lotincha «yadro» (nucleus) soʻziga oʻxshaydi." },
+      "explain": { "ru": "ДНК бактерии лежит в зоне цитоплазмы, которую называют нуклеоидом.", "uz": "Bakteriya DNKsi sitoplazmaning nukleoid deb ataladigan sohasida joylashgan." }
+    },
+    {
+      "id": "bio.cell.structure.run.27",
+      "type": "choice",
+      "q": { "ru": "Что есть и у бактерий, и у растений, и у животных?", "uz": "Bakteriyalarda ham, oʻsimliklarda ham, hayvonlarda ham nima bor?" },
+      "options": [
+        { "ru": "Ядро", "uz": "Yadro" },
+        { "ru": "Хлоропласты", "uz": "Xloroplastlar" },
+        { "ru": "Рибосомы", "uz": "Ribosomalar" },
+        { "ru": "Митохондрии", "uz": "Mitoxondriyalar" }
+      ],
+      "answer": 2,
+      "hint": { "ru": "Белки нужны всем клеткам.", "uz": "Oqsillar barcha hujayralarga kerak." },
+      "explain": { "ru": "Рибосомы есть в клетках всех организмов, ведь белки нужны всем.", "uz": "Ribosomalar barcha organizmlarning hujayralarida bor, chunki oqsillar hammaga kerak." }
+    },
+    {
+      "id": "bio.cell.structure.run.28",
+      "type": "choice",
+      "q": { "ru": "Что избирательно пропускает вещества в клетку?", "uz": "Moddalarni hujayraga nima tanlab oʻtkazadi?" },
+      "options": [
+        { "ru": "Мембрана", "uz": "Membrana" },
+        { "ru": "Рибосома", "uz": "Ribosoma" },
+        { "ru": "Ядрышко", "uz": "Yadrocha" },
+        { "ru": "Хлоропласт", "uz": "Xloroplast" }
+      ],
+      "answer": 0,
+      "hint": { "ru": "Эта тонкая плёнка покрывает всю клетку.", "uz": "Bu yupqa parda butun hujayrani qoplaydi." },
+      "explain": { "ru": "Мембрана отделяет клетку от среды и пропускает вещества избирательно.", "uz": "Membrana hujayrani muhitdan ajratib turadi va moddalarni tanlab oʻtkazadi." }
+    },
+    {
+      "id": "bio.cell.structure.run.29",
+      "type": "choice",
+      "q": { "ru": "Сколько мембран у митохондрии?", "uz": "Mitoxondriyada nechta membrana bor?" },
+      "options": ["1", "4", "3", "2"],
+      "answer": 3,
+      "hint": { "ru": "Вспомните, что складки образует внутренняя мембрана. Значит, есть и наружная.", "uz": "Burmalarni ichki membrana hosil qilishini eslang. Demak, tashqi membrana ham bor." },
+      "explain": { "ru": "У митохондрии две мембраны: наружная и внутренняя.", "uz": "Mitoxondriyada ikkita membrana bor: tashqi va ichki." }
+    },
+    {
+      "id": "bio.cell.structure.run.30",
+      "type": "choice",
+      "q": { "ru": "Какой прибор покажет форму рибосомы?", "uz": "Qaysi asbob ribosoma shaklini koʻrsatadi?" },
+      "options": [
+        { "ru": "Лупа", "uz": "Lupa" },
+        { "ru": "Электронный микроскоп", "uz": "Elektron mikroskop" },
+        { "ru": "Световой микроскоп", "uz": "Yorugʻlik mikroskopi" },
+        { "ru": "Бинокль", "uz": "Durbin" }
+      ],
+      "answer": 1,
+      "hint": { "ru": "Рибосома меньше 0,2 мкм.", "uz": "Ribosoma 0,2 mkm dan kichik." },
+      "explain": { "ru": "Рибосомы размером 20–30 нм слишком малы для светового микроскопа, поэтому нужен электронный.", "uz": "Oʻlchami 20–30 nm boʻlgan ribosomalar yorugʻlik mikroskopi uchun juda kichik, shuning uchun elektron mikroskop kerak." }
+    }
+  ]
+}

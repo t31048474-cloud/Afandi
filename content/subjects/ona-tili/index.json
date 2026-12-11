@@ -1,0 +1,41 @@
+{
+  "subject": "ona-tili",
+  "topics": [
+    {
+      "id": "ona.morf.soz-turkumlari",
+      "title": {
+        "ru": "Части речи",
+        "uz": "Soʻz turkumlari",
+        "en": "Parts of Speech",
+        "de": "Wortarten"
+      },
+      "grade": 6,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "ona.sint.sodda-gap",
+      "title": {
+        "ru": "Простое предложение",
+        "uz": "Sodda gap",
+        "en": "The Simple Sentence",
+        "de": "Der einfache Satz"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "ona.sint.qoshma-gap",
+      "title": {
+        "ru": "Сложное предложение",
+        "uz": "Qoʻshma gap",
+        "en": "The Complex Sentence",
+        "de": "Der zusammengesetzte Satz"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

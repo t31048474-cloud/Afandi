@@ -1,0 +1,41 @@
+{
+  "subject": "jahon-tarixi",
+  "topics": [
+    {
+      "id": "jht.qad.civ",
+      "title": {
+        "ru": "Древние цивилизации",
+        "uz": "Qadimgi sivilizatsiyalar",
+        "en": "Ancient Civilizations",
+        "de": "Antike Hochkulturen"
+      },
+      "grade": 6,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "jht.orta.medieval",
+      "title": {
+        "ru": "Средние века",
+        "uz": "Oʻrta asrlar",
+        "en": "The Middle Ages",
+        "de": "Das Mittelalter"
+      },
+      "grade": 7,
+      "stage": "tuman",
+      "available": false
+    },
+    {
+      "id": "jht.yangi.wars",
+      "title": {
+        "ru": "Мировые войны",
+        "uz": "Jahon urushlari",
+        "en": "The World Wars",
+        "de": "Die Weltkriege"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}

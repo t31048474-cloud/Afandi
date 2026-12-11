@@ -1,0 +1,41 @@
+{
+  "subject": "astronomiya",
+  "topics": [
+    {
+      "id": "ast.obs.sky",
+      "title": {
+        "ru": "Небесная сфера",
+        "uz": "Osmon sferasi",
+        "en": "The Celestial Sphere",
+        "de": "Die Himmelskugel"
+      },
+      "grade": 11,
+      "stage": "maktab",
+      "available": false
+    },
+    {
+      "id": "ast.sol.system",
+      "title": {
+        "ru": "Солнечная система",
+        "uz": "Quyosh sistemasi",
+        "en": "The Solar System",
+        "de": "Das Sonnensystem"
+      },
+      "grade": 11,
+      "stage": "tuman",
+      "available": true
+    },
+    {
+      "id": "ast.star.stars",
+      "title": {
+        "ru": "Звёзды",
+        "uz": "Yulduzlar",
+        "en": "Stars",
+        "de": "Sterne"
+      },
+      "grade": 11,
+      "stage": "viloyat",
+      "available": false
+    }
+  ]
+}
