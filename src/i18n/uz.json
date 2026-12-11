@@ -318,6 +318,6 @@
   "play.subjectLegend": "Fan",
   "play.topicLegend": "Mavzu",
   "play.hint.la": "Strelkalar, svayp yoki teginish yoʻlakni almashtiradi; 1–3 tugmalari yoki pastdagi tugmalar arkani darhol tanlaydi va yoʻlak qotadi. Notoʻgʻri arkalar qulaydi, toʻgʻrisi eshak oʻtguncha turadi. Chorrahada koʻchani tanlaysan, tsunami testida A–D tugmalari yoki 1–4 bilan javob ber. Esc — pauza.",
-  "play.hint.china": "Strelkalar, svayp yoki teginish yoʻlakni almashtiradi. Devordagi qizil doira — snaryad oʻsha yerga uchyapti: bu yoʻlakdan qoch! 1–3 tugmalari yoki pastdagi tugmalar javobli arkani tanlaydi. Esc — pauza.",
-  "play.hit": "Snaryad eshakka tegdi! Kombo nolga tushdi."
+  "play.hint.china": "Strelkalar, svayp yoki teginish yoʻlakni almashtiradi. Devordagi qizil doira — snaryad oʻsha yerga uchyapti: bu yoʻlakdan qoch, aks holda jon ketadi! Yoʻldagi oltin chaqalar — +£1. 1–3 tugmalari yoki pastdagi tugmalar javobli arkani tanlaydi. Esc — pauza.",
+  "play.hit": "Snaryad eshakka tegdi! Bir jon ketdi."
 }

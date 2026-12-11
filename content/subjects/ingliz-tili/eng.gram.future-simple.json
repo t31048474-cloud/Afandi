@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.future-simple",
+ "title": {
+  "ru": "Future Simple",
+  "uz": "Future Simple"
+ },
+ "grade": 7,
+ "stage": "maktab",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Future Simple",
+    "uz": "Future Simple nima"
+   },
+   {
+    "type": "p",
+    "ru": "Future Simple — простое будущее время. Оно рассказывает о том, что случится в будущем, о решениях, принятых в момент речи, обещаниях и предсказаниях.",
+    "uz": "Future Simple — oddiy kelasi zamon. U kelajakda boʻladigan ish, gapirayotgan paytda qabul qilingan qaror, vaʼda va bashorat haqida aytadi."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: will + глагол в начальной форме, для всех лиц одинаково: I will play, she will play, they will play. Отрицание: will not (won't) + глагол. Вопрос: Will + подлежащее + глагол?",
+    "uz": "Tuzilishi: will + bosh shakldagi feʻl, barcha shaxslar uchun bir xil: I will play, she will play, they will play. Inkor: will not (won't) + feʻl. Soʻroq: Will + ega + feʻl?"
+   },
+   {
+    "type": "example",
+    "ru": "I will help you tomorrow. — Я помогу тебе завтра.",
+    "uz": "I will help you tomorrow. — Ertaga senga yordam beraman."
+   },
+   {
+    "type": "example",
+    "ru": "Aziz will study in Tashkent next year. — В следующем году Азиз будет учиться в Ташкенте.",
+    "uz": "Aziz will study in Tashkent next year. — Kelasi yili Aziz Toshkentda oʻqiydi."
+   },
+   {
+    "type": "example",
+    "ru": "She won't come to the party. — Она не придёт на праздник.",
+    "uz": "She won't come to the party. — U bazmga kelmaydi."
+   },
+   {
+    "type": "example",
+    "ru": "Will you write to me? — Ты мне напишешь?",
+    "uz": "Will you write to me? — Menga yozasanmi?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: tomorrow, next week, next year, in 2030, soon, I think, probably.",
+    "uz": "Yordamchi soʻzlar: tomorrow, next week, next year, in 2030, soon, I think, probably."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Окончание -s после will. Неверно: He will plays. Верно: He will play.",
+    "uz": "Will dan keyin -s. Notoʻgʻri: He will plays. Toʻgʻri: He will play."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.future-simple.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Future Simple?",
+     "uz": "Future Simple ning tuzilishi qanday?"
+    },
+    "options": [
+     "was / were + V-ing",
+     "will have + V3",
+     "will + V",
+     "am / is / are + V-ing"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: will + глагол в начальной форме, для всех лиц одинаково: I will play, she will play, they will play. Отрицание: will not (won't) + глагол. Вопрос: Will + подлежащее + глагол?",
+     "uz": "Tuzilishi: will + bosh shakldagi feʻl, barcha shaxslar uchun bir xil: I will play, she will play, they will play. Inkor: will not (won't) + feʻl. Soʻroq: Will + ega + feʻl?"
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Future Simple?",
+     "uz": "Future Simple uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "tomorrow",
+     "at this time yesterday",
+     "already"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: tomorrow, next week, next year, in 2030, soon, I think, probably.",
+     "uz": "Yordamchi soʻzlar: tomorrow, next week, next year, in 2030, soon, I think, probably."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "You ___ football next week.",
+     "uz": "You ___ football next week."
+    },
+    "options": [
+     "played",
+     "will play",
+     "have played"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «next week».",
+     "uz": "«next week» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: You will play football next week.",
+     "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: You will play football next week."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.future-simple.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ the room tomorrow.",
+    "uz": "He ___ the room tomorrow."
+   },
+   "options": [
+    "cleaned",
+    "was cleaning",
+    "has cleaned",
+    "will clean"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: He will clean the room tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: He will clean the room tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a film in 2030.",
+    "uz": "Our teacher ___ a film in 2030."
+   },
+   "options": [
+    "has watched",
+    "will watch",
+    "was watching",
+    "watched"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «in 2030».",
+    "uz": "«in 2030» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«in 2030» (в 2030 году) указывает на Future Simple. Верно: Our teacher will watch a film in 2030.",
+    "uz": "«in 2030» (2030-yilda) Future Simple ni koʻrsatadi. Toʻgʻri: Our teacher will watch a film in 2030."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: I ___ (sing) a song tomorrow.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: I ___ (sing) a song tomorrow."
+   },
+   "accept": [
+    "will sing"
+   ],
+   "hint": {
+    "ru": "Нужна схема will + V.",
+    "uz": "will + V tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Future Simple: will + V. Верно: I will sing a song tomorrow.",
+    "uz": "Future Simple: will + V. Toʻgʻri: I will sing a song tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: My friends will play football tomorrow. → My friends ___ football tomorrow.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: My friends will play football tomorrow. → My friends ___ football tomorrow."
+   },
+   "accept": [
+    "won't play",
+    "will not play"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Future Simple: won't play (полностью: will not play). Верно: My friends won't play football tomorrow.",
+    "uz": "Future Simple da inkor: won't play (toʻliq: will not play). Toʻgʻri: My friends won't play football tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Future Simple.",
+    "uz": "Soʻzlarni Future Simple dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "will",
+    "study",
+    "Aziz",
+    "English",
+    "in 2030"
+   ],
+   "answer": [
+    0,
+    2,
+    1,
+    3,
+    4
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол will, затем подлежащее, затем остальная часть глагола. Верно: Will Aziz study English in 2030?",
+    "uz": "Avval yordamchi feʻl will, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Will Aziz study English in 2030?"
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ the car tomorrow.",
+    "uz": "Malika ___ the car tomorrow."
+   },
+   "options": [
+    "washed",
+    "was washing",
+    "has washed",
+    "will wash"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: Malika will wash the car tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: Malika will wash the car tomorrow."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.future-simple.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: I sang a song in 2030.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: I sang a song in 2030."
+    },
+    "accept": [
+     "will sing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «in 2030»?",
+     "uz": "«in 2030» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «in 2030» (в 2030 году). Шаг 2. Оно требует Future Simple, а в предложении стоит sang — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее I, поэтому форма: will sing. Верно: I will sing a song in 2030.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «in 2030» (2030-yilda). 2-qadam. U Future Simple ni talab qiladi, gapda esa sang turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega I, shuning uchun shakl: will sing. Toʻgʻri: I will sing a song in 2030."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: My friends ___ in the pool in 2030.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: My friends ___ in the pool in 2030."
+    },
+    "options": [
+     "have swum",
+     "will swim",
+     "were swimming",
+     "swam"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «in 2030».",
+     "uz": "«in 2030» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«in 2030» (в 2030 году) указывает на Future Simple. Верно: My friends will swim in the pool in 2030.",
+     "uz": "«in 2030» (2030-yilda) Future Simple ni koʻrsatadi. Toʻgʻri: My friends will swim in the pool in 2030."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He was drawing a picture in 2030.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He was drawing a picture in 2030."
+    },
+    "accept": [
+     "will draw"
+    ],
+    "hint": {
+     "ru": "Какое время требует «in 2030»?",
+     "uz": "«in 2030» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «in 2030» (в 2030 году). Шаг 2. Оно требует Future Simple, а в предложении стоит was drawing — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее He, поэтому форма: will draw. Верно: He will draw a picture in 2030.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «in 2030» (2030-yilda). 2-qadam. U Future Simple ni talab qiladi, gapda esa was drawing turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega He, shuning uchun shakl: will draw. Toʻgʻri: He will draw a picture in 2030."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: He ___ a song tomorrow.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: He ___ a song tomorrow."
+    },
+    "options": [
+     "has sung",
+     "was singing",
+     "sang",
+     "will sing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «tomorrow».",
+     "uz": "«tomorrow» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: He will sing a song tomorrow.",
+     "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: He will sing a song tomorrow."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.future-simple.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You sang a song in 2030.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You sang a song in 2030."
+    },
+    "accept": [
+     "will sing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «in 2030»?",
+     "uz": "«in 2030» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «in 2030» (в 2030 году). Шаг 2. Оно требует Future Simple, а в предложении стоит sang — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее You, поэтому форма: will sing. Верно: You will sing a song in 2030.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «in 2030» (2030-yilda). 2-qadam. U Future Simple ni talab qiladi, gapda esa sang turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega You, shuning uchun shakl: will sing. Toʻgʻri: You will sing a song in 2030."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: My friends ___ a sandcastle tomorrow.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: My friends ___ a sandcastle tomorrow."
+    },
+    "options": [
+     "will build",
+     "built",
+     "were building",
+     "have built"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «tomorrow».",
+     "uz": "«tomorrow» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: My friends will build a sandcastle tomorrow.",
+     "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: My friends will build a sandcastle tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They were running in the park tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They were running in the park tomorrow."
+    },
+    "accept": [
+     "will run"
+    ],
+    "hint": {
+     "ru": "Какое время требует «tomorrow»?",
+     "uz": "«tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «tomorrow» (завтра). Шаг 2. Оно требует Future Simple, а в предложении стоит were running — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее They, поэтому форма: will run. Верно: They will run in the park tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «tomorrow» (ertaga). 2-qadam. U Future Simple ni talab qiladi, gapda esa were running turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega They, shuning uchun shakl: will run. Toʻgʻri: They will run in the park tomorrow."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.future-simple.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They watched a film tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They watched a film tomorrow."
+    },
+    "accept": [
+     "will watch"
+    ],
+    "hint": {
+     "ru": "Какое время требует «tomorrow»?",
+     "uz": "«tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «tomorrow» (завтра). Шаг 2. Оно требует Future Simple, а в предложении стоит watched — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее They, поэтому форма: will watch. Верно: They will watch a film tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «tomorrow» (ertaga). 2-qadam. U Future Simple ni talab qiladi, gapda esa watched turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega They, shuning uchun shakl: will watch. Toʻgʻri: They will watch a film tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: I ___ the room next week.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: I ___ the room next week."
+    },
+    "options": [
+     "was cleaning",
+     "have cleaned",
+     "cleaned",
+     "will clean"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «next week».",
+     "uz": "«next week» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: I will clean the room next week.",
+     "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: I will clean the room next week."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Aziz was cleaning the room in 2030.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Aziz was cleaning the room in 2030."
+    },
+    "accept": [
+     "will clean"
+    ],
+    "hint": {
+     "ru": "Какое время требует «in 2030»?",
+     "uz": "«in 2030» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «in 2030» (в 2030 году). Шаг 2. Оно требует Future Simple, а в предложении стоит was cleaning — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее Aziz, поэтому форма: will clean. Верно: Aziz will clean the room in 2030.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «in 2030» (2030-yilda). 2-qadam. U Future Simple ni talab qiladi, gapda esa was cleaning turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega Aziz, shuning uchun shakl: will clean. Toʻgʻri: Aziz will clean the room in 2030."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.future-simple.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He swam in the pool in 2030.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He swam in the pool in 2030."
+    },
+    "accept": [
+     "will swim"
+    ],
+    "hint": {
+     "ru": "Какое время требует «in 2030»?",
+     "uz": "«in 2030» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «in 2030» (в 2030 году). Шаг 2. Оно требует Future Simple, а в предложении стоит swam — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее He, поэтому форма: will swim. Верно: He will swim in the pool in 2030.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «in 2030» (2030-yilda). 2-qadam. U Future Simple ni talab qiladi, gapda esa swam turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega He, shuning uchun shakl: will swim. Toʻgʻri: He will swim in the pool in 2030."
+    }
+   },
+   {
+    "id": "eng.gram.future-simple.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: We have drawn a picture tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: We have drawn a picture tomorrow."
+    },
+    "accept": [
+     "will draw"
+    ],
+    "hint": {
+     "ru": "Какое время требует «tomorrow»?",
+     "uz": "«tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «tomorrow» (завтра). Шаг 2. Оно требует Future Simple, а в предложении стоит have drawn — это другое время. Шаг 3. Схема Future Simple: will + V. Шаг 4. Подлежащее We, поэтому форма: will draw. Верно: We will draw a picture tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «tomorrow» (ertaga). 2-qadam. U Future Simple ni talab qiladi, gapda esa have drawn turibdi — bu boshqa zamon. 3-qadam. Future Simple tuzilishi: will + V. 4-qadam. Ega We, shuning uchun shakl: will draw. Toʻgʻri: We will draw a picture tomorrow."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.future-simple.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a song next week.",
+    "uz": "Our teacher ___ a song next week."
+   },
+   "options": [
+    "sang",
+    "was singing",
+    "has sung",
+    "will sing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: Our teacher will sing a song next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: Our teacher will sing a song next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a picture tomorrow.",
+    "uz": "She ___ a picture tomorrow."
+   },
+   "options": [
+    "will draw",
+    "drew",
+    "was drawing",
+    "has drawn"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: She will draw a picture tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: She will draw a picture tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ my mother next week.",
+    "uz": "Our teacher ___ my mother next week."
+   },
+   "options": [
+    "was helping",
+    "helped",
+    "will help",
+    "has helped"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: Our teacher will help my mother next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: Our teacher will help my mother next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a film tomorrow.",
+    "uz": "You ___ a film tomorrow."
+   },
+   "options": [
+    "were watching",
+    "have watched",
+    "watched",
+    "will watch"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: You will watch a film tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: You will watch a film tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ the room tomorrow.",
+    "uz": "She ___ the room tomorrow."
+   },
+   "options": [
+    "will clean",
+    "was cleaning",
+    "cleaned",
+    "has cleaned"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: She will clean the room tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: She will clean the room tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ green tea in 2030.",
+    "uz": "She ___ green tea in 2030."
+   },
+   "options": [
+    "has drunk",
+    "drank",
+    "was drinking",
+    "will drink"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «in 2030».",
+    "uz": "«in 2030» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«in 2030» (в 2030 году) указывает на Future Simple. Верно: She will drink green tea in 2030.",
+    "uz": "«in 2030» (2030-yilda) Future Simple ni koʻrsatadi. Toʻgʻri: She will drink green tea in 2030."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a book tomorrow.",
+    "uz": "My friends ___ a book tomorrow."
+   },
+   "options": [
+    "were reading",
+    "read",
+    "will read",
+    "have read"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: My friends will read a book tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: My friends will read a book tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ English in 2030.",
+    "uz": "We ___ English in 2030."
+   },
+   "options": [
+    "were studying",
+    "have studied",
+    "studied",
+    "will study"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «in 2030».",
+    "uz": "«in 2030» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«in 2030» (в 2030 году) указывает на Future Simple. Верно: We will study English in 2030.",
+    "uz": "«in 2030» (2030-yilda) Future Simple ni koʻrsatadi. Toʻgʻri: We will study English in 2030."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a letter next week.",
+    "uz": "Our teacher ___ a letter next week."
+   },
+   "options": [
+    "was writing",
+    "will write",
+    "wrote",
+    "has written"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: Our teacher will write a letter next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: Our teacher will write a letter next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ the car tomorrow.",
+    "uz": "He ___ the car tomorrow."
+   },
+   "options": [
+    "will wash",
+    "washed",
+    "has washed",
+    "was washing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: He will wash the car tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: He will wash the car tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a picture next week.",
+    "uz": "I ___ a picture next week."
+   },
+   "options": [
+    "will draw",
+    "have drawn",
+    "was drawing",
+    "drew"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: I will draw a picture next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: I will draw a picture next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ the car in 2030.",
+    "uz": "She ___ the car in 2030."
+   },
+   "options": [
+    "washed",
+    "will wash",
+    "was washing",
+    "has washed"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «in 2030».",
+    "uz": "«in 2030» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«in 2030» (в 2030 году) указывает на Future Simple. Верно: She will wash the car in 2030.",
+    "uz": "«in 2030» (2030-yilda) Future Simple ni koʻrsatadi. Toʻgʻri: She will wash the car in 2030."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ my mother tomorrow.",
+    "uz": "They ___ my mother tomorrow."
+   },
+   "options": [
+    "were helping",
+    "will help",
+    "have helped",
+    "helped"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: They will help my mother tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: They will help my mother tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ green tea in 2030.",
+    "uz": "Aziz ___ green tea in 2030."
+   },
+   "options": [
+    "has drunk",
+    "drank",
+    "was drinking",
+    "will drink"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «in 2030».",
+    "uz": "«in 2030» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«in 2030» (в 2030 году) указывает на Future Simple. Верно: Aziz will drink green tea in 2030.",
+    "uz": "«in 2030» (2030-yilda) Future Simple ni koʻrsatadi. Toʻgʻri: Aziz will drink green tea in 2030."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a song next week.",
+    "uz": "Aziz ___ a song next week."
+   },
+   "options": [
+    "will sing",
+    "has sung",
+    "was singing",
+    "sang"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: Aziz will sing a song next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: Aziz will sing a song next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ new words tomorrow.",
+    "uz": "He ___ new words tomorrow."
+   },
+   "options": [
+    "will learn",
+    "has learned",
+    "was learning",
+    "learned"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: He will learn new words tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: He will learn new words tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ football tomorrow.",
+    "uz": "They ___ football tomorrow."
+   },
+   "options": [
+    "were playing",
+    "will play",
+    "have played",
+    "played"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: They will play football tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: They will play football tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the park next week.",
+    "uz": "I ___ in the park next week."
+   },
+   "options": [
+    "ran",
+    "will run",
+    "was running",
+    "have run"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: I will run in the park next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: I will run in the park next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ in the park next week.",
+    "uz": "Our teacher ___ in the park next week."
+   },
+   "options": [
+    "will run",
+    "has run",
+    "was running",
+    "ran"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: Our teacher will run in the park next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: Our teacher will run in the park next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ new words tomorrow.",
+    "uz": "Malika ___ new words tomorrow."
+   },
+   "options": [
+    "has learned",
+    "learned",
+    "was learning",
+    "will learn"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: Malika will learn new words tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: Malika will learn new words tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a book tomorrow.",
+    "uz": "Malika ___ a book tomorrow."
+   },
+   "options": [
+    "will read",
+    "read",
+    "has read",
+    "was reading"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: Malika will read a book tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: Malika will read a book tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ new words tomorrow.",
+    "uz": "She ___ new words tomorrow."
+   },
+   "options": [
+    "will learn",
+    "has learned",
+    "was learning",
+    "learned"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: She will learn new words tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: She will learn new words tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a sandcastle next week.",
+    "uz": "He ___ a sandcastle next week."
+   },
+   "options": [
+    "will build",
+    "built",
+    "has built",
+    "was building"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: He will build a sandcastle next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: He will build a sandcastle next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ the room next week.",
+    "uz": "We ___ the room next week."
+   },
+   "options": [
+    "have cleaned",
+    "cleaned",
+    "will clean",
+    "were cleaning"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: We will clean the room next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: We will clean the room next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ in the park next week.",
+    "uz": "He ___ in the park next week."
+   },
+   "options": [
+    "will run",
+    "was running",
+    "has run",
+    "ran"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: He will run in the park next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: He will run in the park next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ my mother next week.",
+    "uz": "She ___ my mother next week."
+   },
+   "options": [
+    "helped",
+    "has helped",
+    "will help",
+    "was helping"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: She will help my mother next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: She will help my mother next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ dinner tomorrow.",
+    "uz": "My friends ___ dinner tomorrow."
+   },
+   "options": [
+    "were cooking",
+    "will cook",
+    "have cooked",
+    "cooked"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «tomorrow».",
+    "uz": "«tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«tomorrow» (завтра) указывает на Future Simple. Верно: My friends will cook dinner tomorrow.",
+    "uz": "«tomorrow» (ertaga) Future Simple ni koʻrsatadi. Toʻgʻri: My friends will cook dinner tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a film next week.",
+    "uz": "My friends ___ a film next week."
+   },
+   "options": [
+    "will watch",
+    "have watched",
+    "were watching",
+    "watched"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: My friends will watch a film next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: My friends will watch a film next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a song next week.",
+    "uz": "My friends ___ a song next week."
+   },
+   "options": [
+    "will sing",
+    "have sung",
+    "sang",
+    "were singing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: My friends will sing a song next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: My friends will sing a song next week."
+   }
+  },
+  {
+   "id": "eng.gram.future-simple.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ green tea next week.",
+    "uz": "We ___ green tea next week."
+   },
+   "options": [
+    "will drink",
+    "drank",
+    "were drinking",
+    "have drunk"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «next week».",
+    "uz": "«next week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«next week» (на следующей неделе) указывает на Future Simple. Верно: We will drink green tea next week.",
+    "uz": "«next week» (kelasi hafta) Future Simple ni koʻrsatadi. Toʻgʻri: We will drink green tea next week."
+   }
+  }
+ ]
+}

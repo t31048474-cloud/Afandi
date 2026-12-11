@@ -1,0 +1,1233 @@
+{
+ "id": "eng.gram.past-simple",
+ "title": {
+  "ru": "Past Simple",
+  "uz": "Past Simple"
+ },
+ "grade": 7,
+ "stage": "maktab",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Past Simple",
+    "uz": "Past Simple nima"
+   },
+   {
+    "type": "p",
+    "ru": "Past Simple — простое прошедшее время. Оно рассказывает о действии, которое случилось и закончилось в прошлом, в известный момент: вчера, в прошлом году, два дня назад.",
+    "uz": "Past Simple — oddiy oʻtgan zamon. U oʻtmishda, maʼlum vaqtda boʻlib tugagan ish haqida aytadi: kecha, oʻtgan yili, ikki kun oldin."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Правильные глаголы получают окончание -ed: play → played, study → studied. Неправильные глаголы имеют свою форму (вторая колонка таблицы): write → wrote, swim → swam. Отрицание и вопрос строятся через did, а глагол возвращается в начальную форму: She didn't write. Did she write?",
+    "uz": "Toʻgʻri feʻllar -ed qoʻshimchasini oladi: play → played, study → studied. Notoʻgʻri feʻllarning oʻz shakli bor (jadvalning ikkinchi ustuni): write → wrote, swim → swam. Inkor va soʻroq did orqali tuziladi, feʻl esa bosh shaklga qaytadi: She didn't write. Did she write?"
+   },
+   {
+    "type": "example",
+    "ru": "I watched a film yesterday. — Вчера я посмотрел фильм.",
+    "uz": "I watched a film yesterday. — Kecha men film koʻrdim."
+   },
+   {
+    "type": "example",
+    "ru": "Malika wrote a letter last week. — Малика написала письмо на прошлой неделе.",
+    "uz": "Malika wrote a letter last week. — Malika oʻtgan hafta xat yozdi."
+   },
+   {
+    "type": "example",
+    "ru": "We didn't go to school on Sunday. — В воскресенье мы не ходили в школу.",
+    "uz": "We didn't go to school on Sunday. — Yakshanba kuni biz maktabga bormadik."
+   },
+   {
+    "type": "example",
+    "ru": "Did you clean the room? — Ты убрал комнату?",
+    "uz": "Did you clean the room? — Xonani yigʻishtirdingmi?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: yesterday, last week, last year, two days ago, in 2020, when I was a child.",
+    "uz": "Yordamchi soʻzlar: yesterday, last week, last year, two days ago, in 2020, when I was a child."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Двойное прошедшее. Неверно: Did she wrote? Верно: Did she write?",
+    "uz": "Ikki marta oʻtgan zamon. Notoʻgʻri: Did she wrote? Toʻgʻri: Did she write?"
+   },
+   {
+    "type": "note",
+    "ru": "Present Perfect со словом yesterday. Неверно: I have seen him yesterday. Верно: I saw him yesterday.",
+    "uz": "Yesterday bilan Present Perfect. Notoʻgʻri: I have seen him yesterday. Toʻgʻri: I saw him yesterday."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.past-simple.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Past Simple?",
+     "uz": "Past Simple ning tuzilishi qanday?"
+    },
+    "options": [
+     "V-ed / V2",
+     "was / were + V-ing",
+     "have / has + V3",
+     "will have + V3"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Правильные глаголы получают окончание -ed: play → played, study → studied. Неправильные глаголы имеют свою форму (вторая колонка таблицы): write → wrote, swim → swam. Отрицание и вопрос строятся через did, а глагол возвращается в начальную форму: She didn't write. Did she write?",
+     "uz": "Toʻgʻri feʻllar -ed qoʻshimchasini oladi: play → played, study → studied. Notoʻgʻri feʻllarning oʻz shakli bor (jadvalning ikkinchi ustuni): write → wrote, swim → swam. Inkor va soʻroq did orqali tuziladi, feʻl esa bosh shaklga qaytadi: She didn't write. Did she write?"
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Past Simple?",
+     "uz": "Past Simple uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "tomorrow",
+     "yesterday",
+     "every day"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: yesterday, last week, last year, two days ago, in 2020, when I was a child.",
+     "uz": "Yordamchi soʻzlar: yesterday, last week, last year, two days ago, in 2020, when I was a child."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "We ___ the car yesterday.",
+     "uz": "We ___ the car yesterday."
+    },
+    "options": [
+     "washed",
+     "wash",
+     "have washed"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «yesterday».",
+     "uz": "«yesterday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: We washed the car yesterday.",
+     "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: We washed the car yesterday."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.past-simple.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ my mother yesterday.",
+    "uz": "Aziz ___ my mother yesterday."
+   },
+   "options": [
+    "helped",
+    "has helped",
+    "helps",
+    "will help"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: Aziz helped my mother yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: Aziz helped my mother yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ green tea yesterday.",
+    "uz": "Malika ___ green tea yesterday."
+   },
+   "options": [
+    "drinks",
+    "drank",
+    "will drink",
+    "has drunk"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: Malika drank green tea yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: Malika drank green tea yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: Malika ___ (wash) the car last week.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: Malika ___ (wash) the car last week."
+   },
+   "accept": [
+    "washed"
+   ],
+   "hint": {
+    "ru": "Нужна схема V-ed / V2.",
+    "uz": "V-ed / V2 tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Past Simple: V-ed / V2. Верно: Malika washed the car last week.",
+    "uz": "Past Simple: V-ed / V2. Toʻgʻri: Malika washed the car last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: He drank green tea last week. → He ___ green tea last week.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: He drank green tea last week. → He ___ green tea last week."
+   },
+   "accept": [
+    "didn't drink",
+    "did not drink"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Past Simple: didn't drink (полностью: did not drink). Верно: He didn't drink green tea last week.",
+    "uz": "Past Simple da inkor: didn't drink (toʻliq: did not drink). Toʻgʻri: He didn't drink green tea last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Past Simple.",
+    "uz": "Soʻzlarni Past Simple dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "did",
+    "English",
+    "two days ago",
+    "study",
+    "they"
+   ],
+   "answer": [
+    0,
+    4,
+    3,
+    1,
+    2
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол did, затем подлежащее, затем остальная часть глагола. Верно: Did they study English two days ago?",
+    "uz": "Avval yordamchi feʻl did, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Did they study English two days ago?"
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a book last week.",
+    "uz": "I ___ a book last week."
+   },
+   "options": [
+    "will read",
+    "have read",
+    "read"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: I read a book last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: I read a book last week."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.past-simple.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends draw a picture yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends draw a picture yesterday."
+    },
+    "accept": [
+     "drew"
+    ],
+    "hint": {
+     "ru": "Какое время требует «yesterday»?",
+     "uz": "«yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «yesterday» (вчера). Шаг 2. Оно требует Past Simple, а в предложении стоит draw — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее My friends, поэтому форма: drew. Верно: My friends drew a picture yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «yesterday» (kecha). 2-qadam. U Past Simple ni talab qiladi, gapda esa draw turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega My friends, shuning uchun shakl: drew. Toʻgʻri: My friends drew a picture yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Malika ___ green tea yesterday.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Malika ___ green tea yesterday."
+    },
+    "options": [
+     "drank",
+     "will drink",
+     "has drunk",
+     "drinks"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «yesterday».",
+     "uz": "«yesterday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: Malika drank green tea yesterday.",
+     "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: Malika drank green tea yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She will sing a song last week.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She will sing a song last week."
+    },
+    "accept": [
+     "sang"
+    ],
+    "hint": {
+     "ru": "Какое время требует «last week»?",
+     "uz": "«last week» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «last week» (на прошлой неделе). Шаг 2. Оно требует Past Simple, а в предложении стоит will sing — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее She, поэтому форма: sang. Верно: She sang a song last week.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «last week» (oʻtgan hafta). 2-qadam. U Past Simple ni talab qiladi, gapda esa will sing turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega She, shuning uchun shakl: sang. Toʻgʻri: She sang a song last week."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: You ___ English two days ago.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: You ___ English two days ago."
+    },
+    "options": [
+     "study",
+     "will study",
+     "studied",
+     "have studied"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «two days ago».",
+     "uz": "«two days ago» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: You studied English two days ago.",
+     "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: You studied English two days ago."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.past-simple.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends play football yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends play football yesterday."
+    },
+    "accept": [
+     "played"
+    ],
+    "hint": {
+     "ru": "Какое время требует «yesterday»?",
+     "uz": "«yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «yesterday» (вчера). Шаг 2. Оно требует Past Simple, а в предложении стоит play — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее My friends, поэтому форма: played. Верно: My friends played football yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «yesterday» (kecha). 2-qadam. U Past Simple ni talab qiladi, gapda esa play turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega My friends, shuning uchun shakl: played. Toʻgʻri: My friends played football yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: I ___ in the park last week.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: I ___ in the park last week."
+    },
+    "options": [
+     "have run",
+     "run",
+     "will run",
+     "ran"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «last week».",
+     "uz": "«last week» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: I ran in the park last week.",
+     "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: I ran in the park last week."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Aziz will run in the park yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Aziz will run in the park yesterday."
+    },
+    "accept": [
+     "ran"
+    ],
+    "hint": {
+     "ru": "Какое время требует «yesterday»?",
+     "uz": "«yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «yesterday» (вчера). Шаг 2. Оно требует Past Simple, а в предложении стоит will run — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее Aziz, поэтому форма: ran. Верно: Aziz ran in the park yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «yesterday» (kecha). 2-qadam. U Past Simple ni talab qiladi, gapda esa will run turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega Aziz, shuning uchun shakl: ran. Toʻgʻri: Aziz ran in the park yesterday."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.past-simple.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She swims in the pool two days ago.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She swims in the pool two days ago."
+    },
+    "accept": [
+     "swam"
+    ],
+    "hint": {
+     "ru": "Какое время требует «two days ago»?",
+     "uz": "«two days ago» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «two days ago» (два дня назад). Шаг 2. Оно требует Past Simple, а в предложении стоит swims — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее She, поэтому форма: swam. Верно: She swam in the pool two days ago.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «two days ago» (ikki kun oldin). 2-qadam. U Past Simple ni talab qiladi, gapda esa swims turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega She, shuning uchun shakl: swam. Toʻgʻri: She swam in the pool two days ago."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: You ___ green tea last week.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: You ___ green tea last week."
+    },
+    "options": [
+     "have drunk",
+     "drink",
+     "will drink",
+     "drank"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «last week».",
+     "uz": "«last week» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: You drank green tea last week.",
+     "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: You drank green tea last week."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: We will build a sandcastle last week.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: We will build a sandcastle last week."
+    },
+    "accept": [
+     "built"
+    ],
+    "hint": {
+     "ru": "Какое время требует «last week»?",
+     "uz": "«last week» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «last week» (на прошлой неделе). Шаг 2. Оно требует Past Simple, а в предложении стоит will build — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее We, поэтому форма: built. Верно: We built a sandcastle last week.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «last week» (oʻtgan hafta). 2-qadam. U Past Simple ni talab qiladi, gapda esa will build turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega We, shuning uchun shakl: built. Toʻgʻri: We built a sandcastle last week."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.past-simple.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Malika cleans the room last week.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Malika cleans the room last week."
+    },
+    "accept": [
+     "cleaned"
+    ],
+    "hint": {
+     "ru": "Какое время требует «last week»?",
+     "uz": "«last week» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «last week» (на прошлой неделе). Шаг 2. Оно требует Past Simple, а в предложении стоит cleans — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее Malika, поэтому форма: cleaned. Верно: Malika cleaned the room last week.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «last week» (oʻtgan hafta). 2-qadam. U Past Simple ni talab qiladi, gapda esa cleans turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega Malika, shuning uchun shakl: cleaned. Toʻgʻri: Malika cleaned the room last week."
+    }
+   },
+   {
+    "id": "eng.gram.past-simple.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They have helped my mother yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They have helped my mother yesterday."
+    },
+    "accept": [
+     "helped"
+    ],
+    "hint": {
+     "ru": "Какое время требует «yesterday»?",
+     "uz": "«yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «yesterday» (вчера). Шаг 2. Оно требует Past Simple, а в предложении стоит have helped — это другое время. Шаг 3. Схема Past Simple: V-ed / V2. Шаг 4. Подлежащее They, поэтому форма: helped. Верно: They helped my mother yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «yesterday» (kecha). 2-qadam. U Past Simple ni talab qiladi, gapda esa have helped turibdi — bu boshqa zamon. 3-qadam. Past Simple tuzilishi: V-ed / V2. 4-qadam. Ega They, shuning uchun shakl: helped. Toʻgʻri: They helped my mother yesterday."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.past-simple.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a letter two days ago.",
+    "uz": "Malika ___ a letter two days ago."
+   },
+   "options": [
+    "will write",
+    "writes",
+    "has written",
+    "wrote"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: Malika wrote a letter two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: Malika wrote a letter two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a picture last week.",
+    "uz": "Aziz ___ a picture last week."
+   },
+   "options": [
+    "will draw",
+    "draws",
+    "has drawn",
+    "drew"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: Aziz drew a picture last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: Aziz drew a picture last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ dinner last week.",
+    "uz": "He ___ dinner last week."
+   },
+   "options": [
+    "will cook",
+    "cooked",
+    "has cooked",
+    "cooks"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: He cooked dinner last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: He cooked dinner last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the park yesterday.",
+    "uz": "I ___ in the park yesterday."
+   },
+   "options": [
+    "run",
+    "have run",
+    "ran",
+    "will run"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: I ran in the park yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: I ran in the park yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a letter two days ago.",
+    "uz": "He ___ a letter two days ago."
+   },
+   "options": [
+    "will write",
+    "has written",
+    "wrote",
+    "writes"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: He wrote a letter two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: He wrote a letter two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a book yesterday.",
+    "uz": "Malika ___ a book yesterday."
+   },
+   "options": [
+    "will read",
+    "read",
+    "has read",
+    "reads"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: Malika read a book yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: Malika read a book yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a film two days ago.",
+    "uz": "He ___ a film two days ago."
+   },
+   "options": [
+    "watched",
+    "watches",
+    "will watch",
+    "has watched"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: He watched a film two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: He watched a film two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ English yesterday.",
+    "uz": "You ___ English yesterday."
+   },
+   "options": [
+    "will study",
+    "have studied",
+    "studied",
+    "study"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: You studied English yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: You studied English yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ green tea last week.",
+    "uz": "We ___ green tea last week."
+   },
+   "options": [
+    "have drunk",
+    "will drink",
+    "drink",
+    "drank"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: We drank green tea last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: We drank green tea last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a film last week.",
+    "uz": "My friends ___ a film last week."
+   },
+   "options": [
+    "have watched",
+    "watched",
+    "watch",
+    "will watch"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: My friends watched a film last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: My friends watched a film last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ football yesterday.",
+    "uz": "My friends ___ football yesterday."
+   },
+   "options": [
+    "played",
+    "will play",
+    "play",
+    "have played"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: My friends played football yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: My friends played football yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ the room yesterday.",
+    "uz": "Malika ___ the room yesterday."
+   },
+   "options": [
+    "has cleaned",
+    "cleaned",
+    "will clean",
+    "cleans"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: Malika cleaned the room yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: Malika cleaned the room yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ football yesterday.",
+    "uz": "She ___ football yesterday."
+   },
+   "options": [
+    "plays",
+    "will play",
+    "has played",
+    "played"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: She played football yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: She played football yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ in the pool two days ago.",
+    "uz": "You ___ in the pool two days ago."
+   },
+   "options": [
+    "will swim",
+    "swim",
+    "have swum",
+    "swam"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: You swam in the pool two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: You swam in the pool two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ the room last week.",
+    "uz": "Our teacher ___ the room last week."
+   },
+   "options": [
+    "cleans",
+    "will clean",
+    "cleaned",
+    "has cleaned"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: Our teacher cleaned the room last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: Our teacher cleaned the room last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a song yesterday.",
+    "uz": "My friends ___ a song yesterday."
+   },
+   "options": [
+    "sang",
+    "have sung",
+    "sing",
+    "will sing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: My friends sang a song yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: My friends sang a song yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a letter two days ago.",
+    "uz": "Our teacher ___ a letter two days ago."
+   },
+   "options": [
+    "has written",
+    "will write",
+    "wrote",
+    "writes"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: Our teacher wrote a letter two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: Our teacher wrote a letter two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ new words last week.",
+    "uz": "Aziz ___ new words last week."
+   },
+   "options": [
+    "will learn",
+    "has learned",
+    "learns",
+    "learned"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: Aziz learned new words last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: Aziz learned new words last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a picture last week.",
+    "uz": "He ___ a picture last week."
+   },
+   "options": [
+    "has drawn",
+    "will draw",
+    "drew",
+    "draws"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: He drew a picture last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: He drew a picture last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a song two days ago.",
+    "uz": "We ___ a song two days ago."
+   },
+   "options": [
+    "sang",
+    "have sung",
+    "will sing",
+    "sing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: We sang a song two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: We sang a song two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the pool two days ago.",
+    "uz": "I ___ in the pool two days ago."
+   },
+   "options": [
+    "swam",
+    "will swim",
+    "swim",
+    "have swum"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: I swam in the pool two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: I swam in the pool two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a film last week.",
+    "uz": "I ___ a film last week."
+   },
+   "options": [
+    "will watch",
+    "watched",
+    "have watched",
+    "watch"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: I watched a film last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: I watched a film last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ new words two days ago.",
+    "uz": "We ___ new words two days ago."
+   },
+   "options": [
+    "have learned",
+    "learned",
+    "learn",
+    "will learn"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: We learned new words two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: We learned new words two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ the car two days ago.",
+    "uz": "They ___ the car two days ago."
+   },
+   "options": [
+    "will wash",
+    "washed",
+    "wash",
+    "have washed"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: They washed the car two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: They washed the car two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ the car yesterday.",
+    "uz": "My friends ___ the car yesterday."
+   },
+   "options": [
+    "will wash",
+    "wash",
+    "washed",
+    "have washed"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: My friends washed the car yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: My friends washed the car yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a letter yesterday.",
+    "uz": "We ___ a letter yesterday."
+   },
+   "options": [
+    "have written",
+    "will write",
+    "wrote",
+    "write"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: We wrote a letter yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: We wrote a letter yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ the car two days ago.",
+    "uz": "Our teacher ___ the car two days ago."
+   },
+   "options": [
+    "washes",
+    "has washed",
+    "washed",
+    "will wash"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «two days ago».",
+    "uz": "«two days ago» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«two days ago» (два дня назад) указывает на Past Simple. Верно: Our teacher washed the car two days ago.",
+    "uz": "«two days ago» (ikki kun oldin) Past Simple ni koʻrsatadi. Toʻgʻri: Our teacher washed the car two days ago."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ football last week.",
+    "uz": "Our teacher ___ football last week."
+   },
+   "options": [
+    "played",
+    "will play",
+    "has played",
+    "plays"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: Our teacher played football last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: Our teacher played football last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ football last week.",
+    "uz": "You ___ football last week."
+   },
+   "options": [
+    "have played",
+    "will play",
+    "play",
+    "played"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «last week».",
+    "uz": "«last week» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«last week» (на прошлой неделе) указывает на Past Simple. Верно: You played football last week.",
+    "uz": "«last week» (oʻtgan hafta) Past Simple ni koʻrsatadi. Toʻgʻri: You played football last week."
+   }
+  },
+  {
+   "id": "eng.gram.past-simple.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ green tea yesterday.",
+    "uz": "He ___ green tea yesterday."
+   },
+   "options": [
+    "has drunk",
+    "drinks",
+    "drank",
+    "will drink"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «yesterday».",
+    "uz": "«yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«yesterday» (вчера) указывает на Past Simple. Верно: He drank green tea yesterday.",
+    "uz": "«yesterday» (kecha) Past Simple ni koʻrsatadi. Toʻgʻri: He drank green tea yesterday."
+   }
+  }
+ ]
+}

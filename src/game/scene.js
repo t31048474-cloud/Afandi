@@ -112,7 +112,7 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
   let clock = 0;
   const shots = wall ? createProjectiles(scene, { laneX: (i) => laneX(i), lane: LANE }) : null;
   let shotCooldown = 2.5;
-  const coinGeo = new THREE.CylinderGeometry(0.22, 0.22, 0.06, 20);
+  const coinGeo = new THREE.CylinderGeometry(0.3, 0.3, 0.07, 24);
   const coinMat = new THREE.MeshStandardMaterial({ color: 0xf2b134, metalness: 1, roughness: 0.25, emissive: 0x6a4300 });
 
   // Dust kicked up by the hooves.
@@ -143,9 +143,12 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
   });
 
   // Road coins: a short row in one lane, laid out ahead whenever no question is coming.
+  // Upright, spinning about the vertical like a coin on a table, so it reads as a coin and not
+  // as a stack of discs from behind.
   const roadCoins = Array.from({ length: 6 }, () => {
     const mesh = new THREE.Mesh(coinGeo, coinMat);
     mesh.visible = false;
+    mesh.rotation.order = 'YXZ';
     mesh.rotation.x = Math.PI / 2;
     mesh.castShadow = true;
     scene.add(mesh);
@@ -188,6 +191,7 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
     set.forEach((g) => {
       g.group.visible = false;
       g.reset();
+      g.fallAt = -1;
     });
   }
 
@@ -415,8 +419,8 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
     for (const c of roadCoins) {
       if (!c.live) continue;
       c.z += gdt * speed * (dash > 0 ? 2.4 : 1);
-      c.mesh.position.set(laneX(c.lane), 1.1 + Math.sin(c.z * 0.9) * 0.12, c.z);
-      c.mesh.rotation.z += dt * 3;
+      c.mesh.position.set(laneX(c.lane), 0.75 + Math.sin(c.z * 0.9) * 0.08, c.z);
+      c.mesh.rotation.y += dt * 4;
       c.age += gdt;
       c.mesh.scale.setScalar(smoothstep(c.age, 0, COIN_GROW));
       if (c.z > -0.6 && c.z < 0.9 && c.lane === lane) {
@@ -564,6 +568,11 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
         g.group.visible = i < lanes;
         if (i >= lanes) return;
         g.reset();
+        // An outer arch topples outwards, away from its neighbour; the middle one never sideways.
+        const outward = Math.sign(laneX(i));
+        if (outward === 0 && g.fall === 'side') g.reset('forward');
+        else if (outward !== 0) g.side = -outward;
+        g.fallAt = -1;
         g.group.position.set(laneX(i), 0, SPAWN_Z);
         g.group.rotation.y = 0;
         g.draw(labels[i].letter, labels[i].text);

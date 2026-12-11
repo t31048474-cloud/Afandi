@@ -66,6 +66,32 @@ body.world-off .world-host,
   width: min(560px, calc(100vw - 32px));
 }
 
+/* ---------- half: the subject trail and the garage on the right half of a wide screen ---------- */
+.has-world .outlet[data-dock='half'] {
+  top: 72px;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: 96px;
+  left: auto;
+  width: min(50vw, 900px);
+  min-width: min(560px, calc(100vw - 32px));
+  border-radius: 18px;
+}
+
+.has-world .outlet[data-panel='wall'][data-dock='half'] {
+  border-radius: 18px;
+}
+
+/* The way back stays at the top of a docked page while it scrolls. */
+.has-world .outlet[data-dock] > .world-bar {
+  position: sticky;
+  top: calc(-1 * clamp(14px, 2vw, 28px));
+  z-index: 3;
+  margin: calc(-1 * clamp(14px, 2vw, 28px)) calc(-1 * clamp(14px, 2vw, 28px)) 12px;
+  padding: clamp(10px, 1.4vw, 18px) clamp(14px, 2vw, 28px) 10px;
+  background: var(--bg);
+  box-shadow: 0 1px 0 var(--line);
+}
+
 /* ---------- lesson: the lesson menu, a card in the middle of the screen ---------- */
 .has-world .outlet[data-panel='lesson'][data-dock] {
   top: 50%;

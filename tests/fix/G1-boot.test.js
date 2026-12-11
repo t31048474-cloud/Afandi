@@ -300,14 +300,15 @@ test('a late world keeps the reading position of a page the pupil has scrolled',
   }
 });
 
-test('a page that draws the world (the wardrobe) is drawn again with it and stays visible meanwhile', async () => {
+test('a page that draws the world (the old wardrobe link, now the garage) is drawn again with it and stays visible meanwhile', async () => {
   window.history.replaceState({}, '', '/wardrobe');
   await boot();
   const heading = outlet().querySelector('h1');
   release(createWorld);
   await vi.waitFor(() => expect(outlet().querySelector('h1')).not.toBe(heading));
   await vi.waitFor(() => expect(outlet().dataset.panel).toBe('wall'));
-  expect(outlet().dataset.dock).toBe('free');
+  // The garage shop takes half the screen next to the donkey.
+  expect(outlet().dataset.dock).toBe('half');
 });
 
 test('the world joins once any page is on screen, even if the first one never finishes loading', async () => {

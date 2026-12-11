@@ -14,6 +14,18 @@
       "available": true
     },
     {
+      "id": "kim.gen.molar-mass",
+      "title": {
+        "ru": "Молярная масса",
+        "uz": "Molyar massa",
+        "en": "Molar Mass",
+        "de": "Molare Masse"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": true
+    },
+    {
       "id": "kim.gen.bonding",
       "title": {
         "ru": "Химическая связь",

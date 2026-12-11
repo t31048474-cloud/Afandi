@@ -1,0 +1,1234 @@
+{
+ "id": "eng.gram.present-perfect",
+ "title": {
+  "ru": "Present Perfect",
+  "uz": "Present Perfect"
+ },
+ "grade": 8,
+ "stage": "tuman",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Present Perfect",
+    "uz": "Present Perfect nima"
+   },
+   {
+    "type": "p",
+    "ru": "Present Perfect — настоящее совершённое время. Оно связывает прошлое с настоящим: действие уже произошло, и сейчас важен его результат. Когда именно это было, не говорится.",
+    "uz": "Present Perfect — hozirgi tugallangan zamon. U oʻtmishni hozirgi bilan bogʻlaydi: ish allaqachon boʻlgan va hozir uning natijasi muhim. Aynan qachon boʻlgani aytilmaydi."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: have / has + третья форма глагола (past participle). I / you / we / they have written. He / she / it has written. Отрицание: haven't / hasn't + третья форма. Вопрос: Have / Has + подлежащее + третья форма?",
+    "uz": "Tuzilishi: have / has + feʻlning uchinchi shakli (past participle). I / you / we / they have written. He / she / it has written. Inkor: haven't / hasn't + uchinchi shakl. Soʻroq: Have / Has + ega + uchinchi shakl?"
+   },
+   {
+    "type": "example",
+    "ru": "I have already cleaned the room. — Я уже убрал комнату.",
+    "uz": "I have already cleaned the room. — Men xonani allaqachon yigʻishtirdim."
+   },
+   {
+    "type": "example",
+    "ru": "She has visited Samarkand many times. — Она много раз была в Самарканде.",
+    "uz": "She has visited Samarkand many times. — U Samarqandga koʻp marta borgan."
+   },
+   {
+    "type": "example",
+    "ru": "We haven't finished yet. — Мы ещё не закончили.",
+    "uz": "We haven't finished yet. — Biz hali tugatmadik."
+   },
+   {
+    "type": "example",
+    "ru": "Have you ever seen the sea? — Ты когда-нибудь видел море?",
+    "uz": "Have you ever seen the sea? — Hech dengizni koʻrganmisan?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: already, just, yet, ever, never, many times, so far. С точным временем в прошлом (yesterday, in 2020) Present Perfect не употребляется — там нужен Past Simple.",
+    "uz": "Yordamchi soʻzlar: already, just, yet, ever, never, many times, so far. Oʻtmishdagi aniq vaqt bilan (yesterday, in 2020) Present Perfect ishlatilmaydi — u yerda Past Simple kerak."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Have вместо has. Неверно: He have written. Верно: He has written.",
+    "uz": "Has oʻrniga have. Notoʻgʻri: He have written. Toʻgʻri: He has written."
+   },
+   {
+    "type": "note",
+    "ru": "Вторая форма вместо третьей. Неверно: I have wrote. Верно: I have written.",
+    "uz": "Uchinchi shakl oʻrniga ikkinchisi. Notoʻgʻri: I have wrote. Toʻgʻri: I have written."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.present-perfect.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Present Perfect?",
+     "uz": "Present Perfect ning tuzilishi qanday?"
+    },
+    "options": [
+     "will have been + V-ing",
+     "will be + V-ing",
+     "have / has + V3",
+     "V-ed / V2"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: have / has + третья форма глагола (past participle). I / you / we / they have written. He / she / it has written. Отрицание: haven't / hasn't + третья форма. Вопрос: Have / Has + подлежащее + третья форма?",
+     "uz": "Tuzilishi: have / has + feʻlning uchinchi shakli (past participle). I / you / we / they have written. He / she / it has written. Inkor: haven't / hasn't + uchinchi shakl. Soʻroq: Have / Has + ega + uchinchi shakl?"
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Present Perfect?",
+     "uz": "Present Perfect uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "already",
+     "right now",
+     "tomorrow"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: already, just, yet, ever, never, many times, so far. С точным временем в прошлом (yesterday, in 2020) Present Perfect не употребляется — там нужен Past Simple.",
+     "uz": "Yordamchi soʻzlar: already, just, yet, ever, never, many times, so far. Oʻtmishdagi aniq vaqt bilan (yesterday, in 2020) Present Perfect ishlatilmaydi — u yerda Past Simple kerak."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "She ___ a song already.",
+     "uz": "She ___ a song already."
+    },
+    "options": [
+     "is singing",
+     "sings",
+     "has sung"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «already».",
+     "uz": "«already» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«already» (уже) указывает на Present Perfect. Верно: She has sung a song already.",
+     "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: She has sung a song already."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.present-perfect.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a film already.",
+    "uz": "He ___ a film already."
+   },
+   "options": [
+    "has watched",
+    "watches",
+    "will watch",
+    "is watching"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: He has watched a film already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: He has watched a film already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ the room many times.",
+    "uz": "They ___ the room many times."
+   },
+   "options": [
+    "clean",
+    "will clean",
+    "are cleaning",
+    "have cleaned"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: They have cleaned the room many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: They have cleaned the room many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: I ___ (build) a sandcastle many times.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: I ___ (build) a sandcastle many times."
+   },
+   "accept": [
+    "have built"
+   ],
+   "hint": {
+    "ru": "Нужна схема have / has + V3.",
+    "uz": "have / has + V3 tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Present Perfect: have / has + V3. Верно: I have built a sandcastle many times.",
+    "uz": "Present Perfect: have / has + V3. Toʻgʻri: I have built a sandcastle many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: He has cleaned the room already. → He ___ the room already.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: He has cleaned the room already. → He ___ the room already."
+   },
+   "accept": [
+    "hasn't cleaned",
+    "has not cleaned"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Present Perfect: hasn't cleaned (полностью: has not cleaned). Верно: He hasn't cleaned the room already.",
+    "uz": "Present Perfect da inkor: hasn't cleaned (toʻliq: has not cleaned). Toʻgʻri: He hasn't cleaned the room already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Present Perfect.",
+    "uz": "Soʻzlarni Present Perfect dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "already",
+    "the car",
+    "our teacher",
+    "washed",
+    "has"
+   ],
+   "answer": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол has, затем подлежащее, затем остальная часть глагола. Верно: Has our teacher washed the car already?",
+    "uz": "Avval yordamchi feʻl has, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Has our teacher washed the car already?"
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ English many times.",
+    "uz": "He ___ English many times."
+   },
+   "options": [
+    "has studied",
+    "is studying",
+    "will study",
+    "studies"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: He has studied English many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: He has studied English many times."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.present-perfect.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Aziz is running in the park many times.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Aziz is running in the park many times."
+    },
+    "accept": [
+     "has run"
+    ],
+    "hint": {
+     "ru": "Какое время требует «many times»?",
+     "uz": "«many times» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «many times» (много раз). Шаг 2. Оно требует Present Perfect, а в предложении стоит is running — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее Aziz, поэтому форма: has run. Верно: Aziz has run in the park many times.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «many times» (koʻp marta). 2-qadam. U Present Perfect ni talab qiladi, gapda esa is running turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega Aziz, shuning uchun shakl: has run. Toʻgʻri: Aziz has run in the park many times."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: He ___ my mother already.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: He ___ my mother already."
+    },
+    "options": [
+     "is helping",
+     "helps",
+     "will help",
+     "has helped"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «already».",
+     "uz": "«already» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«already» (уже) указывает на Present Perfect. Верно: He has helped my mother already.",
+     "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: He has helped my mother already."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: I will run in the park already.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: I will run in the park already."
+    },
+    "accept": [
+     "have run"
+    ],
+    "hint": {
+     "ru": "Какое время требует «already»?",
+     "uz": "«already» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «already» (уже). Шаг 2. Оно требует Present Perfect, а в предложении стоит will run — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее I, поэтому форма: have run. Верно: I have run in the park already.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «already» (allaqachon). 2-qadam. U Present Perfect ni talab qiladi, gapda esa will run turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega I, shuning uchun shakl: have run. Toʻgʻri: I have run in the park already."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: You ___ the car already.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: You ___ the car already."
+    },
+    "options": [
+     "have washed",
+     "wash",
+     "are washing",
+     "will wash"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «already».",
+     "uz": "«already» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«already» (уже) указывает на Present Perfect. Верно: You have washed the car already.",
+     "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: You have washed the car already."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.present-perfect.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends are watching a film many times.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends are watching a film many times."
+    },
+    "accept": [
+     "have watched"
+    ],
+    "hint": {
+     "ru": "Какое время требует «many times»?",
+     "uz": "«many times» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «many times» (много раз). Шаг 2. Оно требует Present Perfect, а в предложении стоит are watching — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее My friends, поэтому форма: have watched. Верно: My friends have watched a film many times.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «many times» (koʻp marta). 2-qadam. U Present Perfect ni talab qiladi, gapda esa are watching turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega My friends, shuning uchun shakl: have watched. Toʻgʻri: My friends have watched a film many times."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: He ___ in the pool already.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: He ___ in the pool already."
+    },
+    "options": [
+     "swims",
+     "has swum",
+     "is swimming",
+     "will swim"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «already».",
+     "uz": "«already» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«already» (уже) указывает на Present Perfect. Верно: He has swum in the pool already.",
+     "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: He has swum in the pool already."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Aziz will watch a film already.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Aziz will watch a film already."
+    },
+    "accept": [
+     "has watched"
+    ],
+    "hint": {
+     "ru": "Какое время требует «already»?",
+     "uz": "«already» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «already» (уже). Шаг 2. Оно требует Present Perfect, а в предложении стоит will watch — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее Aziz, поэтому форма: has watched. Верно: Aziz has watched a film already.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «already» (allaqachon). 2-qadam. U Present Perfect ni talab qiladi, gapda esa will watch turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega Aziz, shuning uchun shakl: has watched. Toʻgʻri: Aziz has watched a film already."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.present-perfect.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Malika is studying English already.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Malika is studying English already."
+    },
+    "accept": [
+     "has studied"
+    ],
+    "hint": {
+     "ru": "Какое время требует «already»?",
+     "uz": "«already» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «already» (уже). Шаг 2. Оно требует Present Perfect, а в предложении стоит is studying — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее Malika, поэтому форма: has studied. Верно: Malika has studied English already.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «already» (allaqachon). 2-qadam. U Present Perfect ni talab qiladi, gapda esa is studying turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega Malika, shuning uchun shakl: has studied. Toʻgʻri: Malika has studied English already."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Aziz ___ a picture already.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Aziz ___ a picture already."
+    },
+    "options": [
+     "draws",
+     "will draw",
+     "has drawn",
+     "is drawing"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «already».",
+     "uz": "«already» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«already» (уже) указывает на Present Perfect. Верно: Aziz has drawn a picture already.",
+     "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Aziz has drawn a picture already."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He will clean the room many times.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He will clean the room many times."
+    },
+    "accept": [
+     "has cleaned"
+    ],
+    "hint": {
+     "ru": "Какое время требует «many times»?",
+     "uz": "«many times» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «many times» (много раз). Шаг 2. Оно требует Present Perfect, а в предложении стоит will clean — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее He, поэтому форма: has cleaned. Верно: He has cleaned the room many times.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «many times» (koʻp marta). 2-qadam. U Present Perfect ni talab qiladi, gapda esa will clean turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega He, shuning uchun shakl: has cleaned. Toʻgʻri: He has cleaned the room many times."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.present-perfect.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They are studying English already.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They are studying English already."
+    },
+    "accept": [
+     "have studied"
+    ],
+    "hint": {
+     "ru": "Какое время требует «already»?",
+     "uz": "«already» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «already» (уже). Шаг 2. Оно требует Present Perfect, а в предложении стоит are studying — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее They, поэтому форма: have studied. Верно: They have studied English already.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «already» (allaqachon). 2-qadam. U Present Perfect ni talab qiladi, gapda esa are studying turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega They, shuning uchun shakl: have studied. Toʻgʻri: They have studied English already."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: We sing a song already.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: We sing a song already."
+    },
+    "accept": [
+     "have sung"
+    ],
+    "hint": {
+     "ru": "Какое время требует «already»?",
+     "uz": "«already» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «already» (уже). Шаг 2. Оно требует Present Perfect, а в предложении стоит sing — это другое время. Шаг 3. Схема Present Perfect: have / has + V3. Шаг 4. Подлежащее We, поэтому форма: have sung. Верно: We have sung a song already.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «already» (allaqachon). 2-qadam. U Present Perfect ni talab qiladi, gapda esa sing turibdi — bu boshqa zamon. 3-qadam. Present Perfect tuzilishi: have / has + V3. 4-qadam. Ega We, shuning uchun shakl: have sung. Toʻgʻri: We have sung a song already."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.present-perfect.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a song already.",
+    "uz": "He ___ a song already."
+   },
+   "options": [
+    "is singing",
+    "has sung",
+    "sings",
+    "will sing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: He has sung a song already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: He has sung a song already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ the car already.",
+    "uz": "She ___ the car already."
+   },
+   "options": [
+    "will wash",
+    "washes",
+    "has washed",
+    "is washing"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: She has washed the car already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: She has washed the car already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a song many times.",
+    "uz": "We ___ a song many times."
+   },
+   "options": [
+    "have sung",
+    "will sing",
+    "sing",
+    "are singing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: We have sung a song many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: We have sung a song many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ green tea already.",
+    "uz": "We ___ green tea already."
+   },
+   "options": [
+    "are drinking",
+    "drink",
+    "will drink",
+    "have drunk"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: We have drunk green tea already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: We have drunk green tea already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a sandcastle already.",
+    "uz": "Aziz ___ a sandcastle already."
+   },
+   "options": [
+    "will build",
+    "builds",
+    "has built",
+    "is building"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Aziz has built a sandcastle already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Aziz has built a sandcastle already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ dinner many times.",
+    "uz": "Aziz ___ dinner many times."
+   },
+   "options": [
+    "cooks",
+    "has cooked",
+    "will cook",
+    "is cooking"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: Aziz has cooked dinner many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: Aziz has cooked dinner many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ my mother already.",
+    "uz": "Aziz ___ my mother already."
+   },
+   "options": [
+    "has helped",
+    "will help",
+    "helps",
+    "is helping"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Aziz has helped my mother already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Aziz has helped my mother already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ green tea many times.",
+    "uz": "My friends ___ green tea many times."
+   },
+   "options": [
+    "drink",
+    "have drunk",
+    "are drinking",
+    "will drink"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: My friends have drunk green tea many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: My friends have drunk green tea many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ my mother already.",
+    "uz": "You ___ my mother already."
+   },
+   "options": [
+    "have helped",
+    "will help",
+    "help",
+    "are helping"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: You have helped my mother already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: You have helped my mother already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ the car already.",
+    "uz": "Aziz ___ the car already."
+   },
+   "options": [
+    "has washed",
+    "is washing",
+    "will wash",
+    "washes"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Aziz has washed the car already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Aziz has washed the car already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ the room already.",
+    "uz": "I ___ the room already."
+   },
+   "options": [
+    "will clean",
+    "clean",
+    "am cleaning",
+    "have cleaned"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: I have cleaned the room already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: I have cleaned the room already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ green tea already.",
+    "uz": "They ___ green tea already."
+   },
+   "options": [
+    "have drunk",
+    "will drink",
+    "drink",
+    "are drinking"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: They have drunk green tea already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: They have drunk green tea already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a sandcastle already.",
+    "uz": "I ___ a sandcastle already."
+   },
+   "options": [
+    "have built",
+    "will build",
+    "build",
+    "am building"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: I have built a sandcastle already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: I have built a sandcastle already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ my mother many times.",
+    "uz": "He ___ my mother many times."
+   },
+   "options": [
+    "will help",
+    "is helping",
+    "helps",
+    "has helped"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: He has helped my mother many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: He has helped my mother many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ green tea many times.",
+    "uz": "I ___ green tea many times."
+   },
+   "options": [
+    "drink",
+    "will drink",
+    "have drunk",
+    "am drinking"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: I have drunk green tea many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: I have drunk green tea many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ my mother already.",
+    "uz": "Our teacher ___ my mother already."
+   },
+   "options": [
+    "has helped",
+    "is helping",
+    "helps",
+    "will help"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Our teacher has helped my mother already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Our teacher has helped my mother already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a film already.",
+    "uz": "I ___ a film already."
+   },
+   "options": [
+    "am watching",
+    "have watched",
+    "will watch",
+    "watch"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: I have watched a film already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: I have watched a film already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the pool already.",
+    "uz": "I ___ in the pool already."
+   },
+   "options": [
+    "am swimming",
+    "swim",
+    "have swum",
+    "will swim"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: I have swum in the pool already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: I have swum in the pool already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ football already.",
+    "uz": "She ___ football already."
+   },
+   "options": [
+    "is playing",
+    "plays",
+    "has played",
+    "will play"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: She has played football already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: She has played football already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ green tea many times.",
+    "uz": "Malika ___ green tea many times."
+   },
+   "options": [
+    "drinks",
+    "has drunk",
+    "is drinking",
+    "will drink"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: Malika has drunk green tea many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: Malika has drunk green tea many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ the room many times.",
+    "uz": "You ___ the room many times."
+   },
+   "options": [
+    "have cleaned",
+    "are cleaning",
+    "will clean",
+    "clean"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: You have cleaned the room many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: You have cleaned the room many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a letter already.",
+    "uz": "Our teacher ___ a letter already."
+   },
+   "options": [
+    "will write",
+    "writes",
+    "is writing",
+    "has written"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Our teacher has written a letter already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Our teacher has written a letter already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a picture already.",
+    "uz": "Aziz ___ a picture already."
+   },
+   "options": [
+    "has drawn",
+    "is drawing",
+    "will draw",
+    "draws"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Aziz has drawn a picture already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Aziz has drawn a picture already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a letter already.",
+    "uz": "You ___ a letter already."
+   },
+   "options": [
+    "are writing",
+    "have written",
+    "write",
+    "will write"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: You have written a letter already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: You have written a letter already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ in the pool many times.",
+    "uz": "Aziz ___ in the pool many times."
+   },
+   "options": [
+    "swims",
+    "is swimming",
+    "has swum",
+    "will swim"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: Aziz has swum in the pool many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: Aziz has swum in the pool many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ the car many times.",
+    "uz": "They ___ the car many times."
+   },
+   "options": [
+    "will wash",
+    "are washing",
+    "wash",
+    "have washed"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: They have washed the car many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: They have washed the car many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a picture already.",
+    "uz": "Malika ___ a picture already."
+   },
+   "options": [
+    "has drawn",
+    "will draw",
+    "draws",
+    "is drawing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Malika has drawn a picture already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Malika has drawn a picture already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ dinner already.",
+    "uz": "Our teacher ___ dinner already."
+   },
+   "options": [
+    "will cook",
+    "cooks",
+    "has cooked",
+    "is cooking"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: Our teacher has cooked dinner already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: Our teacher has cooked dinner already."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ English many times.",
+    "uz": "My friends ___ English many times."
+   },
+   "options": [
+    "study",
+    "will study",
+    "have studied",
+    "are studying"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «many times».",
+    "uz": "«many times» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«many times» (много раз) указывает на Present Perfect. Верно: My friends have studied English many times.",
+    "uz": "«many times» (koʻp marta) Present Perfect ni koʻrsatadi. Toʻgʻri: My friends have studied English many times."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a sandcastle already.",
+    "uz": "She ___ a sandcastle already."
+   },
+   "options": [
+    "will build",
+    "builds",
+    "is building",
+    "has built"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «already».",
+    "uz": "«already» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«already» (уже) указывает на Present Perfect. Верно: She has built a sandcastle already.",
+    "uz": "«already» (allaqachon) Present Perfect ni koʻrsatadi. Toʻgʻri: She has built a sandcastle already."
+   }
+  }
+ ]
+}

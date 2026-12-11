@@ -1,0 +1,1274 @@
+{
+ "id": "fiz.mech.density",
+ "title": {
+  "ru": "Плотность вещества",
+  "uz": "Moddaning zichligi"
+ },
+ "grade": 7,
+ "stage": "maktab",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое плотность",
+    "uz": "Zichlik nima"
+   },
+   {
+    "type": "p",
+    "ru": "Плотность показывает, какая масса вещества содержится в единице объёма. Кубик железа тяжелее такого же кубика дерева, потому что плотность железа больше.",
+    "uz": "Zichlik hajm birligida qancha massa borligini koʻrsatadi. Temir kubik xuddi shunday yogʻoch kubikdan ogʻirroq, chunki temirning zichligi kattaroq."
+   },
+   {
+    "type": "math",
+    "latex": "\\rho = \\frac{m}{V}"
+   },
+   {
+    "type": "p",
+    "ru": "ρ (ро) — плотность в кг/м³, m — масса в кг, V — объём в м³. Из этой формулы: m = ρV и V = m / ρ.",
+    "uz": "ρ (ro) — zichlik, kg/m³ da, m — massa, kg da, V — hajm, m³ da. Bu formuladan: m = ρV va V = m / ρ."
+   },
+   {
+    "type": "h2",
+    "ru": "Плотности некоторых веществ",
+    "uz": "Baʼzi moddalarning zichligi"
+   },
+   {
+    "type": "example",
+    "ru": "вода: 1000 кг/м³",
+    "uz": "suv: 1000 kg/m³"
+   },
+   {
+    "type": "example",
+    "ru": "лёд: 900 кг/м³",
+    "uz": "muz: 900 kg/m³"
+   },
+   {
+    "type": "example",
+    "ru": "алюминий: 2700 кг/м³",
+    "uz": "alyuminiy: 2700 kg/m³"
+   },
+   {
+    "type": "example",
+    "ru": "железо: 7800 кг/м³",
+    "uz": "temir: 7800 kg/m³"
+   },
+   {
+    "type": "example",
+    "ru": "медь: 8900 кг/м³",
+    "uz": "mis: 8900 kg/m³"
+   },
+   {
+    "type": "example",
+    "ru": "дерево (сосна): 400 кг/м³",
+    "uz": "yogʻoch (qaragʻay): 400 kg/m³"
+   },
+   {
+    "type": "example",
+    "ru": "стекло: 2500 кг/м³",
+    "uz": "shisha: 2500 kg/m³"
+   },
+   {
+    "type": "note",
+    "ru": "Переводите единицы: 1 г/см³ = 1000 кг/м³, 1 л = 0,001 м³, 1 см³ = 0,000001 м³.",
+    "uz": "Birliklarni oʻtkazing: 1 g/sm³ = 1000 kg/m³, 1 l = 0,001 m³, 1 sm³ = 0,000001 m³."
+   },
+   {
+    "type": "note",
+    "ru": "Тело плавает в жидкости, если его плотность меньше плотности жидкости: лёд и дерево плавают в воде, железо тонет.",
+    "uz": "Jism suyuqlikda suzadi, agar uning zichligi suyuqlik zichligidan kichik boʻlsa: muz va yogʻoch suvda suzadi, temir choʻkadi."
+   }
+  ],
+  "check": [
+   {
+    "id": "fiz.mech.density.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Тело объёмом 0,1 м³ имеет массу 90 кг. Найдите его плотность (кг/м³).",
+     "uz": "Hajmi 0,1 m³ boʻlgan jismning massasi 90 kg. Uning zichligini toping (kg/m³)."
+    },
+    "options": [
+     "900",
+     "9",
+     "9000",
+     "450"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "ρ = m / V.",
+     "uz": "ρ = m / V."
+    },
+    "explain": {
+     "ru": "ρ = m / V = 90 / 0,1 = 900 кг/м³ — это лёд.",
+     "uz": "ρ = m / V = 90 / 0,1 = 900 kg/m³ — bu muz."
+    }
+   },
+   {
+    "id": "fiz.mech.density.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какова масса тела из вещества «вода» объёмом 0,05 м³? Плотность 1000 кг/м³. Ответ в кг.",
+     "uz": "«suv» moddasidan yasalgan, hajmi 0,05 m³ boʻlgan jismning massasi qancha? Zichligi 1000 kg/m³. Javob kg da."
+    },
+    "options": [
+     "50",
+     "500",
+     "5",
+     "20000"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "m = ρ · V.",
+     "uz": "m = ρ · V."
+    },
+    "explain": {
+     "ru": "m = ρV = 1000 · 0,05 = 50 кг.",
+     "uz": "m = ρV = 1000 · 0,05 = 50 kg."
+    }
+   },
+   {
+    "id": "fiz.mech.density.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "Утонет ли в воде сплошной брусок из вещества «лёд» (плотность 900 кг/м³)?",
+     "uz": "«muz» moddasidan (zichligi 900 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+    },
+    "options": [
+     {
+      "ru": "Да, утонет",
+      "uz": "Ha, choʻkadi"
+     },
+     {
+      "ru": "Нет, будет плавать",
+      "uz": "Yoʻq, suzadi"
+     },
+     {
+      "ru": "Будет плавать внутри воды",
+      "uz": "Suv ichida muallaq suzadi"
+     }
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+     "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+    },
+    "explain": {
+     "ru": "Плотность 900 кг/м³ меньше плотности воды (1000 кг/м³), поэтому: нет, будет плавать.",
+     "uz": "Zichlik 900 kg/m³ suv zichligidan (1000 kg/m³) kichik, shuning uchun: yoʻq, suzadi."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "fiz.mech.density.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,1 м³ имеет массу 90 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,1 m³ boʻlgan jismning massasi 90 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "9000",
+    "9",
+    "900",
+    "450"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 90 / 0,1 = 900 кг/м³ — это масло.",
+    "uz": "ρ = m / V = 90 / 0,1 = 900 kg/m³ — bu yogʻ."
+   }
+  },
+  {
+   "id": "fiz.mech.density.hw.2",
+   "type": "numeric",
+   "q": {
+    "ru": "Какова масса тела из вещества «золото» объёмом 0,1 м³? Плотность 19300 кг/м³. Ответ в кг.",
+    "uz": "«oltin» moddasidan yasalgan, hajmi 0,1 m³ boʻlgan jismning massasi qancha? Zichligi 19300 kg/m³. Javob kg da."
+   },
+   "answer": 1930.0,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 19300 · 0,1 = 1930 кг.",
+    "uz": "m = ρV = 19300 · 0,1 = 1930 kg."
+   },
+   "tolerance": 0.01
+  },
+  {
+   "id": "fiz.mech.density.hw.3",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «золото» 38600 кг, плотность 19300 кг/м³. Найдите объём (м³).",
+    "uz": "«oltin» moddasidan yasalgan jismning massasi 38600 kg, zichligi 19300 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "20",
+    "2",
+    "744980000",
+    "0,2"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 38600 / 19300 = 2 м³.",
+    "uz": "V = m / ρ = 38600 / 19300 = 2 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.hw.4",
+   "type": "numeric",
+   "q": {
+    "ru": "Тело объёмом 0,1 м³ имеет массу 1930 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,1 m³ boʻlgan jismning massasi 1930 kg. Uning zichligini toping (kg/m³)."
+   },
+   "answer": 19300,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 1930 / 0,1 = 19300 кг/м³ — это золото.",
+    "uz": "ρ = m / V = 1930 / 0,1 = 19300 kg/m³ — bu oltin."
+   },
+   "tolerance": 1
+  },
+  {
+   "id": "fiz.mech.density.hw.5",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «лёд» объёмом 0,1 м³? Плотность 900 кг/м³. Ответ в кг.",
+    "uz": "«muz» moddasidan yasalgan, hajmi 0,1 m³ boʻlgan jismning massasi qancha? Zichligi 900 kg/m³. Javob kg da."
+   },
+   "options": [
+    "9",
+    "900",
+    "9000",
+    "90"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 900 · 0,1 = 90 кг.",
+    "uz": "m = ρV = 900 · 0,1 = 90 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «дерево (сосна)» (плотность 400 кг/м³)?",
+    "uz": "«yogʻoch (qaragʻay)» moddasidan (zichligi 400 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 400 кг/м³ меньше плотности воды (1000 кг/м³), поэтому: нет, будет плавать.",
+    "uz": "Zichlik 400 kg/m³ suv zichligidan (1000 kg/m³) kichik, shuning uchun: yoʻq, suzadi."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "fiz.mech.density.ol-m.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Тело объёмом 0,5 м³ имеет массу 450 кг. Найдите его плотность (кг/м³).",
+     "uz": "Hajmi 0,5 m³ boʻlgan jismning massasi 450 kg. Uning zichligini toping (kg/m³)."
+    },
+    "answer": 900,
+    "hint": {
+     "ru": "ρ = m / V.",
+     "uz": "ρ = m / V."
+    },
+    "explain": {
+     "ru": "ρ = m / V = 450 / 0,5 = 900 кг/м³ — это масло.",
+     "uz": "ρ = m / V = 450 / 0,5 = 900 kg/m³ — bu yogʻ."
+    },
+    "tolerance": 1
+   },
+   {
+    "id": "fiz.mech.density.ol-m.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Какова масса тела из вещества «железо» объёмом 0,1 м³? Плотность 7800 кг/м³. Ответ в кг.",
+     "uz": "«temir» moddasidan yasalgan, hajmi 0,1 m³ boʻlgan jismning massasi qancha? Zichligi 7800 kg/m³. Javob kg da."
+    },
+    "answer": 780.0,
+    "hint": {
+     "ru": "m = ρ · V.",
+     "uz": "m = ρ · V."
+    },
+    "explain": {
+     "ru": "m = ρV = 7800 · 0,1 = 780 кг.",
+     "uz": "m = ρV = 7800 · 0,1 = 780 kg."
+    },
+    "tolerance": 0.01
+   },
+   {
+    "id": "fiz.mech.density.ol-m.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Масса тела из вещества «лёд» 180 кг, плотность 900 кг/м³. Найдите объём (м³).",
+     "uz": "«muz» moddasidan yasalgan jismning massasi 180 kg, zichligi 900 kg/m³. Hajmini toping (m³)."
+    },
+    "answer": 0.2,
+    "hint": {
+     "ru": "V = m / ρ.",
+     "uz": "V = m / ρ."
+    },
+    "explain": {
+     "ru": "V = m / ρ = 180 / 900 = 0,2 м³.",
+     "uz": "V = m / ρ = 180 / 900 = 0,2 m³."
+    },
+    "tolerance": 0.001
+   },
+   {
+    "id": "fiz.mech.density.ol-m.4",
+    "type": "numeric",
+    "q": {
+     "ru": "Тело объёмом 2 м³ имеет массу 15600 кг. Найдите его плотность (кг/м³).",
+     "uz": "Hajmi 2 m³ boʻlgan jismning massasi 15600 kg. Uning zichligini toping (kg/m³)."
+    },
+    "answer": 7800,
+    "hint": {
+     "ru": "ρ = m / V.",
+     "uz": "ρ = m / V."
+    },
+    "explain": {
+     "ru": "ρ = m / V = 15600 / 2 = 7800 кг/м³ — это железо.",
+     "uz": "ρ = m / V = 15600 / 2 = 7800 kg/m³ — bu temir."
+    },
+    "tolerance": 1
+   }
+  ],
+  "tuman": [
+   {
+    "id": "fiz.mech.density.ol-t.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Какова масса тела из вещества «лёд» объёмом 0,5 м³? Плотность 900 кг/м³. Ответ в кг.",
+     "uz": "«muz» moddasidan yasalgan, hajmi 0,5 m³ boʻlgan jismning massasi qancha? Zichligi 900 kg/m³. Javob kg da."
+    },
+    "answer": 450.0,
+    "hint": {
+     "ru": "m = ρ · V.",
+     "uz": "m = ρ · V."
+    },
+    "explain": {
+     "ru": "m = ρV = 900 · 0,5 = 450 кг.",
+     "uz": "m = ρV = 900 · 0,5 = 450 kg."
+    },
+    "tolerance": 0.01
+   },
+   {
+    "id": "fiz.mech.density.ol-t.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Масса тела из вещества «свинец» 5650 кг, плотность 11300 кг/м³. Найдите объём (м³).",
+     "uz": "«qoʻrgʻoshin» moddasidan yasalgan jismning massasi 5650 kg, zichligi 11300 kg/m³. Hajmini toping (m³)."
+    },
+    "answer": 0.5,
+    "hint": {
+     "ru": "V = m / ρ.",
+     "uz": "V = m / ρ."
+    },
+    "explain": {
+     "ru": "V = m / ρ = 5650 / 11300 = 0,5 м³.",
+     "uz": "V = m / ρ = 5650 / 11300 = 0,5 m³."
+    },
+    "tolerance": 0.001
+   },
+   {
+    "id": "fiz.mech.density.ol-t.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Тело объёмом 0,05 м³ имеет массу 445 кг. Найдите его плотность (кг/м³).",
+     "uz": "Hajmi 0,05 m³ boʻlgan jismning massasi 445 kg. Uning zichligini toping (kg/m³)."
+    },
+    "answer": 8900,
+    "hint": {
+     "ru": "ρ = m / V.",
+     "uz": "ρ = m / V."
+    },
+    "explain": {
+     "ru": "ρ = m / V = 445 / 0,05 = 8900 кг/м³ — это медь.",
+     "uz": "ρ = m / V = 445 / 0,05 = 8900 kg/m³ — bu mis."
+    },
+    "tolerance": 1
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "fiz.mech.density.ol-v.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Какова масса тела из вещества «вода» объёмом 0,5 м³? Плотность 1000 кг/м³. Ответ в кг.",
+     "uz": "«suv» moddasidan yasalgan, hajmi 0,5 m³ boʻlgan jismning massasi qancha? Zichligi 1000 kg/m³. Javob kg da."
+    },
+    "answer": 500.0,
+    "hint": {
+     "ru": "m = ρ · V.",
+     "uz": "m = ρ · V."
+    },
+    "explain": {
+     "ru": "m = ρV = 1000 · 0,5 = 500 кг.",
+     "uz": "m = ρV = 1000 · 0,5 = 500 kg."
+    },
+    "tolerance": 0.01
+   },
+   {
+    "id": "fiz.mech.density.ol-v.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Масса тела из вещества «свинец» 1130 кг, плотность 11300 кг/м³. Найдите объём (м³).",
+     "uz": "«qoʻrgʻoshin» moddasidan yasalgan jismning massasi 1130 kg, zichligi 11300 kg/m³. Hajmini toping (m³)."
+    },
+    "answer": 0.1,
+    "hint": {
+     "ru": "V = m / ρ.",
+     "uz": "V = m / ρ."
+    },
+    "explain": {
+     "ru": "V = m / ρ = 1130 / 11300 = 0,1 м³.",
+     "uz": "V = m / ρ = 1130 / 11300 = 0,1 m³."
+    },
+    "tolerance": 0.001
+   },
+   {
+    "id": "fiz.mech.density.ol-v.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Тело объёмом 2 м³ имеет массу 2000 кг. Найдите его плотность (кг/м³).",
+     "uz": "Hajmi 2 m³ boʻlgan jismning massasi 2000 kg. Uning zichligini toping (kg/m³)."
+    },
+    "answer": 1000,
+    "hint": {
+     "ru": "ρ = m / V.",
+     "uz": "ρ = m / V."
+    },
+    "explain": {
+     "ru": "ρ = m / V = 2000 / 2 = 1000 кг/м³ — это вода.",
+     "uz": "ρ = m / V = 2000 / 2 = 1000 kg/m³ — bu suv."
+    },
+    "tolerance": 1
+   }
+  ],
+  "respublika": [
+   {
+    "id": "fiz.mech.density.ol-r.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Какова масса тела из вещества «дерево (сосна)» объёмом 3 м³? Плотность 400 кг/м³. Ответ в кг.",
+     "uz": "«yogʻoch (qaragʻay)» moddasidan yasalgan, hajmi 3 m³ boʻlgan jismning massasi qancha? Zichligi 400 kg/m³. Javob kg da."
+    },
+    "answer": 1200,
+    "hint": {
+     "ru": "m = ρ · V.",
+     "uz": "m = ρ · V."
+    },
+    "explain": {
+     "ru": "m = ρV = 400 · 3 = 1200 кг.",
+     "uz": "m = ρV = 400 · 3 = 1200 kg."
+    },
+    "tolerance": 0.01
+   },
+   {
+    "id": "fiz.mech.density.ol-r.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Масса тела из вещества «стекло» 1250 кг, плотность 2500 кг/м³. Найдите объём (м³).",
+     "uz": "«shisha» moddasidan yasalgan jismning massasi 1250 kg, zichligi 2500 kg/m³. Hajmini toping (m³)."
+    },
+    "answer": 0.5,
+    "hint": {
+     "ru": "V = m / ρ.",
+     "uz": "V = m / ρ."
+    },
+    "explain": {
+     "ru": "V = m / ρ = 1250 / 2500 = 0,5 м³.",
+     "uz": "V = m / ρ = 1250 / 2500 = 0,5 m³."
+    },
+    "tolerance": 0.001
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "fiz.mech.density.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,05 м³ имеет массу 125 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,05 m³ boʻlgan jismning massasi 125 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "2500",
+    "25000",
+    "6,25",
+    "1250"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 125 / 0,05 = 2500 кг/м³ — это стекло.",
+    "uz": "ρ = m / V = 125 / 0,05 = 2500 kg/m³ — bu shisha."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «свинец» объёмом 0,1 м³? Плотность 11300 кг/м³. Ответ в кг.",
+    "uz": "«qoʻrgʻoshin» moddasidan yasalgan, hajmi 0,1 m³ boʻlgan jismning massasi qancha? Zichligi 11300 kg/m³. Javob kg da."
+   },
+   "options": [
+    "11300",
+    "113",
+    "113000",
+    "1130"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 11300 · 0,1 = 1130 кг.",
+    "uz": "m = ρV = 11300 · 0,1 = 1130 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «масло» 90 кг, плотность 900 кг/м³. Найдите объём (м³).",
+    "uz": "«yogʻ» moddasidan yasalgan jismning massasi 90 kg, zichligi 900 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "0,01",
+    "0,1",
+    "81000",
+    "1"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 90 / 900 = 0,1 м³.",
+    "uz": "V = m / ρ = 90 / 900 = 0,1 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «масло» (плотность 900 кг/м³)?",
+    "uz": "«yogʻ» moddasidan (zichligi 900 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 900 кг/м³ меньше плотности воды (1000 кг/м³), поэтому: нет, будет плавать.",
+    "uz": "Zichlik 900 kg/m³ suv zichligidan (1000 kg/m³) kichik, shuning uchun: yoʻq, suzadi."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,05 м³ имеет массу 965 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,05 m³ boʻlgan jismning massasi 965 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "193000",
+    "19300",
+    "48,25",
+    "9650"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 965 / 0,05 = 19300 кг/м³ — это золото.",
+    "uz": "ρ = m / V = 965 / 0,05 = 19300 kg/m³ — bu oltin."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «дерево (сосна)» объёмом 0,5 м³? Плотность 400 кг/м³. Ответ в кг.",
+    "uz": "«yogʻoch (qaragʻay)» moddasidan yasalgan, hajmi 0,5 m³ boʻlgan jismning massasi qancha? Zichligi 400 kg/m³. Javob kg da."
+   },
+   "options": [
+    "20",
+    "200",
+    "2000",
+    "800"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 400 · 0,5 = 200 кг.",
+    "uz": "m = ρV = 400 · 0,5 = 200 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «свинец» 2260 кг, плотность 11300 кг/м³. Найдите объём (м³).",
+    "uz": "«qoʻrgʻoshin» moddasidan yasalgan jismning massasi 2260 kg, zichligi 11300 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "0,2",
+    "2",
+    "0,02",
+    "25538000"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 2260 / 11300 = 0,2 м³.",
+    "uz": "V = m / ρ = 2260 / 11300 = 0,2 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «масло» (плотность 900 кг/м³)?",
+    "uz": "«yogʻ» moddasidan (zichligi 900 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 900 кг/м³ меньше плотности воды (1000 кг/м³), поэтому: нет, будет плавать.",
+    "uz": "Zichlik 900 kg/m³ suv zichligidan (1000 kg/m³) kichik, shuning uchun: yoʻq, suzadi."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,5 м³ имеет массу 3900 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,5 m³ boʻlgan jismning massasi 3900 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "7800",
+    "1950",
+    "78000",
+    "3900"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 3900 / 0,5 = 7800 кг/м³ — это железо.",
+    "uz": "ρ = m / V = 3900 / 0,5 = 7800 kg/m³ — bu temir."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «железо» объёмом 0,05 м³? Плотность 7800 кг/м³. Ответ в кг.",
+    "uz": "«temir» moddasidan yasalgan, hajmi 0,05 m³ boʻlgan jismning massasi qancha? Zichligi 7800 kg/m³. Javob kg da."
+   },
+   "options": [
+    "156000",
+    "3900",
+    "390",
+    "39"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 7800 · 0,05 = 390 кг.",
+    "uz": "m = ρV = 7800 · 0,05 = 390 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «стекло» 500 кг, плотность 2500 кг/м³. Найдите объём (м³).",
+    "uz": "«shisha» moddasidan yasalgan jismning massasi 500 kg, zichligi 2500 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "2",
+    "0,02",
+    "0,2",
+    "1250000"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 500 / 2500 = 0,2 м³.",
+    "uz": "V = m / ρ = 500 / 2500 = 0,2 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «алюминий» (плотность 2700 кг/м³)?",
+    "uz": "«alyuminiy» moddasidan (zichligi 2700 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 2700 кг/м³ больше плотности воды (1000 кг/м³), поэтому: да, утонет.",
+    "uz": "Zichlik 2700 kg/m³ suv zichligidan (1000 kg/m³) katta, shuning uchun: ha, choʻkadi."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,5 м³ имеет массу 450 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,5 m³ boʻlgan jismning massasi 450 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "225",
+    "450",
+    "9000",
+    "900"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 450 / 0,5 = 900 кг/м³ — это масло.",
+    "uz": "ρ = m / V = 450 / 0,5 = 900 kg/m³ — bu yogʻ."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «медь» объёмом 0,01 м³? Плотность 8900 кг/м³. Ответ в кг.",
+    "uz": "«mis» moddasidan yasalgan, hajmi 0,01 m³ boʻlgan jismning massasi qancha? Zichligi 8900 kg/m³. Javob kg da."
+   },
+   "options": [
+    "890",
+    "8,9",
+    "89",
+    "890000"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 8900 · 0,01 = 89 кг.",
+    "uz": "m = ρV = 8900 · 0,01 = 89 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «масло» 450 кг, плотность 900 кг/м³. Найдите объём (м³).",
+    "uz": "«yogʻ» moddasidan yasalgan jismning massasi 450 kg, zichligi 900 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "0,5",
+    "405000",
+    "0,05",
+    "5"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 450 / 900 = 0,5 м³.",
+    "uz": "V = m / ρ = 450 / 900 = 0,5 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «свинец» (плотность 11300 кг/м³)?",
+    "uz": "«qoʻrgʻoshin» moddasidan (zichligi 11300 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 11300 кг/м³ больше плотности воды (1000 кг/м³), поэтому: да, утонет.",
+    "uz": "Zichlik 11300 kg/m³ suv zichligidan (1000 kg/m³) katta, shuning uchun: ha, choʻkadi."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,05 м³ имеет массу 45 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,05 m³ boʻlgan jismning massasi 45 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "900",
+    "2,25",
+    "450",
+    "9000"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 45 / 0,05 = 900 кг/м³ — это масло.",
+    "uz": "ρ = m / V = 45 / 0,05 = 900 kg/m³ — bu yogʻ."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «дерево (сосна)» объёмом 0,1 м³? Плотность 400 кг/м³. Ответ в кг.",
+    "uz": "«yogʻoch (qaragʻay)» moddasidan yasalgan, hajmi 0,1 m³ boʻlgan jismning massasi qancha? Zichligi 400 kg/m³. Javob kg da."
+   },
+   "options": [
+    "400",
+    "4",
+    "4000",
+    "40"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 400 · 0,1 = 40 кг.",
+    "uz": "m = ρV = 400 · 0,1 = 40 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «медь» 35600 кг, плотность 8900 кг/м³. Найдите объём (м³).",
+    "uz": "«mis» moddasidan yasalgan jismning massasi 35600 kg, zichligi 8900 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "0,4",
+    "4",
+    "40",
+    "316840000"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 35600 / 8900 = 4 м³.",
+    "uz": "V = m / ρ = 35600 / 8900 = 4 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «алюминий» (плотность 2700 кг/м³)?",
+    "uz": "«alyuminiy» moddasidan (zichligi 2700 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 2700 кг/м³ больше плотности воды (1000 кг/м³), поэтому: да, утонет.",
+    "uz": "Zichlik 2700 kg/m³ suv zichligidan (1000 kg/m³) katta, shuning uchun: ha, choʻkadi."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 2 м³ имеет массу 5000 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 2 m³ boʻlgan jismning massasi 5000 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "25000",
+    "1250",
+    "2500",
+    "10000"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 5000 / 2 = 2500 кг/м³ — это стекло.",
+    "uz": "ρ = m / V = 5000 / 2 = 2500 kg/m³ — bu shisha."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «железо» объёмом 0,01 м³? Плотность 7800 кг/м³. Ответ в кг.",
+    "uz": "«temir» moddasidan yasalgan, hajmi 0,01 m³ boʻlgan jismning massasi qancha? Zichligi 7800 kg/m³. Javob kg da."
+   },
+   "options": [
+    "7,8",
+    "780",
+    "78",
+    "780000"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 7800 · 0,01 = 78 кг.",
+    "uz": "m = ρV = 7800 · 0,01 = 78 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «масло» 90 кг, плотность 900 кг/м³. Найдите объём (м³).",
+    "uz": "«yogʻ» moddasidan yasalgan jismning massasi 90 kg, zichligi 900 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "1",
+    "0,01",
+    "0,1",
+    "81000"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 90 / 900 = 0,1 м³.",
+    "uz": "V = m / ρ = 90 / 900 = 0,1 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «железо» (плотность 7800 кг/м³)?",
+    "uz": "«temir» moddasidan (zichligi 7800 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 7800 кг/м³ больше плотности воды (1000 кг/м³), поэтому: да, утонет.",
+    "uz": "Zichlik 7800 kg/m³ suv zichligidan (1000 kg/m³) katta, shuning uchun: ha, choʻkadi."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,5 м³ имеет массу 450 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,5 m³ boʻlgan jismning massasi 450 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "450",
+    "900",
+    "9000",
+    "225"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 450 / 0,5 = 900 кг/м³ — это масло.",
+    "uz": "ρ = m / V = 450 / 0,5 = 900 kg/m³ — bu yogʻ."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «масло» объёмом 3 м³? Плотность 900 кг/м³. Ответ в кг.",
+    "uz": "«yogʻ» moddasidan yasalgan, hajmi 3 m³ boʻlgan jismning massasi qancha? Zichligi 900 kg/m³. Javob kg da."
+   },
+   "options": [
+    "300",
+    "27000",
+    "270",
+    "2700"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 900 · 3 = 2700 кг.",
+    "uz": "m = ρV = 900 · 3 = 2700 kg."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "Масса тела из вещества «медь» 4450 кг, плотность 8900 кг/м³. Найдите объём (м³).",
+    "uz": "«mis» moddasidan yasalgan jismning massasi 4450 kg, zichligi 8900 kg/m³. Hajmini toping (m³)."
+   },
+   "options": [
+    "39605000",
+    "0,5",
+    "0,05",
+    "5"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "V = m / ρ.",
+    "uz": "V = m / ρ."
+   },
+   "explain": {
+    "ru": "V = m / ρ = 4450 / 8900 = 0,5 м³.",
+    "uz": "V = m / ρ = 4450 / 8900 = 0,5 m³."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "Утонет ли в воде сплошной брусок из вещества «лёд» (плотность 900 кг/м³)?",
+    "uz": "«muz» moddasidan (zichligi 900 kg/m³) yasalgan yaxlit brusok suvda choʻkadimi?"
+   },
+   "options": [
+    {
+     "ru": "Да, утонет",
+     "uz": "Ha, choʻkadi"
+    },
+    {
+     "ru": "Нет, будет плавать",
+     "uz": "Yoʻq, suzadi"
+    },
+    {
+     "ru": "Будет плавать внутри воды",
+     "uz": "Suv ichida muallaq suzadi"
+    }
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сравните с плотностью воды — 1000 кг/м³.",
+    "uz": "Suv zichligi — 1000 kg/m³ bilan solishtiring."
+   },
+   "explain": {
+    "ru": "Плотность 900 кг/м³ меньше плотности воды (1000 кг/м³), поэтому: нет, будет плавать.",
+    "uz": "Zichlik 900 kg/m³ suv zichligidan (1000 kg/m³) kichik, shuning uchun: yoʻq, suzadi."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "Тело объёмом 0,05 м³ имеет массу 125 кг. Найдите его плотность (кг/м³).",
+    "uz": "Hajmi 0,05 m³ boʻlgan jismning massasi 125 kg. Uning zichligini toping (kg/m³)."
+   },
+   "options": [
+    "25000",
+    "6,25",
+    "2500",
+    "1250"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "ρ = m / V.",
+    "uz": "ρ = m / V."
+   },
+   "explain": {
+    "ru": "ρ = m / V = 125 / 0,05 = 2500 кг/м³ — это стекло.",
+    "uz": "ρ = m / V = 125 / 0,05 = 2500 kg/m³ — bu shisha."
+   }
+  },
+  {
+   "id": "fiz.mech.density.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "Какова масса тела из вещества «масло» объёмом 0,2 м³? Плотность 900 кг/м³. Ответ в кг.",
+    "uz": "«yogʻ» moddasidan yasalgan, hajmi 0,2 m³ boʻlgan jismning massasi qancha? Zichligi 900 kg/m³. Javob kg da."
+   },
+   "options": [
+    "18",
+    "1800",
+    "4500",
+    "180"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = ρ · V.",
+    "uz": "m = ρ · V."
+   },
+   "explain": {
+    "ru": "m = ρV = 900 · 0,2 = 180 кг.",
+    "uz": "m = ρV = 900 · 0,2 = 180 kg."
+   }
+  }
+ ]
+}

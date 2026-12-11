@@ -318,6 +318,6 @@
   "play.subjectLegend": "Fach",
   "play.topicLegend": "Thema",
   "play.hint.la": "Pfeile, Wischen oder Tippen wechseln die Spur; die Tasten 1–3 oder die Knöpfe unten wählen sofort einen Bogen, die Spur ist dann fest. Falsche Bögen stürzen ein, der richtige hält, bis der Esel durch ist. An der Kreuzung wählst du die Straße, im Tsunami-Test antwortest du mit A–D oder 1–4. Esc pausiert.",
-  "play.hint.china": "Pfeile, Wischen oder Tippen wechseln die Spur. Ein roter Ring auf der Mauer zeigt, wo ein Geschoss einschlägt: Raus aus dieser Spur! Die Tasten 1–3 oder die Knöpfe unten wählen den Bogen mit der Antwort. Esc pausiert.",
-  "play.hit": "Ein Geschoss hat den Esel getroffen! Combo zurückgesetzt."
+  "play.hint.china": "Pfeile, Wischen oder Tippen wechseln die Spur. Ein roter Ring auf der Mauer zeigt, wo ein Geschoss einschlägt: Raus aus dieser Spur, sonst kostet es ein Leben! Goldmünzen auf dem Weg bringen je +£1. Die Tasten 1–3 oder die Knöpfe unten wählen den Bogen mit der Antwort. Esc pausiert.",
+  "play.hit": "Ein Geschoss hat den Esel getroffen! Ein Leben weniger."
 }

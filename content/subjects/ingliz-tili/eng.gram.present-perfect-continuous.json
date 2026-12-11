@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.present-perfect-continuous",
+ "title": {
+  "ru": "Present Perfect Continuous",
+  "uz": "Present Perfect Continuous"
+ },
+ "grade": 8,
+ "stage": "tuman",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Present Perfect Continuous",
+    "uz": "Present Perfect Continuous nima"
+   },
+   {
+    "type": "p",
+    "ru": "Present Perfect Continuous — настоящее совершённое длительное время. Оно показывает действие, которое началось в прошлом и длится до сих пор (или только что закончилось), и подчёркивает, сколько времени оно идёт.",
+    "uz": "Present Perfect Continuous — hozirgi tugallangan davomli zamon. U oʻtmishda boshlanib hozirgacha davom etayotgan (yoki hozirgina tugagan) ishni koʻrsatadi va qancha vaqtdan beri davom etayotganini taʼkidlaydi."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: have / has + been + глагол с -ing. I have been studying. She has been studying. Отрицание: haven't / hasn't been + -ing. Вопрос: Have / Has + подлежащее + been + -ing?",
+    "uz": "Tuzilishi: have / has + been + -ing li feʻl. I have been studying. She has been studying. Inkor: haven't / hasn't been + -ing. Soʻroq: Have / Has + ega + been + -ing?"
+   },
+   {
+    "type": "example",
+    "ru": "I have been studying English for three years. — Я изучаю английский уже три года.",
+    "uz": "I have been studying English for three years. — Men uch yildan beri ingliz tilini oʻrganyapman."
+   },
+   {
+    "type": "example",
+    "ru": "She has been cooking since morning. — Она готовит с утра.",
+    "uz": "She has been cooking since morning. — U ertalabdan beri ovqat pishiryapti."
+   },
+   {
+    "type": "example",
+    "ru": "They haven't been waiting long. — Они ждут недолго.",
+    "uz": "They haven't been waiting long. — Ular uzoq kutishmayapti."
+   },
+   {
+    "type": "example",
+    "ru": "How long have you been learning to swim? — Как долго ты учишься плавать?",
+    "uz": "How long have you been learning to swim? — Qancha vaqtdan beri suzishni oʻrganyapsan?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: for two hours, for a long time, since morning, since 2020, all day, How long...?",
+    "uz": "Yordamchi soʻzlar: for two hours, for a long time, since morning, since 2020, all day, How long...?"
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Present Continuous вместо Perfect Continuous. Неверно: I am waiting for two hours. Верно: I have been waiting for two hours.",
+    "uz": "Perfect Continuous oʻrniga Present Continuous. Notoʻgʻri: I am waiting for two hours. Toʻgʻri: I have been waiting for two hours."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.present-perfect-continuous.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Present Perfect Continuous?",
+     "uz": "Present Perfect Continuous ning tuzilishi qanday?"
+    },
+    "options": [
+     "have / has been + V-ing",
+     "V / V-s",
+     "have / has + V3",
+     "will have + V3"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: have / has + been + глагол с -ing. I have been studying. She has been studying. Отрицание: haven't / hasn't been + -ing. Вопрос: Have / Has + подлежащее + been + -ing?",
+     "uz": "Tuzilishi: have / has + been + -ing li feʻl. I have been studying. She has been studying. Inkor: haven't / hasn't been + -ing. Soʻroq: Have / Has + ega + been + -ing?"
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Present Perfect Continuous?",
+     "uz": "Present Perfect Continuous uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "yesterday",
+     "since morning",
+     "tomorrow"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: for two hours, for a long time, since morning, since 2020, all day, How long...?",
+     "uz": "Yordamchi soʻzlar: for two hours, for a long time, since morning, since 2020, all day, How long...?"
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "I ___ a letter since morning.",
+     "uz": "I ___ a letter since morning."
+    },
+    "options": [
+     "have been writing",
+     "write",
+     "will write"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «since morning».",
+     "uz": "«since morning» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: I have been writing a letter since morning.",
+     "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: I have been writing a letter since morning."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.present-perfect-continuous.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ my mother since morning.",
+    "uz": "My friends ___ my mother since morning."
+   },
+   "options": [
+    "helped",
+    "have been helping",
+    "will help",
+    "help"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: My friends have been helping my mother since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: My friends have been helping my mother since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ English for two hours.",
+    "uz": "We ___ English for two hours."
+   },
+   "options": [
+    "have been studying",
+    "studied",
+    "study",
+    "will study"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: We have been studying English for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: We have been studying English for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: She ___ (study) English since morning.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: She ___ (study) English since morning."
+   },
+   "accept": [
+    "has been studying"
+   ],
+   "hint": {
+    "ru": "Нужна схема have / has been + V-ing.",
+    "uz": "have / has been + V-ing tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Present Perfect Continuous: have / has been + V-ing. Верно: She has been studying English since morning.",
+    "uz": "Present Perfect Continuous: have / has been + V-ing. Toʻgʻri: She has been studying English since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: He has been drinking green tea since morning. → He ___ green tea since morning.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: He has been drinking green tea since morning. → He ___ green tea since morning."
+   },
+   "accept": [
+    "hasn't been drinking",
+    "has not been drinking"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Present Perfect Continuous: hasn't been drinking (полностью: has not been drinking). Верно: He hasn't been drinking green tea since morning.",
+    "uz": "Present Perfect Continuous da inkor: hasn't been drinking (toʻliq: has not been drinking). Toʻgʻri: He hasn't been drinking green tea since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Present Perfect Continuous.",
+    "uz": "Soʻzlarni Present Perfect Continuous dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "has",
+    "since morning",
+    "she",
+    "been cleaning",
+    "the room"
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4,
+    1
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол has, затем подлежащее, затем остальная часть глагола. Верно: Has she been cleaning the room since morning?",
+    "uz": "Avval yordamchi feʻl has, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Has she been cleaning the room since morning?"
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ in the park since morning.",
+    "uz": "She ___ in the park since morning."
+   },
+   "options": [
+    "will run",
+    "has been running",
+    "ran",
+    "runs"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: She has been running in the park since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: She has been running in the park since morning."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: We cook dinner since morning.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: We cook dinner since morning."
+    },
+    "accept": [
+     "have been cooking"
+    ],
+    "hint": {
+     "ru": "Какое время требует «since morning»?",
+     "uz": "«since morning» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «since morning» (с утра). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит cook — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее We, поэтому форма: have been cooking. Верно: We have been cooking dinner since morning.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «since morning» (ertalabdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa cook turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega We, shuning uchun shakl: have been cooking. Toʻgʻri: We have been cooking dinner since morning."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: We ___ the car since morning.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: We ___ the car since morning."
+    },
+    "options": [
+     "washed",
+     "will wash",
+     "wash",
+     "have been washing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «since morning».",
+     "uz": "«since morning» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: We have been washing the car since morning.",
+     "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: We have been washing the car since morning."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He drank green tea since morning.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He drank green tea since morning."
+    },
+    "accept": [
+     "has been drinking"
+    ],
+    "hint": {
+     "ru": "Какое время требует «since morning»?",
+     "uz": "«since morning» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «since morning» (с утра). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит drank — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее He, поэтому форма: has been drinking. Верно: He has been drinking green tea since morning.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «since morning» (ertalabdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa drank turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega He, shuning uchun shakl: has been drinking. Toʻgʻri: He has been drinking green tea since morning."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: She ___ the car since morning.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: She ___ the car since morning."
+    },
+    "options": [
+     "washes",
+     "washed",
+     "will wash",
+     "has been washing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «since morning».",
+     "uz": "«since morning» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: She has been washing the car since morning.",
+     "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: She has been washing the car since morning."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She runs in the park for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She runs in the park for two hours."
+    },
+    "accept": [
+     "has been running"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours»?",
+     "uz": "«for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours» (уже два часа). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит runs — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее She, поэтому форма: has been running. Верно: She has been running in the park for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours» (ikki soatdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa runs turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega She, shuning uchun shakl: has been running. Toʻgʻri: She has been running in the park for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: My friends ___ a picture since morning.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: My friends ___ a picture since morning."
+    },
+    "options": [
+     "will draw",
+     "drew",
+     "draw",
+     "have been drawing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «since morning».",
+     "uz": "«since morning» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: My friends have been drawing a picture since morning.",
+     "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: My friends have been drawing a picture since morning."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends swam in the pool for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends swam in the pool for two hours."
+    },
+    "accept": [
+     "have been swimming"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours»?",
+     "uz": "«for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours» (уже два часа). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит swam — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: have been swimming. Верно: My friends have been swimming in the pool for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours» (ikki soatdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa swam turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: have been swimming. Toʻgʻri: My friends have been swimming in the pool for two hours."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You draw a picture for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You draw a picture for two hours."
+    },
+    "accept": [
+     "have been drawing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours»?",
+     "uz": "«for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours» (уже два часа). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит draw — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее You, поэтому форма: have been drawing. Верно: You have been drawing a picture for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours» (ikki soatdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa draw turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega You, shuning uchun shakl: have been drawing. Toʻgʻri: You have been drawing a picture for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: We ___ the room since morning.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: We ___ the room since morning."
+    },
+    "options": [
+     "clean",
+     "cleaned",
+     "will clean",
+     "have been cleaning"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «since morning».",
+     "uz": "«since morning» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: We have been cleaning the room since morning.",
+     "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: We have been cleaning the room since morning."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She swam in the pool for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She swam in the pool for two hours."
+    },
+    "accept": [
+     "has been swimming"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours»?",
+     "uz": "«for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours» (уже два часа). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит swam — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее She, поэтому форма: has been swimming. Верно: She has been swimming in the pool for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours» (ikki soatdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa swam turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega She, shuning uchun shakl: has been swimming. Toʻgʻri: She has been swimming in the pool for two hours."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They build a sandcastle since morning.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They build a sandcastle since morning."
+    },
+    "accept": [
+     "have been building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «since morning»?",
+     "uz": "«since morning» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «since morning» (с утра). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит build — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее They, поэтому форма: have been building. Верно: They have been building a sandcastle since morning.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «since morning» (ertalabdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa build turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega They, shuning uchun shakl: have been building. Toʻgʻri: They have been building a sandcastle since morning."
+    }
+   },
+   {
+    "id": "eng.gram.present-perfect-continuous.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Aziz will build a sandcastle since morning.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Aziz will build a sandcastle since morning."
+    },
+    "accept": [
+     "has been building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «since morning»?",
+     "uz": "«since morning» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «since morning» (с утра). Шаг 2. Оно требует Present Perfect Continuous, а в предложении стоит will build — это другое время. Шаг 3. Схема Present Perfect Continuous: have / has been + V-ing. Шаг 4. Подлежащее Aziz, поэтому форма: has been building. Верно: Aziz has been building a sandcastle since morning.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «since morning» (ertalabdan beri). 2-qadam. U Present Perfect Continuous ni talab qiladi, gapda esa will build turibdi — bu boshqa zamon. 3-qadam. Present Perfect Continuous tuzilishi: have / has been + V-ing. 4-qadam. Ega Aziz, shuning uchun shakl: has been building. Toʻgʻri: Aziz has been building a sandcastle since morning."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.present-perfect-continuous.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ the car since morning.",
+    "uz": "You ___ the car since morning."
+   },
+   "options": [
+    "washed",
+    "have been washing",
+    "will wash",
+    "wash"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: You have been washing the car since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: You have been washing the car since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ football since morning.",
+    "uz": "I ___ football since morning."
+   },
+   "options": [
+    "play",
+    "played",
+    "have been playing",
+    "will play"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: I have been playing football since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: I have been playing football since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the pool for two hours.",
+    "uz": "I ___ in the pool for two hours."
+   },
+   "options": [
+    "will swim",
+    "swam",
+    "have been swimming",
+    "swim"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: I have been swimming in the pool for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: I have been swimming in the pool for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ new words for two hours.",
+    "uz": "You ___ new words for two hours."
+   },
+   "options": [
+    "have been learning",
+    "learned",
+    "will learn",
+    "learn"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: You have been learning new words for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: You have been learning new words for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ the car for two hours.",
+    "uz": "Malika ___ the car for two hours."
+   },
+   "options": [
+    "will wash",
+    "washes",
+    "washed",
+    "has been washing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: Malika has been washing the car for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika has been washing the car for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a sandcastle for two hours.",
+    "uz": "We ___ a sandcastle for two hours."
+   },
+   "options": [
+    "have been building",
+    "build",
+    "will build",
+    "built"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: We have been building a sandcastle for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: We have been building a sandcastle for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ new words for two hours.",
+    "uz": "She ___ new words for two hours."
+   },
+   "options": [
+    "learned",
+    "will learn",
+    "learns",
+    "has been learning"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: She has been learning new words for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: She has been learning new words for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ the car since morning.",
+    "uz": "Our teacher ___ the car since morning."
+   },
+   "options": [
+    "washes",
+    "washed",
+    "has been washing",
+    "will wash"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: Our teacher has been washing the car since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher has been washing the car since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the park for two hours.",
+    "uz": "I ___ in the park for two hours."
+   },
+   "options": [
+    "will run",
+    "ran",
+    "run",
+    "have been running"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: I have been running in the park for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: I have been running in the park for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a picture since morning.",
+    "uz": "She ___ a picture since morning."
+   },
+   "options": [
+    "has been drawing",
+    "drew",
+    "draws",
+    "will draw"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: She has been drawing a picture since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: She has been drawing a picture since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ the room for two hours.",
+    "uz": "You ___ the room for two hours."
+   },
+   "options": [
+    "clean",
+    "cleaned",
+    "have been cleaning",
+    "will clean"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: You have been cleaning the room for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: You have been cleaning the room for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a film since morning.",
+    "uz": "Aziz ___ a film since morning."
+   },
+   "options": [
+    "watched",
+    "will watch",
+    "has been watching",
+    "watches"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: Aziz has been watching a film since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Aziz has been watching a film since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a letter for two hours.",
+    "uz": "We ___ a letter for two hours."
+   },
+   "options": [
+    "wrote",
+    "have been writing",
+    "write",
+    "will write"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: We have been writing a letter for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: We have been writing a letter for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a letter for two hours.",
+    "uz": "I ___ a letter for two hours."
+   },
+   "options": [
+    "write",
+    "will write",
+    "have been writing",
+    "wrote"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: I have been writing a letter for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: I have been writing a letter for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a letter since morning.",
+    "uz": "Our teacher ___ a letter since morning."
+   },
+   "options": [
+    "has been writing",
+    "will write",
+    "wrote",
+    "writes"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: Our teacher has been writing a letter since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher has been writing a letter since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ the room for two hours.",
+    "uz": "She ___ the room for two hours."
+   },
+   "options": [
+    "has been cleaning",
+    "cleans",
+    "cleaned",
+    "will clean"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: She has been cleaning the room for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: She has been cleaning the room for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a film for two hours.",
+    "uz": "They ___ a film for two hours."
+   },
+   "options": [
+    "will watch",
+    "watch",
+    "have been watching",
+    "watched"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: They have been watching a film for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: They have been watching a film for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a letter for two hours.",
+    "uz": "You ___ a letter for two hours."
+   },
+   "options": [
+    "have been writing",
+    "wrote",
+    "will write",
+    "write"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: You have been writing a letter for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: You have been writing a letter for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ dinner since morning.",
+    "uz": "You ___ dinner since morning."
+   },
+   "options": [
+    "cook",
+    "cooked",
+    "have been cooking",
+    "will cook"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: You have been cooking dinner since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: You have been cooking dinner since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ football for two hours.",
+    "uz": "Malika ___ football for two hours."
+   },
+   "options": [
+    "has been playing",
+    "played",
+    "plays",
+    "will play"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: Malika has been playing football for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika has been playing football for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ football since morning.",
+    "uz": "We ___ football since morning."
+   },
+   "options": [
+    "play",
+    "played",
+    "have been playing",
+    "will play"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: We have been playing football since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: We have been playing football since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a letter for two hours.",
+    "uz": "Malika ___ a letter for two hours."
+   },
+   "options": [
+    "wrote",
+    "has been writing",
+    "will write",
+    "writes"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: Malika has been writing a letter for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika has been writing a letter for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ my mother for two hours.",
+    "uz": "Aziz ___ my mother for two hours."
+   },
+   "options": [
+    "helps",
+    "helped",
+    "has been helping",
+    "will help"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: Aziz has been helping my mother for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Aziz has been helping my mother for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ new words since morning.",
+    "uz": "We ___ new words since morning."
+   },
+   "options": [
+    "will learn",
+    "have been learning",
+    "learned",
+    "learn"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: We have been learning new words since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: We have been learning new words since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ green tea since morning.",
+    "uz": "You ___ green tea since morning."
+   },
+   "options": [
+    "will drink",
+    "drink",
+    "have been drinking",
+    "drank"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: You have been drinking green tea since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: You have been drinking green tea since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ football since morning.",
+    "uz": "My friends ___ football since morning."
+   },
+   "options": [
+    "played",
+    "will play",
+    "have been playing",
+    "play"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: My friends have been playing football since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: My friends have been playing football since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ dinner since morning.",
+    "uz": "My friends ___ dinner since morning."
+   },
+   "options": [
+    "cooked",
+    "have been cooking",
+    "will cook",
+    "cook"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: My friends have been cooking dinner since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: My friends have been cooking dinner since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ green tea for two hours.",
+    "uz": "Our teacher ___ green tea for two hours."
+   },
+   "options": [
+    "drinks",
+    "drank",
+    "will drink",
+    "has been drinking"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours».",
+    "uz": "«for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours» (уже два часа) указывает на Present Perfect Continuous. Верно: Our teacher has been drinking green tea for two hours.",
+    "uz": "«for two hours» (ikki soatdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher has been drinking green tea for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a picture since morning.",
+    "uz": "I ___ a picture since morning."
+   },
+   "options": [
+    "will draw",
+    "have been drawing",
+    "draw",
+    "drew"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: I have been drawing a picture since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: I have been drawing a picture since morning."
+   }
+  },
+  {
+   "id": "eng.gram.present-perfect-continuous.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ the room since morning.",
+    "uz": "I ___ the room since morning."
+   },
+   "options": [
+    "have been cleaning",
+    "will clean",
+    "clean",
+    "cleaned"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «since morning».",
+    "uz": "«since morning» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«since morning» (с утра) указывает на Present Perfect Continuous. Верно: I have been cleaning the room since morning.",
+    "uz": "«since morning» (ertalabdan beri) Present Perfect Continuous ni koʻrsatadi. Toʻgʻri: I have been cleaning the room since morning."
+   }
+  }
+ ]
+}

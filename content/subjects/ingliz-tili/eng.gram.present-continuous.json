@@ -1,0 +1,1234 @@
+{
+ "id": "eng.gram.present-continuous",
+ "title": {
+  "ru": "Present Continuous",
+  "uz": "Present Continuous"
+ },
+ "grade": 6,
+ "stage": "maktab",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Present Continuous",
+    "uz": "Present Continuous nima"
+   },
+   {
+    "type": "p",
+    "ru": "Present Continuous — настоящее длительное время. Оно рассказывает о действии, которое происходит прямо сейчас, в момент речи, или в этот период жизни. Если можно сказать «вот прямо сейчас идёт процесс», нужен Present Continuous.",
+    "uz": "Present Continuous — hozirgi davomli zamon. U aynan hozir, gapirayotgan paytda yoki hayotning shu davrida davom etayotgan ish haqida aytadi. Agar «hozir jarayon ketyapti» deyish mumkin boʻlsa, Present Continuous kerak."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: am / is / are + глагол с окончанием -ing. I am playing. He / she / it is playing. We / you / they are playing. Отрицание: am not / isn't / aren't + -ing. Вопрос: Am / Is / Are + подлежащее + -ing?",
+    "uz": "Tuzilishi: am / is / are + -ing qoʻshimchali feʻl. I am playing. He / she / it is playing. We / you / they are playing. Inkor: am not / isn't / aren't + -ing. Soʻroq: Am / Is / Are + ega + -ing?"
+   },
+   {
+    "type": "example",
+    "ru": "I am reading a book now. — Я сейчас читаю книгу.",
+    "uz": "I am reading a book now. — Men hozir kitob oʻqiyapman."
+   },
+   {
+    "type": "example",
+    "ru": "Look! The children are playing football. — Смотри! Дети играют в футбол.",
+    "uz": "Look! The children are playing football. — Qara! Bolalar futbol oʻynayapti."
+   },
+   {
+    "type": "example",
+    "ru": "She isn't sleeping, she is studying. — Она не спит, она занимается.",
+    "uz": "She isn't sleeping, she is studying. — U uxlayotgani yoʻq, u dars qilyapti."
+   },
+   {
+    "type": "example",
+    "ru": "Are you listening to me? — Ты меня слушаешь?",
+    "uz": "Are you listening to me? — Meni eshityapsanmi?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: now, at the moment, right now, Look!, Listen!. Они показывают, что действие идёт в эту минуту.",
+    "uz": "Yordamchi soʻzlar: now, at the moment, right now, Look!, Listen!. Ular ish aynan shu daqiqada boʻlayotganini koʻrsatadi."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Забытое am / is / are. Неверно: She playing. Верно: She is playing.",
+    "uz": "Unutilgan am / is / are. Notoʻgʻri: She playing. Toʻgʻri: She is playing."
+   },
+   {
+    "type": "note",
+    "ru": "Present Simple вместо Continuous. Неверно: Look! He runs. Верно: Look! He is running.",
+    "uz": "Continuous oʻrniga Present Simple. Notoʻgʻri: Look! He runs. Toʻgʻri: Look! He is running."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.present-continuous.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Present Continuous?",
+     "uz": "Present Continuous ning tuzilishi qanday?"
+    },
+    "options": [
+     "had + V3",
+     "was / were + V-ing",
+     "had been + V-ing",
+     "am / is / are + V-ing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: am / is / are + глагол с окончанием -ing. I am playing. He / she / it is playing. We / you / they are playing. Отрицание: am not / isn't / aren't + -ing. Вопрос: Am / Is / Are + подлежащее + -ing?",
+     "uz": "Tuzilishi: am / is / are + -ing qoʻshimchali feʻl. I am playing. He / she / it is playing. We / you / they are playing. Inkor: am not / isn't / aren't + -ing. Soʻroq: Am / Is / Are + ega + -ing?"
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Present Continuous?",
+     "uz": "Present Continuous uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "yesterday",
+     "right now",
+     "every day"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: now, at the moment, right now, Look!, Listen!. Они показывают, что действие идёт в эту минуту.",
+     "uz": "Yordamchi soʻzlar: now, at the moment, right now, Look!, Listen!. Ular ish aynan shu daqiqada boʻlayotganini koʻrsatadi."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "You ___ my mother now.",
+     "uz": "You ___ my mother now."
+    },
+    "options": [
+     "helped",
+     "are helping",
+     "help"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «now».",
+     "uz": "«now» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«now» (сейчас) указывает на Present Continuous. Верно: You are helping my mother now.",
+     "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: You are helping my mother now."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.present-continuous.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ my mother now.",
+    "uz": "We ___ my mother now."
+   },
+   "options": [
+    "help",
+    "are helping",
+    "helped",
+    "have helped"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: We are helping my mother now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: We are helping my mother now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ in the park right now.",
+    "uz": "Our teacher ___ in the park right now."
+   },
+   "options": [
+    "ran",
+    "has run",
+    "is running",
+    "runs"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: Our teacher is running in the park right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: Our teacher is running in the park right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: I ___ (run) in the park right now.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: I ___ (run) in the park right now."
+   },
+   "accept": [
+    "am running"
+   ],
+   "hint": {
+    "ru": "Нужна схема am / is / are + V-ing.",
+    "uz": "am / is / are + V-ing tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Present Continuous: am / is / are + V-ing. Верно: I am running in the park right now.",
+    "uz": "Present Continuous: am / is / are + V-ing. Toʻgʻri: I am running in the park right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: She is drinking green tea at the moment. → She ___ green tea at the moment.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: She is drinking green tea at the moment. → She ___ green tea at the moment."
+   },
+   "accept": [
+    "isn't drinking",
+    "is not drinking"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Present Continuous: isn't drinking (полностью: is not drinking). Верно: She isn't drinking green tea at the moment.",
+    "uz": "Present Continuous da inkor: isn't drinking (toʻliq: is not drinking). Toʻgʻri: She isn't drinking green tea at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Present Continuous.",
+    "uz": "Soʻzlarni Present Continuous dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "our teacher",
+    "right now",
+    "a song",
+    "is",
+    "singing"
+   ],
+   "answer": [
+    3,
+    0,
+    4,
+    2,
+    1
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол is, затем подлежащее, затем остальная часть глагола. Верно: Is our teacher singing a song right now?",
+    "uz": "Avval yordamchi feʻl is, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Is our teacher singing a song right now?"
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ green tea right now.",
+    "uz": "We ___ green tea right now."
+   },
+   "options": [
+    "are drinking",
+    "drink",
+    "drank",
+    "have drunk"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: We are drinking green tea right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: We are drinking green tea right now."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.present-continuous.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They read a book right now.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They read a book right now."
+    },
+    "accept": [
+     "are reading"
+    ],
+    "hint": {
+     "ru": "Какое время требует «right now»?",
+     "uz": "«right now» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «right now» (прямо сейчас). Шаг 2. Оно требует Present Continuous, а в предложении стоит read — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее They, поэтому форма: are reading. Верно: They are reading a book right now.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «right now» (aynan hozir). 2-qadam. U Present Continuous ni talab qiladi, gapda esa read turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega They, shuning uchun shakl: are reading. Toʻgʻri: They are reading a book right now."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: I ___ in the pool now.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: I ___ in the pool now."
+    },
+    "options": [
+     "am swimming",
+     "swam",
+     "have swum",
+     "swim"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «now».",
+     "uz": "«now» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«now» (сейчас) указывает на Present Continuous. Верно: I am swimming in the pool now.",
+     "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: I am swimming in the pool now."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: I have drunk green tea at the moment.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: I have drunk green tea at the moment."
+    },
+    "accept": [
+     "am drinking"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at the moment»?",
+     "uz": "«at the moment» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at the moment» (в данный момент). Шаг 2. Оно требует Present Continuous, а в предложении стоит have drunk — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее I, поэтому форма: am drinking. Верно: I am drinking green tea at the moment.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at the moment» (ayni paytda). 2-qadam. U Present Continuous ni talab qiladi, gapda esa have drunk turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega I, shuning uchun shakl: am drinking. Toʻgʻri: I am drinking green tea at the moment."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Our teacher ___ a book now.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Our teacher ___ a book now."
+    },
+    "options": [
+     "reads",
+     "read",
+     "has read",
+     "is reading"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «now».",
+     "uz": "«now» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«now» (сейчас) указывает на Present Continuous. Верно: Our teacher is reading a book now.",
+     "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: Our teacher is reading a book now."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.present-continuous.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: I build a sandcastle right now.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: I build a sandcastle right now."
+    },
+    "accept": [
+     "am building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «right now»?",
+     "uz": "«right now» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «right now» (прямо сейчас). Шаг 2. Оно требует Present Continuous, а в предложении стоит build — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее I, поэтому форма: am building. Верно: I am building a sandcastle right now.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «right now» (aynan hozir). 2-qadam. U Present Continuous ni talab qiladi, gapda esa build turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega I, shuning uchun shakl: am building. Toʻgʻri: I am building a sandcastle right now."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: They ___ dinner at the moment.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: They ___ dinner at the moment."
+    },
+    "options": [
+     "cooked",
+     "cook",
+     "are cooking",
+     "have cooked"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «at the moment».",
+     "uz": "«at the moment» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: They are cooking dinner at the moment.",
+     "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: They are cooking dinner at the moment."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends have drawn a picture at the moment.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends have drawn a picture at the moment."
+    },
+    "accept": [
+     "are drawing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at the moment»?",
+     "uz": "«at the moment» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at the moment» (в данный момент). Шаг 2. Оно требует Present Continuous, а в предложении стоит have drawn — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: are drawing. Верно: My friends are drawing a picture at the moment.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at the moment» (ayni paytda). 2-qadam. U Present Continuous ni talab qiladi, gapda esa have drawn turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: are drawing. Toʻgʻri: My friends are drawing a picture at the moment."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.present-continuous.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends clean the room now.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends clean the room now."
+    },
+    "accept": [
+     "are cleaning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «now»?",
+     "uz": "«now» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «now» (сейчас). Шаг 2. Оно требует Present Continuous, а в предложении стоит clean — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: are cleaning. Верно: My friends are cleaning the room now.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «now» (hozir). 2-qadam. U Present Continuous ni talab qiladi, gapda esa clean turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: are cleaning. Toʻgʻri: My friends are cleaning the room now."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: You ___ my mother at the moment.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: You ___ my mother at the moment."
+    },
+    "options": [
+     "have helped",
+     "are helping",
+     "help",
+     "helped"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «at the moment».",
+     "uz": "«at the moment» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: You are helping my mother at the moment.",
+     "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: You are helping my mother at the moment."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: I have watched a film right now.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: I have watched a film right now."
+    },
+    "accept": [
+     "am watching"
+    ],
+    "hint": {
+     "ru": "Какое время требует «right now»?",
+     "uz": "«right now» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «right now» (прямо сейчас). Шаг 2. Оно требует Present Continuous, а в предложении стоит have watched — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее I, поэтому форма: am watching. Верно: I am watching a film right now.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «right now» (aynan hozir). 2-qadam. U Present Continuous ni talab qiladi, gapda esa have watched turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega I, shuning uchun shakl: am watching. Toʻgʻri: I am watching a film right now."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.present-continuous.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Aziz plays football right now.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Aziz plays football right now."
+    },
+    "accept": [
+     "is playing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «right now»?",
+     "uz": "«right now» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «right now» (прямо сейчас). Шаг 2. Оно требует Present Continuous, а в предложении стоит plays — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее Aziz, поэтому форма: is playing. Верно: Aziz is playing football right now.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «right now» (aynan hozir). 2-qadam. U Present Continuous ni talab qiladi, gapda esa plays turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega Aziz, shuning uchun shakl: is playing. Toʻgʻri: Aziz is playing football right now."
+    }
+   },
+   {
+    "id": "eng.gram.present-continuous.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends helped my mother right now.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends helped my mother right now."
+    },
+    "accept": [
+     "are helping"
+    ],
+    "hint": {
+     "ru": "Какое время требует «right now»?",
+     "uz": "«right now» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «right now» (прямо сейчас). Шаг 2. Оно требует Present Continuous, а в предложении стоит helped — это другое время. Шаг 3. Схема Present Continuous: am / is / are + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: are helping. Верно: My friends are helping my mother right now.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «right now» (aynan hozir). 2-qadam. U Present Continuous ni talab qiladi, gapda esa helped turibdi — bu boshqa zamon. 3-qadam. Present Continuous tuzilishi: am / is / are + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: are helping. Toʻgʻri: My friends are helping my mother right now."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.present-continuous.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a film right now.",
+    "uz": "You ___ a film right now."
+   },
+   "options": [
+    "are watching",
+    "have watched",
+    "watched",
+    "watch"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: You are watching a film right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: You are watching a film right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a film right now.",
+    "uz": "He ___ a film right now."
+   },
+   "options": [
+    "has watched",
+    "watches",
+    "watched",
+    "is watching"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: He is watching a film right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: He is watching a film right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ English right now.",
+    "uz": "She ___ English right now."
+   },
+   "options": [
+    "is studying",
+    "has studied",
+    "studies",
+    "studied"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: She is studying English right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: She is studying English right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ the room right now.",
+    "uz": "They ___ the room right now."
+   },
+   "options": [
+    "have cleaned",
+    "are cleaning",
+    "cleaned",
+    "clean"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: They are cleaning the room right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: They are cleaning the room right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a song right now.",
+    "uz": "My friends ___ a song right now."
+   },
+   "options": [
+    "sing",
+    "are singing",
+    "sang",
+    "have sung"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: My friends are singing a song right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: My friends are singing a song right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a letter right now.",
+    "uz": "Malika ___ a letter right now."
+   },
+   "options": [
+    "writes",
+    "is writing",
+    "has written",
+    "wrote"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: Malika is writing a letter right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: Malika is writing a letter right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a book at the moment.",
+    "uz": "Aziz ___ a book at the moment."
+   },
+   "options": [
+    "is reading",
+    "has read",
+    "reads",
+    "read"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: Aziz is reading a book at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: Aziz is reading a book at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a letter now.",
+    "uz": "They ___ a letter now."
+   },
+   "options": [
+    "write",
+    "wrote",
+    "are writing",
+    "have written"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: They are writing a letter now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: They are writing a letter now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ dinner at the moment.",
+    "uz": "Malika ___ dinner at the moment."
+   },
+   "options": [
+    "has cooked",
+    "cooked",
+    "cooks",
+    "is cooking"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: Malika is cooking dinner at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: Malika is cooking dinner at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a letter right now.",
+    "uz": "She ___ a letter right now."
+   },
+   "options": [
+    "is writing",
+    "writes",
+    "has written",
+    "wrote"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: She is writing a letter right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: She is writing a letter right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ in the pool right now.",
+    "uz": "You ___ in the pool right now."
+   },
+   "options": [
+    "swam",
+    "swim",
+    "have swum",
+    "are swimming"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: You are swimming in the pool right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: You are swimming in the pool right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a film right now.",
+    "uz": "My friends ___ a film right now."
+   },
+   "options": [
+    "watch",
+    "are watching",
+    "watched",
+    "have watched"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: My friends are watching a film right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: My friends are watching a film right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ the car now.",
+    "uz": "My friends ___ the car now."
+   },
+   "options": [
+    "washed",
+    "are washing",
+    "wash",
+    "have washed"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: My friends are washing the car now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: My friends are washing the car now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ the car at the moment.",
+    "uz": "He ___ the car at the moment."
+   },
+   "options": [
+    "has washed",
+    "washed",
+    "is washing",
+    "washes"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: He is washing the car at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: He is washing the car at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ green tea at the moment.",
+    "uz": "He ___ green tea at the moment."
+   },
+   "options": [
+    "drank",
+    "is drinking",
+    "has drunk",
+    "drinks"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: He is drinking green tea at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: He is drinking green tea at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ green tea right now.",
+    "uz": "She ___ green tea right now."
+   },
+   "options": [
+    "is drinking",
+    "drank",
+    "has drunk",
+    "drinks"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: She is drinking green tea right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: She is drinking green tea right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ dinner at the moment.",
+    "uz": "I ___ dinner at the moment."
+   },
+   "options": [
+    "cooked",
+    "am cooking",
+    "cook",
+    "have cooked"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: I am cooking dinner at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: I am cooking dinner at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ green tea now.",
+    "uz": "I ___ green tea now."
+   },
+   "options": [
+    "drank",
+    "am drinking",
+    "drink",
+    "have drunk"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: I am drinking green tea now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: I am drinking green tea now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a book at the moment.",
+    "uz": "Our teacher ___ a book at the moment."
+   },
+   "options": [
+    "is reading",
+    "reads",
+    "has read",
+    "read"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: Our teacher is reading a book at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: Our teacher is reading a book at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a book right now.",
+    "uz": "She ___ a book right now."
+   },
+   "options": [
+    "has read",
+    "is reading",
+    "reads",
+    "read"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: She is reading a book right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: She is reading a book right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ football at the moment.",
+    "uz": "My friends ___ football at the moment."
+   },
+   "options": [
+    "played",
+    "play",
+    "are playing",
+    "have played"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: My friends are playing football at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: My friends are playing football at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a picture now.",
+    "uz": "They ___ a picture now."
+   },
+   "options": [
+    "have drawn",
+    "draw",
+    "are drawing",
+    "drew"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: They are drawing a picture now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: They are drawing a picture now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ green tea now.",
+    "uz": "My friends ___ green tea now."
+   },
+   "options": [
+    "are drinking",
+    "have drunk",
+    "drink",
+    "drank"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: My friends are drinking green tea now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: My friends are drinking green tea now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a sandcastle at the moment.",
+    "uz": "We ___ a sandcastle at the moment."
+   },
+   "options": [
+    "build",
+    "are building",
+    "built",
+    "have built"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at the moment».",
+    "uz": "«at the moment» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at the moment» (в данный момент) указывает на Present Continuous. Верно: We are building a sandcastle at the moment.",
+    "uz": "«at the moment» (ayni paytda) Present Continuous ni koʻrsatadi. Toʻgʻri: We are building a sandcastle at the moment."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ green tea right now.",
+    "uz": "Malika ___ green tea right now."
+   },
+   "options": [
+    "has drunk",
+    "drinks",
+    "is drinking",
+    "drank"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: Malika is drinking green tea right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: Malika is drinking green tea right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a picture now.",
+    "uz": "Malika ___ a picture now."
+   },
+   "options": [
+    "draws",
+    "drew",
+    "is drawing",
+    "has drawn"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: Malika is drawing a picture now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: Malika is drawing a picture now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ my mother now.",
+    "uz": "We ___ my mother now."
+   },
+   "options": [
+    "have helped",
+    "help",
+    "are helping",
+    "helped"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «now».",
+    "uz": "«now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«now» (сейчас) указывает на Present Continuous. Верно: We are helping my mother now.",
+    "uz": "«now» (hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: We are helping my mother now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ the room right now.",
+    "uz": "We ___ the room right now."
+   },
+   "options": [
+    "clean",
+    "have cleaned",
+    "cleaned",
+    "are cleaning"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: We are cleaning the room right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: We are cleaning the room right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a sandcastle right now.",
+    "uz": "My friends ___ a sandcastle right now."
+   },
+   "options": [
+    "built",
+    "have built",
+    "are building",
+    "build"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: My friends are building a sandcastle right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: My friends are building a sandcastle right now."
+   }
+  },
+  {
+   "id": "eng.gram.present-continuous.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ in the park right now.",
+    "uz": "Our teacher ___ in the park right now."
+   },
+   "options": [
+    "runs",
+    "is running",
+    "has run",
+    "ran"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «right now».",
+    "uz": "«right now» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«right now» (прямо сейчас) указывает на Present Continuous. Верно: Our teacher is running in the park right now.",
+    "uz": "«right now» (aynan hozir) Present Continuous ni koʻrsatadi. Toʻgʻri: Our teacher is running in the park right now."
+   }
+  }
+ ]
+}

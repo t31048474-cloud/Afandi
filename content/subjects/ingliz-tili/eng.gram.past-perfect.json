@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.past-perfect",
+ "title": {
+  "ru": "Past Perfect",
+  "uz": "Past Perfect"
+ },
+ "grade": 9,
+ "stage": "viloyat",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Past Perfect",
+    "uz": "Past Perfect nima"
+   },
+   {
+    "type": "p",
+    "ru": "Past Perfect — прошедшее совершённое время, «предпрошедшее». Оно показывает действие, которое закончилось раньше другого действия или момента в прошлом.",
+    "uz": "Past Perfect — oʻtgan tugallangan zamon. U oʻtmishdagi boshqa ish yoki paytdan oldin tugagan ishni koʻrsatadi."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: had + третья форма глагола, для всех лиц одинаково: I had cooked, she had cooked, they had cooked. Отрицание: hadn't + третья форма. Вопрос: Had + подлежащее + третья форма?",
+    "uz": "Tuzilishi: had + feʻlning uchinchi shakli, barcha shaxslar uchun bir xil: I had cooked, she had cooked, they had cooked. Inkor: hadn't + uchinchi shakl. Soʻroq: Had + ega + uchinchi shakl?"
+   },
+   {
+    "type": "example",
+    "ru": "She had cooked dinner before mum came home. — Она приготовила ужин до того, как мама пришла домой.",
+    "uz": "She had cooked dinner before mum came home. — Oyim uyga kelguncha u kechki ovqatni pishirib qoʻygan edi."
+   },
+   {
+    "type": "example",
+    "ru": "By 6 pm yesterday we had finished the project. — К 6 вечера вчера мы закончили проект.",
+    "uz": "By 6 pm yesterday we had finished the project. — Kecha soat 18:00 gacha biz loyihani tugatgan edik."
+   },
+   {
+    "type": "example",
+    "ru": "He hadn't seen the film before. — Он раньше не видел этот фильм.",
+    "uz": "He hadn't seen the film before. — U bu filmni avval koʻrmagan edi."
+   },
+   {
+    "type": "example",
+    "ru": "Had you done your homework by then? — Ты к тому времени сделал уроки?",
+    "uz": "Had you done your homework by then? — Oʻsha vaqtgacha uy vazifangni qilgan edingmi?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: before + Past Simple, by 6 pm yesterday, by the time, after, already (в рассказе о прошлом).",
+    "uz": "Yordamchi soʻzlar: before + Past Simple, by 6 pm yesterday, by the time, after, already (oʻtmish haqidagi hikoyada)."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Has вместо had в рассказе о прошлом. Неверно: Before he came, she has left. Верно: Before he came, she had left.",
+    "uz": "Oʻtmish hikoyasida had oʻrniga has. Notoʻgʻri: Before he came, she has left. Toʻgʻri: Before he came, she had left."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.past-perfect.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Past Perfect?",
+     "uz": "Past Perfect ning tuzilishi qanday?"
+    },
+    "options": [
+     "had been + V-ing",
+     "V / V-s",
+     "will be + V-ing",
+     "had + V3"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: had + третья форма глагола, для всех лиц одинаково: I had cooked, she had cooked, they had cooked. Отрицание: hadn't + третья форма. Вопрос: Had + подлежащее + третья форма?",
+     "uz": "Tuzilishi: had + feʻlning uchinchi shakli, barcha shaxslar uchun bir xil: I had cooked, she had cooked, they had cooked. Inkor: hadn't + uchinchi shakl. Soʻroq: Had + ega + uchinchi shakl?"
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Past Perfect?",
+     "uz": "Past Perfect uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "by next Monday",
+     "already",
+     "before mum came home"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: before + Past Simple, by 6 pm yesterday, by the time, after, already (в рассказе о прошлом).",
+     "uz": "Yordamchi soʻzlar: before + Past Simple, by 6 pm yesterday, by the time, after, already (oʻtmish haqidagi hikoyada)."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "We ___ my mother by 6 pm yesterday.",
+     "uz": "We ___ my mother by 6 pm yesterday."
+    },
+    "options": [
+     "had helped",
+     "have helped",
+     "will have helped"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «by 6 pm yesterday».",
+     "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: We had helped my mother by 6 pm yesterday.",
+     "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: We had helped my mother by 6 pm yesterday."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.past-perfect.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a film before mum came home.",
+    "uz": "You ___ a film before mum came home."
+   },
+   "options": [
+    "are watching",
+    "have watched",
+    "had watched",
+    "will have watched"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: You had watched a film before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: You had watched a film before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ the car by 6 pm yesterday.",
+    "uz": "My friends ___ the car by 6 pm yesterday."
+   },
+   "options": [
+    "will have washed",
+    "have washed",
+    "had washed",
+    "are washing"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: My friends had washed the car by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: My friends had washed the car by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: She ___ (learn) new words before mum came home.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: She ___ (learn) new words before mum came home."
+   },
+   "accept": [
+    "had learned"
+   ],
+   "hint": {
+    "ru": "Нужна схема had + V3.",
+    "uz": "had + V3 tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Past Perfect: had + V3. Верно: She had learned new words before mum came home.",
+    "uz": "Past Perfect: had + V3. Toʻgʻri: She had learned new words before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: Malika had cooked dinner by 6 pm yesterday. → Malika ___ dinner by 6 pm yesterday.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: Malika had cooked dinner by 6 pm yesterday. → Malika ___ dinner by 6 pm yesterday."
+   },
+   "accept": [
+    "hadn't cooked",
+    "had not cooked"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Past Perfect: hadn't cooked (полностью: had not cooked). Верно: Malika hadn't cooked dinner by 6 pm yesterday.",
+    "uz": "Past Perfect da inkor: hadn't cooked (toʻliq: had not cooked). Toʻgʻri: Malika hadn't cooked dinner by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Past Perfect.",
+    "uz": "Soʻzlarni Past Perfect dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "studied",
+    "had",
+    "English",
+    "by 6 pm yesterday",
+    "Malika"
+   ],
+   "answer": [
+    1,
+    4,
+    0,
+    2,
+    3
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол had, затем подлежащее, затем остальная часть глагола. Верно: Had Malika studied English by 6 pm yesterday?",
+    "uz": "Avval yordamchi feʻl had, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Had Malika studied English by 6 pm yesterday?"
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ football by 6 pm yesterday.",
+    "uz": "I ___ football by 6 pm yesterday."
+   },
+   "options": [
+    "am playing",
+    "had played",
+    "have played",
+    "will have played"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: I had played football by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: I had played football by 6 pm yesterday."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.past-perfect.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They have learned new words by 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They have learned new words by 6 pm yesterday."
+    },
+    "accept": [
+     "had learned"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by 6 pm yesterday»?",
+     "uz": "«by 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by 6 pm yesterday» (к 6 вечера вчера). Шаг 2. Оно требует Past Perfect, а в предложении стоит have learned — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее They, поэтому форма: had learned. Верно: They had learned new words by 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by 6 pm yesterday» (kecha soat 18:00 gacha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa have learned turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega They, shuning uchun shakl: had learned. Toʻgʻri: They had learned new words by 6 pm yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: He ___ green tea before mum came home.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: He ___ green tea before mum came home."
+    },
+    "options": [
+     "is drinking",
+     "had drunk",
+     "has drunk",
+     "will have drunk"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «before mum came home».",
+     "uz": "«before mum came home» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: He had drunk green tea before mum came home.",
+     "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: He had drunk green tea before mum came home."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You are washing the car before mum came home.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You are washing the car before mum came home."
+    },
+    "accept": [
+     "had washed"
+    ],
+    "hint": {
+     "ru": "Какое время требует «before mum came home»?",
+     "uz": "«before mum came home» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «before mum came home» (до того как мама пришла домой). Шаг 2. Оно требует Past Perfect, а в предложении стоит are washing — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее You, поэтому форма: had washed. Верно: You had washed the car before mum came home.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «before mum came home» (oyim uyga kelguncha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa are washing turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega You, shuning uchun shakl: had washed. Toʻgʻri: You had washed the car before mum came home."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Malika ___ the room before mum came home.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Malika ___ the room before mum came home."
+    },
+    "options": [
+     "is cleaning",
+     "had cleaned",
+     "has cleaned",
+     "will have cleaned"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «before mum came home».",
+     "uz": "«before mum came home» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Malika had cleaned the room before mum came home.",
+     "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Malika had cleaned the room before mum came home."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.past-perfect.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends have run in the park before mum came home.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends have run in the park before mum came home."
+    },
+    "accept": [
+     "had run"
+    ],
+    "hint": {
+     "ru": "Какое время требует «before mum came home»?",
+     "uz": "«before mum came home» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «before mum came home» (до того как мама пришла домой). Шаг 2. Оно требует Past Perfect, а в предложении стоит have run — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее My friends, поэтому форма: had run. Верно: My friends had run in the park before mum came home.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «before mum came home» (oyim uyga kelguncha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa have run turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega My friends, shuning uchun shakl: had run. Toʻgʻri: My friends had run in the park before mum came home."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: They ___ in the park by 6 pm yesterday.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: They ___ in the park by 6 pm yesterday."
+    },
+    "options": [
+     "are running",
+     "have run",
+     "had run",
+     "will have run"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «by 6 pm yesterday».",
+     "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: They had run in the park by 6 pm yesterday.",
+     "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: They had run in the park by 6 pm yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Malika is drawing a picture before mum came home.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Malika is drawing a picture before mum came home."
+    },
+    "accept": [
+     "had drawn"
+    ],
+    "hint": {
+     "ru": "Какое время требует «before mum came home»?",
+     "uz": "«before mum came home» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «before mum came home» (до того как мама пришла домой). Шаг 2. Оно требует Past Perfect, а в предложении стоит is drawing — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее Malika, поэтому форма: had drawn. Верно: Malika had drawn a picture before mum came home.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «before mum came home» (oyim uyga kelguncha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa is drawing turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega Malika, shuning uchun shakl: had drawn. Toʻgʻri: Malika had drawn a picture before mum came home."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.past-perfect.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Malika has swum in the pool by 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Malika has swum in the pool by 6 pm yesterday."
+    },
+    "accept": [
+     "had swum"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by 6 pm yesterday»?",
+     "uz": "«by 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by 6 pm yesterday» (к 6 вечера вчера). Шаг 2. Оно требует Past Perfect, а в предложении стоит has swum — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее Malika, поэтому форма: had swum. Верно: Malika had swum in the pool by 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by 6 pm yesterday» (kecha soat 18:00 gacha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa has swum turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega Malika, shuning uchun shakl: had swum. Toʻgʻri: Malika had swum in the pool by 6 pm yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Aziz ___ the room before mum came home.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Aziz ___ the room before mum came home."
+    },
+    "options": [
+     "had cleaned",
+     "is cleaning",
+     "has cleaned",
+     "will have cleaned"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «before mum came home».",
+     "uz": "«before mum came home» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Aziz had cleaned the room before mum came home.",
+     "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Aziz had cleaned the room before mum came home."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: I am singing a song by 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: I am singing a song by 6 pm yesterday."
+    },
+    "accept": [
+     "had sung"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by 6 pm yesterday»?",
+     "uz": "«by 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by 6 pm yesterday» (к 6 вечера вчера). Шаг 2. Оно требует Past Perfect, а в предложении стоит am singing — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее I, поэтому форма: had sung. Верно: I had sung a song by 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by 6 pm yesterday» (kecha soat 18:00 gacha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa am singing turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega I, shuning uchun shakl: had sung. Toʻgʻri: I had sung a song by 6 pm yesterday."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.past-perfect.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They have sung a song by 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They have sung a song by 6 pm yesterday."
+    },
+    "accept": [
+     "had sung"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by 6 pm yesterday»?",
+     "uz": "«by 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by 6 pm yesterday» (к 6 вечера вчера). Шаг 2. Оно требует Past Perfect, а в предложении стоит have sung — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее They, поэтому форма: had sung. Верно: They had sung a song by 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by 6 pm yesterday» (kecha soat 18:00 gacha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa have sung turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega They, shuning uchun shakl: had sung. Toʻgʻri: They had sung a song by 6 pm yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends will have sung a song by 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends will have sung a song by 6 pm yesterday."
+    },
+    "accept": [
+     "had sung"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by 6 pm yesterday»?",
+     "uz": "«by 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by 6 pm yesterday» (к 6 вечера вчера). Шаг 2. Оно требует Past Perfect, а в предложении стоит will have sung — это другое время. Шаг 3. Схема Past Perfect: had + V3. Шаг 4. Подлежащее My friends, поэтому форма: had sung. Верно: My friends had sung a song by 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by 6 pm yesterday» (kecha soat 18:00 gacha). 2-qadam. U Past Perfect ni talab qiladi, gapda esa will have sung turibdi — bu boshqa zamon. 3-qadam. Past Perfect tuzilishi: had + V3. 4-qadam. Ega My friends, shuning uchun shakl: had sung. Toʻgʻri: My friends had sung a song by 6 pm yesterday."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.past-perfect.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ green tea by 6 pm yesterday.",
+    "uz": "We ___ green tea by 6 pm yesterday."
+   },
+   "options": [
+    "will have drunk",
+    "had drunk",
+    "are drinking",
+    "have drunk"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: We had drunk green tea by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: We had drunk green tea by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a picture by 6 pm yesterday.",
+    "uz": "Our teacher ___ a picture by 6 pm yesterday."
+   },
+   "options": [
+    "had drawn",
+    "has drawn",
+    "will have drawn",
+    "is drawing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: Our teacher had drawn a picture by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: Our teacher had drawn a picture by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a film by 6 pm yesterday.",
+    "uz": "Malika ___ a film by 6 pm yesterday."
+   },
+   "options": [
+    "had watched",
+    "is watching",
+    "has watched",
+    "will have watched"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: Malika had watched a film by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: Malika had watched a film by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ my mother before mum came home.",
+    "uz": "They ___ my mother before mum came home."
+   },
+   "options": [
+    "will have helped",
+    "have helped",
+    "are helping",
+    "had helped"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: They had helped my mother before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: They had helped my mother before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ green tea by 6 pm yesterday.",
+    "uz": "They ___ green tea by 6 pm yesterday."
+   },
+   "options": [
+    "will have drunk",
+    "are drinking",
+    "have drunk",
+    "had drunk"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: They had drunk green tea by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: They had drunk green tea by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ in the pool before mum came home.",
+    "uz": "We ___ in the pool before mum came home."
+   },
+   "options": [
+    "had swum",
+    "have swum",
+    "will have swum",
+    "are swimming"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: We had swum in the pool before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: We had swum in the pool before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ in the park by 6 pm yesterday.",
+    "uz": "You ___ in the park by 6 pm yesterday."
+   },
+   "options": [
+    "will have run",
+    "had run",
+    "have run",
+    "are running"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: You had run in the park by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: You had run in the park by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a film before mum came home.",
+    "uz": "Our teacher ___ a film before mum came home."
+   },
+   "options": [
+    "will have watched",
+    "had watched",
+    "is watching",
+    "has watched"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Our teacher had watched a film before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Our teacher had watched a film before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ in the park by 6 pm yesterday.",
+    "uz": "He ___ in the park by 6 pm yesterday."
+   },
+   "options": [
+    "is running",
+    "has run",
+    "had run",
+    "will have run"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: He had run in the park by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: He had run in the park by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ dinner by 6 pm yesterday.",
+    "uz": "My friends ___ dinner by 6 pm yesterday."
+   },
+   "options": [
+    "had cooked",
+    "are cooking",
+    "have cooked",
+    "will have cooked"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: My friends had cooked dinner by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: My friends had cooked dinner by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a letter by 6 pm yesterday.",
+    "uz": "Our teacher ___ a letter by 6 pm yesterday."
+   },
+   "options": [
+    "will have written",
+    "had written",
+    "has written",
+    "is writing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: Our teacher had written a letter by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: Our teacher had written a letter by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a letter before mum came home.",
+    "uz": "She ___ a letter before mum came home."
+   },
+   "options": [
+    "will have written",
+    "is writing",
+    "has written",
+    "had written"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: She had written a letter before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: She had written a letter before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ in the pool before mum came home.",
+    "uz": "Malika ___ in the pool before mum came home."
+   },
+   "options": [
+    "will have swum",
+    "has swum",
+    "had swum",
+    "is swimming"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Malika had swum in the pool before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Malika had swum in the pool before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ the room before mum came home.",
+    "uz": "Malika ___ the room before mum came home."
+   },
+   "options": [
+    "will have cleaned",
+    "had cleaned",
+    "is cleaning",
+    "has cleaned"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Malika had cleaned the room before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Malika had cleaned the room before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a sandcastle before mum came home.",
+    "uz": "Malika ___ a sandcastle before mum came home."
+   },
+   "options": [
+    "will have built",
+    "had built",
+    "has built",
+    "is building"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Malika had built a sandcastle before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Malika had built a sandcastle before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a film by 6 pm yesterday.",
+    "uz": "You ___ a film by 6 pm yesterday."
+   },
+   "options": [
+    "have watched",
+    "will have watched",
+    "are watching",
+    "had watched"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: You had watched a film by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: You had watched a film by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ dinner by 6 pm yesterday.",
+    "uz": "She ___ dinner by 6 pm yesterday."
+   },
+   "options": [
+    "had cooked",
+    "will have cooked",
+    "has cooked",
+    "is cooking"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: She had cooked dinner by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: She had cooked dinner by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a song before mum came home.",
+    "uz": "They ___ a song before mum came home."
+   },
+   "options": [
+    "will have sung",
+    "are singing",
+    "had sung",
+    "have sung"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: They had sung a song before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: They had sung a song before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ football before mum came home.",
+    "uz": "You ___ football before mum came home."
+   },
+   "options": [
+    "had played",
+    "will have played",
+    "are playing",
+    "have played"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: You had played football before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: You had played football before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a film before mum came home.",
+    "uz": "He ___ a film before mum came home."
+   },
+   "options": [
+    "will have watched",
+    "is watching",
+    "has watched",
+    "had watched"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: He had watched a film before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: He had watched a film before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ my mother by 6 pm yesterday.",
+    "uz": "Aziz ___ my mother by 6 pm yesterday."
+   },
+   "options": [
+    "has helped",
+    "had helped",
+    "will have helped",
+    "is helping"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: Aziz had helped my mother by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: Aziz had helped my mother by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ new words before mum came home.",
+    "uz": "Aziz ___ new words before mum came home."
+   },
+   "options": [
+    "will have learned",
+    "is learning",
+    "has learned",
+    "had learned"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Aziz had learned new words before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Aziz had learned new words before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ dinner by 6 pm yesterday.",
+    "uz": "Our teacher ___ dinner by 6 pm yesterday."
+   },
+   "options": [
+    "is cooking",
+    "will have cooked",
+    "had cooked",
+    "has cooked"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: Our teacher had cooked dinner by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: Our teacher had cooked dinner by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a film before mum came home.",
+    "uz": "She ___ a film before mum came home."
+   },
+   "options": [
+    "is watching",
+    "has watched",
+    "will have watched",
+    "had watched"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: She had watched a film before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: She had watched a film before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ green tea by 6 pm yesterday.",
+    "uz": "She ___ green tea by 6 pm yesterday."
+   },
+   "options": [
+    "will have drunk",
+    "has drunk",
+    "is drinking",
+    "had drunk"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: She had drunk green tea by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: She had drunk green tea by 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a book before mum came home.",
+    "uz": "Malika ___ a book before mum came home."
+   },
+   "options": [
+    "is reading",
+    "had read",
+    "has read",
+    "will have read"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Malika had read a book before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Malika had read a book before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ English before mum came home.",
+    "uz": "Aziz ___ English before mum came home."
+   },
+   "options": [
+    "has studied",
+    "had studied",
+    "is studying",
+    "will have studied"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Aziz had studied English before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Aziz had studied English before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ new words before mum came home.",
+    "uz": "Malika ___ new words before mum came home."
+   },
+   "options": [
+    "had learned",
+    "is learning",
+    "has learned",
+    "will have learned"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: Malika had learned new words before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: Malika had learned new words before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a film before mum came home.",
+    "uz": "My friends ___ a film before mum came home."
+   },
+   "options": [
+    "had watched",
+    "will have watched",
+    "are watching",
+    "have watched"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «before mum came home».",
+    "uz": "«before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«before mum came home» (до того как мама пришла домой) указывает на Past Perfect. Верно: My friends had watched a film before mum came home.",
+    "uz": "«before mum came home» (oyim uyga kelguncha) Past Perfect ni koʻrsatadi. Toʻgʻri: My friends had watched a film before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ green tea by 6 pm yesterday.",
+    "uz": "He ___ green tea by 6 pm yesterday."
+   },
+   "options": [
+    "will have drunk",
+    "is drinking",
+    "had drunk",
+    "has drunk"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by 6 pm yesterday».",
+    "uz": "«by 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by 6 pm yesterday» (к 6 вечера вчера) указывает на Past Perfect. Верно: He had drunk green tea by 6 pm yesterday.",
+    "uz": "«by 6 pm yesterday» (kecha soat 18:00 gacha) Past Perfect ni koʻrsatadi. Toʻgʻri: He had drunk green tea by 6 pm yesterday."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.future-perfect-continuous",
+ "title": {
+  "ru": "Future Perfect Continuous",
+  "uz": "Future Perfect Continuous"
+ },
+ "grade": 10,
+ "stage": "respublika",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Future Perfect Continuous",
+    "uz": "Future Perfect Continuous nima"
+   },
+   {
+    "type": "p",
+    "ru": "Future Perfect Continuous — будущее совершённое длительное время. Оно показывает, сколько времени действие будет уже длиться к определённому моменту в будущем.",
+    "uz": "Future Perfect Continuous — kelasi tugallangan davomli zamon. U kelajakdagi maʼlum bir paytgacha ish qancha vaqtdan beri davom etayotgan boʻlishini koʻrsatadi."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: will have been + глагол с -ing: I will have been working, she will have been working. Отрицание: won't have been + -ing. Вопрос: Will + подлежащее + have been + -ing?",
+    "uz": "Tuzilishi: will have been + -ing li feʻl: I will have been working, she will have been working. Inkor: won't have been + -ing. Soʻroq: Will + ega + have been + -ing?"
+   },
+   {
+    "type": "example",
+    "ru": "By noon tomorrow I will have been working for five hours. — К полудню завтра я буду работать уже пять часов.",
+    "uz": "By noon tomorrow I will have been working for five hours. — Ertaga tushgacha men besh soatdan beri ishlayotgan boʻlaman."
+   },
+   {
+    "type": "example",
+    "ru": "By June she will have been teaching for ten years. — К июню она будет преподавать уже десять лет.",
+    "uz": "By June she will have been teaching for ten years. — Iyungacha u oʻn yildan beri dars berayotgan boʻladi."
+   },
+   {
+    "type": "example",
+    "ru": "They won't have been waiting long. — Они не будут ждать долго.",
+    "uz": "They won't have been waiting long. — Ular uzoq kutayotgan boʻlishmaydi."
+   },
+   {
+    "type": "example",
+    "ru": "How long will you have been studying by then? — Сколько ты уже будешь учиться к тому времени?",
+    "uz": "How long will you have been studying by then? — Oʻsha vaqtgacha qancha vaqtdan beri oʻqiyotgan boʻlasan?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: by + момент в будущем вместе с for + срок: By noon tomorrow … for two hours; by June … for ten years.",
+    "uz": "Yordamchi soʻzlar: by + kelajakdagi payt va for + muddat birga: By noon tomorrow … for two hours; by June … for ten years."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Пропущенное been. Неверно: will have working. Верно: will have been working.",
+    "uz": "Tushib qolgan been. Notoʻgʻri: will have working. Toʻgʻri: will have been working."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.future-perfect-continuous.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Future Perfect Continuous?",
+     "uz": "Future Perfect Continuous ning tuzilishi qanday?"
+    },
+    "options": [
+     "have / has been + V-ing",
+     "was / were + V-ing",
+     "will have been + V-ing",
+     "will be + V-ing"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: will have been + глагол с -ing: I will have been working, she will have been working. Отрицание: won't have been + -ing. Вопрос: Will + подлежащее + have been + -ing?",
+     "uz": "Tuzilishi: will have been + -ing li feʻl: I will have been working, she will have been working. Inkor: won't have been + -ing. Soʻroq: Will + ega + have been + -ing?"
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Future Perfect Continuous?",
+     "uz": "Future Perfect Continuous uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "by noon tomorrow … for two hours",
+     "for an hour before mum came home",
+     "right now"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: by + момент в будущем вместе с for + срок: By noon tomorrow … for two hours; by June … for ten years.",
+     "uz": "Yordamchi soʻzlar: by + kelajakdagi payt va for + muddat birga: By noon tomorrow … for two hours; by June … for ten years."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "By noon tomorrow, he ___ a sandcastle for two hours.",
+     "uz": "By noon tomorrow, he ___ a sandcastle for two hours."
+    },
+    "options": [
+     "will have been building",
+     "has been building",
+     "had been building"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+     "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, he will have been building a sandcastle for two hours.",
+     "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, he will have been building a sandcastle for two hours."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.future-perfect-continuous.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, they ___ in the park for two hours.",
+    "uz": "By noon tomorrow, they ___ in the park for two hours."
+   },
+   "options": [
+    "have been running",
+    "will have been running",
+    "had been running",
+    "are running"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, they will have been running in the park for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, they will have been running in the park for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, I ___ a film for two hours.",
+    "uz": "By noon tomorrow, I ___ a film for two hours."
+   },
+   "options": [
+    "have been watching",
+    "will have been watching",
+    "am watching",
+    "had been watching"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, I will have been watching a film for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, I will have been watching a film for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: By noon tomorrow, he ___ (clean) the room for two hours.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: By noon tomorrow, he ___ (clean) the room for two hours."
+   },
+   "accept": [
+    "will have been cleaning"
+   ],
+   "hint": {
+    "ru": "Нужна схема will have been + V-ing.",
+    "uz": "will have been + V-ing tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Future Perfect Continuous: will have been + V-ing. Верно: By noon tomorrow, he will have been cleaning the room for two hours.",
+    "uz": "Future Perfect Continuous: will have been + V-ing. Toʻgʻri: By noon tomorrow, he will have been cleaning the room for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: By noon tomorrow, Malika will have been washing the car for two hours. → By noon tomorrow, Malika ___ the car for two hours.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: By noon tomorrow, Malika will have been washing the car for two hours. → By noon tomorrow, Malika ___ the car for two hours."
+   },
+   "accept": [
+    "won't have been washing",
+    "will not have been washing"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Future Perfect Continuous: won't have been washing (полностью: will not have been washing). Верно: By noon tomorrow, Malika won't have been washing the car for two hours.",
+    "uz": "Future Perfect Continuous da inkor: won't have been washing (toʻliq: will not have been washing). Toʻgʻri: By noon tomorrow, Malika won't have been washing the car for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Future Perfect Continuous.",
+    "uz": "Soʻzlarni Future Perfect Continuous dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "have been reading",
+    "will",
+    "for two hours",
+    "a book",
+    "he"
+   ],
+   "answer": [
+    1,
+    4,
+    0,
+    3,
+    2
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол will, затем подлежащее, затем остальная часть глагола. Верно: Will he have been reading a book for two hours?",
+    "uz": "Avval yordamchi feʻl will, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Will he have been reading a book for two hours?"
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Aziz ___ a letter for two hours.",
+    "uz": "By noon tomorrow, Aziz ___ a letter for two hours."
+   },
+   "options": [
+    "will have been writing",
+    "had been writing",
+    "is writing",
+    "has been writing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been writing a letter for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been writing a letter for two hours."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, Malika had been playing football for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, Malika had been playing football for two hours."
+    },
+    "accept": [
+     "will have been playing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит had been playing — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее Malika, поэтому форма: will have been playing. Верно: By noon tomorrow, Malika will have been playing football for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa had been playing turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega Malika, shuning uchun shakl: will have been playing. Toʻgʻri: By noon tomorrow, Malika will have been playing football for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: By noon tomorrow, Aziz ___ dinner for two hours.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: By noon tomorrow, Aziz ___ dinner for two hours."
+    },
+    "options": [
+     "has been cooking",
+     "is cooking",
+     "will have been cooking",
+     "had been cooking"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+     "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been cooking dinner for two hours.",
+     "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been cooking dinner for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, my friends are studying English for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, my friends are studying English for two hours."
+    },
+    "accept": [
+     "will have been studying"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит are studying — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: will have been studying. Верно: By noon tomorrow, my friends will have been studying English for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa are studying turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: will have been studying. Toʻgʻri: By noon tomorrow, my friends will have been studying English for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: By noon tomorrow, we ___ a sandcastle for two hours.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: By noon tomorrow, we ___ a sandcastle for two hours."
+    },
+    "options": [
+     "had been building",
+     "are building",
+     "have been building",
+     "will have been building"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+     "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, we will have been building a sandcastle for two hours.",
+     "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, we will have been building a sandcastle for two hours."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, she had been singing a song for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, she had been singing a song for two hours."
+    },
+    "accept": [
+     "will have been singing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит had been singing — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее She, поэтому форма: will have been singing. Верно: By noon tomorrow, she will have been singing a song for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa had been singing turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega She, shuning uchun shakl: will have been singing. Toʻgʻri: By noon tomorrow, she will have been singing a song for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: By noon tomorrow, he ___ a film for two hours.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: By noon tomorrow, he ___ a film for two hours."
+    },
+    "options": [
+     "is watching",
+     "had been watching",
+     "has been watching",
+     "will have been watching"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+     "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, he will have been watching a film for two hours.",
+     "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, he will have been watching a film for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, I am building a sandcastle for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, I am building a sandcastle for two hours."
+    },
+    "accept": [
+     "will have been building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит am building — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее I, поэтому форма: will have been building. Верно: By noon tomorrow, I will have been building a sandcastle for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa am building turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega I, shuning uchun shakl: will have been building. Toʻgʻri: By noon tomorrow, I will have been building a sandcastle for two hours."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, you had been cleaning the room for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, you had been cleaning the room for two hours."
+    },
+    "accept": [
+     "will have been cleaning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит had been cleaning — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее You, поэтому форма: will have been cleaning. Верно: By noon tomorrow, you will have been cleaning the room for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa had been cleaning turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega You, shuning uchun shakl: will have been cleaning. Toʻgʻri: By noon tomorrow, you will have been cleaning the room for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: By noon tomorrow, she ___ new words for two hours.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: By noon tomorrow, she ___ new words for two hours."
+    },
+    "options": [
+     "will have been learning",
+     "had been learning",
+     "has been learning",
+     "is learning"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+     "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, she will have been learning new words for two hours.",
+     "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, she will have been learning new words for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, he is building a sandcastle for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, he is building a sandcastle for two hours."
+    },
+    "accept": [
+     "will have been building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит is building — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее He, поэтому форма: will have been building. Верно: By noon tomorrow, he will have been building a sandcastle for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa is building turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega He, shuning uchun shakl: will have been building. Toʻgʻri: By noon tomorrow, he will have been building a sandcastle for two hours."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, I had been washing the car for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, I had been washing the car for two hours."
+    },
+    "accept": [
+     "will have been washing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит had been washing — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее I, поэтому форма: will have been washing. Верно: By noon tomorrow, I will have been washing the car for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa had been washing turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega I, shuning uchun shakl: will have been washing. Toʻgʻri: By noon tomorrow, I will have been washing the car for two hours."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect-continuous.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: By noon tomorrow, I have been playing football for two hours.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: By noon tomorrow, I have been playing football for two hours."
+    },
+    "accept": [
+     "will have been playing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «By noon tomorrow, … for two hours»?",
+     "uz": "«By noon tomorrow, … for two hours» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «By noon tomorrow, … for two hours» (к полудню завтра … уже два часа). Шаг 2. Оно требует Future Perfect Continuous, а в предложении стоит have been playing — это другое время. Шаг 3. Схема Future Perfect Continuous: will have been + V-ing. Шаг 4. Подлежащее I, поэтому форма: will have been playing. Верно: By noon tomorrow, I will have been playing football for two hours.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida). 2-qadam. U Future Perfect Continuous ni talab qiladi, gapda esa have been playing turibdi — bu boshqa zamon. 3-qadam. Future Perfect Continuous tuzilishi: will have been + V-ing. 4-qadam. Ega I, shuning uchun shakl: will have been playing. Toʻgʻri: By noon tomorrow, I will have been playing football for two hours."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.future-perfect-continuous.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Malika ___ a letter for two hours.",
+    "uz": "By noon tomorrow, Malika ___ a letter for two hours."
+   },
+   "options": [
+    "will have been writing",
+    "had been writing",
+    "is writing",
+    "has been writing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Malika will have been writing a letter for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Malika will have been writing a letter for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Aziz ___ a film for two hours.",
+    "uz": "By noon tomorrow, Aziz ___ a film for two hours."
+   },
+   "options": [
+    "is watching",
+    "has been watching",
+    "had been watching",
+    "will have been watching"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been watching a film for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been watching a film for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, my friends ___ a film for two hours.",
+    "uz": "By noon tomorrow, my friends ___ a film for two hours."
+   },
+   "options": [
+    "have been watching",
+    "are watching",
+    "had been watching",
+    "will have been watching"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, my friends will have been watching a film for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, my friends will have been watching a film for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, our teacher ___ my mother for two hours.",
+    "uz": "By noon tomorrow, our teacher ___ my mother for two hours."
+   },
+   "options": [
+    "has been helping",
+    "had been helping",
+    "will have been helping",
+    "is helping"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, our teacher will have been helping my mother for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, our teacher will have been helping my mother for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, you ___ in the pool for two hours.",
+    "uz": "By noon tomorrow, you ___ in the pool for two hours."
+   },
+   "options": [
+    "are swimming",
+    "will have been swimming",
+    "have been swimming",
+    "had been swimming"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, you will have been swimming in the pool for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, you will have been swimming in the pool for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, we ___ my mother for two hours.",
+    "uz": "By noon tomorrow, we ___ my mother for two hours."
+   },
+   "options": [
+    "had been helping",
+    "will have been helping",
+    "have been helping",
+    "are helping"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, we will have been helping my mother for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, we will have been helping my mother for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Malika ___ new words for two hours.",
+    "uz": "By noon tomorrow, Malika ___ new words for two hours."
+   },
+   "options": [
+    "had been learning",
+    "is learning",
+    "will have been learning",
+    "has been learning"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Malika will have been learning new words for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Malika will have been learning new words for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, our teacher ___ a picture for two hours.",
+    "uz": "By noon tomorrow, our teacher ___ a picture for two hours."
+   },
+   "options": [
+    "will have been drawing",
+    "has been drawing",
+    "had been drawing",
+    "is drawing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, our teacher will have been drawing a picture for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, our teacher will have been drawing a picture for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Aziz ___ football for two hours.",
+    "uz": "By noon tomorrow, Aziz ___ football for two hours."
+   },
+   "options": [
+    "had been playing",
+    "is playing",
+    "has been playing",
+    "will have been playing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been playing football for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been playing football for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, you ___ a film for two hours.",
+    "uz": "By noon tomorrow, you ___ a film for two hours."
+   },
+   "options": [
+    "are watching",
+    "had been watching",
+    "have been watching",
+    "will have been watching"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, you will have been watching a film for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, you will have been watching a film for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Aziz ___ dinner for two hours.",
+    "uz": "By noon tomorrow, Aziz ___ dinner for two hours."
+   },
+   "options": [
+    "will have been cooking",
+    "is cooking",
+    "had been cooking",
+    "has been cooking"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been cooking dinner for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been cooking dinner for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, we ___ in the pool for two hours.",
+    "uz": "By noon tomorrow, we ___ in the pool for two hours."
+   },
+   "options": [
+    "are swimming",
+    "will have been swimming",
+    "had been swimming",
+    "have been swimming"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, we will have been swimming in the pool for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, we will have been swimming in the pool for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Aziz ___ a song for two hours.",
+    "uz": "By noon tomorrow, Aziz ___ a song for two hours."
+   },
+   "options": [
+    "will have been singing",
+    "has been singing",
+    "had been singing",
+    "is singing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been singing a song for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been singing a song for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, my friends ___ the car for two hours.",
+    "uz": "By noon tomorrow, my friends ___ the car for two hours."
+   },
+   "options": [
+    "had been washing",
+    "are washing",
+    "will have been washing",
+    "have been washing"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, my friends will have been washing the car for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, my friends will have been washing the car for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, we ___ football for two hours.",
+    "uz": "By noon tomorrow, we ___ football for two hours."
+   },
+   "options": [
+    "will have been playing",
+    "have been playing",
+    "are playing",
+    "had been playing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, we will have been playing football for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, we will have been playing football for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, he ___ a sandcastle for two hours.",
+    "uz": "By noon tomorrow, he ___ a sandcastle for two hours."
+   },
+   "options": [
+    "will have been building",
+    "had been building",
+    "is building",
+    "has been building"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, he will have been building a sandcastle for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, he will have been building a sandcastle for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, he ___ a book for two hours.",
+    "uz": "By noon tomorrow, he ___ a book for two hours."
+   },
+   "options": [
+    "has been reading",
+    "will have been reading",
+    "had been reading",
+    "is reading"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, he will have been reading a book for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, he will have been reading a book for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Aziz ___ a letter for two hours.",
+    "uz": "By noon tomorrow, Aziz ___ a letter for two hours."
+   },
+   "options": [
+    "has been writing",
+    "will have been writing",
+    "is writing",
+    "had been writing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been writing a letter for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been writing a letter for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, our teacher ___ a letter for two hours.",
+    "uz": "By noon tomorrow, our teacher ___ a letter for two hours."
+   },
+   "options": [
+    "is writing",
+    "has been writing",
+    "had been writing",
+    "will have been writing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, our teacher will have been writing a letter for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, our teacher will have been writing a letter for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, he ___ in the pool for two hours.",
+    "uz": "By noon tomorrow, he ___ in the pool for two hours."
+   },
+   "options": [
+    "will have been swimming",
+    "has been swimming",
+    "had been swimming",
+    "is swimming"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, he will have been swimming in the pool for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, he will have been swimming in the pool for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, you ___ a song for two hours.",
+    "uz": "By noon tomorrow, you ___ a song for two hours."
+   },
+   "options": [
+    "have been singing",
+    "had been singing",
+    "will have been singing",
+    "are singing"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, you will have been singing a song for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, you will have been singing a song for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, my friends ___ English for two hours.",
+    "uz": "By noon tomorrow, my friends ___ English for two hours."
+   },
+   "options": [
+    "have been studying",
+    "had been studying",
+    "are studying",
+    "will have been studying"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, my friends will have been studying English for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, my friends will have been studying English for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Malika ___ in the park for two hours.",
+    "uz": "By noon tomorrow, Malika ___ in the park for two hours."
+   },
+   "options": [
+    "had been running",
+    "will have been running",
+    "is running",
+    "has been running"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Malika will have been running in the park for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Malika will have been running in the park for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, our teacher ___ dinner for two hours.",
+    "uz": "By noon tomorrow, our teacher ___ dinner for two hours."
+   },
+   "options": [
+    "had been cooking",
+    "is cooking",
+    "has been cooking",
+    "will have been cooking"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, our teacher will have been cooking dinner for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, our teacher will have been cooking dinner for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, you ___ green tea for two hours.",
+    "uz": "By noon tomorrow, you ___ green tea for two hours."
+   },
+   "options": [
+    "had been drinking",
+    "will have been drinking",
+    "have been drinking",
+    "are drinking"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, you will have been drinking green tea for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, you will have been drinking green tea for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, Aziz ___ green tea for two hours.",
+    "uz": "By noon tomorrow, Aziz ___ green tea for two hours."
+   },
+   "options": [
+    "will have been drinking",
+    "has been drinking",
+    "had been drinking",
+    "is drinking"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, Aziz will have been drinking green tea for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, Aziz will have been drinking green tea for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, he ___ a song for two hours.",
+    "uz": "By noon tomorrow, he ___ a song for two hours."
+   },
+   "options": [
+    "had been singing",
+    "will have been singing",
+    "is singing",
+    "has been singing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, he will have been singing a song for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, he will have been singing a song for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, she ___ English for two hours.",
+    "uz": "By noon tomorrow, she ___ English for two hours."
+   },
+   "options": [
+    "will have been studying",
+    "is studying",
+    "has been studying",
+    "had been studying"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, she will have been studying English for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, she will have been studying English for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, we ___ the car for two hours.",
+    "uz": "By noon tomorrow, we ___ the car for two hours."
+   },
+   "options": [
+    "had been washing",
+    "are washing",
+    "have been washing",
+    "will have been washing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, we will have been washing the car for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, we will have been washing the car for two hours."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect-continuous.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "By noon tomorrow, he ___ my mother for two hours.",
+    "uz": "By noon tomorrow, he ___ my mother for two hours."
+   },
+   "options": [
+    "has been helping",
+    "is helping",
+    "had been helping",
+    "will have been helping"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «By noon tomorrow, … for two hours».",
+    "uz": "«By noon tomorrow, … for two hours» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«By noon tomorrow, … for two hours» (к полудню завтра … уже два часа) указывает на Future Perfect Continuous. Верно: By noon tomorrow, he will have been helping my mother for two hours.",
+    "uz": "«By noon tomorrow, … for two hours» (ertaga tushgacha … ikki soat davomida) Future Perfect Continuous ni koʻrsatadi. Toʻgʻri: By noon tomorrow, he will have been helping my mother for two hours."
+   }
+  }
+ ]
+}

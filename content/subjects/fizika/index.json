@@ -23,7 +23,7 @@
       },
       "grade": 7,
       "stage": "maktab",
-      "available": false
+      "available": true
     },
     {
       "id": "fiz.mech.pressure",

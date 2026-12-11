@@ -161,10 +161,12 @@ export function resolveRun(run, outcome, { wave = false } = {}) {
   return next;
 }
 
-// A stone from the siege on the wall: the combo starts over, nothing else is lost.
+// A stone from the siege on the wall: a life is lost and the combo starts over. The last life
+// ends the run.
 export function projectileHit(run) {
   if (run.over) return run;
-  return { ...run, combo: run.comboStart, hits: (run.hits ?? 0) + 1 };
+  const lives = run.lives - 1;
+  return { ...run, lives, combo: run.comboStart, hits: (run.hits ?? 0) + 1, over: lives <= 0 };
 }
 
 // Coins lying on the road between gates; a lane change picks them up. The cap counts coins

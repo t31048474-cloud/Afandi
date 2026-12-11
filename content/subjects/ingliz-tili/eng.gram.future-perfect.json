@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.future-perfect",
+ "title": {
+  "ru": "Future Perfect",
+  "uz": "Future Perfect"
+ },
+ "grade": 10,
+ "stage": "respublika",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Future Perfect",
+    "uz": "Future Perfect nima"
+   },
+   {
+    "type": "p",
+    "ru": "Future Perfect — будущее совершённое время. Оно показывает действие, которое закончится к определённому моменту в будущем.",
+    "uz": "Future Perfect — kelasi tugallangan zamon. U kelajakdagi maʼlum bir paytgacha tugaydigan ishni koʻrsatadi."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: will have + третья форма глагола: I will have finished, she will have finished. Отрицание: won't have + третья форма. Вопрос: Will + подлежащее + have + третья форма?",
+    "uz": "Tuzilishi: will have + feʻlning uchinchi shakli: I will have finished, she will have finished. Inkor: won't have + uchinchi shakl. Soʻroq: Will + ega + have + uchinchi shakl?"
+   },
+   {
+    "type": "example",
+    "ru": "I will have written the essay by tomorrow evening. — К завтрашнему вечеру я напишу сочинение.",
+    "uz": "I will have written the essay by tomorrow evening. — Ertaga kechqurungacha men inshoni yozib boʻlaman."
+   },
+   {
+    "type": "example",
+    "ru": "They will have built the bridge by 2030. — К 2030 году они построят мост.",
+    "uz": "They will have built the bridge by 2030. — 2030-yilgacha ular koʻprikni qurib boʻlishadi."
+   },
+   {
+    "type": "example",
+    "ru": "She won't have finished by then. — К тому времени она не закончит.",
+    "uz": "She won't have finished by then. — Oʻsha vaqtgacha u tugatmagan boʻladi."
+   },
+   {
+    "type": "example",
+    "ru": "Will you have read the book by Monday? — Ты прочитаешь книгу к понедельнику?",
+    "uz": "Will you have read the book by Monday? — Dushanbagacha kitobni oʻqib boʻlasanmi?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: by tomorrow evening, by next Monday, by 2030, by the time, before.",
+    "uz": "Yordamchi soʻzlar: by tomorrow evening, by next Monday, by 2030, by the time, before."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Вторая форма вместо третьей. Неверно: will have wrote. Верно: will have written.",
+    "uz": "Uchinchi shakl oʻrniga ikkinchisi. Notoʻgʻri: will have wrote. Toʻgʻri: will have written."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.future-perfect.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Future Perfect?",
+     "uz": "Future Perfect ning tuzilishi qanday?"
+    },
+    "options": [
+     "will have + V3",
+     "V-ed / V2",
+     "V / V-s",
+     "have / has + V3"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: will have + третья форма глагола: I will have finished, she will have finished. Отрицание: won't have + третья форма. Вопрос: Will + подлежащее + have + третья форма?",
+     "uz": "Tuzilishi: will have + feʻlning uchinchi shakli: I will have finished, she will have finished. Inkor: won't have + uchinchi shakl. Soʻroq: Will + ega + have + uchinchi shakl?"
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Future Perfect?",
+     "uz": "Future Perfect uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "by next Monday",
+     "already",
+     "before mum came home"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: by tomorrow evening, by next Monday, by 2030, by the time, before.",
+     "uz": "Yordamchi soʻzlar: by tomorrow evening, by next Monday, by 2030, by the time, before."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "They ___ green tea by next Monday.",
+     "uz": "They ___ green tea by next Monday."
+    },
+    "options": [
+     "have drunk",
+     "had drunk",
+     "will have drunk"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «by next Monday».",
+     "uz": "«by next Monday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: They will have drunk green tea by next Monday.",
+     "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have drunk green tea by next Monday."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.future-perfect.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ green tea by tomorrow evening.",
+    "uz": "They ___ green tea by tomorrow evening."
+   },
+   "options": [
+    "were drinking",
+    "will have drunk",
+    "had drunk",
+    "have drunk"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: They will have drunk green tea by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have drunk green tea by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a book by tomorrow evening.",
+    "uz": "We ___ a book by tomorrow evening."
+   },
+   "options": [
+    "had read",
+    "will have read",
+    "have read",
+    "were reading"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: We will have read a book by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: We will have read a book by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: They ___ (clean) the room by next Monday.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: They ___ (clean) the room by next Monday."
+   },
+   "accept": [
+    "will have cleaned"
+   ],
+   "hint": {
+    "ru": "Нужна схема will have + V3.",
+    "uz": "will have + V3 tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Future Perfect: will have + V3. Верно: They will have cleaned the room by next Monday.",
+    "uz": "Future Perfect: will have + V3. Toʻgʻri: They will have cleaned the room by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: He will have studied English by next Monday. → He ___ English by next Monday.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: He will have studied English by next Monday. → He ___ English by next Monday."
+   },
+   "accept": [
+    "won't have studied",
+    "will not have studied"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Future Perfect: won't have studied (полностью: will not have studied). Верно: He won't have studied English by next Monday.",
+    "uz": "Future Perfect da inkor: won't have studied (toʻliq: will not have studied). Toʻgʻri: He won't have studied English by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Future Perfect.",
+    "uz": "Soʻzlarni Future Perfect dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "we",
+    "the car",
+    "will",
+    "by tomorrow evening",
+    "have washed"
+   ],
+   "answer": [
+    2,
+    0,
+    4,
+    1,
+    3
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол will, затем подлежащее, затем остальная часть глагола. Верно: Will we have washed the car by tomorrow evening?",
+    "uz": "Avval yordamchi feʻl will, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Will we have washed the car by tomorrow evening?"
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a film by tomorrow evening.",
+    "uz": "They ___ a film by tomorrow evening."
+   },
+   "options": [
+    "have watched",
+    "were watching",
+    "will have watched",
+    "had watched"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: They will have watched a film by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have watched a film by tomorrow evening."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.future-perfect.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He had written a letter by next Monday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He had written a letter by next Monday."
+    },
+    "accept": [
+     "will have written"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by next Monday»?",
+     "uz": "«by next Monday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by next Monday» (к следующему понедельнику). Шаг 2. Оно требует Future Perfect, а в предложении стоит had written — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее He, поэтому форма: will have written. Верно: He will have written a letter by next Monday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by next Monday» (kelasi dushanbagacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa had written turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega He, shuning uchun shakl: will have written. Toʻgʻri: He will have written a letter by next Monday."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: We ___ dinner by next Monday.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: We ___ dinner by next Monday."
+    },
+    "options": [
+     "will have cooked",
+     "have cooked",
+     "had cooked",
+     "were cooking"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «by next Monday».",
+     "uz": "«by next Monday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: We will have cooked dinner by next Monday.",
+     "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: We will have cooked dinner by next Monday."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Malika was cooking dinner by tomorrow evening.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Malika was cooking dinner by tomorrow evening."
+    },
+    "accept": [
+     "will have cooked"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by tomorrow evening»?",
+     "uz": "«by tomorrow evening» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by tomorrow evening» (к завтрашнему вечеру). Шаг 2. Оно требует Future Perfect, а в предложении стоит was cooking — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее Malika, поэтому форма: will have cooked. Верно: Malika will have cooked dinner by tomorrow evening.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by tomorrow evening» (ertaga kechqurungacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa was cooking turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega Malika, shuning uchun shakl: will have cooked. Toʻgʻri: Malika will have cooked dinner by tomorrow evening."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: He ___ in the pool by tomorrow evening.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: He ___ in the pool by tomorrow evening."
+    },
+    "options": [
+     "will have swum",
+     "was swimming",
+     "had swum",
+     "has swum"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «by tomorrow evening».",
+     "uz": "«by tomorrow evening» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: He will have swum in the pool by tomorrow evening.",
+     "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: He will have swum in the pool by tomorrow evening."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.future-perfect.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He had cooked dinner by tomorrow evening.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He had cooked dinner by tomorrow evening."
+    },
+    "accept": [
+     "will have cooked"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by tomorrow evening»?",
+     "uz": "«by tomorrow evening» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by tomorrow evening» (к завтрашнему вечеру). Шаг 2. Оно требует Future Perfect, а в предложении стоит had cooked — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее He, поэтому форма: will have cooked. Верно: He will have cooked dinner by tomorrow evening.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by tomorrow evening» (ertaga kechqurungacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa had cooked turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega He, shuning uchun shakl: will have cooked. Toʻgʻri: He will have cooked dinner by tomorrow evening."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Aziz ___ in the pool by tomorrow evening.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Aziz ___ in the pool by tomorrow evening."
+    },
+    "options": [
+     "will have swum",
+     "was swimming",
+     "has swum",
+     "had swum"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «by tomorrow evening».",
+     "uz": "«by tomorrow evening» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: Aziz will have swum in the pool by tomorrow evening.",
+     "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Aziz will have swum in the pool by tomorrow evening."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: I was writing a letter by tomorrow evening.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: I was writing a letter by tomorrow evening."
+    },
+    "accept": [
+     "will have written"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by tomorrow evening»?",
+     "uz": "«by tomorrow evening» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by tomorrow evening» (к завтрашнему вечеру). Шаг 2. Оно требует Future Perfect, а в предложении стоит was writing — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее I, поэтому форма: will have written. Верно: I will have written a letter by tomorrow evening.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by tomorrow evening» (ertaga kechqurungacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa was writing turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega I, shuning uchun shakl: will have written. Toʻgʻri: I will have written a letter by tomorrow evening."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.future-perfect.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She had run in the park by next Monday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She had run in the park by next Monday."
+    },
+    "accept": [
+     "will have run"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by next Monday»?",
+     "uz": "«by next Monday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by next Monday» (к следующему понедельнику). Шаг 2. Оно требует Future Perfect, а в предложении стоит had run — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее She, поэтому форма: will have run. Верно: She will have run in the park by next Monday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by next Monday» (kelasi dushanbagacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa had run turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega She, shuning uchun shakl: will have run. Toʻgʻri: She will have run in the park by next Monday."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: You ___ in the pool by tomorrow evening.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: You ___ in the pool by tomorrow evening."
+    },
+    "options": [
+     "had swum",
+     "will have swum",
+     "have swum",
+     "were swimming"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «by tomorrow evening».",
+     "uz": "«by tomorrow evening» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: You will have swum in the pool by tomorrow evening.",
+     "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: You will have swum in the pool by tomorrow evening."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You were washing the car by tomorrow evening.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You were washing the car by tomorrow evening."
+    },
+    "accept": [
+     "will have washed"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by tomorrow evening»?",
+     "uz": "«by tomorrow evening» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by tomorrow evening» (к завтрашнему вечеру). Шаг 2. Оно требует Future Perfect, а в предложении стоит were washing — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее You, поэтому форма: will have washed. Верно: You will have washed the car by tomorrow evening.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by tomorrow evening» (ertaga kechqurungacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa were washing turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega You, shuning uchun shakl: will have washed. Toʻgʻri: You will have washed the car by tomorrow evening."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.future-perfect.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: We had helped my mother by next Monday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: We had helped my mother by next Monday."
+    },
+    "accept": [
+     "will have helped"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by next Monday»?",
+     "uz": "«by next Monday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by next Monday» (к следующему понедельнику). Шаг 2. Оно требует Future Perfect, а в предложении стоит had helped — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее We, поэтому форма: will have helped. Верно: We will have helped my mother by next Monday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by next Monday» (kelasi dushanbagacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa had helped turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega We, shuning uchun shakl: will have helped. Toʻgʻri: We will have helped my mother by next Monday."
+    }
+   },
+   {
+    "id": "eng.gram.future-perfect.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He has learned new words by next Monday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He has learned new words by next Monday."
+    },
+    "accept": [
+     "will have learned"
+    ],
+    "hint": {
+     "ru": "Какое время требует «by next Monday»?",
+     "uz": "«by next Monday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «by next Monday» (к следующему понедельнику). Шаг 2. Оно требует Future Perfect, а в предложении стоит has learned — это другое время. Шаг 3. Схема Future Perfect: will have + V3. Шаг 4. Подлежащее He, поэтому форма: will have learned. Верно: He will have learned new words by next Monday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «by next Monday» (kelasi dushanbagacha). 2-qadam. U Future Perfect ni talab qiladi, gapda esa has learned turibdi — bu boshqa zamon. 3-qadam. Future Perfect tuzilishi: will have + V3. 4-qadam. Ega He, shuning uchun shakl: will have learned. Toʻgʻri: He will have learned new words by next Monday."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.future-perfect.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ the room by next Monday.",
+    "uz": "He ___ the room by next Monday."
+   },
+   "options": [
+    "has cleaned",
+    "was cleaning",
+    "will have cleaned",
+    "had cleaned"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: He will have cleaned the room by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: He will have cleaned the room by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a song by next Monday.",
+    "uz": "My friends ___ a song by next Monday."
+   },
+   "options": [
+    "have sung",
+    "will have sung",
+    "were singing",
+    "had sung"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: My friends will have sung a song by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: My friends will have sung a song by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a song by tomorrow evening.",
+    "uz": "He ___ a song by tomorrow evening."
+   },
+   "options": [
+    "was singing",
+    "had sung",
+    "will have sung",
+    "has sung"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: He will have sung a song by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: He will have sung a song by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ in the pool by next Monday.",
+    "uz": "She ___ in the pool by next Monday."
+   },
+   "options": [
+    "was swimming",
+    "had swum",
+    "will have swum",
+    "has swum"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: She will have swum in the pool by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: She will have swum in the pool by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ English by next Monday.",
+    "uz": "They ___ English by next Monday."
+   },
+   "options": [
+    "had studied",
+    "will have studied",
+    "have studied",
+    "were studying"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: They will have studied English by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have studied English by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a sandcastle by next Monday.",
+    "uz": "Malika ___ a sandcastle by next Monday."
+   },
+   "options": [
+    "has built",
+    "will have built",
+    "had built",
+    "was building"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: Malika will have built a sandcastle by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Malika will have built a sandcastle by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ new words by next Monday.",
+    "uz": "They ___ new words by next Monday."
+   },
+   "options": [
+    "have learned",
+    "will have learned",
+    "were learning",
+    "had learned"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: They will have learned new words by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have learned new words by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a picture by tomorrow evening.",
+    "uz": "Aziz ___ a picture by tomorrow evening."
+   },
+   "options": [
+    "had drawn",
+    "will have drawn",
+    "has drawn",
+    "was drawing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: Aziz will have drawn a picture by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Aziz will have drawn a picture by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ dinner by next Monday.",
+    "uz": "My friends ___ dinner by next Monday."
+   },
+   "options": [
+    "have cooked",
+    "will have cooked",
+    "had cooked",
+    "were cooking"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: My friends will have cooked dinner by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: My friends will have cooked dinner by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a film by tomorrow evening.",
+    "uz": "Our teacher ___ a film by tomorrow evening."
+   },
+   "options": [
+    "will have watched",
+    "was watching",
+    "had watched",
+    "has watched"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: Our teacher will have watched a film by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Our teacher will have watched a film by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ the car by tomorrow evening.",
+    "uz": "They ___ the car by tomorrow evening."
+   },
+   "options": [
+    "have washed",
+    "had washed",
+    "were washing",
+    "will have washed"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: They will have washed the car by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have washed the car by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ green tea by next Monday.",
+    "uz": "He ___ green tea by next Monday."
+   },
+   "options": [
+    "was drinking",
+    "has drunk",
+    "had drunk",
+    "will have drunk"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: He will have drunk green tea by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: He will have drunk green tea by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ the car by next Monday.",
+    "uz": "I ___ the car by next Monday."
+   },
+   "options": [
+    "will have washed",
+    "have washed",
+    "was washing",
+    "had washed"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: I will have washed the car by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: I will have washed the car by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a picture by tomorrow evening.",
+    "uz": "They ___ a picture by tomorrow evening."
+   },
+   "options": [
+    "were drawing",
+    "had drawn",
+    "have drawn",
+    "will have drawn"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: They will have drawn a picture by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have drawn a picture by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a song by next Monday.",
+    "uz": "Aziz ___ a song by next Monday."
+   },
+   "options": [
+    "will have sung",
+    "has sung",
+    "was singing",
+    "had sung"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: Aziz will have sung a song by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Aziz will have sung a song by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a film by next Monday.",
+    "uz": "Aziz ___ a film by next Monday."
+   },
+   "options": [
+    "was watching",
+    "had watched",
+    "has watched",
+    "will have watched"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: Aziz will have watched a film by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Aziz will have watched a film by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ in the park by next Monday.",
+    "uz": "He ___ in the park by next Monday."
+   },
+   "options": [
+    "has run",
+    "had run",
+    "will have run",
+    "was running"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: He will have run in the park by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: He will have run in the park by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ green tea by next Monday.",
+    "uz": "My friends ___ green tea by next Monday."
+   },
+   "options": [
+    "will have drunk",
+    "were drinking",
+    "have drunk",
+    "had drunk"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: My friends will have drunk green tea by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: My friends will have drunk green tea by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a picture by next Monday.",
+    "uz": "She ___ a picture by next Monday."
+   },
+   "options": [
+    "had drawn",
+    "was drawing",
+    "will have drawn",
+    "has drawn"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: She will have drawn a picture by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: She will have drawn a picture by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ in the pool by next Monday.",
+    "uz": "They ___ in the pool by next Monday."
+   },
+   "options": [
+    "will have swum",
+    "had swum",
+    "have swum",
+    "were swimming"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: They will have swum in the pool by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have swum in the pool by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ the car by next Monday.",
+    "uz": "Aziz ___ the car by next Monday."
+   },
+   "options": [
+    "will have washed",
+    "has washed",
+    "had washed",
+    "was washing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: Aziz will have washed the car by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Aziz will have washed the car by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ in the park by next Monday.",
+    "uz": "They ___ in the park by next Monday."
+   },
+   "options": [
+    "were running",
+    "have run",
+    "will have run",
+    "had run"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: They will have run in the park by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: They will have run in the park by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ the car by next Monday.",
+    "uz": "He ___ the car by next Monday."
+   },
+   "options": [
+    "will have washed",
+    "had washed",
+    "was washing",
+    "has washed"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: He will have washed the car by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: He will have washed the car by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a book by tomorrow evening.",
+    "uz": "My friends ___ a book by tomorrow evening."
+   },
+   "options": [
+    "had read",
+    "will have read",
+    "have read",
+    "were reading"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: My friends will have read a book by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: My friends will have read a book by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ the room by next Monday.",
+    "uz": "Aziz ___ the room by next Monday."
+   },
+   "options": [
+    "had cleaned",
+    "will have cleaned",
+    "was cleaning",
+    "has cleaned"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: Aziz will have cleaned the room by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Aziz will have cleaned the room by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a letter by tomorrow evening.",
+    "uz": "Our teacher ___ a letter by tomorrow evening."
+   },
+   "options": [
+    "was writing",
+    "will have written",
+    "has written",
+    "had written"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: Our teacher will have written a letter by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: Our teacher will have written a letter by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ the room by tomorrow evening.",
+    "uz": "You ___ the room by tomorrow evening."
+   },
+   "options": [
+    "had cleaned",
+    "were cleaning",
+    "will have cleaned",
+    "have cleaned"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: You will have cleaned the room by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: You will have cleaned the room by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a picture by next Monday.",
+    "uz": "I ___ a picture by next Monday."
+   },
+   "options": [
+    "was drawing",
+    "will have drawn",
+    "had drawn",
+    "have drawn"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: I will have drawn a picture by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: I will have drawn a picture by next Monday."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a song by tomorrow evening.",
+    "uz": "I ___ a song by tomorrow evening."
+   },
+   "options": [
+    "will have sung",
+    "have sung",
+    "had sung",
+    "was singing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «by tomorrow evening».",
+    "uz": "«by tomorrow evening» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by tomorrow evening» (к завтрашнему вечеру) указывает на Future Perfect. Верно: I will have sung a song by tomorrow evening.",
+    "uz": "«by tomorrow evening» (ertaga kechqurungacha) Future Perfect ni koʻrsatadi. Toʻgʻri: I will have sung a song by tomorrow evening."
+   }
+  },
+  {
+   "id": "eng.gram.future-perfect.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ the room by next Monday.",
+    "uz": "We ___ the room by next Monday."
+   },
+   "options": [
+    "have cleaned",
+    "had cleaned",
+    "were cleaning",
+    "will have cleaned"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «by next Monday».",
+    "uz": "«by next Monday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«by next Monday» (к следующему понедельнику) указывает на Future Perfect. Верно: We will have cleaned the room by next Monday.",
+    "uz": "«by next Monday» (kelasi dushanbagacha) Future Perfect ni koʻrsatadi. Toʻgʻri: We will have cleaned the room by next Monday."
+   }
+  }
+ ]
+}

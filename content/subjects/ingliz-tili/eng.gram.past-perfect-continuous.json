@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.past-perfect-continuous",
+ "title": {
+  "ru": "Past Perfect Continuous",
+  "uz": "Past Perfect Continuous"
+ },
+ "grade": 9,
+ "stage": "viloyat",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Past Perfect Continuous",
+    "uz": "Past Perfect Continuous nima"
+   },
+   {
+    "type": "p",
+    "ru": "Past Perfect Continuous — прошедшее совершённое длительное время. Оно показывает действие, которое длилось какое-то время до момента в прошлом, и подчёркивает эту длительность.",
+    "uz": "Past Perfect Continuous — oʻtgan tugallangan davomli zamon. U oʻtmishdagi biror paytgacha qancha vaqt davom etgan ishni koʻrsatadi va shu davomiylikni taʼkidlaydi."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: had been + глагол с -ing, для всех лиц одинаково: I had been waiting, she had been waiting. Отрицание: hadn't been + -ing. Вопрос: Had + подлежащее + been + -ing?",
+    "uz": "Tuzilishi: had been + -ing li feʻl, barcha shaxslar uchun bir xil: I had been waiting, she had been waiting. Inkor: hadn't been + -ing. Soʻroq: Had + ega + been + -ing?"
+   },
+   {
+    "type": "example",
+    "ru": "She had been cooking for an hour before mum came home. — Она уже час готовила, когда мама пришла домой.",
+    "uz": "She had been cooking for an hour before mum came home. — Oyim uyga kelgunicha u bir soat davomida ovqat pishirgan edi."
+   },
+   {
+    "type": "example",
+    "ru": "We had been waiting for two hours when the bus arrived. — Мы ждали уже два часа, когда пришёл автобус.",
+    "uz": "We had been waiting for two hours when the bus arrived. — Avtobus kelganda biz ikki soatdan beri kutayotgan edik."
+   },
+   {
+    "type": "example",
+    "ru": "He was tired because he had been running. — Он устал, потому что бегал.",
+    "uz": "He was tired because he had been running. — U charchagan edi, chunki yugurgan edi."
+   },
+   {
+    "type": "example",
+    "ru": "How long had they been playing? — Как долго они уже играли?",
+    "uz": "How long had they been playing? — Ular qancha vaqtdan beri oʻynayotgan edi?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: for an hour / for two hours + before / when + Past Simple, how long.",
+    "uz": "Yordamchi soʻzlar: for an hour / for two hours + before / when + Past Simple, how long."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Have been вместо had been в прошлом. Неверно: When we arrived, she has been cooking for two hours. Верно: she had been cooking.",
+    "uz": "Oʻtmishda had been oʻrniga have been. Notoʻgʻri: When we arrived, she has been cooking for two hours. Toʻgʻri: she had been cooking."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.past-perfect-continuous.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Past Perfect Continuous?",
+     "uz": "Past Perfect Continuous ning tuzilishi qanday?"
+    },
+    "options": [
+     "will have + V3",
+     "had been + V-ing",
+     "will have been + V-ing",
+     "will + V"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: had been + глагол с -ing, для всех лиц одинаково: I had been waiting, she had been waiting. Отрицание: hadn't been + -ing. Вопрос: Had + подлежащее + been + -ing?",
+     "uz": "Tuzilishi: had been + -ing li feʻl, barcha shaxslar uchun bir xil: I had been waiting, she had been waiting. Inkor: hadn't been + -ing. Soʻroq: Had + ega + been + -ing?"
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Past Perfect Continuous?",
+     "uz": "Past Perfect Continuous uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "since morning",
+     "at this time tomorrow",
+     "for an hour before mum came home"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: for an hour / for two hours + before / when + Past Simple, how long.",
+     "uz": "Yordamchi soʻzlar: for an hour / for two hours + before / when + Past Simple, how long."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "We ___ the car for two hours when we arrived.",
+     "uz": "We ___ the car for two hours when we arrived."
+    },
+    "options": [
+     "have been washing",
+     "will be washing",
+     "had been washing"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «for two hours when we arrived».",
+     "uz": "«for two hours when we arrived» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: We had been washing the car for two hours when we arrived.",
+     "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been washing the car for two hours when we arrived."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.past-perfect-continuous.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ football for two hours when we arrived.",
+    "uz": "Our teacher ___ football for two hours when we arrived."
+   },
+   "options": [
+    "had been playing",
+    "has been playing",
+    "plays",
+    "will be playing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: Our teacher had been playing football for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher had been playing football for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ in the pool for an hour before mum came home.",
+    "uz": "Malika ___ in the pool for an hour before mum came home."
+   },
+   "options": [
+    "has been swimming",
+    "swims",
+    "will be swimming",
+    "had been swimming"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Malika had been swimming in the pool for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika had been swimming in the pool for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: Aziz ___ (build) a sandcastle for an hour before mum came home.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: Aziz ___ (build) a sandcastle for an hour before mum came home."
+   },
+   "accept": [
+    "had been building"
+   ],
+   "hint": {
+    "ru": "Нужна схема had been + V-ing.",
+    "uz": "had been + V-ing tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Past Perfect Continuous: had been + V-ing. Верно: Aziz had been building a sandcastle for an hour before mum came home.",
+    "uz": "Past Perfect Continuous: had been + V-ing. Toʻgʻri: Aziz had been building a sandcastle for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: They had been reading a book for an hour before mum came home. → They ___ a book for an hour before mum came home.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: They had been reading a book for an hour before mum came home. → They ___ a book for an hour before mum came home."
+   },
+   "accept": [
+    "hadn't been reading",
+    "had not been reading"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Past Perfect Continuous: hadn't been reading (полностью: had not been reading). Верно: They hadn't been reading a book for an hour before mum came home.",
+    "uz": "Past Perfect Continuous da inkor: hadn't been reading (toʻliq: had not been reading). Toʻgʻri: They hadn't been reading a book for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Past Perfect Continuous.",
+    "uz": "Soʻzlarni Past Perfect Continuous dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "had",
+    "been watching",
+    "he",
+    "a film",
+    "for two hours when we arrived"
+   ],
+   "answer": [
+    0,
+    2,
+    1,
+    3,
+    4
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол had, затем подлежащее, затем остальная часть глагола. Верно: Had he been watching a film for two hours when we arrived?",
+    "uz": "Avval yordamchi feʻl had, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Had he been watching a film for two hours when we arrived?"
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ dinner for two hours when we arrived.",
+    "uz": "I ___ dinner for two hours when we arrived."
+   },
+   "options": [
+    "will be cooking",
+    "had been cooking",
+    "have been cooking",
+    "cook"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: I had been cooking dinner for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: I had been cooking dinner for two hours when we arrived."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He has been cooking dinner for an hour before mum came home.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He has been cooking dinner for an hour before mum came home."
+    },
+    "accept": [
+     "had been cooking"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for an hour before mum came home»?",
+     "uz": "«for an hour before mum came home» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for an hour before mum came home» (уже час до того, как мама пришла домой). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит has been cooking — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее He, поэтому форма: had been cooking. Верно: He had been cooking dinner for an hour before mum came home.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa has been cooking turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega He, shuning uchun shakl: had been cooking. Toʻgʻri: He had been cooking dinner for an hour before mum came home."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: My friends ___ a letter for two hours when we arrived.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: My friends ___ a letter for two hours when we arrived."
+    },
+    "options": [
+     "will be writing",
+     "write",
+     "have been writing",
+     "had been writing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «for two hours when we arrived».",
+     "uz": "«for two hours when we arrived» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: My friends had been writing a letter for two hours when we arrived.",
+     "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: My friends had been writing a letter for two hours when we arrived."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends clean the room for two hours when we arrived.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends clean the room for two hours when we arrived."
+    },
+    "accept": [
+     "had been cleaning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours when we arrived»?",
+     "uz": "«for two hours when we arrived» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours when we arrived» (уже два часа, когда мы приехали). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит clean — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: had been cleaning. Верно: My friends had been cleaning the room for two hours when we arrived.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours when we arrived» (biz kelganimizda ikki soatdan beri). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa clean turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: had been cleaning. Toʻgʻri: My friends had been cleaning the room for two hours when we arrived."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Malika ___ the car for an hour before mum came home.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Malika ___ the car for an hour before mum came home."
+    },
+    "options": [
+     "had been washing",
+     "has been washing",
+     "washes",
+     "will be washing"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «for an hour before mum came home».",
+     "uz": "«for an hour before mum came home» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Malika had been washing the car for an hour before mum came home.",
+     "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika had been washing the car for an hour before mum came home."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Malika has been learning new words for two hours when we arrived.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Malika has been learning new words for two hours when we arrived."
+    },
+    "accept": [
+     "had been learning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours when we arrived»?",
+     "uz": "«for two hours when we arrived» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours when we arrived» (уже два часа, когда мы приехали). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит has been learning — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее Malika, поэтому форма: had been learning. Верно: Malika had been learning new words for two hours when we arrived.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours when we arrived» (biz kelganimizda ikki soatdan beri). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa has been learning turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega Malika, shuning uchun shakl: had been learning. Toʻgʻri: Malika had been learning new words for two hours when we arrived."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: We ___ dinner for two hours when we arrived.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: We ___ dinner for two hours when we arrived."
+    },
+    "options": [
+     "have been cooking",
+     "will be cooking",
+     "had been cooking",
+     "cook"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «for two hours when we arrived».",
+     "uz": "«for two hours when we arrived» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: We had been cooking dinner for two hours when we arrived.",
+     "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been cooking dinner for two hours when we arrived."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You watch a film for an hour before mum came home.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You watch a film for an hour before mum came home."
+    },
+    "accept": [
+     "had been watching"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for an hour before mum came home»?",
+     "uz": "«for an hour before mum came home» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for an hour before mum came home» (уже час до того, как мама пришла домой). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит watch — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее You, поэтому форма: had been watching. Верно: You had been watching a film for an hour before mum came home.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa watch turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega You, shuning uchun shakl: had been watching. Toʻgʻri: You had been watching a film for an hour before mum came home."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Our teacher has been building a sandcastle for two hours when we arrived.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Our teacher has been building a sandcastle for two hours when we arrived."
+    },
+    "accept": [
+     "had been building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours when we arrived»?",
+     "uz": "«for two hours when we arrived» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours when we arrived» (уже два часа, когда мы приехали). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит has been building — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее Our teacher, поэтому форма: had been building. Верно: Our teacher had been building a sandcastle for two hours when we arrived.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours when we arrived» (biz kelganimizda ikki soatdan beri). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa has been building turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega Our teacher, shuning uchun shakl: had been building. Toʻgʻri: Our teacher had been building a sandcastle for two hours when we arrived."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: She ___ a book for an hour before mum came home.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: She ___ a book for an hour before mum came home."
+    },
+    "options": [
+     "had been reading",
+     "will be reading",
+     "has been reading",
+     "reads"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «for an hour before mum came home».",
+     "uz": "«for an hour before mum came home» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: She had been reading a book for an hour before mum came home.",
+     "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: She had been reading a book for an hour before mum came home."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She learns new words for an hour before mum came home.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She learns new words for an hour before mum came home."
+    },
+    "accept": [
+     "had been learning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for an hour before mum came home»?",
+     "uz": "«for an hour before mum came home» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for an hour before mum came home» (уже час до того, как мама пришла домой). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит learns — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее She, поэтому форма: had been learning. Верно: She had been learning new words for an hour before mum came home.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa learns turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega She, shuning uchun shakl: had been learning. Toʻgʻri: She had been learning new words for an hour before mum came home."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They have been watching a film for two hours when we arrived.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They have been watching a film for two hours when we arrived."
+    },
+    "accept": [
+     "had been watching"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours when we arrived»?",
+     "uz": "«for two hours when we arrived» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours when we arrived» (уже два часа, когда мы приехали). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит have been watching — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее They, поэтому форма: had been watching. Верно: They had been watching a film for two hours when we arrived.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours when we arrived» (biz kelganimizda ikki soatdan beri). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa have been watching turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega They, shuning uchun shakl: had been watching. Toʻgʻri: They had been watching a film for two hours when we arrived."
+    }
+   },
+   {
+    "id": "eng.gram.past-perfect-continuous.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Our teacher will be drinking green tea for two hours when we arrived.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Our teacher will be drinking green tea for two hours when we arrived."
+    },
+    "accept": [
+     "had been drinking"
+    ],
+    "hint": {
+     "ru": "Какое время требует «for two hours when we arrived»?",
+     "uz": "«for two hours when we arrived» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «for two hours when we arrived» (уже два часа, когда мы приехали). Шаг 2. Оно требует Past Perfect Continuous, а в предложении стоит will be drinking — это другое время. Шаг 3. Схема Past Perfect Continuous: had been + V-ing. Шаг 4. Подлежащее Our teacher, поэтому форма: had been drinking. Верно: Our teacher had been drinking green tea for two hours when we arrived.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «for two hours when we arrived» (biz kelganimizda ikki soatdan beri). 2-qadam. U Past Perfect Continuous ni talab qiladi, gapda esa will be drinking turibdi — bu boshqa zamon. 3-qadam. Past Perfect Continuous tuzilishi: had been + V-ing. 4-qadam. Ega Our teacher, shuning uchun shakl: had been drinking. Toʻgʻri: Our teacher had been drinking green tea for two hours when we arrived."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.past-perfect-continuous.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ green tea for two hours when we arrived.",
+    "uz": "We ___ green tea for two hours when we arrived."
+   },
+   "options": [
+    "have been drinking",
+    "had been drinking",
+    "drink",
+    "will be drinking"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: We had been drinking green tea for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been drinking green tea for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a book for two hours when we arrived.",
+    "uz": "My friends ___ a book for two hours when we arrived."
+   },
+   "options": [
+    "will be reading",
+    "had been reading",
+    "read",
+    "have been reading"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: My friends had been reading a book for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: My friends had been reading a book for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ a sandcastle for two hours when we arrived.",
+    "uz": "Our teacher ___ a sandcastle for two hours when we arrived."
+   },
+   "options": [
+    "has been building",
+    "builds",
+    "had been building",
+    "will be building"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: Our teacher had been building a sandcastle for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher had been building a sandcastle for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a book for two hours when we arrived.",
+    "uz": "I ___ a book for two hours when we arrived."
+   },
+   "options": [
+    "read",
+    "will be reading",
+    "had been reading",
+    "have been reading"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: I had been reading a book for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: I had been reading a book for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ green tea for two hours when we arrived.",
+    "uz": "She ___ green tea for two hours when we arrived."
+   },
+   "options": [
+    "has been drinking",
+    "will be drinking",
+    "had been drinking",
+    "drinks"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: She had been drinking green tea for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: She had been drinking green tea for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ my mother for two hours when we arrived.",
+    "uz": "My friends ___ my mother for two hours when we arrived."
+   },
+   "options": [
+    "had been helping",
+    "help",
+    "will be helping",
+    "have been helping"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: My friends had been helping my mother for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: My friends had been helping my mother for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ in the pool for an hour before mum came home.",
+    "uz": "Malika ___ in the pool for an hour before mum came home."
+   },
+   "options": [
+    "has been swimming",
+    "swims",
+    "will be swimming",
+    "had been swimming"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Malika had been swimming in the pool for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika had been swimming in the pool for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a letter for an hour before mum came home.",
+    "uz": "Malika ___ a letter for an hour before mum came home."
+   },
+   "options": [
+    "writes",
+    "had been writing",
+    "has been writing",
+    "will be writing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Malika had been writing a letter for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika had been writing a letter for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ in the park for two hours when we arrived.",
+    "uz": "He ___ in the park for two hours when we arrived."
+   },
+   "options": [
+    "had been running",
+    "runs",
+    "will be running",
+    "has been running"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: He had been running in the park for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: He had been running in the park for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ football for an hour before mum came home.",
+    "uz": "They ___ football for an hour before mum came home."
+   },
+   "options": [
+    "have been playing",
+    "will be playing",
+    "had been playing",
+    "play"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: They had been playing football for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: They had been playing football for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a picture for two hours when we arrived.",
+    "uz": "She ___ a picture for two hours when we arrived."
+   },
+   "options": [
+    "had been drawing",
+    "will be drawing",
+    "draws",
+    "has been drawing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: She had been drawing a picture for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: She had been drawing a picture for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a film for two hours when we arrived.",
+    "uz": "We ___ a film for two hours when we arrived."
+   },
+   "options": [
+    "will be watching",
+    "had been watching",
+    "watch",
+    "have been watching"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: We had been watching a film for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been watching a film for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ the room for two hours when we arrived.",
+    "uz": "You ___ the room for two hours when we arrived."
+   },
+   "options": [
+    "have been cleaning",
+    "clean",
+    "will be cleaning",
+    "had been cleaning"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: You had been cleaning the room for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: You had been cleaning the room for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ football for an hour before mum came home.",
+    "uz": "We ___ football for an hour before mum came home."
+   },
+   "options": [
+    "have been playing",
+    "had been playing",
+    "will be playing",
+    "play"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: We had been playing football for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been playing football for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ new words for two hours when we arrived.",
+    "uz": "He ___ new words for two hours when we arrived."
+   },
+   "options": [
+    "had been learning",
+    "has been learning",
+    "will be learning",
+    "learns"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: He had been learning new words for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: He had been learning new words for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ English for an hour before mum came home.",
+    "uz": "He ___ English for an hour before mum came home."
+   },
+   "options": [
+    "had been studying",
+    "studies",
+    "has been studying",
+    "will be studying"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: He had been studying English for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: He had been studying English for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ the room for an hour before mum came home.",
+    "uz": "Aziz ___ the room for an hour before mum came home."
+   },
+   "options": [
+    "has been cleaning",
+    "will be cleaning",
+    "had been cleaning",
+    "cleans"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Aziz had been cleaning the room for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Aziz had been cleaning the room for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ the car for an hour before mum came home.",
+    "uz": "We ___ the car for an hour before mum came home."
+   },
+   "options": [
+    "will be washing",
+    "have been washing",
+    "wash",
+    "had been washing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: We had been washing the car for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been washing the car for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ English for an hour before mum came home.",
+    "uz": "Our teacher ___ English for an hour before mum came home."
+   },
+   "options": [
+    "had been studying",
+    "studies",
+    "has been studying",
+    "will be studying"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Our teacher had been studying English for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher had been studying English for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a film for two hours when we arrived.",
+    "uz": "They ___ a film for two hours when we arrived."
+   },
+   "options": [
+    "watch",
+    "had been watching",
+    "have been watching",
+    "will be watching"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: They had been watching a film for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: They had been watching a film for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ dinner for two hours when we arrived.",
+    "uz": "We ___ dinner for two hours when we arrived."
+   },
+   "options": [
+    "will be cooking",
+    "cook",
+    "had been cooking",
+    "have been cooking"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: We had been cooking dinner for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been cooking dinner for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ the room for an hour before mum came home.",
+    "uz": "We ___ the room for an hour before mum came home."
+   },
+   "options": [
+    "clean",
+    "had been cleaning",
+    "have been cleaning",
+    "will be cleaning"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: We had been cleaning the room for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been cleaning the room for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ my mother for an hour before mum came home.",
+    "uz": "Our teacher ___ my mother for an hour before mum came home."
+   },
+   "options": [
+    "helps",
+    "will be helping",
+    "had been helping",
+    "has been helping"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Our teacher had been helping my mother for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher had been helping my mother for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ dinner for an hour before mum came home.",
+    "uz": "Malika ___ dinner for an hour before mum came home."
+   },
+   "options": [
+    "had been cooking",
+    "will be cooking",
+    "cooks",
+    "has been cooking"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: Malika had been cooking dinner for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Malika had been cooking dinner for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a book for two hours when we arrived.",
+    "uz": "They ___ a book for two hours when we arrived."
+   },
+   "options": [
+    "read",
+    "had been reading",
+    "will be reading",
+    "have been reading"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: They had been reading a book for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: They had been reading a book for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ English for two hours when we arrived.",
+    "uz": "We ___ English for two hours when we arrived."
+   },
+   "options": [
+    "had been studying",
+    "study",
+    "will be studying",
+    "have been studying"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: We had been studying English for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: We had been studying English for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ dinner for an hour before mum came home.",
+    "uz": "She ___ dinner for an hour before mum came home."
+   },
+   "options": [
+    "has been cooking",
+    "will be cooking",
+    "had been cooking",
+    "cooks"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: She had been cooking dinner for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: She had been cooking dinner for an hour before mum came home."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ dinner for two hours when we arrived.",
+    "uz": "I ___ dinner for two hours when we arrived."
+   },
+   "options": [
+    "cook",
+    "will be cooking",
+    "had been cooking",
+    "have been cooking"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: I had been cooking dinner for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: I had been cooking dinner for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ football for two hours when we arrived.",
+    "uz": "Our teacher ___ football for two hours when we arrived."
+   },
+   "options": [
+    "will be playing",
+    "had been playing",
+    "has been playing",
+    "plays"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for two hours when we arrived».",
+    "uz": "«for two hours when we arrived» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for two hours when we arrived» (уже два часа, когда мы приехали) указывает на Past Perfect Continuous. Верно: Our teacher had been playing football for two hours when we arrived.",
+    "uz": "«for two hours when we arrived» (biz kelganimizda ikki soatdan beri) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: Our teacher had been playing football for two hours when we arrived."
+   }
+  },
+  {
+   "id": "eng.gram.past-perfect-continuous.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ English for an hour before mum came home.",
+    "uz": "She ___ English for an hour before mum came home."
+   },
+   "options": [
+    "studies",
+    "had been studying",
+    "will be studying",
+    "has been studying"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «for an hour before mum came home».",
+    "uz": "«for an hour before mum came home» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«for an hour before mum came home» (уже час до того, как мама пришла домой) указывает на Past Perfect Continuous. Верно: She had been studying English for an hour before mum came home.",
+    "uz": "«for an hour before mum came home» (oyim uyga kelgunicha bir soat davomida) Past Perfect Continuous ni koʻrsatadi. Toʻgʻri: She had been studying English for an hour before mum came home."
+   }
+  }
+ ]
+}

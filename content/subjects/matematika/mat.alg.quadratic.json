@@ -1,0 +1,1160 @@
+{
+ "id": "mat.alg.quadratic",
+ "title": {
+  "ru": "Квадратные уравнения",
+  "uz": "Kvadrat tenglamalar"
+ },
+ "grade": 8,
+ "stage": "tuman",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое квадратное уравнение",
+    "uz": "Kvadrat tenglama nima"
+   },
+   {
+    "type": "p",
+    "ru": "Квадратное уравнение — это уравнение вида ax² + bx + c = 0, где a ≠ 0. Числа a, b, c называются коэффициентами, а x — неизвестным. У такого уравнения может быть два корня, один корень или ни одного.",
+    "uz": "Kvadrat tenglama — ax² + bx + c = 0 koʻrinishidagi tenglama, bunda a ≠ 0. a, b, c sonlari koeffitsiyentlar, x esa nomaʼlum deyiladi. Bunday tenglamaning ikkita, bitta ildizi boʻlishi yoki umuman boʻlmasligi mumkin."
+   },
+   {
+    "type": "h2",
+    "ru": "Дискриминант",
+    "uz": "Diskriminant"
+   },
+   {
+    "type": "math",
+    "latex": "D = b^2 - 4ac"
+   },
+   {
+    "type": "p",
+    "ru": "Если D > 0 — два корня, если D = 0 — один корень, если D < 0 — действительных корней нет. Корни находят по формуле:",
+    "uz": "Agar D > 0 boʻlsa — ikkita ildiz, D = 0 boʻlsa — bitta ildiz, D < 0 boʻlsa — haqiqiy ildiz yoʻq. Ildizlar quyidagi formula bilan topiladi:"
+   },
+   {
+    "type": "math",
+    "latex": "x_{1,2} = \\frac{-b \\pm \\sqrt{D}}{2a}"
+   },
+   {
+    "type": "example",
+    "ru": "x² − 5x + 6 = 0: D = 25 − 24 = 1, x₁ = (5 + 1)/2 = 3, x₂ = (5 − 1)/2 = 2.",
+    "uz": "x² − 5x + 6 = 0: D = 25 − 24 = 1, x₁ = (5 + 1)/2 = 3, x₂ = (5 − 1)/2 = 2."
+   },
+   {
+    "type": "h2",
+    "ru": "Теорема Виета",
+    "uz": "Viyet teoremasi"
+   },
+   {
+    "type": "p",
+    "ru": "Для приведённого уравнения x² + px + q = 0 сумма корней равна −p, а произведение равно q. Это помогает быстро угадывать целые корни.",
+    "uz": "Keltirilgan x² + px + q = 0 tenglamada ildizlar yigʻindisi −p ga, koʻpaytmasi esa q ga teng. Bu butun ildizlarni tez topishga yordam beradi."
+   },
+   {
+    "type": "example",
+    "ru": "x² − 7x + 10 = 0: сумма корней 7, произведение 10, значит корни 2 и 5.",
+    "uz": "x² − 7x + 10 = 0: ildizlar yigʻindisi 7, koʻpaytmasi 10, demak ildizlar 2 va 5."
+   },
+   {
+    "type": "note",
+    "ru": "Частая ошибка: забыть знак. Если b = −5, то −b = 5, а b² = 25, а не −25.",
+    "uz": "Koʻp uchraydigan xato: ishorani unutish. Agar b = −5 boʻlsa, −b = 5, b² esa 25 ga teng, −25 emas."
+   }
+  ],
+  "check": [
+   {
+    "id": "mat.alg.quadratic.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Найдите дискриминант уравнения $x^2 + 12x + 36 = 0$",
+     "uz": "$x^2 + 12x + 36 = 0$ tenglamaning diskriminantini toping"
+    },
+    "options": [
+     "4",
+     "0",
+     "288"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "D = b² − 4ac. Аккуратно со знаками.",
+     "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+    },
+    "explain": {
+     "ru": "a = 1, b = 12, c = 36. D = b² − 4ac = 144 − 144 = 0.",
+     "uz": "a = 1, b = 12, c = 36. D = b² − 4ac = 144 − 144 = 0."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Найдите сумму корней уравнения $x^2 - 4x + 3 = 0$",
+     "uz": "$x^2 - 4x + 3 = 0$ tenglama ildizlari yigʻindisini toping"
+    },
+    "options": [
+     "5",
+     "3",
+     "-4",
+     "4"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+     "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+    },
+    "explain": {
+     "ru": "По теореме Виета сумма корней равна −b = 4. Корни: 1 и 3.",
+     "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = 4. Ildizlar: 1 va 3."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "Сколько корней у уравнения $x^2 + 2x + 4 = 0$?",
+     "uz": "$x^2 + 2x + 4 = 0$ tenglamaning nechta ildizi bor?"
+    },
+    "options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Посчитайте дискриминант и посмотрите на его знак.",
+     "uz": "Diskriminantni hisoblang va ishorasiga qarang."
+    },
+    "explain": {
+     "ru": "D = 4 − 16 = -12. D < 0 — корней нет.",
+     "uz": "D = 4 − 16 = -12. D < 0 — ildiz yoʻq."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "mat.alg.quadratic.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 + 10x + 24 = 0$",
+    "uz": "$x^2 + 10x + 24 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "10",
+    "24",
+    "-9",
+    "-10"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = -10. Корни: -6 и -4.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = -10. Ildizlar: -6 va -4."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.hw.2",
+   "type": "numeric",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 + 5x + 6 = 0$",
+    "uz": "$x^2 + 5x + 6 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "answer": 6,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = 6. Корни: -3 и -2.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 6. Ildizlar: -3 va -2."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.hw.3",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - 6x + 5 = 0$",
+    "uz": "$x^2 - 6x + 5 = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "20",
+    "16",
+    "56",
+    "-16"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -6, c = 5. D = b² − 4ac = 36 − 20 = 16.",
+    "uz": "a = 1, b = -6, c = 5. D = b² − 4ac = 36 − 20 = 16."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.hw.4",
+   "type": "numeric",
+   "q": {
+    "ru": "Решите уравнение $x^2 - 3x - 10 = 0$ и укажите больший корень.",
+    "uz": "$x^2 - 3x - 10 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "answer": 5,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 49. Корни -2 и 5 (проверка по Виета: сумма 3, произведение -10). Больший: 5.",
+    "uz": "D = 49. Ildizlar -2 va 5 (Viyet boʻyicha tekshiruv: yigʻindi 3, koʻpaytma -10). Kattasi: 5."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.hw.5",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 - 4x - 21 = 0$",
+    "uz": "$x^2 - 4x - 21 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "4",
+    "5",
+    "-4",
+    "-21"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = 4. Корни: -3 и 7.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = 4. Ildizlar: -3 va 7."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.hw.6",
+   "type": "numeric",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 + 5x = 0$",
+    "uz": "$x^2 + 5x = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "answer": 0,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = 0. Корни: -5 и 0.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 0. Ildizlar: -5 va 0."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "mat.alg.quadratic.ol-m.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите сумму корней уравнения $x^2 - x - 6 = 0$",
+     "uz": "$x^2 - x - 6 = 0$ tenglama ildizlari yigʻindisini toping"
+    },
+    "answer": 1,
+    "hint": {
+     "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+     "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+    },
+    "explain": {
+     "ru": "По теореме Виета сумма корней равна −b = 1. Корни: -2 и 3.",
+     "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = 1. Ildizlar: -2 va 3."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-m.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите произведение корней уравнения $x^2 - 6x = 0$",
+     "uz": "$x^2 - 6x = 0$ tenglama ildizlari koʻpaytmasini toping"
+    },
+    "answer": 0,
+    "hint": {
+     "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+     "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+    },
+    "explain": {
+     "ru": "По теореме Виета произведение корней равно c = 0. Корни: 0 и 6.",
+     "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 0. Ildizlar: 0 va 6."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-m.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите дискриминант уравнения $x^2 + x - 12 = 0$",
+     "uz": "$x^2 + x - 12 = 0$ tenglamaning diskriminantini toping"
+    },
+    "answer": 49,
+    "hint": {
+     "ru": "D = b² − 4ac. Аккуратно со знаками.",
+     "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+    },
+    "explain": {
+     "ru": "a = 1, b = 1, c = -12. D = b² − 4ac = 1 − -48 = 49.",
+     "uz": "a = 1, b = 1, c = -12. D = b² − 4ac = 1 − -48 = 49."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-m.4",
+    "type": "numeric",
+    "q": {
+     "ru": "Решите уравнение $x^2 - 1 = 0$ и укажите больший корень.",
+     "uz": "$x^2 - 1 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+    },
+    "answer": 1,
+    "hint": {
+     "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+     "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+    },
+    "explain": {
+     "ru": "D = 4. Корни -1 и 1 (проверка по Виета: сумма 0, произведение -1). Больший: 1.",
+     "uz": "D = 4. Ildizlar -1 va 1 (Viyet boʻyicha tekshiruv: yigʻindi 0, koʻpaytma -1). Kattasi: 1."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "mat.alg.quadratic.ol-t.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите сумму корней уравнения $x^2 - x - 20 = 0$",
+     "uz": "$x^2 - x - 20 = 0$ tenglama ildizlari yigʻindisini toping"
+    },
+    "answer": 1,
+    "hint": {
+     "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+     "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+    },
+    "explain": {
+     "ru": "По теореме Виета сумма корней равна −b = 1. Корни: -4 и 5.",
+     "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = 1. Ildizlar: -4 va 5."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-t.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите произведение корней уравнения $x^2 + 3x - 4 = 0$",
+     "uz": "$x^2 + 3x - 4 = 0$ tenglama ildizlari koʻpaytmasini toping"
+    },
+    "answer": -4,
+    "hint": {
+     "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+     "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+    },
+    "explain": {
+     "ru": "По теореме Виета произведение корней равно c = -4. Корни: -4 и 1.",
+     "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = -4. Ildizlar: -4 va 1."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-t.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите дискриминант уравнения $x^2 - 12x + 36 = 0$",
+     "uz": "$x^2 - 12x + 36 = 0$ tenglamaning diskriminantini toping"
+    },
+    "answer": 0,
+    "hint": {
+     "ru": "D = b² − 4ac. Аккуратно со знаками.",
+     "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+    },
+    "explain": {
+     "ru": "a = 1, b = -12, c = 36. D = b² − 4ac = 144 − 144 = 0.",
+     "uz": "a = 1, b = -12, c = 36. D = b² − 4ac = 144 − 144 = 0."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "mat.alg.quadratic.ol-v.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Решите уравнение $x^2 + 8x + 7 = 0$ и укажите больший корень.",
+     "uz": "$x^2 + 8x + 7 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+    },
+    "answer": -1,
+    "hint": {
+     "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+     "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+    },
+    "explain": {
+     "ru": "D = 36. Корни -7 и -1 (проверка по Виета: сумма -8, произведение 7). Больший: -1.",
+     "uz": "D = 36. Ildizlar -7 va -1 (Viyet boʻyicha tekshiruv: yigʻindi -8, koʻpaytma 7). Kattasi: -1."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-v.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите сумму корней уравнения $x^2 + 3x - 10 = 0$",
+     "uz": "$x^2 + 3x - 10 = 0$ tenglama ildizlari yigʻindisini toping"
+    },
+    "answer": -3,
+    "hint": {
+     "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+     "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+    },
+    "explain": {
+     "ru": "По теореме Виета сумма корней равна −b = -3. Корни: -5 и 2.",
+     "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = -3. Ildizlar: -5 va 2."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-v.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите произведение корней уравнения $x^2 - 3x = 0$",
+     "uz": "$x^2 - 3x = 0$ tenglama ildizlari koʻpaytmasini toping"
+    },
+    "answer": 0,
+    "hint": {
+     "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+     "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+    },
+    "explain": {
+     "ru": "По теореме Виета произведение корней равно c = 0. Корни: 0 и 3.",
+     "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 0. Ildizlar: 0 va 3."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "mat.alg.quadratic.ol-r.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите дискриминант уравнения $x^2 - 5x - 6 = 0$",
+     "uz": "$x^2 - 5x - 6 = 0$ tenglamaning diskriminantini toping"
+    },
+    "answer": 49,
+    "hint": {
+     "ru": "D = b² − 4ac. Аккуратно со знаками.",
+     "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+    },
+    "explain": {
+     "ru": "a = 1, b = -5, c = -6. D = b² − 4ac = 25 − -24 = 49.",
+     "uz": "a = 1, b = -5, c = -6. D = b² − 4ac = 25 − -24 = 49."
+    }
+   },
+   {
+    "id": "mat.alg.quadratic.ol-r.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Решите уравнение $x^2 - 7x + 6 = 0$ и укажите больший корень.",
+     "uz": "$x^2 - 7x + 6 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+    },
+    "answer": 6,
+    "hint": {
+     "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+     "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+    },
+    "explain": {
+     "ru": "D = 25. Корни 1 и 6 (проверка по Виета: сумма 7, произведение 6). Больший: 6.",
+     "uz": "D = 25. Ildizlar 1 va 6 (Viyet boʻyicha tekshiruv: yigʻindi 7, koʻpaytma 6). Kattasi: 6."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "mat.alg.quadratic.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 + 5x - 6 = 0$",
+    "uz": "$x^2 + 5x - 6 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "5",
+    "-6",
+    "-4",
+    "-5"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = -5. Корни: -6 и 1.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = -5. Ildizlar: -6 va 1."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 + 6x + 8 = 0$",
+    "uz": "$x^2 + 6x + 8 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "10",
+    "8",
+    "-6",
+    "-8"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = 8. Корни: -4 и -2.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 8. Ildizlar: -4 va -2."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - x - 42 = 0$",
+    "uz": "$x^2 - x - 42 = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "-169",
+    "-167",
+    "173",
+    "169"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -1, c = -42. D = b² − 4ac = 1 − -168 = 169.",
+    "uz": "a = 1, b = -1, c = -42. D = b² − 4ac = 1 − -168 = 169."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "Решите уравнение $x^2 + 6x + 5 = 0$ и укажите больший корень.",
+    "uz": "$x^2 + 6x + 5 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "options": [
+    "-1",
+    "-5",
+    "0",
+    "1"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 16. Корни -5 и -1 (проверка по Виета: сумма -6, произведение 5). Больший: -1.",
+    "uz": "D = 16. Ildizlar -5 va -1 (Viyet boʻyicha tekshiruv: yigʻindi -6, koʻpaytma 5). Kattasi: -1."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 + 8x + 12 = 0$",
+    "uz": "$x^2 + 8x + 12 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "-8",
+    "-7",
+    "12",
+    "8"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = -8. Корни: -6 и -2.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = -8. Ildizlar: -6 va -2."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 + 8x + 15 = 0$",
+    "uz": "$x^2 + 8x + 15 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "-8",
+    "15",
+    "17",
+    "-15"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = 15. Корни: -5 и -3.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 15. Ildizlar: -5 va -3."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - 6x + 9 = 0$",
+    "uz": "$x^2 - 6x + 9 = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "72",
+    "0",
+    "4"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -6, c = 9. D = b² − 4ac = 36 − 36 = 0.",
+    "uz": "a = 1, b = -6, c = 9. D = b² − 4ac = 36 − 36 = 0."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "Решите уравнение $x^2 - 4x - 12 = 0$ и укажите больший корень.",
+    "uz": "$x^2 - 4x - 12 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "options": [
+    "-2",
+    "7",
+    "6",
+    "-6"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 64. Корни -2 и 6 (проверка по Виета: сумма 4, произведение -12). Больший: 6.",
+    "uz": "D = 64. Ildizlar -2 va 6 (Viyet boʻyicha tekshiruv: yigʻindi 4, koʻpaytma -12). Kattasi: 6."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 - 6x + 8 = 0$",
+    "uz": "$x^2 - 6x + 8 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "7",
+    "8",
+    "6",
+    "-6"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = 6. Корни: 2 и 4.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = 6. Ildizlar: 2 va 4."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 - 4 = 0$",
+    "uz": "$x^2 - 4 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "0",
+    "-4",
+    "4",
+    "-2"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = -4. Корни: -2 и 2.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = -4. Ildizlar: -2 va 2."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - 2x = 0$",
+    "uz": "$x^2 - 2x = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "-4",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -2, c = 0. D = b² − 4ac = 4 − 0 = 4.",
+    "uz": "a = 1, b = -2, c = 0. D = b² − 4ac = 4 − 0 = 4."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "Решите уравнение $x^2 - 2x - 24 = 0$ и укажите больший корень.",
+    "uz": "$x^2 - 2x - 24 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "options": [
+    "-4",
+    "-6",
+    "7",
+    "6"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 100. Корни -4 и 6 (проверка по Виета: сумма 2, произведение -24). Больший: 6.",
+    "uz": "D = 100. Ildizlar -4 va 6 (Viyet boʻyicha tekshiruv: yigʻindi 2, koʻpaytma -24). Kattasi: 6."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 - 5x + 4 = 0$",
+    "uz": "$x^2 - 5x + 4 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "6",
+    "-5",
+    "5",
+    "4"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = 5. Корни: 1 и 4.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = 5. Ildizlar: 1 va 4."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 - 8x + 7 = 0$",
+    "uz": "$x^2 - 8x + 7 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "7",
+    "9",
+    "-7",
+    "8"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = 7. Корни: 1 и 7.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 7. Ildizlar: 1 va 7."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - x - 30 = 0$",
+    "uz": "$x^2 - x - 30 = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "-119",
+    "121",
+    "-121",
+    "125"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -1, c = -30. D = b² − 4ac = 1 − -120 = 121.",
+    "uz": "a = 1, b = -1, c = -30. D = b² − 4ac = 1 − -120 = 121."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "Решите уравнение $x^2 - 36 = 0$ и укажите больший корень.",
+    "uz": "$x^2 - 36 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "options": [
+    "-6",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 144. Корни -6 и 6 (проверка по Виета: сумма 0, произведение -36). Больший: 6.",
+    "uz": "D = 144. Ildizlar -6 va 6 (Viyet boʻyicha tekshiruv: yigʻindi 0, koʻpaytma -36). Kattasi: 6."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 + 5x - 14 = 0$",
+    "uz": "$x^2 + 5x - 14 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "-14",
+    "-4",
+    "-5",
+    "5"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = -5. Корни: -7 и 2.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = -5. Ildizlar: -7 va 2."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 + 12x + 35 = 0$",
+    "uz": "$x^2 + 12x + 35 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "-12",
+    "37",
+    "-35",
+    "35"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = 35. Корни: -7 и -5.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 35. Ildizlar: -7 va -5."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - 7x + 12 = 0$",
+    "uz": "$x^2 - 7x + 12 = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "-1",
+    "1",
+    "5",
+    "97"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -7, c = 12. D = b² − 4ac = 49 − 48 = 1.",
+    "uz": "a = 1, b = -7, c = 12. D = b² − 4ac = 49 − 48 = 1."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "Решите уравнение $x^2 - 9x + 14 = 0$ и укажите больший корень.",
+    "uz": "$x^2 - 9x + 14 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "options": [
+    "8",
+    "-7",
+    "2",
+    "7"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 25. Корни 2 и 7 (проверка по Виета: сумма 9, произведение 14). Больший: 7.",
+    "uz": "D = 25. Ildizlar 2 va 7 (Viyet boʻyicha tekshiruv: yigʻindi 9, koʻpaytma 14). Kattasi: 7."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 + 6x = 0$",
+    "uz": "$x^2 + 6x = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "6",
+    "0",
+    "-6",
+    "-5"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = -6. Корни: -6 и 0.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = -6. Ildizlar: -6 va 0."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 - x - 12 = 0$",
+    "uz": "$x^2 - x - 12 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "1",
+    "12",
+    "-10",
+    "-12"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = -12. Корни: -3 и 4.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = -12. Ildizlar: -3 va 4."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - 11x + 30 = 0$",
+    "uz": "$x^2 - 11x + 30 = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "241",
+    "1",
+    "-1",
+    "5"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -11, c = 30. D = b² − 4ac = 121 − 120 = 1.",
+    "uz": "a = 1, b = -11, c = 30. D = b² − 4ac = 121 − 120 = 1."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "Решите уравнение $x^2 - 2x - 15 = 0$ и укажите больший корень.",
+    "uz": "$x^2 - 2x - 15 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "options": [
+    "-5",
+    "6",
+    "-3",
+    "5"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 64. Корни -3 и 5 (проверка по Виета: сумма 2, произведение -15). Больший: 5.",
+    "uz": "D = 64. Ildizlar -3 va 5 (Viyet boʻyicha tekshiruv: yigʻindi 2, koʻpaytma -15). Kattasi: 5."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 + 4x = 0$",
+    "uz": "$x^2 + 4x = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "0",
+    "-4",
+    "4",
+    "-3"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = -4. Корни: -4 и 0.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = -4. Ildizlar: -4 va 0."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 + 7x + 12 = 0$",
+    "uz": "$x^2 + 7x + 12 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "-7",
+    "-12",
+    "14",
+    "12"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = 12. Корни: -4 и -3.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = 12. Ildizlar: -4 va -3."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите дискриминант уравнения $x^2 - 7x = 0$",
+    "uz": "$x^2 - 7x = 0$ tenglamaning diskriminantini toping"
+   },
+   "options": [
+    "49",
+    "-49",
+    "53"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "D = b² − 4ac. Аккуратно со знаками.",
+    "uz": "D = b² − 4ac. Ishoralarga ehtiyot boʻling."
+   },
+   "explain": {
+    "ru": "a = 1, b = -7, c = 0. D = b² − 4ac = 49 − 0 = 49.",
+    "uz": "a = 1, b = -7, c = 0. D = b² − 4ac = 49 − 0 = 49."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "Решите уравнение $x^2 - 13x + 42 = 0$ и укажите больший корень.",
+    "uz": "$x^2 - 13x + 42 = 0$ tenglamani yeching va katta ildizni koʻrsating."
+   },
+   "options": [
+    "6",
+    "-7",
+    "8",
+    "7"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Найдите оба корня по дискриминанту или по теореме Виета.",
+    "uz": "Ikkala ildizni diskriminant yoki Viyet teoremasi bilan toping."
+   },
+   "explain": {
+    "ru": "D = 1. Корни 6 и 7 (проверка по Виета: сумма 13, произведение 42). Больший: 7.",
+    "uz": "D = 1. Ildizlar 6 va 7 (Viyet boʻyicha tekshiruv: yigʻindi 13, koʻpaytma 42). Kattasi: 7."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите сумму корней уравнения $x^2 - 25 = 0$",
+    "uz": "$x^2 - 25 = 0$ tenglama ildizlari yigʻindisini toping"
+   },
+   "options": [
+    "1",
+    "0",
+    "-25"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сумма корней приведённого уравнения равна коэффициенту при x с противоположным знаком.",
+    "uz": "Keltirilgan tenglama ildizlari yigʻindisi x oldidagi koeffitsiyentga qarama-qarshi ishorali songa teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета сумма корней равна −b = 0. Корни: -5 и 5.",
+    "uz": "Viyet teoremasiga koʻra ildizlar yigʻindisi −b = 0. Ildizlar: -5 va 5."
+   }
+  },
+  {
+   "id": "mat.alg.quadratic.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите произведение корней уравнения $x^2 + x - 42 = 0$",
+    "uz": "$x^2 + x - 42 = 0$ tenglama ildizlari koʻpaytmasini toping"
+   },
+   "options": [
+    "-40",
+    "-42",
+    "42",
+    "-1"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Произведение корней приведённого уравнения равно свободному члену.",
+    "uz": "Keltirilgan tenglama ildizlari koʻpaytmasi ozod hadga teng."
+   },
+   "explain": {
+    "ru": "По теореме Виета произведение корней равно c = -42. Корни: -7 и 6.",
+    "uz": "Viyet teoremasiga koʻra ildizlar koʻpaytmasi c = -42. Ildizlar: -7 va 6."
+   }
+  }
+ ]
+}

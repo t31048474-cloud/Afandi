@@ -32,6 +32,7 @@ const COMFORT = {
   garage: { podium: { w: 640, h: 560 } },
   room: { tablet: { w: 820, h: 520 }, board: { w: 900, h: 520 } },
 };
+const HALF = new Set(['room:overview', 'garage:podium']);
 const TOP_CLEAR = 64;
 const BOTTOM_CLEAR = 104;
 
@@ -159,13 +160,17 @@ export function attachPanel(outlet, world, place, { i18n, win = window, refresh 
   }
 
   // The lesson menu is not docked on a surface: once the camera is in the room it stands in the
-  // middle of the screen, as large as the screen allows (world.css), over the dimmed room.
-  if (kind === 'lesson') {
+  // middle of the screen, as large as the screen allows (world.css), over the dimmed room. The
+  // subject's trail and the garage shop take the right half of a wide screen instead of a small
+  // board on the wall (on a phone every page is a sheet anyway).
+  const half = HALF.has(`${place.scene}:${place.view}`);
+  if (kind === 'lesson' || half) {
+    const dock = half ? 'half' : 'center';
     const centre = () => {
-      outlet.dataset.dock = 'center';
-      world?.cover?.(null);
+      outlet.dataset.dock = dock;
+      world?.cover?.(half ? kind : null);
     };
-    outlet.dataset.dock = initial === 'free' ? 'center' : 'flying';
+    outlet.dataset.dock = initial === 'free' ? dock : 'flying';
     const timer = win.setTimeout(centre, FALLBACK_MS);
     const off = world?.onSettled?.((settled) => {
       if (!samePlace(settled, place)) return;

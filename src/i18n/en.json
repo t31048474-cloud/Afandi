@@ -318,6 +318,6 @@
   "play.subjectLegend": "Subject",
   "play.topicLegend": "Topic",
   "play.hint.la": "Arrows, a swipe or a tap change lanes; keys 1–3 or the buttons below pick an arch at once and lock the lane. The wrong arches collapse, the right one holds until the donkey is through. At crossroads you pick a street; in the tsunami test answer with A–D or keys 1–4. Esc pauses.",
-  "play.hint.china": "Arrows, a swipe or a tap change lanes. A red ring on the wall marks where a stone will land: get out of that lane! Keys 1–3 or the buttons below pick the arch with the answer. Esc pauses.",
-  "play.hit": "A stone hit the donkey! Combo reset."
+  "play.hint.china": "Arrows, a swipe or a tap change lanes. A red ring on the wall marks where a stone will land: get out of that lane or lose a life! Gold coins on the road are +£1 each. Keys 1–3 or the buttons below pick the arch with the answer. Esc pauses.",
+  "play.hit": "A stone hit the donkey! You lose a life."
 }

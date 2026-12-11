@@ -247,10 +247,13 @@ export function createGateKit({ style = 'ruin' } = {}) {
       body.rotation.set(0, 0, angle);
       body.position.set(px - px * Math.cos(angle), -px * Math.sin(angle), 0);
     };
-    gate.reset = (fall = FALLS[Math.floor(Math.random() * FALLS.length)], side = Math.random() < 0.5 ? -1 : 1) => {
+    // fall: one of FALLS (the wall's archways only fall forward or crumble: a sideways fall would
+    // go through the neighbouring archway or the parapet). side: set by the lane, outward.
+    gate.reset = (fall = (china ? ['forward', 'crumble'] : FALLS)[Math.floor(Math.random() * (china ? 2 : FALLS.length))], side = Math.random() < 0.5 ? -1 : 1) => {
       gate.fall = fall;
       gate.side = side;
       gate.falling = -1;
+      gate.fallAt = -1;
       body.rotation.set(0, 0, 0);
       body.position.set(0, 0, 0);
       body.scale.set(1, 1, 1);
@@ -279,11 +282,13 @@ export function createGateKit({ style = 'ruin' } = {}) {
         body.rotation.set(start + (Math.PI / 2 - start) * e, 0, 0);
         body.position.set(0, -0.15 * e, 0);
       } else if (gate.fall === 'side') {
-        turnAboutBase(-gate.side * (start + (Math.PI / 2 - start) * e));
+        // Stops short of flat, leaning on the rubble, so it does not cut through its neighbour.
+        turnAboutBase(-gate.side * (start + (Math.PI * 0.42 - start) * e));
       } else {
-        body.position.set(0, -HEIGHT * 0.95 * e, 0);
-        body.scale.set(1 + 0.18 * e, 1 - 0.55 * smooth(Math.min(1, k)), 1 + 0.18 * e);
-        body.rotation.set(0.12 * e, 0, gate.side * 0.18 * e);
+        // Crumbles into a heap where it stood: it squashes down onto the road, never through it.
+        body.position.set(0, 0, 0);
+        body.scale.set(1 + 0.25 * e, Math.max(0.08, 1 - 0.92 * e), 1 + 0.25 * e);
+        body.rotation.set(0.08 * e, 0, gate.side * 0.1 * e);
       }
       // The answer on a falling gate greys out as it goes.
       const g = 1 - 0.6 * Math.min(1, k * 2);

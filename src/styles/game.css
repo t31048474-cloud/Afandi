@@ -916,3 +916,95 @@ body.is-running .xurjun {
     min-width: 44px;
   }
 }
+
+/* ---------- play setup: a game lobby ---------- */
+.view-play.is-setup {
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
+.view-play.is-setup > h1 {
+  margin-bottom: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--saffron));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.view-play.is-setup > .lead {
+  max-width: 62ch;
+}
+
+.play-setup {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 24px;
+  align-items: start;
+  margin-top: 8px;
+}
+
+.play-setup-main {
+  display: grid;
+  gap: 6px;
+  padding: 20px 22px;
+  border: 2px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+}
+
+.play-setup-main fieldset:first-child {
+  margin-top: 0;
+}
+
+.play-setup-side {
+  position: sticky;
+  top: 80px;
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+  border-radius: 22px;
+  background:
+    radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--saffron) 22%, transparent), transparent 60%),
+    color-mix(in srgb, var(--accent) 10%, var(--surface));
+  border: 2px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+}
+
+.play-setup-side .play-hint {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.play-daily {
+  margin: 0;
+  font-weight: 800;
+}
+
+.play-setup-side [data-action='start'] {
+  width: 100%;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+.view-play.is-setup .play-map {
+  grid-template-rows: 130px auto;
+}
+
+.view-play.is-setup .play-subject-row,
+.view-play.is-setup .play-topics {
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .play-setup {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .play-setup-side {
+    position: static;
+  }
+
+  .play-setup-main {
+    padding: 14px;
+  }
+}

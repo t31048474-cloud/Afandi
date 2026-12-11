@@ -957,7 +957,13 @@ export function buildRoom({ subject, index, state, i18n, quality } = {}) {
   // ----- picks -----
   const boardPick = { object: slate, path: '' };
   const tabletPick = { object: screen, path: '' };
-  picks.push(boardPick, tabletPick, { object: doorProxy, path: '/subjects' });
+  // The door and the "back home" sign over it both lead to the villa's rooms (the subjects).
+  const plaqueProxy = new THREE.Mesh(unit, proxyMat);
+  plaqueProxy.name = 'door-sign';
+  plaqueProxy.scale.set(0.9, 0.5, 0.12);
+  plaqueProxy.position.set(DOOR.x, DOOR.h + 0.32, BACK + 0.07);
+  group.add(plaqueProxy);
+  picks.push(boardPick, tabletPick, { object: doorProxy, path: '/subjects' }, { object: plaqueProxy, path: '/subjects' });
 
   const paintAll = () => {
     boardTex.userData.paint(drawBoard);

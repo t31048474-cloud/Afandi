@@ -213,6 +213,7 @@ export async function render(ctx) {
 
   function setup() {
     clear(root);
+    root.classList.remove('is-setup');
     const subjectName = only && groups[0] ? i18n.tx(groups[0].subject.name) : null;
     if (only) root.append(h('a', { href: `/s/${only}`, class: 'back-link' }, h('span', { class: 'back-arrow', aria: { hidden: 'true' } }, '←'), h('span', null, subjectName ?? i18n.t('topic.toSubject'))));
     root.append(h('h1', null, subjectName ? i18n.t('play.subjectTitle', { subject: subjectName }) : i18n.t('play.title')));
@@ -323,14 +324,21 @@ export async function render(ctx) {
     drawTopics();
     const room = gameRoom(store.getState(), Date.now());
     const hint = h('p', { class: 'muted play-hint' }, i18n.t(`play.hint.${map}`));
+    root.classList.add('is-setup');
     root.append(
       h('p', { class: 'lead' }, i18n.t('play.leadTopic')),
-      mapBox,
-      subjectBox,
-      h('fieldset', { class: 'play-topic-set' }, h('legend', { id: 'play-topic-legend' }, i18n.t('play.topicLegend')), topicBox),
-      h('p', { class: 'muted' }, room > 0 ? i18n.t('play.daily', { n: i18n.fmt(room) }) : i18n.t('play.dailyDone')),
-      hint,
-      startBtn,
+      h(
+        'div',
+        { class: 'play-setup' },
+        h('div', { class: 'play-setup-main' }, mapBox, subjectBox, h('fieldset', { class: 'play-topic-set' }, h('legend', { id: 'play-topic-legend' }, i18n.t('play.topicLegend')), topicBox)),
+        h(
+          'aside',
+          { class: 'play-setup-side' },
+          h('p', { class: 'play-daily' }, room > 0 ? i18n.t('play.daily', { n: i18n.fmt(room) }) : i18n.t('play.dailyDone')),
+          hint,
+          startBtn,
+        ),
+      ),
     );
     if (go) {
       go = false;
@@ -503,6 +511,13 @@ export async function render(ctx) {
         audio.play('wrong');
         showNote('play.hit');
         drawHud();
+        // The last life went: the question on screen is dropped and the run ends.
+        if (run.over) {
+          locked = true;
+          clearInterval(countdown);
+          driver.skip();
+          next(BETWEEN_MS);
+        }
       },
       reducedMotion: matchMedia?.('(prefers-reduced-motion: reduce)')?.matches,
       onLost: swapToQuiz,

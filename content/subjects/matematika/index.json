@@ -47,7 +47,7 @@
       },
       "grade": 8,
       "stage": "tuman",
-      "available": false
+      "available": true
     },
     {
       "id": "mat.num.divisibility",

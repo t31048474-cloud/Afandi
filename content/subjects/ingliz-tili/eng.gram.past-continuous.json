@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.past-continuous",
+ "title": {
+  "ru": "Past Continuous",
+  "uz": "Past Continuous"
+ },
+ "grade": 7,
+ "stage": "maktab",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Past Continuous",
+    "uz": "Past Continuous nima"
+   },
+   {
+    "type": "p",
+    "ru": "Past Continuous — прошедшее длительное время. Оно показывает действие, которое шло в определённый момент прошлого: вчера в шесть вечера, когда зазвонил телефон. Действие не закончилось в тот момент, оно было в процессе.",
+    "uz": "Past Continuous — oʻtgan davomli zamon. U oʻtmishning maʼlum bir paytida davom etayotgan ishni koʻrsatadi: kecha soat oltida, telefon jiringlaganda. Ish oʻsha paytda tugamagan, jarayonda boʻlgan."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: was / were + глагол с -ing. I / he / she / it was playing. We / you / they were playing. Отрицание: wasn't / weren't + -ing. Вопрос: Was / Were + подлежащее + -ing?",
+    "uz": "Tuzilishi: was / were + -ing li feʻl. I / he / she / it was playing. We / you / they were playing. Inkor: wasn't / weren't + -ing. Soʻroq: Was / Were + ega + -ing?"
+   },
+   {
+    "type": "example",
+    "ru": "I was reading a book at 6 pm yesterday. — Вчера в 6 вечера я читал книгу.",
+    "uz": "I was reading a book at 6 pm yesterday. — Kecha soat 18:00 da men kitob oʻqiyotgan edim."
+   },
+   {
+    "type": "example",
+    "ru": "They were playing football when it started to rain. — Они играли в футбол, когда начался дождь.",
+    "uz": "They were playing football when it started to rain. — Yomgʻir boshlanganda ular futbol oʻynayotgan edi."
+   },
+   {
+    "type": "example",
+    "ru": "She wasn't sleeping at midnight. — В полночь она не спала.",
+    "uz": "She wasn't sleeping at midnight. — Yarim tunda u uxlamayotgan edi."
+   },
+   {
+    "type": "example",
+    "ru": "What were you doing at this time yesterday? — Что ты делал вчера в это время?",
+    "uz": "What were you doing at this time yesterday? — Kecha shu vaqtda nima qilayotgan eding?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: at 6 pm yesterday, at this time yesterday, when + Past Simple (when the phone rang), while.",
+    "uz": "Yordamchi soʻzlar: at 6 pm yesterday, at this time yesterday, when + Past Simple (when the phone rang), while."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Was с we / you / they. Неверно: They was playing. Верно: They were playing.",
+    "uz": "We / you / they bilan was. Notoʻgʻri: They was playing. Toʻgʻri: They were playing."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.past-continuous.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Past Continuous?",
+     "uz": "Past Continuous ning tuzilishi qanday?"
+    },
+    "options": [
+     "am / is / are + V-ing",
+     "V / V-s",
+     "was / were + V-ing",
+     "will have been + V-ing"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: was / were + глагол с -ing. I / he / she / it was playing. We / you / they were playing. Отрицание: wasn't / weren't + -ing. Вопрос: Was / Were + подлежащее + -ing?",
+     "uz": "Tuzilishi: was / were + -ing li feʻl. I / he / she / it was playing. We / you / they were playing. Inkor: wasn't / weren't + -ing. Soʻroq: Was / Were + ega + -ing?"
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Past Continuous?",
+     "uz": "Past Continuous uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "at this time yesterday",
+     "already",
+     "right now"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: at 6 pm yesterday, at this time yesterday, when + Past Simple (when the phone rang), while.",
+     "uz": "Yordamchi soʻzlar: at 6 pm yesterday, at this time yesterday, when + Past Simple (when the phone rang), while."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "He ___ dinner at this time yesterday.",
+     "uz": "He ___ dinner at this time yesterday."
+    },
+    "options": [
+     "has cooked",
+     "was cooking",
+     "is cooking"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Обратите внимание на «at this time yesterday».",
+     "uz": "«at this time yesterday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: He was cooking dinner at this time yesterday.",
+     "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: He was cooking dinner at this time yesterday."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.past-continuous.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ the room at this time yesterday.",
+    "uz": "Malika ___ the room at this time yesterday."
+   },
+   "options": [
+    "has cleaned",
+    "was cleaning",
+    "will clean",
+    "is cleaning"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: Malika was cleaning the room at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: Malika was cleaning the room at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ my mother at this time yesterday.",
+    "uz": "My friends ___ my mother at this time yesterday."
+   },
+   "options": [
+    "were helping",
+    "have helped",
+    "will help",
+    "are helping"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: My friends were helping my mother at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: My friends were helping my mother at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: My friends ___ (learn) new words at 6 pm yesterday.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: My friends ___ (learn) new words at 6 pm yesterday."
+   },
+   "accept": [
+    "were learning"
+   ],
+   "hint": {
+    "ru": "Нужна схема was / were + V-ing.",
+    "uz": "was / were + V-ing tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Past Continuous: was / were + V-ing. Верно: My friends were learning new words at 6 pm yesterday.",
+    "uz": "Past Continuous: was / were + V-ing. Toʻgʻri: My friends were learning new words at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: He was drinking green tea at 6 pm yesterday. → He ___ green tea at 6 pm yesterday.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: He was drinking green tea at 6 pm yesterday. → He ___ green tea at 6 pm yesterday."
+   },
+   "accept": [
+    "wasn't drinking",
+    "was not drinking"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Past Continuous: wasn't drinking (полностью: was not drinking). Верно: He wasn't drinking green tea at 6 pm yesterday.",
+    "uz": "Past Continuous da inkor: wasn't drinking (toʻliq: was not drinking). Toʻgʻri: He wasn't drinking green tea at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Past Continuous.",
+    "uz": "Soʻzlarni Past Continuous dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "drinking",
+    "they",
+    "were",
+    "green tea",
+    "at 6 pm yesterday"
+   ],
+   "answer": [
+    2,
+    1,
+    0,
+    3,
+    4
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол were, затем подлежащее, затем остальная часть глагола. Верно: Were they drinking green tea at 6 pm yesterday?",
+    "uz": "Avval yordamchi feʻl were, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Were they drinking green tea at 6 pm yesterday?"
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ my mother when the phone rang.",
+    "uz": "You ___ my mother when the phone rang."
+   },
+   "options": [
+    "were helping",
+    "have helped",
+    "are helping",
+    "will help"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: You were helping my mother when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: You were helping my mother when the phone rang."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.past-continuous.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Our teacher is washing the car when the phone rang.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Our teacher is washing the car when the phone rang."
+    },
+    "accept": [
+     "was washing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «when the phone rang»?",
+     "uz": "«when the phone rang» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «when the phone rang» (когда зазвонил телефон). Шаг 2. Оно требует Past Continuous, а в предложении стоит is washing — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее Our teacher, поэтому форма: was washing. Верно: Our teacher was washing the car when the phone rang.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «when the phone rang» (telefon jiringlaganda). 2-qadam. U Past Continuous ni talab qiladi, gapda esa is washing turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega Our teacher, shuning uchun shakl: was washing. Toʻgʻri: Our teacher was washing the car when the phone rang."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: He ___ green tea when the phone rang.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: He ___ green tea when the phone rang."
+    },
+    "options": [
+     "will drink",
+     "is drinking",
+     "was drinking",
+     "has drunk"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «when the phone rang».",
+     "uz": "«when the phone rang» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: He was drinking green tea when the phone rang.",
+     "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: He was drinking green tea when the phone rang."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You will learn new words at 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You will learn new words at 6 pm yesterday."
+    },
+    "accept": [
+     "were learning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm yesterday»?",
+     "uz": "«at 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm yesterday» (вчера в 6 вечера). Шаг 2. Оно требует Past Continuous, а в предложении стоит will learn — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее You, поэтому форма: were learning. Верно: You were learning new words at 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm yesterday» (kecha soat 18:00 da). 2-qadam. U Past Continuous ni talab qiladi, gapda esa will learn turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega You, shuning uchun shakl: were learning. Toʻgʻri: You were learning new words at 6 pm yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Malika ___ the car at this time yesterday.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Malika ___ the car at this time yesterday."
+    },
+    "options": [
+     "is washing",
+     "will wash",
+     "was washing",
+     "has washed"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «at this time yesterday».",
+     "uz": "«at this time yesterday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: Malika was washing the car at this time yesterday.",
+     "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: Malika was washing the car at this time yesterday."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.past-continuous.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Malika is running in the park when the phone rang.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Malika is running in the park when the phone rang."
+    },
+    "accept": [
+     "was running"
+    ],
+    "hint": {
+     "ru": "Какое время требует «when the phone rang»?",
+     "uz": "«when the phone rang» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «when the phone rang» (когда зазвонил телефон). Шаг 2. Оно требует Past Continuous, а в предложении стоит is running — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее Malika, поэтому форма: was running. Верно: Malika was running in the park when the phone rang.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «when the phone rang» (telefon jiringlaganda). 2-qadam. U Past Continuous ni talab qiladi, gapda esa is running turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega Malika, shuning uchun shakl: was running. Toʻgʻri: Malika was running in the park when the phone rang."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: Aziz ___ green tea when the phone rang.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: Aziz ___ green tea when the phone rang."
+    },
+    "options": [
+     "is drinking",
+     "will drink",
+     "was drinking",
+     "has drunk"
+    ],
+    "answer": 2,
+    "hint": {
+     "ru": "Обратите внимание на «when the phone rang».",
+     "uz": "«when the phone rang» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: Aziz was drinking green tea when the phone rang.",
+     "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: Aziz was drinking green tea when the phone rang."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Aziz will swim in the pool when the phone rang.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Aziz will swim in the pool when the phone rang."
+    },
+    "accept": [
+     "was swimming"
+    ],
+    "hint": {
+     "ru": "Какое время требует «when the phone rang»?",
+     "uz": "«when the phone rang» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «when the phone rang» (когда зазвонил телефон). Шаг 2. Оно требует Past Continuous, а в предложении стоит will swim — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее Aziz, поэтому форма: was swimming. Верно: Aziz was swimming in the pool when the phone rang.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «when the phone rang» (telefon jiringlaganda). 2-qadam. U Past Continuous ni talab qiladi, gapda esa will swim turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega Aziz, shuning uchun shakl: was swimming. Toʻgʻri: Aziz was swimming in the pool when the phone rang."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.past-continuous.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They are building a sandcastle at 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They are building a sandcastle at 6 pm yesterday."
+    },
+    "accept": [
+     "were building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm yesterday»?",
+     "uz": "«at 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm yesterday» (вчера в 6 вечера). Шаг 2. Оно требует Past Continuous, а в предложении стоит are building — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее They, поэтому форма: were building. Верно: They were building a sandcastle at 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm yesterday» (kecha soat 18:00 da). 2-qadam. U Past Continuous ni talab qiladi, gapda esa are building turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega They, shuning uchun shakl: were building. Toʻgʻri: They were building a sandcastle at 6 pm yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: They ___ a film at 6 pm yesterday.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: They ___ a film at 6 pm yesterday."
+    },
+    "options": [
+     "have watched",
+     "are watching",
+     "will watch",
+     "were watching"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «at 6 pm yesterday».",
+     "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: They were watching a film at 6 pm yesterday.",
+     "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: They were watching a film at 6 pm yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He will learn new words at 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He will learn new words at 6 pm yesterday."
+    },
+    "accept": [
+     "was learning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm yesterday»?",
+     "uz": "«at 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm yesterday» (вчера в 6 вечера). Шаг 2. Оно требует Past Continuous, а в предложении стоит will learn — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее He, поэтому форма: was learning. Верно: He was learning new words at 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm yesterday» (kecha soat 18:00 da). 2-qadam. U Past Continuous ni talab qiladi, gapda esa will learn turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega He, shuning uchun shakl: was learning. Toʻgʻri: He was learning new words at 6 pm yesterday."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.past-continuous.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends are singing a song at this time yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends are singing a song at this time yesterday."
+    },
+    "accept": [
+     "were singing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at this time yesterday»?",
+     "uz": "«at this time yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at this time yesterday» (вчера в это время). Шаг 2. Оно требует Past Continuous, а в предложении стоит are singing — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: were singing. Верно: My friends were singing a song at this time yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at this time yesterday» (kecha shu vaqtda). 2-qadam. U Past Continuous ni talab qiladi, gapda esa are singing turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: were singing. Toʻgʻri: My friends were singing a song at this time yesterday."
+    }
+   },
+   {
+    "id": "eng.gram.past-continuous.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: They have played football at 6 pm yesterday.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: They have played football at 6 pm yesterday."
+    },
+    "accept": [
+     "were playing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm yesterday»?",
+     "uz": "«at 6 pm yesterday» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm yesterday» (вчера в 6 вечера). Шаг 2. Оно требует Past Continuous, а в предложении стоит have played — это другое время. Шаг 3. Схема Past Continuous: was / were + V-ing. Шаг 4. Подлежащее They, поэтому форма: were playing. Верно: They were playing football at 6 pm yesterday.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm yesterday» (kecha soat 18:00 da). 2-qadam. U Past Continuous ni talab qiladi, gapda esa have played turibdi — bu boshqa zamon. 3-qadam. Past Continuous tuzilishi: was / were + V-ing. 4-qadam. Ega They, shuning uchun shakl: were playing. Toʻgʻri: They were playing football at 6 pm yesterday."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.past-continuous.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a song at this time yesterday.",
+    "uz": "You ___ a song at this time yesterday."
+   },
+   "options": [
+    "are singing",
+    "were singing",
+    "will sing",
+    "have sung"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: You were singing a song at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: You were singing a song at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ the car at 6 pm yesterday.",
+    "uz": "He ___ the car at 6 pm yesterday."
+   },
+   "options": [
+    "will wash",
+    "was washing",
+    "has washed",
+    "is washing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: He was washing the car at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: He was washing the car at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ a letter at 6 pm yesterday.",
+    "uz": "Malika ___ a letter at 6 pm yesterday."
+   },
+   "options": [
+    "was writing",
+    "will write",
+    "is writing",
+    "has written"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: Malika was writing a letter at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: Malika was writing a letter at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ in the pool when the phone rang.",
+    "uz": "Aziz ___ in the pool when the phone rang."
+   },
+   "options": [
+    "has swum",
+    "will swim",
+    "was swimming",
+    "is swimming"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: Aziz was swimming in the pool when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: Aziz was swimming in the pool when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a song when the phone rang.",
+    "uz": "I ___ a song when the phone rang."
+   },
+   "options": [
+    "am singing",
+    "have sung",
+    "will sing",
+    "was singing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: I was singing a song when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: I was singing a song when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ green tea when the phone rang.",
+    "uz": "She ___ green tea when the phone rang."
+   },
+   "options": [
+    "was drinking",
+    "is drinking",
+    "has drunk",
+    "will drink"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: She was drinking green tea when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: She was drinking green tea when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ English at 6 pm yesterday.",
+    "uz": "They ___ English at 6 pm yesterday."
+   },
+   "options": [
+    "are studying",
+    "have studied",
+    "will study",
+    "were studying"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: They were studying English at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: They were studying English at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ a sandcastle at this time yesterday.",
+    "uz": "You ___ a sandcastle at this time yesterday."
+   },
+   "options": [
+    "will build",
+    "have built",
+    "were building",
+    "are building"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: You were building a sandcastle at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: You were building a sandcastle at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ the room when the phone rang.",
+    "uz": "You ___ the room when the phone rang."
+   },
+   "options": [
+    "are cleaning",
+    "have cleaned",
+    "will clean",
+    "were cleaning"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: You were cleaning the room when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: You were cleaning the room when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ the car when the phone rang.",
+    "uz": "Malika ___ the car when the phone rang."
+   },
+   "options": [
+    "has washed",
+    "was washing",
+    "will wash",
+    "is washing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: Malika was washing the car when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: Malika was washing the car when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ football when the phone rang.",
+    "uz": "Aziz ___ football when the phone rang."
+   },
+   "options": [
+    "is playing",
+    "has played",
+    "will play",
+    "was playing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: Aziz was playing football when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: Aziz was playing football when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "You ___ English at this time yesterday.",
+    "uz": "You ___ English at this time yesterday."
+   },
+   "options": [
+    "are studying",
+    "have studied",
+    "will study",
+    "were studying"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: You were studying English at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: You were studying English at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ in the pool at 6 pm yesterday.",
+    "uz": "We ___ in the pool at 6 pm yesterday."
+   },
+   "options": [
+    "were swimming",
+    "have swum",
+    "will swim",
+    "are swimming"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: We were swimming in the pool at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: We were swimming in the pool at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ English at 6 pm yesterday.",
+    "uz": "I ___ English at 6 pm yesterday."
+   },
+   "options": [
+    "will study",
+    "am studying",
+    "have studied",
+    "was studying"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: I was studying English at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: I was studying English at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the park at this time yesterday.",
+    "uz": "I ___ in the park at this time yesterday."
+   },
+   "options": [
+    "was running",
+    "will run",
+    "am running",
+    "have run"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: I was running in the park at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: I was running in the park at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a song when the phone rang.",
+    "uz": "We ___ a song when the phone rang."
+   },
+   "options": [
+    "were singing",
+    "have sung",
+    "are singing",
+    "will sing"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: We were singing a song when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: We were singing a song when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a picture at 6 pm yesterday.",
+    "uz": "He ___ a picture at 6 pm yesterday."
+   },
+   "options": [
+    "has drawn",
+    "is drawing",
+    "will draw",
+    "was drawing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: He was drawing a picture at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: He was drawing a picture at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "Our teacher ___ the room at this time yesterday.",
+    "uz": "Our teacher ___ the room at this time yesterday."
+   },
+   "options": [
+    "has cleaned",
+    "was cleaning",
+    "will clean",
+    "is cleaning"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: Our teacher was cleaning the room at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: Our teacher was cleaning the room at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ the room at this time yesterday.",
+    "uz": "Aziz ___ the room at this time yesterday."
+   },
+   "options": [
+    "is cleaning",
+    "will clean",
+    "has cleaned",
+    "was cleaning"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: Aziz was cleaning the room at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: Aziz was cleaning the room at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ English when the phone rang.",
+    "uz": "My friends ___ English when the phone rang."
+   },
+   "options": [
+    "will study",
+    "are studying",
+    "were studying",
+    "have studied"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: My friends were studying English when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: My friends were studying English when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a picture at this time yesterday.",
+    "uz": "Aziz ___ a picture at this time yesterday."
+   },
+   "options": [
+    "was drawing",
+    "is drawing",
+    "will draw",
+    "has drawn"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: Aziz was drawing a picture at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: Aziz was drawing a picture at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a film when the phone rang.",
+    "uz": "He ___ a film when the phone rang."
+   },
+   "options": [
+    "will watch",
+    "has watched",
+    "was watching",
+    "is watching"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: He was watching a film when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: He was watching a film when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ a book when the phone rang.",
+    "uz": "Aziz ___ a book when the phone rang."
+   },
+   "options": [
+    "was reading",
+    "will read",
+    "has read",
+    "is reading"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: Aziz was reading a book when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: Aziz was reading a book when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ the car at 6 pm yesterday.",
+    "uz": "She ___ the car at 6 pm yesterday."
+   },
+   "options": [
+    "has washed",
+    "was washing",
+    "is washing",
+    "will wash"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: She was washing the car at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: She was washing the car at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ football when the phone rang.",
+    "uz": "I ___ football when the phone rang."
+   },
+   "options": [
+    "have played",
+    "was playing",
+    "will play",
+    "am playing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: I was playing football when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: I was playing football when the phone rang."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ my mother at this time yesterday.",
+    "uz": "Malika ___ my mother at this time yesterday."
+   },
+   "options": [
+    "is helping",
+    "has helped",
+    "was helping",
+    "will help"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at this time yesterday».",
+    "uz": "«at this time yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time yesterday» (вчера в это время) указывает на Past Continuous. Верно: Malika was helping my mother at this time yesterday.",
+    "uz": "«at this time yesterday» (kecha shu vaqtda) Past Continuous ni koʻrsatadi. Toʻgʻri: Malika was helping my mother at this time yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ English at 6 pm yesterday.",
+    "uz": "We ___ English at 6 pm yesterday."
+   },
+   "options": [
+    "have studied",
+    "will study",
+    "were studying",
+    "are studying"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: We were studying English at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: We were studying English at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a picture at 6 pm yesterday.",
+    "uz": "They ___ a picture at 6 pm yesterday."
+   },
+   "options": [
+    "are drawing",
+    "have drawn",
+    "were drawing",
+    "will draw"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: They were drawing a picture at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: They were drawing a picture at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ the room at 6 pm yesterday.",
+    "uz": "My friends ___ the room at 6 pm yesterday."
+   },
+   "options": [
+    "were cleaning",
+    "are cleaning",
+    "have cleaned",
+    "will clean"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm yesterday».",
+    "uz": "«at 6 pm yesterday» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm yesterday» (вчера в 6 вечера) указывает на Past Continuous. Верно: My friends were cleaning the room at 6 pm yesterday.",
+    "uz": "«at 6 pm yesterday» (kecha soat 18:00 da) Past Continuous ni koʻrsatadi. Toʻgʻri: My friends were cleaning the room at 6 pm yesterday."
+   }
+  },
+  {
+   "id": "eng.gram.past-continuous.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ dinner when the phone rang.",
+    "uz": "They ___ dinner when the phone rang."
+   },
+   "options": [
+    "will cook",
+    "have cooked",
+    "were cooking",
+    "are cooking"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «when the phone rang».",
+    "uz": "«when the phone rang» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«when the phone rang» (когда зазвонил телефон) указывает на Past Continuous. Верно: They were cooking dinner when the phone rang.",
+    "uz": "«when the phone rang» (telefon jiringlaganda) Past Continuous ni koʻrsatadi. Toʻgʻri: They were cooking dinner when the phone rang."
+   }
+  }
+ ]
+}

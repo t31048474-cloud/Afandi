@@ -1,0 +1,1132 @@
+{
+ "id": "kim.gen.molar-mass",
+ "title": {
+  "ru": "Молярная масса",
+  "uz": "Molyar massa"
+ },
+ "grade": 8,
+ "stage": "tuman",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Относительная молекулярная масса",
+    "uz": "Nisbiy molekulyar massa"
+   },
+   {
+    "type": "p",
+    "ru": "Относительная молекулярная масса Mr показывает, во сколько раз масса молекулы больше 1/12 массы атома углерода. Её считают как сумму относительных атомных масс всех атомов в формуле.",
+    "uz": "Nisbiy molekulyar massa Mr molekula massasi uglerod atomi massasining 1/12 qismidan necha marta kattaligini koʻrsatadi. U formuladagi barcha atomlarning nisbiy atom massalari yigʻindisi sifatida hisoblanadi."
+   },
+   {
+    "type": "example",
+    "ru": "Mr(H₂O) = 2 · 1 + 16 = 18.",
+    "uz": "Mr(H₂O) = 2 · 1 + 16 = 18."
+   },
+   {
+    "type": "example",
+    "ru": "Mr(H₂SO₄) = 2 · 1 + 32 + 4 · 16 = 98.",
+    "uz": "Mr(H₂SO₄) = 2 · 1 + 32 + 4 · 16 = 98."
+   },
+   {
+    "type": "h2",
+    "ru": "Молярная масса и количество вещества",
+    "uz": "Molyar massa va modda miqdori"
+   },
+   {
+    "type": "p",
+    "ru": "Молярная масса M (г/моль) численно равна Mr. Количество вещества n (моль) находят по формуле n = m / M, а массу — m = n · M.",
+    "uz": "Molyar massa M (g/mol) son jihatdan Mr ga teng. Modda miqdori n (mol) n = m / M formula bilan, massa esa m = n · M bilan topiladi."
+   },
+   {
+    "type": "math",
+    "latex": "n = \\frac{m}{M}"
+   },
+   {
+    "type": "p",
+    "ru": "Округлённые атомные массы: H — 1, C — 12, N — 14, O — 16, Na — 23, Mg — 24, Al — 27, S — 32, Cl — 35,5, K — 39, Ca — 40, Fe — 56, Cu — 64.",
+    "uz": "Yaxlitlangan atom massalari: H — 1, C — 12, N — 14, O — 16, Na — 23, Mg — 24, Al — 27, S — 32, Cl — 35,5, K — 39, Ca — 40, Fe — 56, Cu — 64."
+   },
+   {
+    "type": "note",
+    "ru": "Индекс относится только к атому перед ним, а индекс за скобкой — ко всей скобке: в Ca(OH)₂ два атома O и два атома H.",
+    "uz": "Indeks faqat oʻzidan oldingi atomga tegishli, qavsdan keyingi indeks esa butun qavsga: Ca(OH)₂ da ikkita O va ikkita H atomi bor."
+   }
+  ],
+  "check": [
+   {
+    "id": "kim.gen.molar-mass.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Вычислите Mr вещества $SO_{2}$ (сернистый газ).",
+     "uz": "$SO_{2}$ (sulfit angidrid) moddasining Mr ini hisoblang."
+    },
+    "options": [
+     "80",
+     "62",
+     "48",
+     "64"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+     "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+    },
+    "explain": {
+     "ru": "Mr = 32 + 2 · 16 = 64.",
+     "uz": "Mr = 32 + 2 · 16 = 64."
+    }
+   },
+   {
+    "id": "kim.gen.molar-mass.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Сколько моль составляют 20 г вещества $NaOH$?",
+     "uz": "20 g $NaOH$ moddasi necha mol boʻladi?"
+    },
+    "options": [
+     "0,5",
+     "0,25",
+     "1,5",
+     "1"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Сначала найдите молярную массу, потом n = m / M.",
+     "uz": "Avval molyar massani toping, keyin n = m / M."
+    },
+    "explain": {
+     "ru": "M(NaOH) = 40 г/моль. n = m / M = 20 / 40 = 0,5 моль.",
+     "uz": "M(NaOH) = 40 g/mol. n = m / M = 20 / 40 = 0,5 mol."
+    }
+   },
+   {
+    "id": "kim.gen.molar-mass.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "Найдите массу (г) 0,2 моль вещества $CaCO_{3}$.",
+     "uz": "0,2 mol $CaCO_{3}$ moddasining massasini (g) toping."
+    },
+    "options": [
+     "20",
+     "100",
+     "120",
+     "500"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "m = n · M.",
+     "uz": "m = n · M."
+    },
+    "explain": {
+     "ru": "M(CaCO3) = 100 г/моль. m = n · M = 0,2 · 100 = 20 г.",
+     "uz": "M(CaCO3) = 100 g/mol. m = n · M = 0,2 · 100 = 20 g."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "kim.gen.molar-mass.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $SO_{2}$ (сернистый газ).",
+    "uz": "$SO_{2}$ (sulfit angidrid) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "62",
+    "80",
+    "48",
+    "64"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 32 + 2 · 16 = 64.",
+    "uz": "Mr = 32 + 2 · 16 = 64."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.hw.2",
+   "type": "numeric",
+   "q": {
+    "ru": "Сколько моль составляют 296 г вещества $Ca(OH)_{2}$?",
+    "uz": "296 g $Ca(OH)_{2}$ moddasi necha mol boʻladi?"
+   },
+   "answer": 4,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(Ca(OH)2) = 74 г/моль. n = m / M = 296 / 74 = 4 моль.",
+    "uz": "M(Ca(OH)2) = 74 g/mol. n = m / M = 296 / 74 = 4 mol."
+   },
+   "tolerance": 0.01
+  },
+  {
+   "id": "kim.gen.molar-mass.hw.3",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 5 моль вещества $KCl$.",
+    "uz": "5 mol $KCl$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "372,5",
+    "74,5",
+    "447",
+    "14,9"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(KCl) = 74,5 г/моль. m = n · M = 5 · 74,5 = 372,5 г.",
+    "uz": "M(KCl) = 74,5 g/mol. m = n · M = 5 · 74,5 = 372,5 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.hw.4",
+   "type": "numeric",
+   "q": {
+    "ru": "Вычислите Mr вещества $KCl$ (хлорид калия).",
+    "uz": "$KCl$ (kaliy xlorid) moddasining Mr ini hisoblang."
+   },
+   "answer": 74.5,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 39 + 35,5 = 74,5.",
+    "uz": "Mr = 39 + 35,5 = 74,5."
+   },
+   "tolerance": 0.1
+  },
+  {
+   "id": "kim.gen.molar-mass.hw.5",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 146 г вещества $HCl$?",
+    "uz": "146 g $HCl$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "5",
+    "4",
+    "2",
+    "8"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(HCl) = 36,5 г/моль. n = m / M = 146 / 36,5 = 4 моль.",
+    "uz": "M(HCl) = 36,5 g/mol. n = m / M = 146 / 36,5 = 4 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.hw.6",
+   "type": "numeric",
+   "q": {
+    "ru": "Найдите массу (г) 5 моль вещества $C_{6}H_{12}O_{6}$.",
+    "uz": "5 mol $C_{6}H_{12}O_{6}$ moddasining massasini (g) toping."
+   },
+   "answer": 900,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(C6H12O6) = 180 г/моль. m = n · M = 5 · 180 = 900 г.",
+    "uz": "M(C6H12O6) = 180 g/mol. m = n · M = 5 · 180 = 900 g."
+   },
+   "tolerance": 0.1
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "kim.gen.molar-mass.ol-m.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Вычислите Mr вещества $HNO_{3}$ (азотная кислота).",
+     "uz": "$HNO_{3}$ (nitrat kislota) moddasining Mr ini hisoblang."
+    },
+    "answer": 63,
+    "hint": {
+     "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+     "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+    },
+    "explain": {
+     "ru": "Mr = 1 + 14 + 3 · 16 = 63.",
+     "uz": "Mr = 1 + 14 + 3 · 16 = 63."
+    },
+    "tolerance": 0.1
+   },
+   {
+    "id": "kim.gen.molar-mass.ol-m.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Сколько моль составляют 240 г вещества $CuO$?",
+     "uz": "240 g $CuO$ moddasi necha mol boʻladi?"
+    },
+    "answer": 3,
+    "hint": {
+     "ru": "Сначала найдите молярную массу, потом n = m / M.",
+     "uz": "Avval molyar massani toping, keyin n = m / M."
+    },
+    "explain": {
+     "ru": "M(CuO) = 80 г/моль. n = m / M = 240 / 80 = 3 моль.",
+     "uz": "M(CuO) = 80 g/mol. n = m / M = 240 / 80 = 3 mol."
+    },
+    "tolerance": 0.01
+   },
+   {
+    "id": "kim.gen.molar-mass.ol-m.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите массу (г) 2 моль вещества $HCl$.",
+     "uz": "2 mol $HCl$ moddasining massasini (g) toping."
+    },
+    "answer": 73.0,
+    "hint": {
+     "ru": "m = n · M.",
+     "uz": "m = n · M."
+    },
+    "explain": {
+     "ru": "M(HCl) = 36,5 г/моль. m = n · M = 2 · 36,5 = 73 г.",
+     "uz": "M(HCl) = 36,5 g/mol. m = n · M = 2 · 36,5 = 73 g."
+    },
+    "tolerance": 0.1
+   }
+  ],
+  "tuman": [
+   {
+    "id": "kim.gen.molar-mass.ol-t.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Вычислите Mr вещества $NH_{3}$ (аммиак).",
+     "uz": "$NH_{3}$ (ammiak) moddasining Mr ini hisoblang."
+    },
+    "answer": 17,
+    "hint": {
+     "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+     "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+    },
+    "explain": {
+     "ru": "Mr = 14 + 3 · 1 = 17.",
+     "uz": "Mr = 14 + 3 · 1 = 17."
+    },
+    "tolerance": 0.1
+   },
+   {
+    "id": "kim.gen.molar-mass.ol-t.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Сколько моль составляют 392 г вещества $H_{2}SO_{4}$?",
+     "uz": "392 g $H_{2}SO_{4}$ moddasi necha mol boʻladi?"
+    },
+    "answer": 4,
+    "hint": {
+     "ru": "Сначала найдите молярную массу, потом n = m / M.",
+     "uz": "Avval molyar massani toping, keyin n = m / M."
+    },
+    "explain": {
+     "ru": "M(H2SO4) = 98 г/моль. n = m / M = 392 / 98 = 4 моль.",
+     "uz": "M(H2SO4) = 98 g/mol. n = m / M = 392 / 98 = 4 mol."
+    },
+    "tolerance": 0.01
+   },
+   {
+    "id": "kim.gen.molar-mass.ol-t.3",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите массу (г) 3 моль вещества $H_{2}O$.",
+     "uz": "3 mol $H_{2}O$ moddasining massasini (g) toping."
+    },
+    "answer": 54,
+    "hint": {
+     "ru": "m = n · M.",
+     "uz": "m = n · M."
+    },
+    "explain": {
+     "ru": "M(H2O) = 18 г/моль. m = n · M = 3 · 18 = 54 г.",
+     "uz": "M(H2O) = 18 g/mol. m = n · M = 3 · 18 = 54 g."
+    },
+    "tolerance": 0.1
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "kim.gen.molar-mass.ol-v.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Вычислите Mr вещества $NaCl$ (поваренная соль).",
+     "uz": "$NaCl$ (osh tuzi) moddasining Mr ini hisoblang."
+    },
+    "answer": 58.5,
+    "hint": {
+     "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+     "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+    },
+    "explain": {
+     "ru": "Mr = 23 + 35,5 = 58,5.",
+     "uz": "Mr = 23 + 35,5 = 58,5."
+    },
+    "tolerance": 0.1
+   },
+   {
+    "id": "kim.gen.molar-mass.ol-v.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Сколько моль составляют 146 г вещества $HCl$?",
+     "uz": "146 g $HCl$ moddasi necha mol boʻladi?"
+    },
+    "answer": 4,
+    "hint": {
+     "ru": "Сначала найдите молярную массу, потом n = m / M.",
+     "uz": "Avval molyar massani toping, keyin n = m / M."
+    },
+    "explain": {
+     "ru": "M(HCl) = 36,5 г/моль. n = m / M = 146 / 36,5 = 4 моль.",
+     "uz": "M(HCl) = 36,5 g/mol. n = m / M = 146 / 36,5 = 4 mol."
+    },
+    "tolerance": 0.01
+   }
+  ],
+  "respublika": [
+   {
+    "id": "kim.gen.molar-mass.ol-r.1",
+    "type": "numeric",
+    "q": {
+     "ru": "Найдите массу (г) 5 моль вещества $CH_{4}$.",
+     "uz": "5 mol $CH_{4}$ moddasining massasini (g) toping."
+    },
+    "answer": 80,
+    "hint": {
+     "ru": "m = n · M.",
+     "uz": "m = n · M."
+    },
+    "explain": {
+     "ru": "M(CH4) = 16 г/моль. m = n · M = 5 · 16 = 80 г.",
+     "uz": "M(CH4) = 16 g/mol. m = n · M = 5 · 16 = 80 g."
+    },
+    "tolerance": 0.1
+   },
+   {
+    "id": "kim.gen.molar-mass.ol-r.2",
+    "type": "numeric",
+    "q": {
+     "ru": "Вычислите Mr вещества $Al_{2}O_{3}$ (оксид алюминия).",
+     "uz": "$Al_{2}O_{3}$ (alyuminiy oksid) moddasining Mr ini hisoblang."
+    },
+    "answer": 102,
+    "hint": {
+     "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+     "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+    },
+    "explain": {
+     "ru": "Mr = 2 · 27 + 3 · 16 = 102.",
+     "uz": "Mr = 2 · 27 + 3 · 16 = 102."
+    },
+    "tolerance": 0.1
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "kim.gen.molar-mass.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $MgO$ (оксид магния).",
+    "uz": "$MgO$ (magniy oksid) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "40",
+    "56",
+    "38"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 24 + 16 = 40.",
+    "uz": "Mr = 24 + 16 = 40."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 1,6 г вещества $CH_{4}$?",
+    "uz": "1,6 g $CH_{4}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "0,2",
+    "0,05",
+    "1,1",
+    "0,1"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(CH4) = 16 г/моль. n = m / M = 1,6 / 16 = 0,1 моль.",
+    "uz": "M(CH4) = 16 g/mol. n = m / M = 1,6 / 16 = 0,1 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 0,5 моль вещества $HCl$.",
+    "uz": "0,5 mol $HCl$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "36,5",
+    "73",
+    "54,75",
+    "18,25"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(HCl) = 36,5 г/моль. m = n · M = 0,5 · 36,5 = 18,25 г.",
+    "uz": "M(HCl) = 36,5 g/mol. m = n · M = 0,5 · 36,5 = 18,25 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $C_{6}H_{12}O_{6}$ (глюкоза).",
+    "uz": "$C_{6}H_{12}O_{6}$ (glyukoza) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "178",
+    "29",
+    "196",
+    "180"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 6 · 12 + 12 · 1 + 6 · 16 = 180.",
+    "uz": "Mr = 6 · 12 + 12 · 1 + 6 · 16 = 180."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 8,5 г вещества $NH_{3}$?",
+    "uz": "8,5 g $NH_{3}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "0,5",
+    "1,5",
+    "1",
+    "0,25"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(NH3) = 17 г/моль. n = m / M = 8,5 / 17 = 0,5 моль.",
+    "uz": "M(NH3) = 17 g/mol. n = m / M = 8,5 / 17 = 0,5 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 2 моль вещества $MgO$.",
+    "uz": "2 mol $MgO$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "120",
+    "80",
+    "20",
+    "40"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(MgO) = 40 г/моль. m = n · M = 2 · 40 = 80 г.",
+    "uz": "M(MgO) = 40 g/mol. m = n · M = 2 · 40 = 80 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $Al_{2}O_{3}$ (оксид алюминия).",
+    "uz": "$Al_{2}O_{3}$ (alyuminiy oksid) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "102",
+    "100",
+    "118",
+    "43"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 2 · 27 + 3 · 16 = 102.",
+    "uz": "Mr = 2 · 27 + 3 · 16 = 102."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 196 г вещества $H_{2}SO_{4}$?",
+    "uz": "196 g $H_{2}SO_{4}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(H2SO4) = 98 г/моль. n = m / M = 196 / 98 = 2 моль.",
+    "uz": "M(H2SO4) = 98 g/mol. n = m / M = 196 / 98 = 2 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 2 моль вещества $MgO$.",
+    "uz": "2 mol $MgO$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "20",
+    "120",
+    "40",
+    "80"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(MgO) = 40 г/моль. m = n · M = 2 · 40 = 80 г.",
+    "uz": "M(MgO) = 40 g/mol. m = n · M = 2 · 40 = 80 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $CaCO_{3}$ (мел).",
+    "uz": "$CaCO_{3}$ (boʻr) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "98",
+    "68",
+    "100",
+    "116"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 40 + 12 + 3 · 16 = 100.",
+    "uz": "Mr = 40 + 12 + 3 · 16 = 100."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 306 г вещества $Al_{2}O_{3}$?",
+    "uz": "306 g $Al_{2}O_{3}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "3",
+    "1,5",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(Al2O3) = 102 г/моль. n = m / M = 306 / 102 = 3 моль.",
+    "uz": "M(Al2O3) = 102 g/mol. n = m / M = 306 / 102 = 3 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 0,2 моль вещества $H_{2}SO_{4}$.",
+    "uz": "0,2 mol $H_{2}SO_{4}$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "98",
+    "490",
+    "117,6",
+    "19,6"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(H2SO4) = 98 г/моль. m = n · M = 0,2 · 98 = 19,6 г.",
+    "uz": "M(H2SO4) = 98 g/mol. m = n · M = 0,2 · 98 = 19,6 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $CH_{4}$ (метан).",
+    "uz": "$CH_{4}$ (metan) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "14",
+    "32",
+    "16",
+    "13"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 12 + 4 · 1 = 16.",
+    "uz": "Mr = 12 + 4 · 1 = 16."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 160 г вещества $NaOH$?",
+    "uz": "160 g $NaOH$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "2",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(NaOH) = 40 г/моль. n = m / M = 160 / 40 = 4 моль.",
+    "uz": "M(NaOH) = 40 g/mol. n = m / M = 160 / 40 = 4 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 2 моль вещества $C_{6}H_{12}O_{6}$.",
+    "uz": "2 mol $C_{6}H_{12}O_{6}$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "180",
+    "360",
+    "540",
+    "90"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(C6H12O6) = 180 г/моль. m = n · M = 2 · 180 = 360 г.",
+    "uz": "M(C6H12O6) = 180 g/mol. m = n · M = 2 · 180 = 360 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $Fe_{2}O_{3}$ (оксид железа(III)).",
+    "uz": "$Fe_{2}O_{3}$ (temir(III) oksid) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "72",
+    "176",
+    "160",
+    "158"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 2 · 56 + 3 · 16 = 160.",
+    "uz": "Mr = 2 · 56 + 3 · 16 = 160."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 204 г вещества $Al_{2}O_{3}$?",
+    "uz": "204 g $Al_{2}O_{3}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(Al2O3) = 102 г/моль. n = m / M = 204 / 102 = 2 моль.",
+    "uz": "M(Al2O3) = 102 g/mol. n = m / M = 204 / 102 = 2 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 2 моль вещества $CaCO_{3}$.",
+    "uz": "2 mol $CaCO_{3}$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "100",
+    "200",
+    "300",
+    "50"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(CaCO3) = 100 г/моль. m = n · M = 2 · 100 = 200 г.",
+    "uz": "M(CaCO3) = 100 g/mol. m = n · M = 2 · 100 = 200 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $MgO$ (оксид магния).",
+    "uz": "$MgO$ (magniy oksid) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "38",
+    "40",
+    "56"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 24 + 16 = 40.",
+    "uz": "Mr = 24 + 16 = 40."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 4 г вещества $NaOH$?",
+    "uz": "4 g $NaOH$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "1,1",
+    "0,05",
+    "0,1",
+    "0,2"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(NaOH) = 40 г/моль. n = m / M = 4 / 40 = 0,1 моль.",
+    "uz": "M(NaOH) = 40 g/mol. n = m / M = 4 / 40 = 0,1 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 0,5 моль вещества $H_{2}O$.",
+    "uz": "0,5 mol $H_{2}O$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "9",
+    "18",
+    "27",
+    "36"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(H2O) = 18 г/моль. m = n · M = 0,5 · 18 = 9 г.",
+    "uz": "M(H2O) = 18 g/mol. m = n · M = 0,5 · 18 = 9 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $CuO$ (оксид меди(II)).",
+    "uz": "$CuO$ (mis(II) oksid) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "78",
+    "96",
+    "80"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 64 + 16 = 80.",
+    "uz": "Mr = 64 + 16 = 80."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 148 г вещества $Ca(OH)_{2}$?",
+    "uz": "148 g $Ca(OH)_{2}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(Ca(OH)2) = 74 г/моль. n = m / M = 148 / 74 = 2 моль.",
+    "uz": "M(Ca(OH)2) = 74 g/mol. n = m / M = 148 / 74 = 2 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 0,5 моль вещества $H_{2}O$.",
+    "uz": "0,5 mol $H_{2}O$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "36",
+    "27",
+    "9",
+    "18"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(H2O) = 18 г/моль. m = n · M = 0,5 · 18 = 9 г.",
+    "uz": "M(H2O) = 18 g/mol. m = n · M = 0,5 · 18 = 9 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $NH_{3}$ (аммиак).",
+    "uz": "$NH_{3}$ (ammiak) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "33",
+    "15",
+    "17"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 14 + 3 · 1 = 17.",
+    "uz": "Mr = 14 + 3 · 1 = 17."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 34 г вещества $NH_{3}$?",
+    "uz": "34 g $NH_{3}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(NH3) = 17 г/моль. n = m / M = 34 / 17 = 2 моль.",
+    "uz": "M(NH3) = 17 g/mol. n = m / M = 34 / 17 = 2 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 2 моль вещества $CO_{2}$.",
+    "uz": "2 mol $CO_{2}$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "22",
+    "132",
+    "88",
+    "44"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(CO2) = 44 г/моль. m = n · M = 2 · 44 = 88 г.",
+    "uz": "M(CO2) = 44 g/mol. m = n · M = 2 · 44 = 88 g."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "Вычислите Mr вещества $Al_{2}O_{3}$ (оксид алюминия).",
+    "uz": "$Al_{2}O_{3}$ (alyuminiy oksid) moddasining Mr ini hisoblang."
+   },
+   "options": [
+    "102",
+    "100",
+    "118",
+    "43"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Сложите атомные массы всех атомов с учётом индексов.",
+    "uz": "Indekslarni hisobga olib, barcha atomlarning massalarini qoʻshing."
+   },
+   "explain": {
+    "ru": "Mr = 2 · 27 + 3 · 16 = 102.",
+    "uz": "Mr = 2 · 27 + 3 · 16 = 102."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "Сколько моль составляют 222 г вещества $Ca(OH)_{2}$?",
+    "uz": "222 g $Ca(OH)_{2}$ moddasi necha mol boʻladi?"
+   },
+   "options": [
+    "4",
+    "6",
+    "3",
+    "1,5"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Сначала найдите молярную массу, потом n = m / M.",
+    "uz": "Avval molyar massani toping, keyin n = m / M."
+   },
+   "explain": {
+    "ru": "M(Ca(OH)2) = 74 г/моль. n = m / M = 222 / 74 = 3 моль.",
+    "uz": "M(Ca(OH)2) = 74 g/mol. n = m / M = 222 / 74 = 3 mol."
+   }
+  },
+  {
+   "id": "kim.gen.molar-mass.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "Найдите массу (г) 0,5 моль вещества $H_{2}O$.",
+    "uz": "0,5 mol $H_{2}O$ moddasining massasini (g) toping."
+   },
+   "options": [
+    "27",
+    "18",
+    "9",
+    "36"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "m = n · M.",
+    "uz": "m = n · M."
+   },
+   "explain": {
+    "ru": "M(H2O) = 18 г/моль. m = n · M = 0,5 · 18 = 9 г.",
+    "uz": "M(H2O) = 18 g/mol. m = n · M = 0,5 · 18 = 9 g."
+   }
+  }
+ ]
+}

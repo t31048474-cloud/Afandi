@@ -576,10 +576,10 @@ describe('attachPanel', () => {
   test('no rect leaves the page free on screen; a new page drops the old listeners', () => {
     const outlet = page();
     const world = fakeWorld(null);
-    const place = placeFor('/garage');
+    const place = placeFor('/cards');
     attachPanel(outlet, world, place, { i18n });
     world.settle(place);
-    expect(outlet.dataset.panel).toBe('wall');
+    expect(outlet.dataset.panel).toBe('table');
     expect(outlet.dataset.dock).toBe('free');
     expect(outlet.style.getPropertyValue('--panel-x')).toBe('');
     attachPanel(outlet, world, placeFor('/me'), { i18n });
@@ -604,6 +604,18 @@ describe('attachPanel', () => {
     expect(toggle.textContent).toBe(en['world.hideList']);
     expect(toggle.getAttribute('aria-expanded')).toBe('true');
     expect(outlet.querySelector('.world-back')).toBeNull();
+  });
+
+  test('the garage and a subject trail take the right half of a wide screen', () => {
+    for (const path of ['/garage', '/s/fizika']) {
+      const outlet = page();
+      const world = fakeWorld({ left: 10, top: 10, width: 500, height: 300 });
+      const place = placeFor(path);
+      attachPanel(outlet, world, place, { i18n });
+      world.settle(place);
+      expect(outlet.dataset.dock, path).toBe('half');
+      expect(outlet.style.getPropertyValue('--panel-w'), path).toBe('');
+    }
   });
 
   test('/play and detach leave a plain page', () => {

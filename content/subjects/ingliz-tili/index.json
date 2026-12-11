@@ -14,6 +14,18 @@
       "available": true
     },
     {
+      "id": "eng.gram.present-continuous",
+      "title": {
+        "ru": "Present Continuous",
+        "uz": "Present Continuous",
+        "en": "Present Continuous",
+        "de": "Present Continuous"
+      },
+      "grade": 6,
+      "stage": "maktab",
+      "available": true
+    },
+    {
       "id": "eng.gram.past-simple",
       "title": {
         "ru": "Past Simple",
@@ -23,7 +35,91 @@
       },
       "grade": 7,
       "stage": "maktab",
-      "available": false
+      "available": true
+    },
+    {
+      "id": "eng.gram.past-continuous",
+      "title": {
+        "ru": "Past Continuous",
+        "uz": "Past Continuous",
+        "en": "Past Continuous",
+        "de": "Past Continuous"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "eng.gram.future-simple",
+      "title": {
+        "ru": "Future Simple",
+        "uz": "Future Simple",
+        "en": "Future Simple",
+        "de": "Future Simple"
+      },
+      "grade": 7,
+      "stage": "maktab",
+      "available": true
+    },
+    {
+      "id": "eng.gram.present-perfect",
+      "title": {
+        "ru": "Present Perfect",
+        "uz": "Present Perfect",
+        "en": "Present Perfect",
+        "de": "Present Perfect"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": true
+    },
+    {
+      "id": "eng.gram.present-perfect-continuous",
+      "title": {
+        "ru": "Present Perfect Continuous",
+        "uz": "Present Perfect Continuous",
+        "en": "Present Perfect Continuous",
+        "de": "Present Perfect Continuous"
+      },
+      "grade": 8,
+      "stage": "tuman",
+      "available": true
+    },
+    {
+      "id": "eng.gram.past-perfect",
+      "title": {
+        "ru": "Past Perfect",
+        "uz": "Past Perfect",
+        "en": "Past Perfect",
+        "de": "Past Perfect"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": true
+    },
+    {
+      "id": "eng.gram.past-perfect-continuous",
+      "title": {
+        "ru": "Past Perfect Continuous",
+        "uz": "Past Perfect Continuous",
+        "en": "Past Perfect Continuous",
+        "de": "Past Perfect Continuous"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": true
+    },
+    {
+      "id": "eng.gram.future-continuous",
+      "title": {
+        "ru": "Future Continuous",
+        "uz": "Future Continuous",
+        "en": "Future Continuous",
+        "de": "Future Continuous"
+      },
+      "grade": 9,
+      "stage": "viloyat",
+      "available": true
     },
     {
       "id": "eng.gram.conditionals",
@@ -48,6 +144,30 @@
       "grade": 9,
       "stage": "viloyat",
       "available": false
+    },
+    {
+      "id": "eng.gram.future-perfect",
+      "title": {
+        "ru": "Future Perfect",
+        "uz": "Future Perfect",
+        "en": "Future Perfect",
+        "de": "Future Perfect"
+      },
+      "grade": 10,
+      "stage": "respublika",
+      "available": true
+    },
+    {
+      "id": "eng.gram.future-perfect-continuous",
+      "title": {
+        "ru": "Future Perfect Continuous",
+        "uz": "Future Perfect Continuous",
+        "en": "Future Perfect Continuous",
+        "de": "Future Perfect Continuous"
+      },
+      "grade": 10,
+      "stage": "respublika",
+      "available": true
     },
     {
       "id": "eng.read.comprehension",

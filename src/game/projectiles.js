@@ -33,8 +33,8 @@ export function createProjectiles(scene, { laneX, lane: laneWidth = 2.6 } = {}) 
   const smokeTex = puff('rgba(70,60,60,0.8)', 'rgba(70,60,60,0)');
   const stoneGeo = new THREE.IcosahedronGeometry(0.42, 1);
   const stoneMat = new THREE.MeshStandardMaterial({ color: 0x3a2a20, emissive: 0xff5a1a, emissiveIntensity: 0.9, roughness: 0.8 });
-  const ringGeo = new THREE.RingGeometry(0.75, 1.05, 32).rotateX(-Math.PI / 2);
-  const dotGeo = new THREE.CircleGeometry(0.75, 32).rotateX(-Math.PI / 2);
+  const ringGeo = new THREE.RingGeometry(0.85, 1.2, 40).rotateX(-Math.PI / 2);
+  const dotGeo = new THREE.CircleGeometry(0.85, 40).rotateX(-Math.PI / 2);
 
   const shots = Array.from({ length: POOL }, () => {
     const stone = new THREE.Mesh(stoneGeo, stoneMat);
@@ -48,12 +48,13 @@ export function createProjectiles(scene, { laneX, lane: laneWidth = 2.6 } = {}) 
       scene.add(s);
       return s;
     });
-    const ringMat = new THREE.MeshBasicMaterial({ color: 0xff3b2a, transparent: true, opacity: 0, depthWrite: false, toneMapped: false });
-    const dotMat = new THREE.MeshBasicMaterial({ color: 0xff3b2a, transparent: true, opacity: 0, depthWrite: false, toneMapped: false });
+    // Drawn over the paving whatever is in front, so the warning is never lost in the stones.
+    const ringMat = new THREE.MeshBasicMaterial({ color: 0xff3b2a, transparent: true, opacity: 0, depthWrite: false, depthTest: false, toneMapped: false });
+    const dotMat = new THREE.MeshBasicMaterial({ color: 0xff3b2a, transparent: true, opacity: 0, depthWrite: false, depthTest: false, toneMapped: false });
     const ring = new THREE.Mesh(ringGeo, ringMat);
     const dot = new THREE.Mesh(dotGeo, dotMat);
     ring.visible = dot.visible = false;
-    ring.renderOrder = dot.renderOrder = 2;
+    ring.renderOrder = dot.renderOrder = 5;
     scene.add(stone, ring, dot);
     const burst = new THREE.Sprite(new THREE.SpriteMaterial({ map: fireTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
     const smoke = new THREE.Sprite(new THREE.SpriteMaterial({ map: smokeTex, transparent: true, depthWrite: false, opacity: 0 }));
@@ -126,11 +127,11 @@ export function createProjectiles(scene, { laneX, lane: laneWidth = 2.6 } = {}) 
         // The ring on the walkway, riding towards the donkey, pulsing faster as it comes.
         const ringZ = -speed * (shot.T - shot.t);
         const pulse = 0.5 + 0.5 * Math.sin(clock * (8 + k * 16));
-        shot.ring.position.set(tx, 0.05, ringZ);
-        shot.dot.position.set(tx, 0.04, ringZ);
+        shot.ring.position.set(tx, 0.12, ringZ);
+        shot.dot.position.set(tx, 0.11, ringZ);
         shot.ring.scale.setScalar(1 + pulse * 0.15);
-        shot.ringMat.opacity = Math.min(1, k * 3) * (0.65 + pulse * 0.35);
-        shot.dotMat.opacity = Math.min(0.35, k * 0.6);
+        shot.ringMat.opacity = Math.min(1, 0.4 + k * 3) * (0.7 + pulse * 0.3);
+        shot.dotMat.opacity = Math.min(0.45, 0.15 + k * 0.6);
         if (k >= 1) {
           shot.live = false;
           shot.stone.visible = false;

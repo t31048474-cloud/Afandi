@@ -1,0 +1,1229 @@
+{
+ "id": "eng.gram.future-continuous",
+ "title": {
+  "ru": "Future Continuous",
+  "uz": "Future Continuous"
+ },
+ "grade": 9,
+ "stage": "viloyat",
+ "reviewed": false,
+ "theory": {
+  "blocks": [
+   {
+    "type": "h2",
+    "ru": "Что такое Future Continuous",
+    "uz": "Future Continuous nima"
+   },
+   {
+    "type": "p",
+    "ru": "Future Continuous — будущее длительное время. Оно показывает действие, которое будет идти в определённый момент будущего: завтра в шесть, завтра в это время.",
+    "uz": "Future Continuous — kelasi davomli zamon. U kelajakning maʼlum bir paytida davom etayotgan boʻladigan ishni koʻrsatadi: ertaga soat oltida, ertaga shu vaqtda."
+   },
+   {
+    "type": "h2",
+    "ru": "Как образуется",
+    "uz": "Qanday yasaladi"
+   },
+   {
+    "type": "p",
+    "ru": "Схема: will be + глагол с -ing, для всех лиц одинаково: I will be working, she will be working. Отрицание: won't be + -ing. Вопрос: Will + подлежащее + be + -ing?",
+    "uz": "Tuzilishi: will be + -ing li feʻl, barcha shaxslar uchun bir xil: I will be working, she will be working. Inkor: won't be + -ing. Soʻroq: Will + ega + be + -ing?"
+   },
+   {
+    "type": "example",
+    "ru": "At this time tomorrow I will be flying to Bukhara. — Завтра в это время я буду лететь в Бухару.",
+    "uz": "At this time tomorrow I will be flying to Bukhara. — Ertaga shu vaqtda men Buxoroga uchayotgan boʻlaman."
+   },
+   {
+    "type": "example",
+    "ru": "She will be studying at 6 pm tomorrow. — Завтра в 6 вечера она будет заниматься.",
+    "uz": "She will be studying at 6 pm tomorrow. — Ertaga soat 18:00 da u dars qilayotgan boʻladi."
+   },
+   {
+    "type": "example",
+    "ru": "We won't be sleeping when you come. — Мы не будем спать, когда ты придёшь.",
+    "uz": "We won't be sleeping when you come. — Sen kelganingda biz uxlayotgan boʻlmaymiz."
+   },
+   {
+    "type": "example",
+    "ru": "Will you be using the computer tonight? — Ты будешь пользоваться компьютером вечером?",
+    "uz": "Will you be using the computer tonight? — Bugun kechqurun kompyuterdan foydalanayotgan boʻlasanmi?"
+   },
+   {
+    "type": "h2",
+    "ru": "Слова-подсказки",
+    "uz": "Yordamchi soʻzlar"
+   },
+   {
+    "type": "p",
+    "ru": "Слова-подсказки: at 6 pm tomorrow, at this time tomorrow, all day tomorrow, when you come.",
+    "uz": "Yordamchi soʻzlar: at 6 pm tomorrow, at this time tomorrow, all day tomorrow, when you come."
+   },
+   {
+    "type": "h2",
+    "ru": "Частые ошибки",
+    "uz": "Koʻp uchraydigan xatolar"
+   },
+   {
+    "type": "note",
+    "ru": "Пропущенное be. Неверно: I will working. Верно: I will be working.",
+    "uz": "Tushib qolgan be. Notoʻgʻri: I will working. Toʻgʻri: I will be working."
+   }
+  ],
+  "check": [
+   {
+    "id": "eng.gram.future-continuous.check.1",
+    "type": "choice",
+    "q": {
+     "ru": "Какая схема у Future Continuous?",
+     "uz": "Future Continuous ning tuzilishi qanday?"
+    },
+    "options": [
+     "have / has been + V-ing",
+     "will have been + V-ing",
+     "had been + V-ing",
+     "will be + V-ing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Вспомните раздел «Как образуется».",
+     "uz": "«Qanday yasaladi» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Схема: will be + глагол с -ing, для всех лиц одинаково: I will be working, she will be working. Отрицание: won't be + -ing. Вопрос: Will + подлежащее + be + -ing?",
+     "uz": "Tuzilishi: will be + -ing li feʻl, barcha shaxslar uchun bir xil: I will be working, she will be working. Inkor: won't be + -ing. Soʻroq: Will + ega + be + -ing?"
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.check.2",
+    "type": "choice",
+    "q": {
+     "ru": "Какое слово-подсказка подходит для Future Continuous?",
+     "uz": "Future Continuous uchun qaysi yordamchi soʻz mos keladi?"
+    },
+    "options": [
+     "yesterday",
+     "at this time tomorrow",
+     "already"
+    ],
+    "answer": 1,
+    "hint": {
+     "ru": "Вспомните раздел «Слова-подсказки».",
+     "uz": "«Yordamchi soʻzlar» boʻlimini eslang."
+    },
+    "explain": {
+     "ru": "Слова-подсказки: at 6 pm tomorrow, at this time tomorrow, all day tomorrow, when you come.",
+     "uz": "Yordamchi soʻzlar: at 6 pm tomorrow, at this time tomorrow, all day tomorrow, when you come."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.check.3",
+    "type": "choice",
+    "q": {
+     "ru": "We ___ a sandcastle at this time tomorrow.",
+     "uz": "We ___ a sandcastle at this time tomorrow."
+    },
+    "options": [
+     "will be building",
+     "have built",
+     "were building"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «at this time tomorrow».",
+     "uz": "«at this time tomorrow» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: We will be building a sandcastle at this time tomorrow.",
+     "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: We will be building a sandcastle at this time tomorrow."
+    }
+   }
+  ]
+ },
+ "homework": [
+  {
+   "id": "eng.gram.future-continuous.hw.1",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ the room at this time tomorrow.",
+    "uz": "They ___ the room at this time tomorrow."
+   },
+   "options": [
+    "will be cleaning",
+    "have cleaned",
+    "cleaned",
+    "were cleaning"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: They will be cleaning the room at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: They will be cleaning the room at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.hw.2",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ a picture at 6 pm tomorrow.",
+    "uz": "She ___ a picture at 6 pm tomorrow."
+   },
+   "options": [
+    "drew",
+    "has drawn",
+    "will be drawing",
+    "was drawing"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: She will be drawing a picture at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: She will be drawing a picture at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.hw.3",
+   "type": "short",
+   "q": {
+    "ru": "Поставьте глагол в скобках в правильную форму: Malika ___ (clean) the room at 6 pm tomorrow.",
+    "uz": "Qavs ichidagi feʻlni toʻgʻri shaklga qoʻying: Malika ___ (clean) the room at 6 pm tomorrow."
+   },
+   "accept": [
+    "will be cleaning"
+   ],
+   "hint": {
+    "ru": "Нужна схема will be + V-ing.",
+    "uz": "will be + V-ing tuzilishi kerak."
+   },
+   "explain": {
+    "ru": "Future Continuous: will be + V-ing. Верно: Malika will be cleaning the room at 6 pm tomorrow.",
+    "uz": "Future Continuous: will be + V-ing. Toʻgʻri: Malika will be cleaning the room at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.hw.4",
+   "type": "short",
+   "q": {
+    "ru": "Сделайте предложение отрицательным, напишите пропущенные слова: You will be building a sandcastle at 6 pm tomorrow. → You ___ a sandcastle at 6 pm tomorrow.",
+    "uz": "Gapni inkor qiling, tushib qolgan soʻzlarni yozing: You will be building a sandcastle at 6 pm tomorrow. → You ___ a sandcastle at 6 pm tomorrow."
+   },
+   "accept": [
+    "won't be building",
+    "will not be building"
+   ],
+   "hint": {
+    "ru": "Not ставится после первого вспомогательного глагола.",
+    "uz": "Not birinchi yordamchi feʻldan keyin qoʻyiladi."
+   },
+   "explain": {
+    "ru": "Отрицание в Future Continuous: won't be building (полностью: will not be building). Верно: You won't be building a sandcastle at 6 pm tomorrow.",
+    "uz": "Future Continuous da inkor: won't be building (toʻliq: will not be building). Toʻgʻri: You won't be building a sandcastle at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.hw.5",
+   "type": "order",
+   "q": {
+    "ru": "Расставьте слова так, чтобы получился вопрос в Future Continuous.",
+    "uz": "Soʻzlarni Future Continuous dagi savol hosil boʻladigan qilib tartiblang."
+   },
+   "items": [
+    "we",
+    "at 6 pm tomorrow",
+    "be reading",
+    "will",
+    "a book"
+   ],
+   "answer": [
+    3,
+    0,
+    2,
+    4,
+    1
+   ],
+   "hint": {
+    "ru": "В вопросе вспомогательный глагол стоит перед подлежащим.",
+    "uz": "Savolda yordamchi feʻl egadan oldin keladi."
+   },
+   "explain": {
+    "ru": "Сначала вспомогательный глагол will, затем подлежащее, затем остальная часть глагола. Верно: Will we be reading a book at 6 pm tomorrow?",
+    "uz": "Avval yordamchi feʻl will, keyin ega, keyin feʻlning qolgan qismi. Toʻgʻri: Will we be reading a book at 6 pm tomorrow?"
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.hw.6",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ football at this time tomorrow.",
+    "uz": "Malika ___ football at this time tomorrow."
+   },
+   "options": [
+    "played",
+    "will be playing",
+    "was playing",
+    "has played"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: Malika will be playing football at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: Malika will be playing football at this time tomorrow."
+   }
+  }
+ ],
+ "olympiad": {
+  "maktab": [
+   {
+    "id": "eng.gram.future-continuous.ol-m.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: My friends were studying English at 6 pm tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: My friends were studying English at 6 pm tomorrow."
+    },
+    "accept": [
+     "will be studying"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm tomorrow»?",
+     "uz": "«at 6 pm tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm tomorrow» (завтра в 6 вечера). Шаг 2. Оно требует Future Continuous, а в предложении стоит were studying — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее My friends, поэтому форма: will be studying. Верно: My friends will be studying English at 6 pm tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm tomorrow» (ertaga soat 18:00 da). 2-qadam. U Future Continuous ni talab qiladi, gapda esa were studying turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega My friends, shuning uchun shakl: will be studying. Toʻgʻri: My friends will be studying English at 6 pm tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-m.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: He ___ a picture at this time tomorrow.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: He ___ a picture at this time tomorrow."
+    },
+    "options": [
+     "will be drawing",
+     "drew",
+     "has drawn",
+     "was drawing"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «at this time tomorrow».",
+     "uz": "«at this time tomorrow» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: He will be drawing a picture at this time tomorrow.",
+     "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: He will be drawing a picture at this time tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-m.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You drank green tea at this time tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You drank green tea at this time tomorrow."
+    },
+    "accept": [
+     "will be drinking"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at this time tomorrow»?",
+     "uz": "«at this time tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at this time tomorrow» (завтра в это время). Шаг 2. Оно требует Future Continuous, а в предложении стоит drank — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее You, поэтому форма: will be drinking. Верно: You will be drinking green tea at this time tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at this time tomorrow» (ertaga shu vaqtda). 2-qadam. U Future Continuous ni talab qiladi, gapda esa drank turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega You, shuning uchun shakl: will be drinking. Toʻgʻri: You will be drinking green tea at this time tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-m.4",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: You ___ the car at this time tomorrow.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: You ___ the car at this time tomorrow."
+    },
+    "options": [
+     "have washed",
+     "washed",
+     "were washing",
+     "will be washing"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «at this time tomorrow».",
+     "uz": "«at this time tomorrow» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: You will be washing the car at this time tomorrow.",
+     "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: You will be washing the car at this time tomorrow."
+    }
+   }
+  ],
+  "tuman": [
+   {
+    "id": "eng.gram.future-continuous.ol-t.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Our teacher was running in the park at 6 pm tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Our teacher was running in the park at 6 pm tomorrow."
+    },
+    "accept": [
+     "will be running"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm tomorrow»?",
+     "uz": "«at 6 pm tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm tomorrow» (завтра в 6 вечера). Шаг 2. Оно требует Future Continuous, а в предложении стоит was running — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее Our teacher, поэтому форма: will be running. Верно: Our teacher will be running in the park at 6 pm tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm tomorrow» (ertaga soat 18:00 da). 2-qadam. U Future Continuous ni talab qiladi, gapda esa was running turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega Our teacher, shuning uchun shakl: will be running. Toʻgʻri: Our teacher will be running in the park at 6 pm tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-t.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: She ___ my mother at this time tomorrow.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: She ___ my mother at this time tomorrow."
+    },
+    "options": [
+     "was helping",
+     "helped",
+     "has helped",
+     "will be helping"
+    ],
+    "answer": 3,
+    "hint": {
+     "ru": "Обратите внимание на «at this time tomorrow».",
+     "uz": "«at this time tomorrow» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: She will be helping my mother at this time tomorrow.",
+     "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: She will be helping my mother at this time tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-t.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She swam in the pool at 6 pm tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She swam in the pool at 6 pm tomorrow."
+    },
+    "accept": [
+     "will be swimming"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm tomorrow»?",
+     "uz": "«at 6 pm tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm tomorrow» (завтра в 6 вечера). Шаг 2. Оно требует Future Continuous, а в предложении стоит swam — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее She, поэтому форма: will be swimming. Верно: She will be swimming in the pool at 6 pm tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm tomorrow» (ertaga soat 18:00 da). 2-qadam. U Future Continuous ni talab qiladi, gapda esa swam turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega She, shuning uchun shakl: will be swimming. Toʻgʻri: She will be swimming in the pool at 6 pm tomorrow."
+    }
+   }
+  ],
+  "viloyat": [
+   {
+    "id": "eng.gram.future-continuous.ol-v.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: She was drawing a picture at 6 pm tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: She was drawing a picture at 6 pm tomorrow."
+    },
+    "accept": [
+     "will be drawing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm tomorrow»?",
+     "uz": "«at 6 pm tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm tomorrow» (завтра в 6 вечера). Шаг 2. Оно требует Future Continuous, а в предложении стоит was drawing — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее She, поэтому форма: will be drawing. Верно: She will be drawing a picture at 6 pm tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm tomorrow» (ertaga soat 18:00 da). 2-qadam. U Future Continuous ni talab qiladi, gapda esa was drawing turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega She, shuning uchun shakl: will be drawing. Toʻgʻri: She will be drawing a picture at 6 pm tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-v.2",
+    "type": "choice",
+    "q": {
+     "ru": "Выберите верную форму и объясните себе выбор: My friends ___ a book at this time tomorrow.",
+     "uz": "Toʻgʻri shaklni tanlang va tanlovingizni oʻzingizga tushuntiring: My friends ___ a book at this time tomorrow."
+    },
+    "options": [
+     "will be reading",
+     "were reading",
+     "have read",
+     "read"
+    ],
+    "answer": 0,
+    "hint": {
+     "ru": "Обратите внимание на «at this time tomorrow».",
+     "uz": "«at this time tomorrow» ga eʼtibor bering."
+    },
+    "explain": {
+     "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: My friends will be reading a book at this time tomorrow.",
+     "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: My friends will be reading a book at this time tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-v.3",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: He wrote a letter at 6 pm tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: He wrote a letter at 6 pm tomorrow."
+    },
+    "accept": [
+     "will be writing"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at 6 pm tomorrow»?",
+     "uz": "«at 6 pm tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at 6 pm tomorrow» (завтра в 6 вечера). Шаг 2. Оно требует Future Continuous, а в предложении стоит wrote — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее He, поэтому форма: will be writing. Верно: He will be writing a letter at 6 pm tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at 6 pm tomorrow» (ertaga soat 18:00 da). 2-qadam. U Future Continuous ni talab qiladi, gapda esa wrote turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega He, shuning uchun shakl: will be writing. Toʻgʻri: He will be writing a letter at 6 pm tomorrow."
+    }
+   }
+  ],
+  "respublika": [
+   {
+    "id": "eng.gram.future-continuous.ol-r.1",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: Our teacher was building a sandcastle at this time tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: Our teacher was building a sandcastle at this time tomorrow."
+    },
+    "accept": [
+     "will be building"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at this time tomorrow»?",
+     "uz": "«at this time tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at this time tomorrow» (завтра в это время). Шаг 2. Оно требует Future Continuous, а в предложении стоит was building — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее Our teacher, поэтому форма: will be building. Верно: Our teacher will be building a sandcastle at this time tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at this time tomorrow» (ertaga shu vaqtda). 2-qadam. U Future Continuous ni talab qiladi, gapda esa was building turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega Our teacher, shuning uchun shakl: will be building. Toʻgʻri: Our teacher will be building a sandcastle at this time tomorrow."
+    }
+   },
+   {
+    "id": "eng.gram.future-continuous.ol-r.2",
+    "type": "short",
+    "q": {
+     "ru": "В предложении ошибка во времени глагола. Напишите только правильную форму глагола: You have learned new words at this time tomorrow.",
+     "uz": "Gapda feʻl zamonida xato bor. Faqat feʻlning toʻgʻri shaklini yozing: You have learned new words at this time tomorrow."
+    },
+    "accept": [
+     "will be learning"
+    ],
+    "hint": {
+     "ru": "Какое время требует «at this time tomorrow»?",
+     "uz": "«at this time tomorrow» qaysi zamonni talab qiladi?"
+    },
+    "explain": {
+     "ru": "Шаг 1. Ищем слово-подсказку: «at this time tomorrow» (завтра в это время). Шаг 2. Оно требует Future Continuous, а в предложении стоит have learned — это другое время. Шаг 3. Схема Future Continuous: will be + V-ing. Шаг 4. Подлежащее You, поэтому форма: will be learning. Верно: You will be learning new words at this time tomorrow.",
+     "uz": "1-qadam. Yordamchi soʻzni topamiz: «at this time tomorrow» (ertaga shu vaqtda). 2-qadam. U Future Continuous ni talab qiladi, gapda esa have learned turibdi — bu boshqa zamon. 3-qadam. Future Continuous tuzilishi: will be + V-ing. 4-qadam. Ega You, shuning uchun shakl: will be learning. Toʻgʻri: You will be learning new words at this time tomorrow."
+    }
+   }
+  ]
+ },
+ "runner": [
+  {
+   "id": "eng.gram.future-continuous.run.1",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ in the park at 6 pm tomorrow.",
+    "uz": "My friends ___ in the park at 6 pm tomorrow."
+   },
+   "options": [
+    "will be running",
+    "have run",
+    "ran",
+    "were running"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: My friends will be running in the park at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: My friends will be running in the park at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.2",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a letter at this time tomorrow.",
+    "uz": "My friends ___ a letter at this time tomorrow."
+   },
+   "options": [
+    "wrote",
+    "were writing",
+    "will be writing",
+    "have written"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: My friends will be writing a letter at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: My friends will be writing a letter at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.3",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a film at 6 pm tomorrow.",
+    "uz": "They ___ a film at 6 pm tomorrow."
+   },
+   "options": [
+    "watched",
+    "were watching",
+    "will be watching",
+    "have watched"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: They will be watching a film at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: They will be watching a film at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.4",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the pool at 6 pm tomorrow.",
+    "uz": "I ___ in the pool at 6 pm tomorrow."
+   },
+   "options": [
+    "have swum",
+    "was swimming",
+    "will be swimming",
+    "swam"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: I will be swimming in the pool at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: I will be swimming in the pool at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.5",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a letter at 6 pm tomorrow.",
+    "uz": "He ___ a letter at 6 pm tomorrow."
+   },
+   "options": [
+    "wrote",
+    "was writing",
+    "has written",
+    "will be writing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: He will be writing a letter at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: He will be writing a letter at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.6",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a song at 6 pm tomorrow.",
+    "uz": "They ___ a song at 6 pm tomorrow."
+   },
+   "options": [
+    "sang",
+    "have sung",
+    "were singing",
+    "will be singing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: They will be singing a song at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: They will be singing a song at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.7",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ football at this time tomorrow.",
+    "uz": "My friends ___ football at this time tomorrow."
+   },
+   "options": [
+    "have played",
+    "were playing",
+    "played",
+    "will be playing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: My friends will be playing football at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: My friends will be playing football at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.8",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a sandcastle at this time tomorrow.",
+    "uz": "My friends ___ a sandcastle at this time tomorrow."
+   },
+   "options": [
+    "were building",
+    "have built",
+    "will be building",
+    "built"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: My friends will be building a sandcastle at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: My friends will be building a sandcastle at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.9",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ football at this time tomorrow.",
+    "uz": "Malika ___ football at this time tomorrow."
+   },
+   "options": [
+    "played",
+    "will be playing",
+    "has played",
+    "was playing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: Malika will be playing football at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: Malika will be playing football at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.10",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ a letter at this time tomorrow.",
+    "uz": "We ___ a letter at this time tomorrow."
+   },
+   "options": [
+    "wrote",
+    "will be writing",
+    "have written",
+    "were writing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: We will be writing a letter at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: We will be writing a letter at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.11",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ football at 6 pm tomorrow.",
+    "uz": "They ___ football at 6 pm tomorrow."
+   },
+   "options": [
+    "have played",
+    "were playing",
+    "will be playing",
+    "played"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: They will be playing football at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: They will be playing football at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.12",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ the car at 6 pm tomorrow.",
+    "uz": "We ___ the car at 6 pm tomorrow."
+   },
+   "options": [
+    "will be washing",
+    "have washed",
+    "were washing",
+    "washed"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: We will be washing the car at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: We will be washing the car at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.13",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ in the park at this time tomorrow.",
+    "uz": "We ___ in the park at this time tomorrow."
+   },
+   "options": [
+    "have run",
+    "ran",
+    "will be running",
+    "were running"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: We will be running in the park at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: We will be running in the park at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.14",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ dinner at this time tomorrow.",
+    "uz": "She ___ dinner at this time tomorrow."
+   },
+   "options": [
+    "has cooked",
+    "will be cooking",
+    "cooked",
+    "was cooking"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: She will be cooking dinner at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: She will be cooking dinner at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.15",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ the room at this time tomorrow.",
+    "uz": "My friends ___ the room at this time tomorrow."
+   },
+   "options": [
+    "were cleaning",
+    "cleaned",
+    "will be cleaning",
+    "have cleaned"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: My friends will be cleaning the room at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: My friends will be cleaning the room at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.16",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a film at 6 pm tomorrow.",
+    "uz": "He ___ a film at 6 pm tomorrow."
+   },
+   "options": [
+    "will be watching",
+    "watched",
+    "has watched",
+    "was watching"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: He will be watching a film at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: He will be watching a film at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.17",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ my mother at 6 pm tomorrow.",
+    "uz": "Malika ___ my mother at 6 pm tomorrow."
+   },
+   "options": [
+    "helped",
+    "will be helping",
+    "was helping",
+    "has helped"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: Malika will be helping my mother at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: Malika will be helping my mother at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.18",
+   "type": "choice",
+   "q": {
+    "ru": "She ___ green tea at 6 pm tomorrow.",
+    "uz": "She ___ green tea at 6 pm tomorrow."
+   },
+   "options": [
+    "drank",
+    "will be drinking",
+    "was drinking",
+    "has drunk"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: She will be drinking green tea at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: She will be drinking green tea at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.19",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a song at 6 pm tomorrow.",
+    "uz": "He ___ a song at 6 pm tomorrow."
+   },
+   "options": [
+    "sang",
+    "will be singing",
+    "has sung",
+    "was singing"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: He will be singing a song at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: He will be singing a song at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.20",
+   "type": "choice",
+   "q": {
+    "ru": "Aziz ___ new words at 6 pm tomorrow.",
+    "uz": "Aziz ___ new words at 6 pm tomorrow."
+   },
+   "options": [
+    "has learned",
+    "will be learning",
+    "was learning",
+    "learned"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: Aziz will be learning new words at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: Aziz will be learning new words at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.21",
+   "type": "choice",
+   "q": {
+    "ru": "My friends ___ a book at 6 pm tomorrow.",
+    "uz": "My friends ___ a book at 6 pm tomorrow."
+   },
+   "options": [
+    "read",
+    "will be reading",
+    "were reading",
+    "have read"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: My friends will be reading a book at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: My friends will be reading a book at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.22",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a sandcastle at 6 pm tomorrow.",
+    "uz": "They ___ a sandcastle at 6 pm tomorrow."
+   },
+   "options": [
+    "built",
+    "were building",
+    "will be building",
+    "have built"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: They will be building a sandcastle at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: They will be building a sandcastle at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.23",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ a letter at this time tomorrow.",
+    "uz": "I ___ a letter at this time tomorrow."
+   },
+   "options": [
+    "have written",
+    "was writing",
+    "wrote",
+    "will be writing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: I will be writing a letter at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: I will be writing a letter at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.24",
+   "type": "choice",
+   "q": {
+    "ru": "They ___ a picture at this time tomorrow.",
+    "uz": "They ___ a picture at this time tomorrow."
+   },
+   "options": [
+    "were drawing",
+    "will be drawing",
+    "drew",
+    "have drawn"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: They will be drawing a picture at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: They will be drawing a picture at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.25",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ in the pool at this time tomorrow.",
+    "uz": "We ___ in the pool at this time tomorrow."
+   },
+   "options": [
+    "will be swimming",
+    "swam",
+    "have swum",
+    "were swimming"
+   ],
+   "answer": 0,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: We will be swimming in the pool at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: We will be swimming in the pool at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.26",
+   "type": "choice",
+   "q": {
+    "ru": "I ___ in the park at this time tomorrow.",
+    "uz": "I ___ in the park at this time tomorrow."
+   },
+   "options": [
+    "ran",
+    "was running",
+    "have run",
+    "will be running"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: I will be running in the park at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: I will be running in the park at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.27",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ new words at 6 pm tomorrow.",
+    "uz": "He ___ new words at 6 pm tomorrow."
+   },
+   "options": [
+    "was learning",
+    "will be learning",
+    "has learned",
+    "learned"
+   ],
+   "answer": 1,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: He will be learning new words at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: He will be learning new words at 6 pm tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.28",
+   "type": "choice",
+   "q": {
+    "ru": "He ___ a picture at this time tomorrow.",
+    "uz": "He ___ a picture at this time tomorrow."
+   },
+   "options": [
+    "was drawing",
+    "drew",
+    "has drawn",
+    "will be drawing"
+   ],
+   "answer": 3,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: He will be drawing a picture at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: He will be drawing a picture at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.29",
+   "type": "choice",
+   "q": {
+    "ru": "We ___ my mother at this time tomorrow.",
+    "uz": "We ___ my mother at this time tomorrow."
+   },
+   "options": [
+    "were helping",
+    "helped",
+    "will be helping",
+    "have helped"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at this time tomorrow».",
+    "uz": "«at this time tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at this time tomorrow» (завтра в это время) указывает на Future Continuous. Верно: We will be helping my mother at this time tomorrow.",
+    "uz": "«at this time tomorrow» (ertaga shu vaqtda) Future Continuous ni koʻrsatadi. Toʻgʻri: We will be helping my mother at this time tomorrow."
+   }
+  },
+  {
+   "id": "eng.gram.future-continuous.run.30",
+   "type": "choice",
+   "q": {
+    "ru": "Malika ___ the car at 6 pm tomorrow.",
+    "uz": "Malika ___ the car at 6 pm tomorrow."
+   },
+   "options": [
+    "was washing",
+    "has washed",
+    "will be washing",
+    "washed"
+   ],
+   "answer": 2,
+   "hint": {
+    "ru": "Обратите внимание на «at 6 pm tomorrow».",
+    "uz": "«at 6 pm tomorrow» ga eʼtibor bering."
+   },
+   "explain": {
+    "ru": "«at 6 pm tomorrow» (завтра в 6 вечера) указывает на Future Continuous. Верно: Malika will be washing the car at 6 pm tomorrow.",
+    "uz": "«at 6 pm tomorrow» (ertaga soat 18:00 da) Future Continuous ni koʻrsatadi. Toʻgʻri: Malika will be washing the car at 6 pm tomorrow."
+   }
+  }
+ ]
+}
