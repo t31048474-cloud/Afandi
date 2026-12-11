@@ -245,6 +245,8 @@ describe('the tsunami', () => {
     const { el, topic } = await toTsunami();
     wrongButton(el, topic).click();
     expect(hearts(el)).toBe(2);
+    // The screen glows red for a moment when a life is lost.
+    expect(el.querySelector('.run-hurt').classList.contains('is-on')).toBe(true);
     expect(amount(el)).toBe(30);
     expect(note(el).textContent).toBe(i18n.t('play.waveHit'));
     expect(rightButton(el, topic).dataset.result).toBe('correct');

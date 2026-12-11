@@ -140,7 +140,7 @@ export function createProjectiles(scene, { laneX, lane: laneWidth = 2.6 } = {}) 
           shot.boom = 0;
           shot.burst.position.set(tx, 0.8, 0);
           shot.smoke.position.set(tx, 0.8, 0);
-          landed.push({ lane: shot.lane, hit: Math.abs(x - tx) < laneWidth * 0.5 });
+          landed.push({ lane: shot.lane, hit: Math.abs(x - tx) < laneWidth * 0.6 });
         }
       }
       return landed;

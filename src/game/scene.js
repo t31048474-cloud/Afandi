@@ -1,8 +1,7 @@
 // A driver for play.js on one of two maps.
 // - 'la', burning Los Angeles: broken chunks of an Uzbek portal fly at the donkey, creaking as
-//   they come; the lane under him when they arrive is the answer. In the last moment the lane
-//   is locked, the wrong arches collapse (forward, sideways or crumbling, at random) and the
-//   right one holds just long enough for him to slip through. At a crossroad the lane picks
+//   they come; the lane under him when they arrive is the answer, and the arches stand still
+//   while he runs through. At a crossroad the lane picks
 //   the street to turn into; on the beach a wave rolls in while the closed test is answered.
 // - 'china', the Great Wall under siege: red archways on the walkway carry the answers the same
 //   way, and burning stones lobbed by the unseen besiegers mark a lane with a red ring — the
@@ -60,12 +59,8 @@ const COIN_Z = -24;
 const COIN_GAP = 2.4;
 const COIN_EARLY = 0.25;
 const COIN_GROW = 0.2; // seconds for a new row to grow in, rather than pop up in plain view
-// The arches: from this far through their run the lane is locked, the wrong ones start to fall
-// and the right one waits for the donkey; a fall takes FALL_SECONDS. After the donkey is
-// through, what is left slides on with the road and is gone by PASS_SECONDS.
-export const GATE_LOCK = 0.9;
-const FALL_SECONDS = 0.9;
-const HOLD_Z = 1.4; // the right arch holds until it is this far behind the donkey
+// After the donkey is through the arches, they slide on with the road and are gone by
+// PASS_SECONDS. No arch falls or leans: the answer is the lane he is in when they arrive.
 const PASS_SECONDS = 0.7;
 // The wall's siege: a stone at most every so often, landing this many seconds after it is shot,
 // and only while an arch is still in the first part of its run (none lands on the answer).
@@ -191,7 +186,6 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
     set.forEach((g) => {
       g.group.visible = false;
       g.reset();
-      g.fallAt = -1;
     });
   }
 
@@ -209,28 +203,6 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
     return gates;
   }
 
-  // The lane is locked: the wrong arches start to fall, the right one waits for the donkey.
-  function lockGate() {
-    gate.locked = true;
-    gates.forEach((g, i) => {
-      g.fallAt = i < lanes && i !== gate.correct ? 0 : -1;
-    });
-  }
-
-  // Falls under way, during the last of the run and after it.
-  function stepFalls(set, correct, dt, through) {
-    set.forEach((g, i) => {
-      if (!g.group.visible) return;
-      const right = i === correct;
-      // The right arch goes once the donkey is through it.
-      if (right && g.fallAt < 0 && through && g.group.position.z > HOLD_Z) g.fallAt = 0;
-      if (g.fallAt >= 0) {
-        g.fallAt += dt / (right ? FALL_SECONDS * 0.6 : FALL_SECONDS);
-        g.collapse(Math.min(1, g.fallAt));
-      }
-    });
-  }
-
   function placeSet(set, z) {
     set.forEach((g) => (g.group.position.z = z));
   }
@@ -243,9 +215,7 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
     coinCooldown = 1.2;
   }
 
-  // Once an arch is about to arrive the donkey is committed to his lane.
   function moveTo(next) {
-    if (gate?.locked) return;
     lane = Math.max(0, Math.min(lanes - 1, next));
   }
 
@@ -433,11 +403,10 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
       }
     }
 
-    // The set the donkey passed slides on with the road and finishes falling.
+    // The set the donkey passed slides on with the road.
     if (passing) {
       passing.t += gdt;
       placeSet(passing.set, passing.set[0].group.position.z + gdt * speed * (dash > 0 ? 2.4 : 1));
-      stepFalls(passing.set, passing.correct, gdt, true);
       if (passing.t >= PASS_SECONDS) {
         hideSet(passing.set);
         passing = null;
@@ -447,15 +416,11 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
     if (gate) {
       advance(gate, gdt, frameWall * slow);
       placeSet(gates, SPAWN_Z * (1 - gate.t));
-      if (!gate.locked && gate.t >= GATE_LOCK && gate.correct != null) lockGate();
-      // The ruins creak as they come; the wall's archways stand firm until they are struck.
-      if (!gate.locked && !wall) gates.forEach((g, i) => i < lanes && g.lean(gate.t, clock + i));
-      stepFalls(gates, gate.correct, gdt, false);
       if (gate.t >= 1) {
-        const { arrive, correct } = gate;
+        const { arrive } = gate;
         gate = null;
         if (passing) hideSet(passing.set);
-        passing = { set: gates, t: 0, correct };
+        passing = { set: gates, t: 0 };
         arrive(lane);
       }
     }
@@ -556,9 +521,8 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
     // A row of road coins already on its way stays: it is collected before these arches come.
     // The beach ends with the wave, or now if the question comes while the wave still plays
     // (a boost over it), so no street or crossroad stands on the sand.
-    // correct: the lane of the right answer. The scene keeps it to itself until the lane is
-    // locked, then lets the wrong arches fall.
-    startGate(labels, seconds, onArrive, { correct = null } = {}) {
+    // The third argument ({ correct }) is accepted for older callers and not used.
+    startGate(labels, seconds, onArrive) {
       answered = null;
       world.showBeach(false);
       freshSet();
@@ -568,16 +532,11 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
         g.group.visible = i < lanes;
         if (i >= lanes) return;
         g.reset();
-        // An outer arch topples outwards, away from its neighbour; the middle one never sideways.
-        const outward = Math.sign(laneX(i));
-        if (outward === 0 && g.fall === 'side') g.reset('forward');
-        else if (outward !== 0) g.side = -outward;
-        g.fallAt = -1;
         g.group.position.set(laneX(i), 0, SPAWN_Z);
         g.group.rotation.y = 0;
         g.draw(labels[i].letter, labels[i].text);
       });
-      gate = question(seconds, onArrive, { correct, locked: false });
+      gate = question(seconds, onArrive);
     },
     // Three answers stand at three exits; the lane at the junction is the street taken.
     startCrossroad(labels, seconds, onArrive) {
@@ -631,11 +590,9 @@ export function createSceneDriver(host, { map = 'la', equipped, speedMul = 1, on
       }
       moveTo(best);
     },
-    // An answer chosen with a key or a button commits the lane at once: the wrong arches start
-    // to fall while the donkey hurries to the right one (or under a wrong one).
+    // An answer chosen with a key or a button: the donkey moves there and the question hurries.
     choose(next) {
       moveTo(next);
-      if (gate && !gate.locked && gate.correct != null) lockGate();
       hurry(gate);
       hurry(cross);
       if (tide) {

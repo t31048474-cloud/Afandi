@@ -596,6 +596,25 @@ body.is-running .xurjun {
   touch-action: none;
 }
 
+.run-hurt {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(ellipse at center, rgba(230, 20, 20, 0.12) 30%, rgba(230, 20, 20, 0.7) 100%), rgba(230, 20, 20, 0.22);
+}
+
+.run-hurt.is-on {
+  animation: run-hurt 0.7s ease-out;
+}
+
+@keyframes run-hurt {
+  0% { opacity: 0; }
+  12% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
 .run-stage canvas {
   display: block;
   width: 100%;

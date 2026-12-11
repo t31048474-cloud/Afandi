@@ -450,11 +450,15 @@ export async function render(ctx) {
       { type: 'button', class: 'btn btn-quiet', dataset: { action: 'pause' }, aria: { keyshortcuts: 'Escape' }, onclick: () => pause() },
       i18n.t('play.pause'),
     );
+    // A red glow over the road for a moment whenever the donkey loses a life.
+    const hurt = h('div', { class: 'run-hurt', aria: { hidden: 'true' } });
+    let livesShown = null;
     const hud = h('div', { class: 'run-hud' }, lives, combo, score, clock, h('span', { class: 'run-tools' }, boost, sound, pauseBtn));
     const shell = h(
       'div',
       { class: `run run-map-${runMap}` },
       stageHost,
+      hurt,
       hud,
       h('div', { class: 'run-time' }, fill),
       question,
@@ -621,6 +625,12 @@ export async function render(ctx) {
     }
 
     function drawHud() {
+      if (livesShown != null && run.lives < livesShown) {
+        hurt.classList.remove('is-on');
+        void hurt.offsetWidth; // restart the flash if it is still fading
+        hurt.classList.add('is-on');
+      }
+      livesShown = run.lives;
       lives.textContent = '♥'.repeat(Math.max(0, run.lives));
       lives.setAttribute('aria-label', `${i18n.t('play.lives')}: ${run.lives}`);
       combo.textContent = `×${run.combo}`;
